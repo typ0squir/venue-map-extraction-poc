@@ -123,6 +123,8 @@ venue-map-extraction-poc/
 | 2026-11-30 | IMP-13~14 | 원본 복사로 Reset, 이벤트 한 번 등록, Node 및 실제 브라우저 검증 |
 | 2026-11-30 | IMP-16~17 | CLI 오류 안내·빈 파일·격자 미추정 처리, 웹 데이터 유효성·로딩 안내, Python·Node 회귀 검증 |
 
-구조 정리 커밋: `1944c55`. 구현 브랜치: `fix/p0-extraction-accuracy`. 각 커밋과 PR은 이 기록 및 평가 문서의 항목 ID를 함께 참조한다.
+구조 정리: `1944c55`. 추출기·평가 자료: `81d5646`. 웹 연결·초기화·검증 기록: `2fd4c27`.
+
+구현 브랜치: `fix/p0-extraction-accuracy`. 검토용 [PR #2](https://github.com/typ0squir/venue-map-extraction-poc/pull/2)에 선행 문서와 구조 정리를 함께 포함했다.
 
 다음 구현 대상은 IMP-09·10(업로드와 추출 실행 연결), IMP-15(편집 충돌 검증), IMP-08(회전·기울기), IMP-18(OCR)이다.
