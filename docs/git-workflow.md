@@ -2,7 +2,7 @@
 
 작성일: 2026-11-30
 
-작은 PoC에 맞춰 `main`과 작업별 짧은 브랜치를 사용한다. 이 문서는 작업 규칙과 명령 예시이며, 문서 작성 과정에서 커밋·브랜치 생성·원격 푸시는 실행하지 않았다.
+작은 PoC에 맞춰 `main`과 작업별 짧은 브랜치를 사용한다. 문서는 docs/project-checklists 브랜치의 45b6fac, 구조 정리는 refactor/project-layout 브랜치의 1944c55로 커밋·푸시했다.
 
 관련 작업은 [개선 체크리스트](improvement-checklist.md)의 ID로 연결한다.
 
@@ -18,7 +18,7 @@
 | test/<항목-ID>-<주제> | 평가 자료·테스트 추가 | test/imp-01-map-fixtures |
 | chore/<주제> | 의존성·개발 환경 설정 | chore/python-dependencies |
 
-브랜치 하나는 검토 가능한 작업 하나를 다룬다. 밀접한 항목은 함께 처리할 수 있다. 예를 들어 Reset 복원과 중복 이벤트 수정은 IMP-13·IMP-14를 함께 연결한다. 디렉터리 정리와 추출 알고리즘 변경은 별도 브랜치로 진행한다.
+브랜치 하나는 검토 가능한 작업 하나를 다룬다. 밀접한 항목은 함께 처리할 수 있다. 예를 들어 Reset 복원과 중복 이벤트 수정은 IMP-13·IMP-14를 함께 연결한다. 디렉터리 정리와 추출 알고리즘 변경은 별도 브랜치로 진행한다. 선행 작업이 아직 main에 병합되지 않았다면 그 브랜치에서 후속 브랜치를 만들 수 있다. 이번 구현은 docs/project-checklists → refactor/project-layout → fix/p0-extraction-accuracy 순으로 이어지며, 최종 PR에서 선행 커밋을 함께 검토한다.
 
 ## 커밋
 

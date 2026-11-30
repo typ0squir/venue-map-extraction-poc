@@ -1,6 +1,10 @@
 // Constants
-const UNIT_PX = 45; // Based on exported data
-const UNIT_M = 3;   // Real-world size: 3x3 meters
+let UNIT_PX = 45;
+let UNIT_M = 3;
+let initialData = null;
+let storageKey = null;
+let listenersReady = false;
+const formatNumber = number => Number(number.toFixed(2));
 
 // State
 let booths = [];
@@ -31,25 +35,40 @@ const colorGroup = document.getElementById('colorGroup');
 const formBoothSize = document.getElementById('boothSizeDisplay');
 
 // Initialize
-function init() {
-    // Check localStorage first
-    const savedData = localStorage.getItem('boothData');
-    if (savedData) {
-        const data = JSON.parse(savedData);
+async function init() {
+    try {
+        const response = await fetch('data/booths.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error(`지도 데이터 로딩 실패 (${response.status})`);
+        initialData = MapGeometry.clone(MapGeometry.validate(await response.json()));
+        storageKey = MapGeometry.datasetKey(initialData);
+        let data = MapGeometry.clone(initialData);
+        try {
+            const saved = localStorage.getItem(storageKey);
+            if (saved) data = MapGeometry.validate(JSON.parse(saved));
+        } catch {
+            showToast('저장 데이터를 읽지 못해 원본 지도를 불러왔습니다.');
+        }
         booths = data.booths;
         hallStats = data.hall;
-    } else {
-        // Fallback to INITIAL_DATA from booths_data.js
-        booths = INITIAL_DATA.booths;
-        hallStats = INITIAL_DATA.hall;
+        setMapDimensions();
+        renderMap();
+        if (!listenersReady) {
+            setupEventListeners();
+            listenersReady = true;
+        }
+    } catch (error) {
+        const message = document.getElementById('loadError');
+        message.hidden = false;
+        message.textContent = `${error.message}. README의 로컬 서버 실행 방법을 확인해주세요.`;
     }
+}
 
-    // Set map size based on hall cols/rows
+function setMapDimensions() {
+    UNIT_PX = hallStats.unitSizePixels;
+    UNIT_M = hallStats.unitSizeMeters;
+    document.documentElement.style.setProperty('--grid-size', `${UNIT_PX}px`);
     mapContainer.style.width = `${hallStats.cols * UNIT_PX}px`;
     mapContainer.style.height = `${hallStats.rows * UNIT_PX}px`;
-
-    renderMap();
-    setupEventListeners();
 }
 
 function renderMap() {
@@ -65,18 +84,27 @@ function renderMap() {
         el.style.width = `${booth.width * UNIT_PX}px`;
         el.style.height = `${booth.height * UNIT_PX}px`;
 
-        el.style.backgroundColor = booth.color;
-
-        // Inner content
-        const wM = booth.width * UNIT_M;
-        const hM = booth.height * UNIT_M;
-        const sqM = booth.width * booth.height * UNIT_M * UNIT_M;
-
-        el.innerHTML = `
-            <div class="booth-name">${booth.name || ''}</div>
-            <div class="booth-size">${wM}m x ${hM}m</div>
-            <div class="resize-handle"></div>
-        `;
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('viewBox', `0 0 ${booth.width} ${booth.height}`);
+        svg.setAttribute('preserveAspectRatio', 'none');
+        svg.classList.add('booth-shape');
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', MapGeometry.rings(booth).map(ring => `M${ring.map(p => p.join(',')).join(' L')} Z`).join(' '));
+        path.setAttribute('fill', booth.color);
+        path.setAttribute('fill-rule', 'evenodd');
+        svg.appendChild(path);
+        el.appendChild(svg);
+        const name = document.createElement('div');
+        name.className = 'booth-name';
+        name.textContent = booth.name || '';
+        const dimensions = document.createElement('div');
+        dimensions.className = 'booth-size';
+        dimensions.textContent = `${formatNumber(booth.width * UNIT_M)}m x ${formatNumber(booth.height * UNIT_M)}m`;
+        const handle = document.createElement('div');
+        handle.className = 'resize-handle';
+        el.appendChild(name);
+        el.appendChild(dimensions);
+        el.appendChild(handle);
 
         mapContainer.appendChild(el);
 
@@ -128,8 +156,12 @@ function setupEventListeners() {
 
     resetBtn.addEventListener('click', () => {
         if (confirm('Are you sure you want to reset to original layout? All data will be lost.')) {
-            localStorage.removeItem('boothData');
-            init();
+            try { localStorage.removeItem(storageKey); } catch { /* Session remains editable. */ }
+            const restored = MapGeometry.clone(initialData);
+            booths = restored.booths;
+            hallStats = restored.hall;
+            setMapDimensions();
+            renderMap();
             showToast('Reset to original layout');
         }
     });
@@ -278,8 +310,8 @@ function setupBoothInteraction(el, boothInfo) {
             const currentLeft = parseInt(el.style.left, 10);
             const currentTop = parseInt(el.style.top, 10);
 
-            const gridX = Math.round(currentLeft / UNIT_PX);
-            const gridY = Math.round(currentTop / UNIT_PX);
+            const gridX = Math.max(0, Math.min(Math.round(currentLeft / UNIT_PX), hallStats.cols - boothInfo.width));
+            const gridY = Math.max(0, Math.min(Math.round(currentTop / UNIT_PX), hallStats.rows - boothInfo.height));
 
             boothInfo.x = gridX;
             boothInfo.y = gridY;
@@ -298,16 +330,15 @@ function setupBoothInteraction(el, boothInfo) {
             const gridW = Math.round(currentWidth / UNIT_PX);
             const gridH = Math.round(currentHeight / UNIT_PX);
 
-            boothInfo.width = Math.max(1, gridW);
-            boothInfo.height = Math.max(1, gridH);
+            MapGeometry.resize(boothInfo,
+                Math.min(Math.max(1, gridW), hallStats.cols - boothInfo.x),
+                Math.min(Math.max(1, gridH), hallStats.rows - boothInfo.y));
 
             el.style.width = `${boothInfo.width * UNIT_PX}px`;
             el.style.height = `${boothInfo.height * UNIT_PX}px`;
 
             // Update Inner Content
-            const wM = boothInfo.width * UNIT_M;
-            const hM = boothInfo.height * UNIT_M;
-            el.querySelector('.booth-size').textContent = `${wM}m x ${hM}m`;
+            renderMap();
         }
 
         document.removeEventListener('mousemove', onMouseMove);
@@ -331,9 +362,9 @@ function openModal(boothInfo) {
     formBoothName.value = boothInfo.name || '';
     formBoothDesc.value = boothInfo.description || '';
 
-    const wM = boothInfo.width * UNIT_M;
-    const hM = boothInfo.height * UNIT_M;
-    const sqM = boothInfo.width * boothInfo.height * UNIT_M * UNIT_M;
+    const wM = formatNumber(boothInfo.width * UNIT_M);
+    const hM = formatNumber(boothInfo.height * UNIT_M);
+    const sqM = formatNumber(MapGeometry.area(boothInfo) * UNIT_M * UNIT_M);
     formBoothSize.textContent = `${wM}m x ${hM}m (${sqM}㎡)`;
 
     if (currentMode === 'edit') {
@@ -358,7 +389,11 @@ function saveToLocalStorage() {
         hall: hallStats,
         booths: booths
     };
-    localStorage.setItem('boothData', JSON.stringify(data));
+    try {
+        localStorage.setItem(storageKey, JSON.stringify(data));
+    } catch {
+        showToast('브라우저에 저장하지 못했습니다. JSON을 다운로드해 보관해주세요.');
+    }
 }
 
 function showToast(msg) {

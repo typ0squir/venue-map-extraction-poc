@@ -1,31 +1,58 @@
 # 전시회장 지도 추출 PoC
 
+색으로 구분된 격자형 전시 지도를 부스 데이터로 추출하고 웹에서 편집한다. 격자 간격을 이미지에서 추정하고, 칸 목록 또는 다각형으로 L자형과 빈 공간을 보존한다.
+
 ## 실행
 
-Python 3.13에서 확인했다. 프로젝트 루트에서 실행한다.
+Python 3.13과 Node.js 20.19.6에서 검증했다. 프로젝트 루트에서 실행한다.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
-.venv\Scripts\python scripts/export_data.py
-.venv\Scripts\python scripts/rebuild.py
+.venv\Scripts\python scripts/export_data.py --output-dir web/data
+.venv\Scripts\python scripts/rebuild.py --data web/data/booths.json
 .venv\Scripts\python -m http.server 8000 --bind 127.0.0.1 --directory web
 ```
 
-웹 화면은 http://127.0.0.1:8000 에서 확인한다. 기본 입력은 `data/samples/map.png`, 새 실행 결과는 `outputs/`에 저장한다. `--input <이미지>`와 `--output-dir <폴더>`로 경로를 지정할 수 있다. 기본 경로는 현재 작업 디렉터리와 무관하다.
+웹 화면: [http://127.0.0.1:8000](http://127.0.0.1:8000). HTML 파일을 직접 열지 말고 HTTP 서버를 사용한다.
 
-## 구조와 문서
+- 기본 입력: `data/samples/map.png`. 다른 입력은 `--input <이미지>`로 지정한다.
+- 기본 출력: `outputs/booths.json`. `--output-dir web/data`를 지정하면 웹이 읽는 JSON을 갱신한다. 화면을 새로고침하면 반영된다.
+- 복원 이미지: `outputs/rebuilt_map.png`. JSON과 웹이 같은 모양 데이터를 사용한다.
+- 격자를 자동 추정할 수 없는 입력은 `--unit-pixels 45`처럼 실제 확인한 간격을 지정한다.
+- 실제 길이는 이미지에서 자동 판독하지 않는다. `--unit-meters 2`로 한 칸의 변 길이를 지정한다. 생략하면 3m를 가정하므로 실제 현장 치수를 확인해야 한다.
+- 기본 파일 경로는 실행 디렉터리와 무관하다. 명시한 상대 경로는 현재 디렉터리를 기준으로 해석한다.
 
-- `web/`: 부스 편집 화면과 현재 웹용 데이터
-- `scripts/`: 추출·복원 실행 파일, `scripts/experiments/`: 초기 분석 스크립트
-- `data/samples/`: 원본 지도, `data/baselines/initial/`: 변경 전 결과 보존
+## 지원 범위와 검증
+
+현재 지원 범위는 색으로 채워진 부스, 중립색 배경, 반복되는 사각 격자가 있는 정면 지도다. 6종 합성 배치와 원본 지도 1장의 수동 주석으로 검증했다. 일반 도면 전체에 대한 정확도를 보장하는 지표는 아니다.
+
+글자로 인한 분리, 회색 벽 오검출, 대각선 병합, 비직사각형의 직사각형 변환 문제를 개선했다. 원본과 축소·확대·밝기·JPEG 변형에서 30개 부스와 겹침 0을 검증했다. 흑백 지도, 원근 왜곡, 임의 기울기 보정, OCR은 아직 지원하지 않는다. 동일한 색으로 붙어 있고 구분선도 없는 두 업체는 색상만으로 구분할 수 없다.
+
+웹은 JSON 읽기, 모양 보존, 드래그·크기 변경, 정보 편집, 원본 복원, 로컬 저장, JSON 다운로드를 지원한다. 업로드와 Python 자동 실행을 연결하는 서버는 아직 없다. 편집 중 부스끼리의 충돌 방지도 후속 작업이다. 새 추출 결과는 별도의 로컬 저장 키를 사용하므로 이전 지도의 편집 내용을 덮어쓰지 않는다.
+
+```powershell
+python -m unittest discover -s tests -v
+node --test tests/test_editor.cjs
+```
+
+평가 범위와 기준은 [평가 문서](docs/evaluation.md), 진행 상황은 [개선 체크리스트](docs/improvement-checklist.md), Git 작업 방법은 [커밋·브랜치 전략](docs/git-workflow.md)을 참고한다.
+
+## 구조
+
+- `src/venue_map_extraction/`: 공통 추출·모양 렌더링 로직
+- `scripts/`: 추출·복원 CLI, `scripts/experiments/`: 초기 분석 스크립트
+- `web/`: 편집 화면, `web/data/booths.json`: 웹에서 사용하는 추출 결과
+- `data/samples/`: 원본 지도, `data/baselines/initial/`: 초기 결과 보존
+- `tests/fixtures/`: 합성 지도 정의와 원본의 수동 주석
 - `outputs/`: Git에서 제외하는 새 실행 결과
-- [개선 체크리스트](docs/improvement-checklist.md)
-- [Git 작업 규칙](docs/git-workflow.md)
 
-`analyze_grid.py`를 실행하려면 `requirements-experiments.txt`의 추가 의존성도 설치한다. 기존 비교 결과는 정확한 정답이 아니며, 현 단계의 추출 오류는 체크리스트에 기록돼 있다.
+초기 `analyze_grid.py`를 실행하려면 `requirements-experiments.txt`의 추가 의존성도 설치한다. 기존 비교 결과는 정답 데이터가 아니다.
 
 ## 최초 PoC의 기술·개념 기록
+
+아래는 초기 구현 당시의 기록이다. 현재 추출 방식과 실행 방법은 위 설명을 따른다.
+
 
 이 문서는 단순 픽셀 이미지(`map.png`)에서 부스 데이터를 추출하고, 이를 웹에서 편집 가능한 인터랙티브 지도로 변환하는 과정에서 사용된 주요 프로그래밍 및 수학적/시각적 개념들을 정리한 것입니다.
 

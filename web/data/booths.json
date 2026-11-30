@@ -1,0 +1,1046 @@
+{
+  "schemaVersion": 2,
+  "hall": {
+    "cols": 20,
+    "rows": 17,
+    "unitSizePixels": 45.0,
+    "unitSizeMeters": 3.0,
+    "originPixels": [
+      27.25,
+      34.0
+    ],
+    "boundsPixels": [
+      6,
+      13,
+      901,
+      761
+    ]
+  },
+  "booths": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 4,
+      "height": 8,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "areaUnits": 32,
+      "color": "#ebbf9c",
+      "name": "",
+      "description": "",
+      "id": "booth_0"
+    },
+    {
+      "x": 4.0278,
+      "y": 0.0,
+      "width": 4,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#f4e07e",
+      "name": "",
+      "description": "",
+      "id": "booth_1"
+    },
+    {
+      "x": 8.0389,
+      "y": 0.0,
+      "width": 1,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "areaUnits": 1,
+      "color": "#d0e2af",
+      "name": "",
+      "description": "",
+      "id": "booth_2"
+    },
+    {
+      "x": 9.05,
+      "y": 0.0,
+      "width": 4,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#bddff7",
+      "name": "",
+      "description": "",
+      "id": "booth_3"
+    },
+    {
+      "x": 13.0722,
+      "y": 0.0,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#7a8dc5",
+      "name": "",
+      "description": "",
+      "id": "booth_4"
+    },
+    {
+      "x": 15.0833,
+      "y": 0.0,
+      "width": 4,
+      "height": 2,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "areaUnits": 5,
+      "color": "#d1a9cb",
+      "name": "",
+      "description": "",
+      "id": "booth_5"
+    },
+    {
+      "x": 5.3611,
+      "y": 2.0,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#bddff7",
+      "name": "",
+      "description": "",
+      "id": "booth_6"
+    },
+    {
+      "x": 8.5389,
+      "y": 2.0,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#7a8dc5",
+      "name": "",
+      "description": "",
+      "id": "booth_7"
+    },
+    {
+      "x": 11.7278,
+      "y": 2.0,
+      "width": 1,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "areaUnits": 1,
+      "color": "#d1a9ca",
+      "name": "",
+      "description": "",
+      "id": "booth_8"
+    },
+    {
+      "x": 12.7278,
+      "y": 2.0,
+      "width": 1,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "areaUnits": 1,
+      "color": "#db8cb4",
+      "name": "",
+      "description": "",
+      "id": "booth_9"
+    },
+    {
+      "x": 14.9167,
+      "y": 2.0,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#d0e2af",
+      "name": "",
+      "description": "",
+      "id": "booth_10"
+    },
+    {
+      "x": 18.0944,
+      "y": 2.0,
+      "width": 1,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "areaUnits": 1,
+      "color": "#dc8cb5",
+      "name": "",
+      "description": "",
+      "id": "booth_11"
+    },
+    {
+      "x": 18.0944,
+      "y": 3.0,
+      "width": 1,
+      "height": 2,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#e09a8a",
+      "name": "",
+      "description": "",
+      "id": "booth_12"
+    },
+    {
+      "x": 5.3611,
+      "y": 4.1111,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#dc8cb5",
+      "name": "",
+      "description": "",
+      "id": "booth_13"
+    },
+    {
+      "x": 8.5389,
+      "y": 4.1222,
+      "width": 2,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "areaUnits": 8,
+      "color": "#d0e2af",
+      "name": "",
+      "description": "",
+      "id": "booth_14"
+    },
+    {
+      "x": 11.7278,
+      "y": 4.1222,
+      "width": 2,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "areaUnits": 8,
+      "color": "#ebbf9c",
+      "name": "",
+      "description": "",
+      "id": "booth_15"
+    },
+    {
+      "x": 14.9167,
+      "y": 4.1222,
+      "width": 2,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "areaUnits": 2,
+      "color": "#f4e07e",
+      "name": "",
+      "description": "",
+      "id": "booth_16"
+    },
+    {
+      "x": 18.0944,
+      "y": 5.0333,
+      "width": 1,
+      "height": 3,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "areaUnits": 3,
+      "color": "#ebbf9c",
+      "name": "",
+      "description": "",
+      "id": "booth_17"
+    },
+    {
+      "x": 5.3611,
+      "y": 5.1222,
+      "width": 2,
+      "height": 3,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "areaUnits": 6,
+      "color": "#d1a9cb",
+      "name": "",
+      "description": "",
+      "id": "booth_18"
+    },
+    {
+      "x": 14.9167,
+      "y": 5.1222,
+      "width": 2,
+      "height": 3,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "areaUnits": 6,
+      "color": "#7a8dc5",
+      "name": "",
+      "description": "",
+      "id": "booth_19"
+    },
+    {
+      "x": 0.0,
+      "y": 8.0,
+      "width": 1,
+      "height": 7,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "areaUnits": 7,
+      "color": "#e09a8a",
+      "name": "",
+      "description": "",
+      "id": "booth_20"
+    },
+    {
+      "x": 9.5389,
+      "y": 9.3667,
+      "width": 1,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#7a8dc5",
+      "name": "",
+      "description": "",
+      "id": "booth_21"
+    },
+    {
+      "x": 11.7278,
+      "y": 9.3667,
+      "width": 2,
+      "height": 2,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#f4e07e",
+      "name": "",
+      "description": "",
+      "id": "booth_22"
+    },
+    {
+      "x": 14.9167,
+      "y": 9.3667,
+      "width": 2,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "areaUnits": 8,
+      "color": "#dc8cb5",
+      "name": "",
+      "description": "",
+      "id": "booth_23"
+    },
+    {
+      "x": 2.1722,
+      "y": 9.3778,
+      "width": 2,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "areaUnits": 8,
+      "color": "#bddff7",
+      "name": "",
+      "description": "",
+      "id": "booth_24"
+    },
+    {
+      "x": 5.3611,
+      "y": 9.3778,
+      "width": 2,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "areaUnits": 8,
+      "color": "#bddff7",
+      "name": "",
+      "description": "",
+      "id": "booth_25"
+    },
+    {
+      "x": 8.5389,
+      "y": 9.3778,
+      "width": 1,
+      "height": 4,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#bddff7",
+      "name": "",
+      "description": "",
+      "id": "booth_26"
+    },
+    {
+      "x": 13.5722,
+      "y": 10.7111,
+      "width": 5.5111,
+      "height": 5.0,
+      "areaUnits": 9.0886,
+      "color": "#f4e07e",
+      "name": "",
+      "description": "",
+      "polygons": [
+        [
+          [
+            5.4889,
+            0.0
+          ],
+          [
+            4.5333,
+            0.0
+          ],
+          [
+            4.5333,
+            4.0
+          ],
+          [
+            4.5111,
+            4.0222
+          ],
+          [
+            0.0,
+            4.0222
+          ],
+          [
+            0.0,
+            4.9778
+          ],
+          [
+            5.4889,
+            4.9778
+          ]
+        ]
+      ],
+      "id": "booth_27"
+    },
+    {
+      "x": 11.7167,
+      "y": 11.3778,
+      "width": 2,
+      "height": 2,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "areaUnits": 4,
+      "color": "#d1a9cb",
+      "name": "",
+      "description": "",
+      "id": "booth_28"
+    },
+    {
+      "x": 4.5389,
+      "y": 14.7222,
+      "width": 9,
+      "height": 1,
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "areaUnits": 9,
+      "color": "#d0e2af",
+      "name": "",
+      "description": "",
+      "id": "booth_29"
+    }
+  ],
+  "diagnostics": {
+    "pitchMethod": "region_pitch",
+    "regions": 159,
+    "warnings": []
+  }
+}
