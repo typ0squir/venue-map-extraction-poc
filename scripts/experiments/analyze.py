@@ -1,9 +1,16 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from _paths import parse_paths
+
+args = parse_paths()
+
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 # Load the image
-img = cv2.imread('map.png')
+img = cv2.imread(str(args.input))
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
 # The background is white (255, 255, 255).
@@ -112,5 +119,5 @@ if contours:
     print(f"Hall boundary: {rw} x {rh}")
     cv2.rectangle(out_img, (rx, ry), (rx+rw, ry+rh), (255, 0, 0), 3)
 
-cv2.imwrite('output.png', out_img)
+cv2.imwrite(str(args.output_dir / "output.png"), out_img)
 print("Saved output.png")

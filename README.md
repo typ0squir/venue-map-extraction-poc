@@ -1,4 +1,31 @@
-# 전시회장 지도 인터랙티브 웹 변환 프로젝트 - 핵심 기술 및 개념 정리
+# 전시회장 지도 추출 PoC
+
+## 실행
+
+Python 3.13에서 확인했다. 프로젝트 루트에서 실행한다.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python scripts/export_data.py
+.venv\Scripts\python scripts/rebuild.py
+.venv\Scripts\python -m http.server 8000 --bind 127.0.0.1 --directory web
+```
+
+웹 화면은 http://127.0.0.1:8000 에서 확인한다. 기본 입력은 `data/samples/map.png`, 새 실행 결과는 `outputs/`에 저장한다. `--input <이미지>`와 `--output-dir <폴더>`로 경로를 지정할 수 있다. 기본 경로는 현재 작업 디렉터리와 무관하다.
+
+## 구조와 문서
+
+- `web/`: 부스 편집 화면과 현재 웹용 데이터
+- `scripts/`: 추출·복원 실행 파일, `scripts/experiments/`: 초기 분석 스크립트
+- `data/samples/`: 원본 지도, `data/baselines/initial/`: 변경 전 결과 보존
+- `outputs/`: Git에서 제외하는 새 실행 결과
+- [개선 체크리스트](docs/improvement-checklist.md)
+- [Git 작업 규칙](docs/git-workflow.md)
+
+`analyze_grid.py`를 실행하려면 `requirements-experiments.txt`의 추가 의존성도 설치한다. 기존 비교 결과는 정확한 정답이 아니며, 현 단계의 추출 오류는 체크리스트에 기록돼 있다.
+
+## 최초 PoC의 기술·개념 기록
 
 이 문서는 단순 픽셀 이미지(`map.png`)에서 부스 데이터를 추출하고, 이를 웹에서 편집 가능한 인터랙티브 지도로 변환하는 과정에서 사용된 주요 프로그래밍 및 수학적/시각적 개념들을 정리한 것입니다.
 

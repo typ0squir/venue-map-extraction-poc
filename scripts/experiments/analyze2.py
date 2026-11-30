@@ -1,7 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from _paths import parse_paths
+
+args = parse_paths()
+
 import cv2
 import numpy as np
 
-img = cv2.imread('map.png')
+img = cv2.imread(str(args.input))
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
@@ -14,13 +21,13 @@ colored_mask = (hsv[:, :, 1] > 10) & (hsv[:, :, 2] > 100)
 colored_mask = colored_mask.astype(np.uint8) * 255
 
 # Save mask to see
-cv2.imwrite('mask_colored.png', colored_mask)
+cv2.imwrite(str(args.output_dir / "mask_colored.png"), colored_mask)
 
 # Group cells belonging to the same booth block.
 # The grid lines are white, about 1-3 pixels wide. Let's dilate by 3, then erode by 3.
 kernel = np.ones((5, 5), np.uint8)
 closed_mask = cv2.morphologyEx(colored_mask, cv2.MORPH_CLOSE, kernel)
-cv2.imwrite('mask_closed.png', closed_mask)
+cv2.imwrite(str(args.output_dir / "mask_closed.png"), closed_mask)
 
 contours, _ = cv2.findContours(closed_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
 
@@ -33,7 +40,7 @@ for cnt in contours:
         cv2.rectangle(out, (x, y), (x+w, y+h), (0, 0, 255), 2)
 
 print(f"Found {len(blocks)} blocks")
-cv2.imwrite('output2.png', out)
+cv2.imwrite(str(args.output_dir / "output2.png"), out)
 
 # Find unit size. Before closing, the colored mask consists of individual unit cells
 # interrupted by text. Let's find contours of colored_mask directly.
@@ -123,12 +130,12 @@ for (x, y, w, h) in blocks:
     draw.text((tx, ty+1), text, fill="white", font=font)
     draw.text((tx, ty), text, fill="black", font=font)
 
-cv2.imwrite('output3.png', cv2.cvtColor(np.array(pil_img), cv2.COLOR_RGB2BGR))
+cv2.imwrite(str(args.output_dir / "output3.png"), cv2.cvtColor(np.array(pil_img), cv2.COLOR_RGB2BGR))
 print("Saved output3.png")
 
 # Boundary detection
 grey_mask = ((hsv[:, :, 1] < 20) & (hsv[:, :, 2] < 200) & (hsv[:, :, 2] > 100)).astype(np.uint8)*255
-cv2.imwrite('mask_grey.png', grey_mask)
+cv2.imwrite(str(args.output_dir / "mask_grey.png"), grey_mask)
 contours, _ = cv2.findContours(grey_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
 if contours:
     largest_cnt = max(contours, key=cv2.contourArea)

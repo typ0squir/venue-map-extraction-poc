@@ -1,8 +1,12 @@
+from _paths import parse_paths
+
+args = parse_paths()
+
 import cv2
 import numpy as np
 import json
 
-img = cv2.imread('map.png')
+img = cv2.imread(str(args.input))
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 orig_h, orig_w, _ = img.shape
 
@@ -112,7 +116,7 @@ data = {
     'booths': booths_data
 }
 
-with open('booths.json', 'w', encoding='utf-8') as f:
+with open(args.output_dir / "booths.json", 'w', encoding='utf-8') as f:
     json.dump(data, f, indent=4, ensure_ascii=False)
 
 print("Exported to booths.json")

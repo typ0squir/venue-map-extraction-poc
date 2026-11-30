@@ -1,8 +1,12 @@
+from _paths import parse_paths
+
+args = parse_paths()
+
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-img = cv2.imread('map.png')
+img = cv2.imread(str(args.input))
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 orig_h, orig_w, _ = img.shape
 
@@ -186,5 +190,5 @@ hall_text = f"Exhibition Hall: {hall_w_m}m x {hall_h_m}m ({hall_area_m}㎡) - 1 
 # put text near top
 cv2.putText(out_cv, hall_text, (hx, hy - 15), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 0), 1)
 
-cv2.imwrite('rebuilt_map.png', out_cv)
+cv2.imwrite(str(args.output_dir / "rebuilt_map.png"), out_cv)
 print("Saved rebuilt_map.png")
