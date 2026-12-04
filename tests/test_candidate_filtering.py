@@ -83,7 +83,29 @@ class CandidateFilteringTests(unittest.TestCase):
                 image[40:120,120:120+width]=(220,170,110)
                 self.assert_matches(image,truth,80)
 
+    def test_small_labeled_stands_with_damaged_corners_are_not_text(self):
+        image=np.full((200,340,3),255,np.uint8)
+        boxes=[(30+i*34,70,28,28) for i in range(7)]
+        truth=paint(image,boxes)
+        for i,(x,y,w,h) in enumerate(boxes):
+            cv2.putText(image,f'N{i+10}',(x+1,y+18),cv2.FONT_HERSHEY_SIMPLEX,
+                        .33,(255,255,255),1,cv2.LINE_AA)
+            # Raster/quantization defects at a few corner pixels must not
+            # override the rectangular exterior and label-bearing fill.
+            image[y,x:x+2]=255;image[y+1,x]=255
+            image[y,x+w-2:x+w]=255;image[y+1,x+w-1]=255
+        for quality in (None,90):
+            with self.subTest(jpeg_quality=quality):
+                sample=image if quality is None else cv2.imdecode(cv2.imencode(
+                    '.jpg',image,[cv2.IMWRITE_JPEG_QUALITY,quality])[1],cv2.IMREAD_COLOR)
+                self.assert_matches(sample,truth,34)
 
+    def test_enclosed_row_of_stands_is_not_filled_as_one_logo(self):
+        image=np.full((230,230,3),255,np.uint8)
+        outer=paint(image,[(20,20,140,180)])[0]
+        image[40:180,45:95]=255;outer[40:180,45:95]=0
+        inner=paint(image,[(50,45+i*33,40,28) for i in range(4)])
+        self.assert_matches(image,[outer,*inner],40)
 
 
 if __name__=='__main__':unittest.main()

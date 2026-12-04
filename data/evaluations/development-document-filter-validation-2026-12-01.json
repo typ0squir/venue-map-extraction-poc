@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "split": "development",
+  "holdout_executed": false,
+  "python_tests_passed": 46,
+  "node_tests_passed": 6,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "d7203a64a4ba419cc91250e845229db434d22d9222ee2f58163eb9455224ff79",
+    "src/venue_map_extraction/frames.py": "9add117222d5aca0fb4e59846c81a90b39bfb0df37b8968f368973b0a8a5c1ef",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "artifacts": {
+    "data/evaluations/development-document-filter-2026-12-01.json": "03319d2324374d7883df9e39f5001758c2b0f1c97fe83ac4da98c56384e943e7",
+    "data/evaluations/development-document-filter-comparison-2026-12-01.json": "9357e8e35ff00059ad7975bdc3660024abe38dd49d7854a59b2afc9f908a4faa",
+    "scripts/experiments/document_filter_ablation.py": "77706073ec1bf0337de34d4fdea835ce401f57e335046dc05e02003b431d1215",
+    "tests/test_document_regions.py": "24bcb029fdf9b0a3a2272769972622ec193c53951cff3a6bf672aa9356f3b261",
+    "data/annotations/revisions/2026-12-01-source-review/index.json": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "data/evaluations/development-false-positive-review-2026-12-01.json": "decc10be404620c769c7955004e7f27f227923467ee4bc62bf7353cb0f98ab20"
+  },
+  "summary": {
+    "removed": 96,
+    "reasons": {
+      "directory_column": 43,
+      "text_line": 53
+    },
+    "reviewed_categories": {
+      "map_key_or_directory": 42,
+      "common_service_zone": 1,
+      "text_logo_or_symbol": 43,
+      "contained_fragment": 10
+    },
+    "changed_maps": 5,
+    "f1_improved_maps": 4,
+    "f1_lower_maps": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "preserved_unresolved_cases": true
+  },
+  "successful_maps_with_unchanged_retained_geometry": 24,
+  "unchanged_all_metrics_maps": 25,
+  "source_annotations_and_predictions_hash_checked": true,
+  "notes": "Same v2 before/after. Previous false-positive labels are retained as historical review; 10 removed World Dental interior fragments were additionally viewed as company-name glyphs. No holdout execution."
+}

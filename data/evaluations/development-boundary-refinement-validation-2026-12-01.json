@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-01",
+  "split": "development",
+  "holdout_executed": false,
+  "python_tests_passed": 53,
+  "node_tests_passed": 6,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "fcc70312a8ebf06d28da613296e7822df226b95643670c6395a0f330d09597fe",
+    "src/venue_map_extraction/frames.py": "9add117222d5aca0fb4e59846c81a90b39bfb0df37b8968f368973b0a8a5c1ef",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "artifacts": {
+    "data/evaluations/development-boundary-refinement-2026-12-01.json": "10f805581d49fd05b4daeb3d99744820cd77b3ddf16ed121974ddfb61deeb599",
+    "data/evaluations/development-boundary-refinement-comparison-2026-12-01.json": "db1b1222df44d41f5f340b662fe9158e9d79c881706878cfd29bde44104a4d2f",
+    "scripts/experiments/boundary_refinement_ablation.py": "c654cb4aaed92da6662b196c3093919e0cb675438019c3cac8a3d1047b174e07",
+    "tests/test_boundary_refinement.py": "ec8a085b3db77552d63e958369af3714cd1317dc54f0b7a1796533e417f139a5",
+    "data/annotations/revisions/2026-12-01-source-review/index.json": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "data/evaluations/development-false-positive-review-2026-12-01.json": "decc10be404620c769c7955004e7f27f227923467ee4bc62bf7353cb0f98ab20",
+    "outputs/boundary-refinement-python-tests.txt": "7b1083a5909b6da79d0d3848e2b600d23588e11d9e7f8fc4f7e0f3bb3d0ef832",
+    "outputs/boundary-refinement-node-tests.txt": "ba87e1d551b54b4a74ae18cd1b39601b87bfa91efe387adcc7dd1333761902ac"
+  },
+  "summary": {
+    "refined_candidates": 539,
+    "geometry_changed_maps": 5,
+    "replay_equal_maps": 24,
+    "unchanged_all_metrics_maps": 25,
+    "f1_improved_maps": 2,
+    "f1_lower_maps": 0,
+    "overlap_increased_maps": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 0,
+      "0.85": 104
+    },
+    "remaining_historical_groups": {
+      "non_booth": 426,
+      "geometry": 353,
+      "unresolved": 6
+    },
+    "preserved_unresolved_cases": true
+  },
+  "before": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3298,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2676,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.45603509374583623,
+          "micro_f1": 0.631504424778761,
+          "precision": 0.8114008489993936,
+          "recall": 0.5169016805099479
+        },
+        "0.85": {
+          "tp": 2409,
+          "fp": 889,
+          "fn": 2768,
+          "macro_f1": 0.402484264946307,
+          "micro_f1": 0.568495575221239,
+          "precision": 0.7304426925409339,
+          "recall": 0.4653274096967356
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3268,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2646,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.4372776831853478,
+          "micro_f1": 0.6288770053475936,
+          "precision": 0.8096695226438189,
+          "recall": 0.5140858752671459
+        },
+        "0.85": {
+          "tp": 2379,
+          "fp": 889,
+          "fn": 2768,
+          "macro_f1": 0.38188027408238656,
+          "micro_f1": 0.5654188948306595,
+          "precision": 0.72796817625459,
+          "recall": 0.46221099669710514
+        }
+      }
+    }
+  },
+  "after": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3298,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2676,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.45603509374583623,
+          "micro_f1": 0.631504424778761,
+          "precision": 0.8114008489993936,
+          "recall": 0.5169016805099479
+        },
+        "0.85": {
+          "tp": 2513,
+          "fp": 785,
+          "fn": 2664,
+          "macro_f1": 0.41951325045355337,
+          "micro_f1": 0.5930383480825959,
+          "precision": 0.7619769557307459,
+          "recall": 0.48541626424570217
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3268,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2646,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.4372776831853478,
+          "micro_f1": 0.6288770053475936,
+          "precision": 0.8096695226438189,
+          "recall": 0.5140858752671459
+        },
+        "0.85": {
+          "tp": 2483,
+          "fp": 785,
+          "fn": 2664,
+          "macro_f1": 0.3994964659864345,
+          "micro_f1": 0.590136660724896,
+          "precision": 0.7597919216646267,
+          "recall": 0.4824169419079075
+        }
+      }
+    }
+  },
+  "source_annotations_and_predictions_hash_checked": true,
+  "max_extraction_elapsed_seconds": 27.422,
+  "visual_review_examples": {
+    "world-dental-2025": [
+      "region-002",
+      "region-139",
+      "region-251"
+    ],
+    "asset-performance-2025": [
+      "A2",
+      "D1",
+      "D8"
+    ]
+  },
+  "notes": "Same v2 before/after; canonical annotations and evaluator unchanged. All 24 successes equal the saved-control refinement replay, including hall, geometry, diagnostics and metrics. Historical semantic labels carried by selection lineage; no independent review or holdout execution. Local test logs are ignored by Git; hashes retained here."
+}

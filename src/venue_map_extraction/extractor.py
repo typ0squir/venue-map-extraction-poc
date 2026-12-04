@@ -11,6 +11,11 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from .frames import colored_frames
+from .document_regions import document_rejections
+from .boundary_refinement import refine_boundaries
+from .pale_fill_refinement import refine_pale_fills
+
 
 class ExtractionError(ValueError):
     """An unsupported or invalid map, suitable for display by a CLI or UI."""
@@ -24,6 +29,7 @@ class Region:
     w: int
     h: int
     mask: np.ndarray
+    framed: bool = False
 
 
 def _regions(image):
@@ -189,14 +195,34 @@ def _corner_support(mask):
                (mask[:band,:band],mask[:band,-band:],mask[-band:,:band],mask[-band:,-band:]))
 
 
+def _outer_fill(mask, *, bridge_small_breaks=False):
+    """Measure the exterior independently of text holes and small raster gaps.
+
+    Optional bridging is used only for text-filter shape evidence, never for
+    output geometry. Hole restoration separately checks the enclosed content.
+    """
+    filled=mask.copy()
+    if bridge_small_breaks:
+        size=max(1,round(min(mask.shape)*0.1))|1
+        filled=cv2.morphologyEx(filled,cv2.MORPH_CLOSE,np.ones((size,size),np.uint8))
+    contours,_=cv2.findContours(filled,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
+    cv2.drawContours(filled,contours,-1,1,cv2.FILLED)
+    return filled
+
+
 def _without_text_rows(regions):
     """Reject thin irregular glyphs and their aligned same-color text neighbors.
 
     Rectangular frames and rectilinear L shapes are not glyph seeds. A lone
     narrow rectangle is retained; it needs several glyph neighbors to be text.
     """
-    glyphs = []
+    glyphs = [];frames=[]
     for r in regions:
+        # JPEG damage to a corner and large white lettering do not turn a
+        # rectangular stand into a glyph. Thin I/l strokes remain eligible for
+        # text-row rejection, while isolated narrow stands still survive.
+        frame=r.w>=r.h*0.45 and np.mean(_outer_fill(r.mask,bridge_small_breaks=True))>=0.9
+        frames.append(frame)
         contours, _ = cv2.findContours(r.mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
         contour = max(contours,key=cv2.contourArea)
         ring = cv2.approxPolyDP(contour,max(1,min(r.w,r.h)*0.025),True)[:,0,:]
@@ -204,7 +230,7 @@ def _without_text_rows(regions):
         lengths = np.linalg.norm(edges,axis=1)
         axial = float(lengths[edges.min(axis=1)<=1].sum()/max(1,lengths.sum()))
         radius = cv2.distanceTransform(np.pad(r.mask,1),cv2.DIST_L2,5).max()/min(r.w,r.h)
-        glyphs.append(_corner_support(r.mask)<0.5 and radius<0.28 and
+        glyphs.append(not frame and _corner_support(r.mask)<0.5 and radius<0.28 and
                       axial<0.9 and np.mean(r.mask)<0.8)
     parent = list(range(len(regions)))
     def find(i):
@@ -226,7 +252,7 @@ def _without_text_rows(regions):
     rejected={i for i,glyph in enumerate(glyphs) if glyph}
     for row in rows.values():
         if len(row)>=3 and sum(glyphs[i] for i in row)>=len(row)*0.5:
-            rejected.update(row)
+            rejected.update(i for i in row if not frames[i])
     return [r for i,r in enumerate(regions) if i not in rejected],len(rejected)
 
 
@@ -362,14 +388,13 @@ def _boundary_regions(regions, unit, hsv, white):
     Restore lettering and logo cutouts when supported by a rectangular frame;
     empty courtyards and unframed white notches remain empty.
     """
-    solid_sizes = []
+    exteriors=[_outer_fill(r.mask) for r in regions]
+    solid_sizes=[min(r.w,r.h) for r,filled in zip(regions,exteriors) if np.mean(filled)>=0.9]
+    scale=min(unit,float(np.median(solid_sizes))) if solid_sizes else unit
+    enclosed_candidates=[r for r,filled in zip(regions,exteriors) if np.mean(filled)>=0.9 and
+                         np.count_nonzero(r.mask)>=scale*scale*0.25]
     restored = []
-    for r in regions:
-        contours, _ = cv2.findContours(r.mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-        filled = r.mask.copy()
-        cv2.drawContours(filled, contours, -1, 1, cv2.FILLED)
-        if np.mean(filled) >= 0.9:
-            solid_sizes.append(min(r.w, r.h))
+    for r,filled in zip(regions,exteriors):
         holes = ((filled > 0) & (r.mask == 0)).astype(np.uint8)
         count, labels, stats, _ = cv2.connectedComponentsWithStats(holes, connectivity=4)
         mask = r.mask.copy()
@@ -390,9 +415,19 @@ def _boundary_regions(regions, unit, hsv, white):
             ink = (values[:,2]<white*0.7)|(values[:,1]>28)
             delta=np.abs(values[:,0].astype(float)-fill_hue)
             counter=(np.minimum(delta,180-delta)<8)&(np.abs(values[:,1].astype(float)-fill_saturation)<30)
+            # Separate rectangular fills occupying most of this cutout are
+            # stands enclosed by the surrounding background, not logo ink.
+            nested_fill=np.zeros_like(pixels)
+            for b in enclosed_candidates:
+                if b is r:continue
+                if r.x<=b.x and r.y<=b.y and r.x+r.w>=b.x+b.w and r.y+r.h>=b.y+b.h:
+                    inside=pixels[b.y-r.y:b.y-r.y+b.h,b.x-r.x:b.x-r.x+b.w]
+                    if np.mean(inside[b.mask>0])>=0.9:
+                        nested_fill[b.y-r.y:b.y-r.y+b.h,b.x-r.x:b.x-r.x+b.w] |= b.mask>0
+            nested_stand=np.count_nonzero(nested_fill & pixels)>=area*0.5
             label = framed and area<r.w*r.h*0.65 and np.mean(ink)>=0.05 and (
                 area<w*h*0.9 or np.mean(blank)>=0.15 or
-                (area<r.w*r.h*0.3 and np.mean(counter)>=0.05))
+                (area<r.w*r.h*0.3 and np.mean(counter)>=0.05)) and not nested_stand
             if white_letter or label:
                 mask[pixels] = 1
         # Repair small text/antialiasing notches only when all four outer edges
@@ -408,10 +443,41 @@ def _boundary_regions(regions, unit, hsv, white):
         if (min(edge_support)>=0.8 or text_notches) and np.mean(mask)>=0.65 and not np.any(remaining_holes):
             mask[:] = 1
         restored.append(_fit_stroke_frame(Region(r.color,r.x,r.y,r.w,r.h,mask),hsv,white,regions))
-    scale = min(unit, float(np.median(solid_sizes))) if solid_sizes else unit
     filtered = [r for r in restored if min(r.w,r.h) >= scale*0.2 and
                 np.count_nonzero(r.mask) >= scale*scale*0.25]
     return _without_enclosed_fragments(filtered), scale
+
+
+def _framed_regions(regions, hsv, white, scale):
+    """Replace fragments covered by a closed contrasting frame with one lot."""
+    frames,joins=colored_frames(hsv,white,scale)
+    accepted=[]
+    replaced=set()
+    for frame in sorted(frames,key=lambda f:f.w*f.h):
+        inside=[];conflict=False
+        for i,r in enumerate(regions):
+            x=max(frame.x,r.x);y=max(frame.y,r.y)
+            right=min(frame.x+frame.w,r.x+r.w);bottom=min(frame.y+frame.h,r.y+r.h)
+            if right<=x or bottom<=y:
+                continue
+            common=np.count_nonzero(r.mask[y-r.y:bottom-r.y,x-r.x:right-r.x])
+            area=np.count_nonzero(r.mask)
+            if common>=area*.75:
+                inside.append(i)
+            elif common>0:
+                # Do not carve an existing stand to force a proposed enclosure.
+                conflict=True;break
+        # A single existing region already has a native boundary. Colored text
+        # fringes can resemble a smaller frame inside it; do not replace it.
+        if len(inside)==1:
+            continue
+        if conflict or any(max(frame.x,r.x)<min(frame.x+frame.w,r.x+r.w) and
+                           max(frame.y,r.y)<min(frame.y+frame.h,r.y+r.h) for r in accepted):
+            continue
+        replaced.update(inside)
+        accepted.append(Region(-frame.hue_band-1,frame.x,frame.y,frame.w,frame.h,
+                               np.ones((frame.h,frame.w),np.uint8),framed=True))
+    return [r for i,r in enumerate(regions) if i not in replaced]+accepted,len(accepted),joins
 
 
 def _adjacent(a, b, hsv, white, unit):
@@ -474,7 +540,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     regions, hsv, white = _regions(image)
     unit, method = _pitch(regions,unit_pixels)
     mode, grid_support = _partition_mode(regions, unit, partition_mode)
-    text_rejected=0;label_joins=0;stroke_rejected=0
+    text_rejected=0;label_joins=0;stroke_rejected=0;frame_count=0;divider_joins=0
     # Only a confirmed cell layout may use the inferred pitch as a size filter.
     # On mixed layouts it can describe aisle/center spacing and exceed a booth.
     if mode == 'grid':
@@ -485,6 +551,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
         regions,label_joins = _join_label_frames(regions,hsv,white)
         regions,text_rejected = _without_text_rows(regions)
         regions, candidate_scale = _boundary_regions(regions, unit, hsv, white)
+        regions,frame_count,divider_joins = _framed_regions(regions,hsv,white,candidate_scale)
     if not regions:
         raise ExtractionError("No booth cells at the selected pitch.")
     bounds, warnings = _hall(hsv,white,regions,unit)
@@ -524,7 +591,10 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
                     cells.append([i,j])
         if not cells:
             continue
-        occupied_pixels = image[y:y+h,x:x+w][(shape > 0) & (hsv[y:y+h,x:x+w,1] > 28)]
+        color_pixels=shape>0
+        if not any(r.framed for r in group):
+            color_pixels &= hsv[y:y+h,x:x+w,1]>28
+        occupied_pixels = image[y:y+h,x:x+w][color_pixels]
         color = np.median(occupied_pixels,axis=0).astype(int)
         def position(pixel, extent, count, origin):
             value = (pixel-(count*unit-extent)/2-origin)/unit
@@ -580,6 +650,32 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     ox += shift_x*unit; oy += shift_y*unit
     hall_cols = max(round(hw/unit),int(np.ceil(max(b['x']+b['width'] for b in booths))))
     hall_rows = max(round(hh/unit),int(np.ceil(max(b['y']+b['height'] for b in booths))))
+    # Select document clutter after geometry and hall coordinates are finalized.
+    # Both grid and boundary modes use the same evidence, and surviving shapes
+    # retain exactly their previous coordinates, scale, and polygon vertices.
+    from .render import rings
+    boxes=[]
+    for booth in booths:
+        vertices=np.concatenate([np.asarray(r)+[booth['x'],booth['y']] for r in rings(booth)])*unit+[round(ox,3),round(oy,3)]
+        lower=vertices.min(axis=0);upper=vertices.max(axis=0)
+        boxes.append([*lower,*(upper-lower)])
+    document_removed=document_rejections(image,boxes)
+    booths=[booth for index,booth in enumerate(booths) if index not in document_removed]
+    for index,booth in enumerate(booths):booth['id']=f'booth_{index}'
+    if not booths:
+        raise ExtractionError('No booths remain after document text and directory filtering.')
+    booths,boundary_repairs=refine_boundaries(booths,hsv,white,unit,
+                                            [round(ox,3),round(oy,3)],candidate_scale)
+    booths,fill_repairs=refine_pale_fills(booths,hsv,white,unit,[round(ox,3),round(oy,3)])
+    # A physical stroke may extend slightly past the previous fill. Keep native
+    # source pixels while ensuring the editor still receives nonnegative units.
+    dx=min(0,min(b['x'] for b in booths));dy=min(0,min(b['y'] for b in booths))
+    if dx or dy:
+        for b in booths:
+            b['x']=round(b['x']-dx,4);b['y']=round(b['y']-dy,4)
+        ox=round(ox,3)+dx*unit;oy=round(oy,3)+dy*unit
+    hall_cols=max(hall_cols,int(np.ceil(max(b['x']+b['width'] for b in booths))))
+    hall_rows=max(hall_rows,int(np.ceil(max(b['y']+b['height'] for b in booths))))
     return dict(schemaVersion=2,
                 hall=dict(cols=hall_cols,rows=hall_rows,unitSizePixels=unit,
                           unitSizeMeters=float(unit_meters),originPixels=[round(ox,3),round(oy,3)],
@@ -588,7 +684,15 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
                     partitionMode=mode,partitionModeRequested=partition_mode,gridSupport=grid_support,
                     candidateScalePixels=round(candidate_scale,3),
                     textRegionsRejected=text_rejected,labelFrameJoins=label_joins,
-                    strokeFramesRejected=stroke_rejected))
+                    strokeFramesRejected=stroke_rejected,closedColorFrames=frame_count,
+                    weakFrameDividersJoined=divider_joins,
+                    documentRegionsRejected=len(document_removed),
+                    documentTextRejected=sum(reason=='text_line' for reason in document_removed.values()),
+                    documentDirectoryRejected=sum(reason=='directory_column' for reason in document_removed.values()),
+                    documentRejections=[dict(candidateIndex=i,reason=reason,boundsPixels=[round(float(v),3) for v in boxes[i]])
+                                        for i,reason in sorted(document_removed.items())],
+                    darkFrameBoundaryRepairs=len(boundary_repairs),boundaryRepairs=boundary_repairs,
+                    sourceFillRepairs=len(fill_repairs),fillRepairs=fill_repairs))
 
 
 def _resolve_edge_rounding(booths):
