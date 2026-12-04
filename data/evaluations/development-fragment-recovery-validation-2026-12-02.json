@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-02",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "python_tests_passed": 69,
+  "node_tests_passed": 6,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "0b69781dc21ff3514f542d9fb99dce88f836a94d749216d75fe800d5467e3cf2",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "artifacts": {
+    "data/evaluations/development-fragment-recovery-2026-12-02.json": "5adc2fd6b444d79bdd8b955370cee5676a5d00529b20f9e530e4ea038fb0ab82",
+    "data/evaluations/development-fragment-recovery-comparison-2026-12-02.json": "a838255bd45476ec4853a0f9a779dfa9837cc4d2dc0b612389885693ce049841",
+    "data/evaluations/development-fragment-recovery-fp-review-2026-12-02.json": "b83e624e97cf7a6ac15fdebfc406f75b6475dc5e22a4667ea319bfa7be8db08c",
+    "data/annotations/revisions/2026-12-01-source-review/index.json": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "data/evaluations/development-fragment-recovery-rejected-2026-12-02.json": "a766149ceaddbbe68f94ae91e64bf6ea1c7b4d9d00919702a06e765690e7600f",
+    "data/evaluations/development-pale-fill-validation-2026-12-02.json": "6635adab5f9224ddf888a7816e7e555ba7bd533afb7d56d37434a05fb1990574",
+    "scripts/experiments/fragment_recovery_ablation.py": "0c7091e522d22fbf34b94e909a559ee6c3ac49edd807fba503e2f0c7491a5f1b",
+    "scripts/experiments/pale_fill_ablation.py": "e8d5b9c31d956b1ce4bb91252e941291322de85c81e3fc841c6f11ab82169a74",
+    "tests/test_fragment_recovery.py": "6ea1ac993a6ec03a0f5d9103d86f76d92ed301ad9b4b871e704d2d8b169795fa",
+    "outputs/fragment-recovery-python-tests-2026-12-02.txt": "1979c261d73ada52e32ff0aa4dea921f2fca0c822e64582e43b99ec8547cd2bd",
+    "outputs/fragment-recovery-node-tests-2026-12-02.txt": "23a83d01a4232b0f400f9d6b034d432e42d6c5fb7d64a3d260207be01950139f",
+    "outputs/fragment-recovery-preview/education-korea-2025.jpg": "26bd70717abdc3d84e5cfeeb3158dfe917045ed6d8ef1588be553601468d34e8",
+    "outputs/fragment-recovery-preview/klibf-2025.jpg": "b36e1fa96a5430baa66c743e4cee68278635a2f7e1318ae6621eddd14645f873",
+    "outputs/fragment-recovery-preview/kpet-setec-2025.jpg": "62723c04d1b0457e171f2d88941f4efc47592126a80c75f341ad5982eebd053c",
+    "outputs/fragment-recovery-preview/megazoo-2025.jpg": "ac0f553696eae31a2be5e26d6ae2d02ab4ffc34145dafcaca76bed265342ba81",
+    "outputs/fragment-recovery-preview/changed-fp.jpg": "716ec344c0c289534a831df446013e0a6823757b10ce72be621d970b59358076"
+  },
+  "summary": {
+    "text_seam_joins": 12,
+    "recovered_color_frames": 2,
+    "ablation_maps": 4,
+    "replay_equal_maps": 24,
+    "unchanged_all_metrics_maps": 26,
+    "f1_improved_maps": 4,
+    "f1_lower_maps": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 11,
+      "0.85": 11
+    },
+    "remaining_historical_groups": {
+      "non_booth": 423,
+      "geometry": 234,
+      "unresolved": 6,
+      "needs_review_after_geometry_change": 6
+    },
+    "unresolved_retained": 6
+  },
+  "before": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3298,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2677,
+          "fp": 621,
+          "fn": 2500,
+          "macro_f1": 0.45612567345598115,
+          "micro_f1": 0.631740412979351,
+          "precision": 0.8117040630685264,
+          "recall": 0.5170948425729187
+        },
+        "0.85": {
+          "tp": 2602,
+          "fp": 696,
+          "fn": 2575,
+          "macro_f1": 0.4353583440826544,
+          "micro_f1": 0.6140412979351032,
+          "precision": 0.7889630078835658,
+          "recall": 0.5026076878501062
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3268,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2647,
+          "fp": 621,
+          "fn": 2500,
+          "macro_f1": 0.43737138633377365,
+          "micro_f1": 0.6291146761734997,
+          "precision": 0.8099755201958384,
+          "recall": 0.5142801632018652
+        },
+        "0.85": {
+          "tp": 2572,
+          "fp": 696,
+          "fn": 2575,
+          "macro_f1": 0.41588794215447006,
+          "micro_f1": 0.6112893642305407,
+          "precision": 0.7870257037943696,
+          "recall": 0.49970856809792114
+        }
+      }
+    }
+  },
+  "after": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3282,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2688,
+          "fp": 594,
+          "fn": 2489,
+          "macro_f1": 0.4613331978244375,
+          "micro_f1": 0.6355361153800686,
+          "precision": 0.8190127970749543,
+          "recall": 0.5192196252655978
+        },
+        "0.85": {
+          "tp": 2613,
+          "fp": 669,
+          "fn": 2564,
+          "macro_f1": 0.4400389524339954,
+          "micro_f1": 0.6178035228750444,
+          "precision": 0.7961608775137111,
+          "recall": 0.5047324705427854
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3252,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2658,
+          "fp": 594,
+          "fn": 2489,
+          "macro_f1": 0.4427584805080388,
+          "micro_f1": 0.632932491963329,
+          "precision": 0.8173431734317343,
+          "recall": 0.5164173304837769
+        },
+        "0.85": {
+          "tp": 2583,
+          "fp": 669,
+          "fn": 2564,
+          "macro_f1": 0.42072995079378833,
+          "micro_f1": 0.6150732230027384,
+          "precision": 0.794280442804428,
+          "recall": 0.5018457353798329
+        }
+      }
+    }
+  },
+  "source_annotations_and_predictions_hash_checked": true,
+  "prior_artifacts_hash_checked": true,
+  "evaluator_and_annotation_revision_unchanged": true,
+  "max_extraction_elapsed_seconds": 30.175,
+  "execution_failure_maps": [
+    "afsa-2025",
+    "bath-book-2025",
+    "cfdna-2025",
+    "k-edu-wave-2025",
+    "mwe-2025",
+    "tceq-etfc-2025"
+  ],
+  "visual_review_gained_truth_ids": {
+    "education-korea-2025": [
+      "region-049"
+    ],
+    "klibf-2025": [
+      "03-lot-C",
+      "06A"
+    ],
+    "kpet-setec-2025": [
+      "G-02",
+      "region-019"
+    ],
+    "megazoo-2025": [
+      "1612-part-1",
+      "2215-part-1",
+      "3620-part-1",
+      "4116-part-1",
+      "4216-part-1",
+      "4503-part-1"
+    ]
+  },
+  "residual_review": "data/evaluations/development-fragment-recovery-fp-review-2026-12-02.json",
+  "combined_remaining_groups": {
+    "non_booth": 426,
+    "geometry": 237,
+    "unresolved": 6
+  },
+  "unresolved_cases": [
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 60,
+      "previous_prediction_index": 60,
+      "historical_prediction_index": 62,
+      "historical_prediction_sha256": "25db1cb08bfddf549a2b35cf704e3997c235c31063e4134be99b6162f60db682",
+      "prior_prediction_sha256": "567f9847b66f8864d8629d7c7c51e93cb5f72f90fb5f5a17727ba04816812f9b",
+      "current_prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 75,
+      "previous_prediction_index": 75,
+      "historical_prediction_index": 75,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 158,
+      "previous_prediction_index": 158,
+      "historical_prediction_index": 158,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 160,
+      "previous_prediction_index": 160,
+      "historical_prediction_index": 160,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 140,
+      "previous_prediction_index": 142,
+      "historical_prediction_index": 142,
+      "historical_prediction_sha256": "99d7f445759d47b49204f57f1348e3f8800d07ef187a35ce913388d7bdff08bd",
+      "prior_prediction_sha256": "2a4669e310256dc837e3ed1dc102611e888523db67892bde3a1751de0ef1d793",
+      "current_prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 437,
+      "previous_prediction_index": 438,
+      "historical_prediction_index": 438,
+      "historical_prediction_sha256": "93b35124373c21a08dd0340dc5197cfda6ded9346517f249048ea9b919667a2d",
+      "prior_prediction_sha256": "3f2156ec48909cb209b97b2a7aeebecf2d13e4b4f5662d889a9b6f4235c18924",
+      "current_prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true
+    }
+  ],
+  "notes": "Same v2 before/after; both thresholds lose zero old truth IDs. Four active maps pass all four ablations; twenty other successes retain geometry and metrics. Twelve primitive seam joins and two recovered frames are not fourteen added true positives. Existing overlap pixels remain, newly overlapped positions zero. Six changed FP manually classified (three non-booth, three geometry); six older ambiguous cases remain FP. Local ignored predictions and test/preview artifacts have hashes recorded; no independent review or holdout run."
+}

@@ -14,6 +14,7 @@ class Frame:
     hue_band: int
     widths: list
     strengths: list
+    recovered: bool = False
 
     @property
     def edges(self):
@@ -66,7 +67,7 @@ def _join_weak_dividers(frames):
     return frames,joins
 
 
-def colored_frames(hsv,white,scale):
+def _colored_frames(hsv,white,scale,*,relaxed=False):
     """Find thin, closed colored frames around a contrasting occupied interior.
 
     Hue bands propose contours, but measured Lab contrast rejects rings caused
@@ -89,7 +90,7 @@ def colored_frames(hsv,white,scale):
             if hierarchy[0,i,3]<0:
                 continue
             x,y,w,h=cv2.boundingRect(contour)
-            if min(w,h)<max(8,scale*.4) or cv2.contourArea(contour)<w*h*.92:
+            if min(w,h)<max(8,scale*.4) or cv2.contourArea(contour)<w*h*(.85 if relaxed else .92):
                 continue
             pad=max(2,round(min(w,h)*.08))
             patch=hsv[y+pad:y+h-pad,x+pad:x+w-pad]
@@ -103,12 +104,12 @@ def colored_frames(hsv,white,scale):
             stroke=np.array([[[stroke_hue,np.median(core[:,1]),np.median(core[:,2])]]],np.uint8)
             stroke_lab=cv2.cvtColor(cv2.cvtColor(stroke,cv2.COLOR_HSV2BGR),cv2.COLOR_BGR2LAB)[0,0].astype(float)
             patch_lab=cv2.cvtColor(cv2.cvtColor(patch,cv2.COLOR_HSV2BGR),cv2.COLOR_BGR2LAB).astype(float)
-            contrast=np.linalg.norm(patch_lab-stroke_lab,axis=2)>20
+            contrast=np.linalg.norm(patch_lab-stroke_lab,axis=2)>(12 if relaxed else 20)
             if np.mean(foreground&contrast)<.55:
                 continue
             edges=[];widths=[];strengths=[]
             for axis,pos,cross,extent in [(0,x,y,h),(1,y,x,w),(0,x+w-1,y,h),(1,y+h-1,x,w)]:
-                margin=max(3,round(min(w,h)*.12))
+                margin=max(3,round(min(w,h)*(.2 if relaxed else .12)))
                 lo=max(0,pos-margin);hi=min(mask.shape[1-axis],pos+margin+1)
                 section=(mask[cross+pad:cross+extent-pad,lo:hi] if axis==0
                          else mask[lo:hi,cross+pad:cross+extent-pad])
@@ -118,7 +119,7 @@ def colored_frames(hsv,white,scale):
                     break
                 groups=np.split(selected,np.flatnonzero(np.diff(selected)>1)+1)
                 run=min(groups,key=lambda v:abs(np.median(v)+lo-pos))
-                if run[0]==0 or run[-1]==hi-lo-1 or len(run)>min(w,h)*.12:
+                if run[0]==0 or run[-1]==hi-lo-1 or len(run)>min(w,h)*(.18 if relaxed else .12):
                     break
                 edges.append(int(round(float(np.median(run)+lo)+.5)))
                 widths.append(len(run))
@@ -136,3 +137,21 @@ def colored_frames(hsv,white,scale):
         a.x<=b.x and a.y<=b.y and a.x+a.w>=b.x+b.w and a.y+a.h>=b.y+b.h
         for b in found)]
     return found,joins
+
+
+def colored_frames(hsv,white,scale,*,recover_fragments=True):
+    """Keep strong enclosures before proposing weaker or thicker outlines.
+
+    A secondary proposal may not overlap any existing enclosure. This keeps
+    text-colored rings from replacing an already supported outer boundary.
+    Candidate acceptance still checks occupancy, all four strokes, nesting,
+    neighboring components and multiple fragments in the extractor.
+    """
+    primary,joins=_colored_frames(hsv,white,scale)
+    if not recover_fragments:return primary,joins
+    secondary,_=_colored_frames(hsv,white,scale,relaxed=True)
+    additional=[f for f in secondary if not any(
+        max(f.x,b.x)<min(f.x+f.w,b.x+b.w) and max(f.y,b.y)<min(f.y+f.h,b.y+b.h)
+        for b in primary)]
+    for f in additional:f.recovered=True
+    return primary+additional,joins

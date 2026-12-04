@@ -277,7 +277,48 @@ def _without_stroke_frames(regions):
     return kept,len(regions)-len(kept)
 
 
-def _join_label_frames(regions, hsv, white):
+def _text_seam(a,b,hsv,white,vertical,band):
+    """Bridge near-touching fragments only through continuous fill side edges.
+
+    A single blank row or a traversing contrasting divider vetoes a join. The
+    original masks survive; only same-fill pixels at the text seam are added.
+    """
+    start,size,cross,extent=('y','h','x','w') if vertical else ('x','w','y','h')
+    first,last=sorted((a,b),key=lambda r:getattr(r,start))
+    lo=getattr(first,start)+getattr(first,size);hi=getattr(last,start)
+    if not -band<=hi-lo<=band:return None
+    cross_lo=min(getattr(a,cross),getattr(b,cross))
+    cross_hi=max(getattr(a,cross)+getattr(a,extent),getattr(b,cross)+getattr(b,extent))
+    seam_lo=max(getattr(first,start),min(lo,hi)-band)
+    seam_hi=min(getattr(last,start)+getattr(last,size),max(lo,hi)+band)
+    patch=hsv[seam_lo:seam_hi,cross_lo:cross_hi] if vertical else hsv[cross_lo:cross_hi,seam_lo:seam_hi].transpose(1,0,2)
+    if min(patch.shape[:2])<1 or patch.shape[1]<=band*2:return None
+    sample=hsv[a.y:a.y+a.h,a.x:a.x+a.w][a.mask>0]
+    hue=float(np.median(sample[:,0]));saturation=float(np.median(sample[:,1]))
+    delta=np.abs(patch[:,:,0].astype(float)-hue);delta=np.minimum(delta,180-delta)
+    same=(delta<15)&(patch[:,:,1]>=max(6,saturation*.4))&(patch[:,:,2]>=white*.7)
+    edge_band=max(band,round(patch.shape[1]*.15))
+    # JPEG-tinted dark lettering retains the fill hue at a damaged edge.
+    side_color=(delta<15)&(patch[:,:,1]>=max(6,saturation*.4))&(patch[:,:,2]>=white*.15)
+    if not np.all(np.any(side_color[:,:edge_band],axis=1)&np.any(side_color[:,-edge_band:],axis=1)):return None
+    ink=patch[:,:,2]<white*.8
+    contrasting=ink|((patch[:,:,1]>28)&(delta>=15))|(
+        np.abs(patch[:,:,1].astype(float)-saturation)>max(30,saturation*.5))
+    if np.any(np.mean(contrasting,axis=1)>=.9) or np.mean(ink)<.03:return None
+    # Ink near a gap does not make the gap a label. Every actual missing row
+    # must contain ink; JPEG-tinted white aisles otherwise resemble the fill.
+    if hi>lo and np.any(np.mean(ink[lo-seam_lo:hi-seam_lo],axis=1)<.03):return None
+    x=min(a.x,b.x);y=min(a.y,b.y)
+    w=max(a.x+a.w,b.x+b.w)-x;h=max(a.y+a.h,b.y+b.h)-y
+    if (np.count_nonzero(a.mask)+np.count_nonzero(b.mask))/(w*h)<.6:return None
+    mask=np.zeros((h,w),np.uint8)
+    for r in (a,b):mask[r.y-y:r.y-y+r.h,r.x-x:r.x-x+r.w]|=r.mask
+    if vertical:mask[seam_lo-y:seam_hi-y,cross_lo-x:cross_hi-x]|=same.astype(np.uint8)
+    else:mask[cross_lo-y:cross_hi-y,seam_lo-x:seam_hi-x]|=same.T.astype(np.uint8)
+    return Region(a.color,x,y,w,h,mask)
+
+
+def _join_label_frames(regions, hsv, white, *, seam_diagnostics=None):
     """Join fill fragments only when both sides of a text band have a color frame.
 
     A white aisle or a booth divider lacks these continuous side edges. This
@@ -299,9 +340,16 @@ def _join_label_frames(regions, hsv, white):
                     cross_lo=min(getattr(a,cross),getattr(b,cross))
                     cross_hi=max(getattr(a,cross)+getattr(a,extent),getattr(b,cross)+getattr(b,extent))
                     width=cross_hi-cross_lo;band=max(2,round(width*0.05))
-                    if not (2<=hi-lo<=width*1.5):continue
                     if abs(getattr(a,cross)-getattr(b,cross))>band or abs(getattr(a,extent)-getattr(b,extent))>band:
                         continue
+                    repaired=_text_seam(a,b,hsv,white,vertical,band)
+                    if repaired is not None:
+                        if seam_diagnostics is not None:
+                            seam_diagnostics.append(dict(beforeBoundsPixels=[[r.x,r.y,r.w,r.h] for r in (a,b)],
+                                afterBoundsPixels=[repaired.x,repaired.y,repaired.w,repaired.h]))
+                        regions[i]=repaired;regions.pop(j);joins+=1;changed=joined=True
+                        break
+                    if not (2<=hi-lo<=width*1.5):continue
                     patch=hsv[lo:hi,cross_lo:cross_hi] if vertical else hsv[cross_lo:cross_hi,lo:hi].transpose(1,0,2)
                     if patch.shape[1]<=band*2:continue
                     hue=float(np.median(hsv[a.y:a.y+a.h,a.x:a.x+a.w,0][a.mask>0]))
@@ -448,7 +496,7 @@ def _boundary_regions(regions, unit, hsv, white):
     return _without_enclosed_fragments(filtered), scale
 
 
-def _framed_regions(regions, hsv, white, scale):
+def _framed_regions(regions, hsv, white, scale, *, recovery_diagnostics=None):
     """Replace fragments covered by a closed contrasting frame with one lot."""
     frames,joins=colored_frames(hsv,white,scale)
     accepted=[]
@@ -471,12 +519,17 @@ def _framed_regions(regions, hsv, white, scale):
         # fringes can resemble a smaller frame inside it; do not replace it.
         if len(inside)==1:
             continue
+        if frame.recovered and len(inside)<2:
+            continue
         if conflict or any(max(frame.x,r.x)<min(frame.x+frame.w,r.x+r.w) and
                            max(frame.y,r.y)<min(frame.y+frame.h,r.y+r.h) for r in accepted):
             continue
         replaced.update(inside)
         accepted.append(Region(-frame.hue_band-1,frame.x,frame.y,frame.w,frame.h,
                                np.ones((frame.h,frame.w),np.uint8),framed=True))
+        if frame.recovered and recovery_diagnostics is not None:
+            recovery_diagnostics.append(dict(boundsPixels=[frame.x,frame.y,frame.w,frame.h],
+                componentCount=len(inside),componentBoundsPixels=[[regions[i].x,regions[i].y,regions[i].w,regions[i].h] for i in inside]))
     return [r for i,r in enumerate(regions) if i not in replaced]+accepted,len(accepted),joins
 
 
@@ -541,6 +594,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     unit, method = _pitch(regions,unit_pixels)
     mode, grid_support = _partition_mode(regions, unit, partition_mode)
     text_rejected=0;label_joins=0;stroke_rejected=0;frame_count=0;divider_joins=0
+    seam_repairs=[];frame_recoveries=[]
     # Only a confirmed cell layout may use the inferred pitch as a size filter.
     # On mixed layouts it can describe aisle/center spacing and exceed a booth.
     if mode == 'grid':
@@ -548,10 +602,10 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
         candidate_scale = unit
     else:
         regions,stroke_rejected = _without_stroke_frames(regions)
-        regions,label_joins = _join_label_frames(regions,hsv,white)
+        regions,label_joins = _join_label_frames(regions,hsv,white,seam_diagnostics=seam_repairs)
         regions,text_rejected = _without_text_rows(regions)
         regions, candidate_scale = _boundary_regions(regions, unit, hsv, white)
-        regions,frame_count,divider_joins = _framed_regions(regions,hsv,white,candidate_scale)
+        regions,frame_count,divider_joins = _framed_regions(regions,hsv,white,candidate_scale,recovery_diagnostics=frame_recoveries)
     if not regions:
         raise ExtractionError("No booth cells at the selected pitch.")
     bounds, warnings = _hall(hsv,white,regions,unit)
@@ -692,7 +746,9 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
                     documentRejections=[dict(candidateIndex=i,reason=reason,boundsPixels=[round(float(v),3) for v in boxes[i]])
                                         for i,reason in sorted(document_removed.items())],
                     darkFrameBoundaryRepairs=len(boundary_repairs),boundaryRepairs=boundary_repairs,
-                    sourceFillRepairs=len(fill_repairs),fillRepairs=fill_repairs))
+                    sourceFillRepairs=len(fill_repairs),fillRepairs=fill_repairs,
+                    textSeamJoins=len(seam_repairs),textSeamRepairs=seam_repairs,
+                    recoveredColorFrames=len(frame_recoveries),frameRecoveries=frame_recoveries))
 
 
 def _resolve_edge_rounding(booths):
