@@ -17,6 +17,7 @@ from .boundary_refinement import refine_boundaries
 from .pale_fill_refinement import refine_pale_fills
 from .candidate_support import source_fill_support,unoccupied_fill,restore_deferred_fills
 from .outlined_booths import find_outlined_booths,append_outlined_booths
+from .drawing_clutter import filter_drawing_clutter
 
 
 class ExtractionError(ValueError):
@@ -624,7 +625,11 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
             diagnostics=dict(pitchMethod='outline_pitch' if unit_pixels is None else method,
                 partitionMode='boundaries',partitionModeRequested=partition_mode,regions=0,
                 candidateScalePixels=unit,warnings=[str(error)],colorExtractionFailure=str(error)))
-    return append_outlined_booths(data,outlines,image) if outlines else data
+    if outlines:data=append_outlined_booths(data,outlines,image)
+    data=filter_drawing_clutter(image,data)
+    if not data['booths']:
+        raise ExtractionError('No booths remain after drawing clutter filtering.')
+    return data
 
 
 def _extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions):

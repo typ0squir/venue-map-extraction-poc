@@ -1,0 +1,1076 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "extractor_executed": false,
+  "accepted": false,
+  "scope": "Preliminary final-selection screening on 29 successful frozen outline-recovery predictions; lost_v1 is only a screening signal from historical v1, not a v3 evaluation. No new extraction was performed.",
+  "reason_rejected": "Removed 13 matched predictions (FHCA 1, Food Week 10, Nanotexnology 2). A separate existing JPEG regression lost one booth. Production protects near-rectangular candidates and limits callouts to wide panels.",
+  "source_sha256": "0c86dad2ab33e1481bbae697b65d3ad0d0667ab290f34cbcb96fc575c3c96de0",
+  "prototype_source": "from pathlib import Path\nimport sys,json\nimport cv2\nimport numpy as np\nROOT=Path(__file__).resolve().parents[1]\nsys.path[:0]=[str(ROOT/'src'),str(ROOT/'scripts')]\nfrom venue_map_extraction.document_regions import _characters,_lines,_intersection\nfrom venue_map_extraction.render import rings\n\ndef geometry(data):\n    boxes=[]\n    for b in data['booths']:\n        pts=np.concatenate([np.asarray(p)+[b['x'],b['y']] for p in rings(b)])*data['hall']['unitSizePixels']+data['hall']['originPixels']\n        low=pts.min(axis=0);high=pts.max(axis=0);boxes.append([*low,*(high-low)])\n    return boxes\n\ndef chromatic_text(hsv,white,boxes,booths):\n    out={}\n    for hue in range(0,180,15):\n        delta=np.abs(hsv[:,:,0].astype(float)-hue)\n        mask=((np.minimum(delta,180-delta)<=10)&(hsv[:,:,1]>40)&(hsv[:,:,2]>white*.5)).astype(np.uint8)\n        for line in _lines(_characters(mask,words=True),words=True):\n            chars=line['chars'];font=line['font']\n            if line['letters']<3 or sum(c.w for c in chars if c.irregular)<sum(c.w for c in chars)*.6:continue\n            for i,box in enumerate(boxes):\n                x,y,w,h=box\n                if not (font*.35<=h<=font*1.5 and w<=font*2):continue\n                patch=mask[max(0,int(y)):int(y+h),max(0,int(x)):int(x+w)]\n                band=max(1,round(min(patch.shape)*.12))\n                booth=booths[i]\n                if booth['areaUnits']>=booth['width']*booth['height']*.9 and patch.mean()>=.6 and min(p.mean() for p in [patch[:band,:band],patch[:band,-band:],patch[-band:,:band],patch[-band:,-band:]])>=.65:continue\n                for c in chars:\n                    if c.irregular and _intersection(box,(c.x,c.y,c.w,c.h))>=w*h*.7:\n                        out[i]=dict(reason='chromatic_text_line',hue=hue,font=font,characters=len(chars));break\n    return out\n\ndef callout(hsv,white,box):\n    x,y,w,h=map(lambda v:int(round(v)),box)\n    if min(w,h)<12 or w<h*.8:return None\n    pad=max(3,round(min(w,h)*.07))\n    ax=max(0,x-pad);ay=max(0,y-pad)\n    local=hsv[ay:y+h+pad,ax:x+w+pad]\n    neutral=(local[:,:,1]<40)&(local[:,:,2]<white*.8)\n    xx=x-ax;yy=y-ay\n    edges=[neutral[max(0,yy-pad):yy+pad,xx:xx+w],neutral[yy+h-pad:yy+h+pad,xx:xx+w],\n           neutral[yy:yy+h,max(0,xx-pad):xx+pad],neutral[yy:yy+h,xx+w-pad:xx+w+pad]]\n    if min(np.any(p,axis=0 if i<2 else 1).mean() for i,p in enumerate(edges))<.8:return None\n    inner=hsv[y+pad:y+h-pad,x+pad:x+w-pad]\n    if np.mean((inner[:,:,1]>=12)&(inner[:,:,1]<=65)&(inner[:,:,2]>=white*.85))<.65:return None\n    dark=((inner[:,:,1]<40)&(inner[:,:,2]<white*.7)).astype(np.uint8)\n    _,_,stats,_=cv2.connectedComponentsWithStats(dark,8)\n    chars=[s for s in stats[1:] if .2*h<=s[3]<=h*.7 and s[2]<=w*.6 and s[4]>=5 and s[0]>0 and s[1]>0 and s[0]+s[2]<dark.shape[1] and s[1]+s[3]<dark.shape[0]]\n    if len(chars)<2:return None\n    margin=round(h*1.7);left=max(0,x-margin);top=max(0,y-margin)\n    patch=hsv[top:y+h+margin,left:x+w+margin]\n    mask=((patch[:,:,1]<40)&(patch[:,:,2]<white*.8)).astype(np.uint8)*255\n    xx=x-left;yy=y-top;mask[max(0,yy-pad):yy+h+pad,max(0,xx-pad):xx+w+pad]=0\n    lines=cv2.HoughLinesP(mask,1,np.pi/180,threshold=max(6,round(h*.1)),minLineLength=max(6,h*.12),maxLineGap=max(2,h*.04))\n    if lines is None:return None\n    lines=[l[0]+np.array([left,top,left,top]) for l in lines]\n    horizontal=[l for l in lines if abs(l[3]-l[1])<=max(2,h*.08) and h*.1<=abs(l[2]-l[0])<=h*.8]\n    for x1,y1,x2,y2 in lines:\n        dx=abs(x2-x1);dy=abs(y2-y1)\n        if not (h*.25<=np.hypot(dx,dy)<=h*2 and .25<=dx/max(1,dy)<=2.5):continue\n        for px,py,qx,qy in [(x1,y1,x2,y2),(x2,y2,x1,y1)]:\n            side=-1 if px<x else 1 if px>x+w else 0\n            distance=x-px if side<0 else px-x-w\n            if not side or distance>h*1.1 or not y-h*.1<=py<=y+h*1.1:continue\n            if (qx-px)*side<=0:continue\n            for a,b,c,d in horizontal:\n                if min(np.hypot(a-px,b-py),np.hypot(c-px,d-py))>h*.15:continue\n                end=max(a,c) if side<0 else min(a,c)\n                gap=x-end if side<0 else end-x-w\n                if 0<=gap<=h*.45:\n                    return dict(reason='leader_callout',leader=[int(x1),int(y1),int(x2),int(y2)],stub=[int(a),int(b),int(c),int(d)])\n    return None\n\ndef artwork(hsv,white,box,booth):\n    x,y,w,h=map(lambda v:int(round(v)),box)\n    H,W=hsv.shape[:2]\n    if min(x,y,W-x-w,H-y-h)>min(H,W)*.16 or booth['areaUnits']>=booth['width']*booth['height']*.9:return None\n    patch=hsv[max(0,y):min(H,y+h),max(0,x):min(W,x+w)]\n    colored=(patch[:,:,1]>28)&(patch[:,:,2]>white*.65)\n    if colored.mean()<.25:return None\n    hue=float(np.median(patch[:,:,0][colored]));sat=float(np.median(patch[:,:,1][colored]));value=float(np.median(patch[:,:,2][colored]))\n    delta=np.abs(patch[:,:,0].astype(float)-hue)\n    different=(np.minimum(delta,180-delta)>15)|(patch[:,:,1]<sat*.35)|(patch[:,:,2]<value*.6)\n    _,_,stats,_=cv2.connectedComponentsWithStats(different.astype(np.uint8),8)\n    letters=[s for s in stats[1:] if s[0]>1 and s[1]>1 and s[0]+s[2]<patch.shape[1]-1 and s[1]+s[3]<patch.shape[0]-1 and 3<=s[3]<=h*.6 and s[4]>=5]\n    if len(letters)>=2:return None\n    delta=np.abs(hsv[:,:,0].astype(float)-hue)\n    affinity=((np.minimum(delta,180-delta)<12)&(hsv[:,:,1]>=max(20,sat*.5))&(hsv[:,:,2]>=white*.65)).astype(np.uint8)\n    size=max(3,round(min(min(w,h)*.75,min(H,W)*.025)))|1\n    mask=cv2.dilate(affinity,np.ones((size,size),np.uint8))\n    _,labels,stats,_=cv2.connectedComponentsWithStats(mask,8)\n    local=labels[max(0,y):min(H,y+h),max(0,x):min(W,x+w)]\n    counts=np.bincount(local[colored].ravel());counts[0]=0\n    label=int(np.argmax(counts));a,b,c,d,area=stats[label]\n    edge=any(np.any((labs==label)&(ink>0)) for labs,ink in [(labels[0],affinity[0]),(labels[-1],affinity[-1]),(labels[:,0],affinity[:,0]),(labels[:,-1],affinity[:,-1])])\n    if edge and counts[label]>=colored.sum()*.8:\n        return dict(reason='page_edge_artwork',component_bounds=[int(a),int(b),int(c),int(d)],bridge_pixels=size)\n    return None\n\ndef rejections(image,data):\n    hsv=cv2.cvtColor(image,cv2.COLOR_BGR2HSV);white=float(np.percentile(hsv[:,:,2],95));boxes=geometry(data)\n    out=chromatic_text(hsv,white,boxes,data['booths'])\n    for i,box in enumerate(boxes):\n        if i not in out:\n            evidence=callout(hsv,white,box) or artwork(hsv,white,box,data['booths'][i])\n            if evidence:out[i]=evidence\n    return out\n\nif __name__=='__main__':\n    report=json.loads((ROOT/'data/evaluations/development-outline-recovery-2026-12-03.json').read_text())\n    results=[]\n    for row in report['results']:\n        if row['execution_status']!='succeeded' or len(sys.argv)>1 and row['map_id'] not in sys.argv[1:]:continue\n        image=cv2.imdecode(np.fromfile(ROOT/row['input'],np.uint8),1)\n        data=json.loads((ROOT/'outputs/development-outline-recovery-2026-12-03'/row['map_id']/'booths.json').read_text())\n        removed=rejections(image,data)\n        matched={m['prediction']:m['truth_id'] for m in row['metrics']['thresholds']['0.85']['matches']}\n        lost={i:matched[i] for i in removed if i in matched}\n        item=dict(map_id=row['map_id'],removed=removed,lost_v1=lost)\n        results.append(item);print(json.dumps(item),flush=True)\n    (ROOT/'outputs/kedu-control-2026-12-04/probe.json').write_text(json.dumps(results,indent=2)+'\\n')\n",
+  "maps": [
+    {
+      "map_id": "afsa-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "removed": {
+        "30": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 61.0,
+          "characters": 3
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "bath-book-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "buildex-2024",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "ceatec-2025",
+      "removed": {
+        "3": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 53.0,
+          "characters": 1
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "crca-2024",
+      "removed": {
+        "15": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 121.0,
+          "characters": 2
+        },
+        "16": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 121.0,
+          "characters": 2
+        },
+        "3": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 61.0,
+          "characters": 5
+        },
+        "4": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 61.0,
+          "characters": 5
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "ebme-2025",
+      "removed": {
+        "0": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 81.0,
+          "characters": 1
+        },
+        "164": {
+          "reason": "chromatic_text_line",
+          "hue": 75,
+          "font": 157.0,
+          "characters": 2
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "education-korea-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "efttex-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "fhca-2025",
+      "removed": {
+        "201": {
+          "reason": "leader_callout",
+          "leader": [
+            2423,
+            1538,
+            2434,
+            1561
+          ],
+          "stub": [
+            2403,
+            1537,
+            2417,
+            1544
+          ]
+        }
+      },
+      "lost_v1": {
+        "201": "region-205"
+      }
+    },
+    {
+      "map_id": "foodweek-2025",
+      "removed": {
+        "119": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "120": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "121": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "122": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "133": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "134": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "135": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 47.0,
+          "characters": 2
+        },
+        "45": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 22.0,
+          "characters": 1
+        },
+        "32": {
+          "reason": "chromatic_text_line",
+          "hue": 75,
+          "font": 68.0,
+          "characters": 1
+        },
+        "38": {
+          "reason": "chromatic_text_line",
+          "hue": 75,
+          "font": 16.5,
+          "characters": 10
+        },
+        "213": {
+          "reason": "chromatic_text_line",
+          "hue": 105,
+          "font": 22.0,
+          "characters": 2
+        },
+        "214": {
+          "reason": "chromatic_text_line",
+          "hue": 105,
+          "font": 22.0,
+          "characters": 2
+        },
+        "31": {
+          "reason": "chromatic_text_line",
+          "hue": 105,
+          "font": 45.0,
+          "characters": 1
+        }
+      },
+      "lost_v1": {
+        "119": "region-025",
+        "120": "region-121",
+        "121": "region-006",
+        "122": "region-007",
+        "133": "region-028",
+        "134": "region-027",
+        "135": "region-293",
+        "213": "region-602",
+        "214": "region-600",
+        "31": "region-425"
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "removed": {
+        "12": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "14": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "15": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "16": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "17": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "36": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 82.0,
+          "characters": 9
+        },
+        "1": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            0,
+            0,
+            558,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "2": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            0,
+            0,
+            632,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "3": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            500,
+            0,
+            203,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "4": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            630,
+            0,
+            586,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "7": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            788,
+            0,
+            3156,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "8": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            789,
+            0,
+            3211,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "9": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            805,
+            0,
+            2690,
+            98
+          ],
+          "bridge_pixels": 27
+        },
+        "10": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            794,
+            0,
+            3206,
+            110
+          ],
+          "bridge_pixels": 51
+        },
+        "11": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            789,
+            0,
+            3211,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "13": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            827,
+            0,
+            3173,
+            108
+          ],
+          "bridge_pixels": 47
+        },
+        "18": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            789,
+            0,
+            3211,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "19": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            805,
+            0,
+            3195,
+            99
+          ],
+          "bridge_pixels": 29
+        },
+        "20": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            789,
+            0,
+            3211,
+            115
+          ],
+          "bridge_pixels": 61
+        },
+        "21": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            805,
+            0,
+            2691,
+            99
+          ],
+          "bridge_pixels": 29
+        },
+        "22": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            797,
+            0,
+            2707,
+            107
+          ],
+          "bridge_pixels": 45
+        },
+        "23": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            802,
+            0,
+            2769,
+            102
+          ],
+          "bridge_pixels": 35
+        },
+        "24": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            793,
+            0,
+            2787,
+            111
+          ],
+          "bridge_pixels": 53
+        },
+        "26": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            792,
+            0,
+            3208,
+            112
+          ],
+          "bridge_pixels": 55
+        },
+        "27": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            803,
+            0,
+            3197,
+            101
+          ],
+          "bridge_pixels": 33
+        },
+        "28": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            792,
+            0,
+            3208,
+            112
+          ],
+          "bridge_pixels": 55
+        },
+        "30": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            1124,
+            0,
+            2876,
+            102
+          ],
+          "bridge_pixels": 35
+        },
+        "31": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            1051,
+            0,
+            2949,
+            110
+          ],
+          "bridge_pixels": 51
+        },
+        "32": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            1143,
+            0,
+            2857,
+            110
+          ],
+          "bridge_pixels": 51
+        },
+        "33": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            1128,
+            0,
+            2872,
+            98
+          ],
+          "bridge_pixels": 27
+        },
+        "35": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            1133,
+            0,
+            2867,
+            93
+          ],
+          "bridge_pixels": 17
+        },
+        "37": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            925,
+            0,
+            3075,
+            99
+          ],
+          "bridge_pixels": 29
+        },
+        "38": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            833,
+            0,
+            3167,
+            102
+          ],
+          "bridge_pixels": 35
+        },
+        "39": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            805,
+            0,
+            3195,
+            99
+          ],
+          "bridge_pixels": 29
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "removed": {
+        "3": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 3
+        },
+        "4": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 3
+        },
+        "5": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 3
+        },
+        "6": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 4
+        },
+        "7": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 2
+        },
+        "8": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 3
+        },
+        "9": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 2
+        },
+        "10": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 17.0,
+          "characters": 3
+        },
+        "11": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 16.5,
+          "characters": 4
+        },
+        "0": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3446,
+            0,
+            554,
+            353
+          ],
+          "bridge_pixels": 15
+        },
+        "1": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            0,
+            155,
+            212,
+            406
+          ],
+          "bridge_pixels": 57
+        },
+        "2": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3448,
+            0,
+            552,
+            351
+          ],
+          "bridge_pixels": 11
+        },
+        "12": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            2932,
+            2012,
+            572,
+            238
+          ],
+          "bridge_pixels": 57
+        },
+        "13": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3563,
+            1598,
+            437,
+            526
+          ],
+          "bridge_pixels": 47
+        },
+        "14": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3591,
+            2014,
+            377,
+            236
+          ],
+          "bridge_pixels": 57
+        },
+        "15": {
+          "reason": "leader_callout",
+          "leader": [
+            1096,
+            534,
+            1148,
+            446
+          ],
+          "stub": [
+            1145,
+            448,
+            1157,
+            449
+          ]
+        },
+        "16": {
+          "reason": "leader_callout",
+          "leader": [
+            1393,
+            470,
+            1407,
+            446
+          ],
+          "stub": [
+            1404,
+            450,
+            1423,
+            446
+          ]
+        },
+        "17": {
+          "reason": "leader_callout",
+          "leader": [
+            2457,
+            548,
+            2516,
+            446
+          ],
+          "stub": [
+            2509,
+            452,
+            2526,
+            446
+          ]
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "klibf-2025",
+      "removed": {
+        "1": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 149.0,
+          "characters": 3
+        },
+        "2": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 149.0,
+          "characters": 3
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "leadingage-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "megazoo-2025",
+      "removed": {
+        "1": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 44.0,
+          "characters": 7
+        },
+        "5": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 44.0,
+          "characters": 7
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "mwe-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "removed": {
+        "14": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 40.0,
+          "characters": 1
+        },
+        "15": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 40.0,
+          "characters": 1
+        },
+        "3": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 41.0,
+          "characters": 1
+        },
+        "16": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 23.0,
+          "characters": 1
+        },
+        "17": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 23.0,
+          "characters": 1
+        }
+      },
+      "lost_v1": {
+        "14": "south-1",
+        "15": "south-2"
+      }
+    },
+    {
+      "map_id": "original-sample",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "ors-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "pifa-2025",
+      "removed": {
+        "21": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 173.0,
+          "characters": 2
+        },
+        "1": {
+          "reason": "chromatic_text_line",
+          "hue": 45,
+          "font": 56.0,
+          "characters": 1
+        },
+        "0": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            2668,
+            0,
+            267,
+            111
+          ],
+          "bridge_pixels": 61
+        },
+        "19": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            2956,
+            64,
+            1044,
+            247
+          ],
+          "bridge_pixels": 35
+        },
+        "20": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            2943,
+            51,
+            1057,
+            273
+          ],
+          "bridge_pixels": 61
+        },
+        "22": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3893,
+            487,
+            107,
+            548
+          ],
+          "bridge_pixels": 59
+        },
+        "23": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            0,
+            1909,
+            107,
+            303
+          ],
+          "bridge_pixels": 59
+        },
+        "24": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3893,
+            1946,
+            107,
+            190
+          ],
+          "bridge_pixels": 59
+        },
+        "25": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            462,
+            2673,
+            337,
+            151
+          ],
+          "bridge_pixels": 71
+        },
+        "26": {
+          "reason": "page_edge_artwork",
+          "component_bounds": [
+            3066,
+            2700,
+            167,
+            124
+          ],
+          "bridge_pixels": 71
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "soracom-2025",
+      "removed": {
+        "1": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 40.0,
+          "characters": 17
+        },
+        "7": {
+          "reason": "chromatic_text_line",
+          "hue": 60,
+          "font": 23.0,
+          "characters": 1
+        },
+        "6": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 59.5,
+          "characters": 2
+        },
+        "5": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 55.0,
+          "characters": 6
+        }
+      },
+      "lost_v1": {}
+    },
+    {
+      "map_id": "spe-well-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "tceq-etfc-2025",
+      "removed": {},
+      "lost_v1": {}
+    },
+    {
+      "map_id": "world-dental-2025",
+      "removed": {
+        "304": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 27.0,
+          "characters": 3
+        },
+        "446": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 26.5,
+          "characters": 4
+        },
+        "447": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 26.5,
+          "characters": 4
+        },
+        "409": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 27.0,
+          "characters": 3
+        },
+        "443": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 22.5,
+          "characters": 4
+        },
+        "444": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 22.5,
+          "characters": 4
+        },
+        "407": {
+          "reason": "chromatic_text_line",
+          "hue": 0,
+          "font": 27.0,
+          "characters": 3
+        },
+        "154": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 19.0,
+          "characters": 3
+        },
+        "155": {
+          "reason": "chromatic_text_line",
+          "hue": 15,
+          "font": 19.0,
+          "characters": 3
+        },
+        "451": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 58.0,
+          "characters": 1
+        },
+        "19": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 42.0,
+          "characters": 5
+        },
+        "26": {
+          "reason": "chromatic_text_line",
+          "hue": 30,
+          "font": 42.0,
+          "characters": 5
+        },
+        "7": {
+          "reason": "chromatic_text_line",
+          "hue": 75,
+          "font": 100.0,
+          "characters": 14
+        },
+        "423": {
+          "reason": "chromatic_text_line",
+          "hue": 90,
+          "font": 23.0,
+          "characters": 1
+        },
+        "11": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 27.0,
+          "characters": 1
+        },
+        "15": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 29.0,
+          "characters": 1
+        },
+        "4": {
+          "reason": "chromatic_text_line",
+          "hue": 120,
+          "font": 16.0,
+          "characters": 2
+        }
+      },
+      "lost_v1": {}
+    }
+  ]
+}

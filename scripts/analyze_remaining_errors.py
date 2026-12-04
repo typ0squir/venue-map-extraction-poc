@@ -62,6 +62,7 @@ def main():
     parser.add_argument('--output',type=Path,default=ROOT/'data/evaluations/development-remaining-errors-2026-12-03.json')
     parser.add_argument('--preview-dir',type=Path,default=ROOT/'outputs/source-review-2026-12-03/errors')
     parser.add_argument('--preview-map',action='append',dest='preview_maps')
+    parser.add_argument('--date',default='2026-12-03',help='Analysis date; historical default is preserved')
     args = parser.parse_args()
     args.report=args.report.resolve(); args.run_dir=args.run_dir.resolve()
     args.preview_dir=args.preview_dir.resolve(); args.preview_dir.mkdir(parents=True,exist_ok=True)
@@ -70,7 +71,7 @@ def main():
     overrides={r['map_id']:r['after'] for r in rescored['changed_maps']}
     manifest=read(ROOT/'data/external/manifest.json')
     legacy={e['id']:e for e in manifest['legacy_development_maps']}
-    result=dict(date='2026-12-03',split='development',holdout_executed=False,extractor_executed=False,
+    result=dict(date=args.date,split='development',holdout_executed=False,extractor_executed=False,
         report=args.report.relative_to(ROOT).as_posix(),report_sha256=digest(args.report),
         revision_index=args.revision_index.resolve().relative_to(ROOT).as_posix(),revision_index_sha256=digest(args.revision_index),
         scope='All 30 development maps, IoU 0.85. Geometry-only screening; source-crop review recorded separately.',
