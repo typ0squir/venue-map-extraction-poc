@@ -15,9 +15,12 @@ def main():
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'outputs')
     parser.add_argument('--unit-pixels', type=float, help='Manual cell pitch for ambiguous maps')
     parser.add_argument('--unit-meters', type=float, default=3, help='Physical cell side length (default: 3m assumption)')
+    parser.add_argument('--partition-mode', choices=['auto', 'grid', 'boundaries'], default='auto',
+                        help='auto: infer grid vs separate regions; boundaries: preserve separators; grid: merge internal cells')
     args = parser.parse_args()
     try:
-        data = extract_map(args.input, unit_pixels=args.unit_pixels, unit_meters=args.unit_meters)
+        data = extract_map(args.input, unit_pixels=args.unit_pixels, unit_meters=args.unit_meters,
+                           partition_mode=args.partition_mode)
         args.output_dir.mkdir(parents=True, exist_ok=True)
         output = args.output_dir / 'booths.json'
         output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

@@ -18,10 +18,12 @@ def main():
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'outputs')
     parser.add_argument('--unit-pixels', type=float)
     parser.add_argument('--unit-meters', type=float, default=3)
+    parser.add_argument('--partition-mode', choices=['auto', 'grid', 'boundaries'], default='auto')
     args = parser.parse_args()
     try:
         data = (json.loads(args.data.read_text(encoding='utf-8')) if args.data else
-                extract_map(args.input, unit_pixels=args.unit_pixels, unit_meters=args.unit_meters))
+                extract_map(args.input, unit_pixels=args.unit_pixels, unit_meters=args.unit_meters,
+                            partition_mode=args.partition_mode))
         image = render_map(data)
         args.output_dir.mkdir(parents=True, exist_ok=True)
         output = args.output_dir / 'rebuilt_map.png'

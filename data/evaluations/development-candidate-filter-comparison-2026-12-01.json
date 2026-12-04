@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-01",
+  "reports": {
+    "original": {
+      "path": "data/evaluations/development-baseline-2026-11-30-full.json",
+      "sha256": "0f2e990408a2c0018da634579c11d7a739f70c014d786ed7a5c93b6a05e41f39"
+    },
+    "previous": {
+      "path": "data/evaluations/development-boundary-improvement-2026-11-30.json",
+      "sha256": "3becbcd1b166ca62daf9060e73cd6a6e3a7179be874818957c1df543aae67bbf"
+    },
+    "current": {
+      "path": "data/evaluations/development-candidate-filter-2026-12-01.json",
+      "sha256": "c7ebee2da6fb61e56a5eafeca075bfdb962878caabcd1c11318cf170990f8396"
+    }
+  },
+  "comparability": {
+    "same_30_map_ids": true,
+    "same_input_and_annotation_hashes": true,
+    "same_scoring_protocol": true,
+    "same_manifest_hash": true,
+    "current_source_hashes_verified": true,
+    "holdout_executed": false
+  },
+  "aggregate": {
+    "external_29": {
+      "0.5": {
+        "original": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 2157,
+          "tp": 1081,
+          "fp": 1076,
+          "fn": 4066,
+          "macro": {
+            "precision": 0.2721539308423583,
+            "recall": 0.23925032721152892,
+            "f1": 0.2272888057415803
+          },
+          "micro": {
+            "precision": 0.5011590171534539,
+            "recall": 0.2100252574315135,
+            "f1": 0.2960021905805038
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "previous": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3928,
+          "tp": 2646,
+          "fp": 1282,
+          "fn": 2501,
+          "macro": {
+            "precision": 0.3662099992213221,
+            "recall": 0.4376579864136537,
+            "f1": 0.38487091628461023
+          },
+          "micro": {
+            "precision": 0.6736252545824847,
+            "recall": 0.5140858752671459,
+            "f1": 0.5831404958677686
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "current": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3356,
+          "tp": 2608,
+          "fp": 748,
+          "fn": 2539,
+          "macro": {
+            "precision": 0.41515877597448597,
+            "recall": 0.43698445309157086,
+            "f1": 0.4140880964160689
+          },
+          "micro": {
+            "precision": 0.7771156138259833,
+            "recall": 0.5067029337478143,
+            "f1": 0.6134305539221451
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 24381,
+          "maps_with_overlaps": 6,
+          "execution_status": {
+            "succeeded": 22,
+            "extraction_failed": 7,
+            "timeout": 0
+          }
+        }
+      },
+      "0.85": {
+        "original": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 2157,
+          "tp": 806,
+          "fp": 1351,
+          "fn": 4341,
+          "macro": {
+            "precision": 0.1936341118676913,
+            "recall": 0.1748038790884641,
+            "f1": 0.16808948672336238
+          },
+          "micro": {
+            "precision": 0.37366713027352805,
+            "recall": 0.15659607538371867,
+            "f1": 0.22070098576122674
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "previous": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3928,
+          "tp": 2147,
+          "fp": 1781,
+          "fn": 3000,
+          "macro": {
+            "precision": 0.29110479584293214,
+            "recall": 0.3491903373212103,
+            "f1": 0.3110267240724889
+          },
+          "micro": {
+            "precision": 0.5465885947046843,
+            "recall": 0.4171361958422382,
+            "f1": 0.473168044077135
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "current": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3356,
+          "tp": 2348,
+          "fp": 1008,
+          "fn": 2799,
+          "macro": {
+            "precision": 0.36548956719365944,
+            "recall": 0.3762973979209335,
+            "f1": 0.3632566295418316
+          },
+          "micro": {
+            "precision": 0.699642431466031,
+            "recall": 0.45618807072080825,
+            "f1": 0.5522756674115018
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 24381,
+          "maps_with_overlaps": 6,
+          "execution_status": {
+            "succeeded": 22,
+            "extraction_failed": 7,
+            "timeout": 0
+          }
+        }
+      }
+    },
+    "all_30": {
+      "0.5": {
+        "original": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 2187,
+          "tp": 1111,
+          "fp": 1076,
+          "fn": 4066,
+          "macro": {
+            "precision": 0.2964154664809463,
+            "recall": 0.2646086496378113,
+            "f1": 0.25304584555019427
+          },
+          "micro": {
+            "precision": 0.5080018289894833,
+            "recall": 0.21460305196059493,
+            "f1": 0.301738185768604
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 24,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "previous": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3958,
+          "tp": 2676,
+          "fp": 1282,
+          "fn": 2501,
+          "macro": {
+            "precision": 0.38733633258061134,
+            "recall": 0.4564027201998652,
+            "f1": 0.40537521907512325
+          },
+          "micro": {
+            "precision": 0.6760990399191511,
+            "recall": 0.5169016805099479,
+            "f1": 0.5858784893267652
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 24,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "current": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3386,
+          "tp": 2638,
+          "fp": 748,
+          "fn": 2539,
+          "macro": {
+            "precision": 0.4346534834420031,
+            "recall": 0.4557516379885185,
+            "f1": 0.4336184932022
+          },
+          "micro": {
+            "precision": 0.7790903721204961,
+            "recall": 0.5095615221170562,
+            "f1": 0.6161392035501576
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 24381,
+          "maps_with_overlaps": 6,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 7,
+            "timeout": 0
+          }
+        }
+      },
+      "0.85": {
+        "original": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 2187,
+          "tp": 836,
+          "fp": 1351,
+          "fn": 4341,
+          "macro": {
+            "precision": 0.2205129748054349,
+            "recall": 0.20231041645218195,
+            "f1": 0.19581983716591694
+          },
+          "micro": {
+            "precision": 0.38225880201188844,
+            "recall": 0.161483484643616,
+            "f1": 0.22705051602390006
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 24,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "previous": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3958,
+          "tp": 2177,
+          "fp": 1781,
+          "fn": 3000,
+          "macro": {
+            "precision": 0.31473463598150103,
+            "recall": 0.3708839927438366,
+            "f1": 0.33399249993673924
+          },
+          "micro": {
+            "precision": 0.5500252652854978,
+            "recall": 0.4205138110875024,
+            "f1": 0.47662835249042146
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10,
+          "execution_status": {
+            "succeeded": 24,
+            "extraction_failed": 6,
+            "timeout": 0
+          }
+        },
+        "current": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3386,
+          "tp": 2378,
+          "fp": 1008,
+          "fn": 2799,
+          "macro": {
+            "precision": 0.3866399149538708,
+            "recall": 0.39708748465690236,
+            "f1": 0.38448140855710383
+          },
+          "micro": {
+            "precision": 0.7023036030714708,
+            "recall": 0.4593393857446397,
+            "f1": 0.5554128226088988
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 24381,
+          "maps_with_overlaps": 6,
+          "execution_status": {
+            "succeeded": 23,
+            "extraction_failed": 7,
+            "timeout": 0
+          }
+        }
+      }
+    }
+  },
+  "changes_at_iou_85": [
+    {
+      "map_id": "afsa-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "before_f1": 0.972972972972973,
+      "after_f1": 0.972972972972973,
+      "delta_percentage_points": 0.0,
+      "before_tp": 72,
+      "after_tp": 72
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "before_f1": 0.08108108108108109,
+      "after_f1": 0.15873015873015872,
+      "delta_percentage_points": 7.764907764907764,
+      "before_tp": 3,
+      "after_tp": 5
+    },
+    {
+      "map_id": "bath-book-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "buildex-2024",
+      "before_f1": 0.9709401709401709,
+      "after_f1": 0.9709401709401709,
+      "delta_percentage_points": 0.0,
+      "before_tp": 284,
+      "after_tp": 284
+    },
+    {
+      "map_id": "ceatec-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "before_f1": 0.4890829694323144,
+      "after_f1": 0.8818897637795275,
+      "delta_percentage_points": 39.280679434721314,
+      "before_tp": 56,
+      "after_tp": 56
+    },
+    {
+      "map_id": "cfdna-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "crca-2024",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "ebme-2025",
+      "before_f1": 0.8328611898016998,
+      "after_f1": 0.8909090909090909,
+      "delta_percentage_points": 5.804790110739111,
+      "before_tp": 147,
+      "after_tp": 147
+    },
+    {
+      "map_id": "education-korea-2025",
+      "before_f1": 0.868,
+      "after_f1": 0.8728813559322034,
+      "delta_percentage_points": 0.48813559322034017,
+      "before_tp": 217,
+      "after_tp": 206
+    },
+    {
+      "map_id": "efttex-2025",
+      "before_f1": 0.825,
+      "after_f1": 0.8461538461538461,
+      "delta_percentage_points": 2.115384615384619,
+      "before_tp": 99,
+      "after_tp": 99
+    },
+    {
+      "map_id": "fhca-2025",
+      "before_f1": 0.921146953405018,
+      "after_f1": 0.9730700179533214,
+      "delta_percentage_points": 5.192306454830343,
+      "before_tp": 257,
+      "after_tp": 271
+    },
+    {
+      "map_id": "foodweek-2025",
+      "before_f1": 0.030837004405286344,
+      "after_f1": 0.4306651634723788,
+      "delta_percentage_points": 39.98281590670925,
+      "before_tp": 14,
+      "after_tp": 191
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "before_f1": 0.5454545454545454,
+      "after_f1": 0.6064981949458483,
+      "delta_percentage_points": 6.104364949130292,
+      "before_tp": 84,
+      "after_tp": 84
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "klibf-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.06060606060606061,
+      "delta_percentage_points": 6.0606060606060606,
+      "before_tp": 0,
+      "after_tp": 3
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "before_f1": 0.8,
+      "after_f1": 0.8221574344023324,
+      "delta_percentage_points": 2.215743440233231,
+      "before_tp": 144,
+      "after_tp": 141
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "before_f1": 0.4534005037783375,
+      "after_f1": 0.4972972972972973,
+      "delta_percentage_points": 4.389679351895981,
+      "before_tp": 90,
+      "after_tp": 92
+    },
+    {
+      "map_id": "leadingage-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "megazoo-2025",
+      "before_f1": 0.899919935948759,
+      "after_f1": 0.9338775510204081,
+      "delta_percentage_points": 3.3957615071649183,
+      "before_tp": 562,
+      "after_tp": 572
+    },
+    {
+      "map_id": "mwe-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.28,
+      "delta_percentage_points": 28.000000000000004,
+      "before_tp": 0,
+      "after_tp": 7
+    },
+    {
+      "map_id": "original-sample",
+      "before_f1": 1.0,
+      "after_f1": 1.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 30,
+      "after_tp": 30
+    },
+    {
+      "map_id": "ors-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "pifa-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "soracom-2025",
+      "before_f1": 0.031746031746031744,
+      "after_f1": 0.038461538461538464,
+      "delta_percentage_points": 0.6715506715506719,
+      "before_tp": 1,
+      "after_tp": 1
+    },
+    {
+      "map_id": "spe-well-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "tceq-etfc-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0,
+      "before_tp": 0,
+      "after_tp": 0
+    },
+    {
+      "map_id": "world-dental-2025",
+      "before_f1": 0.29733163913595934,
+      "after_f1": 0.29733163913595934,
+      "delta_percentage_points": 0.0,
+      "before_tp": 117,
+      "after_tp": 117
+    }
+  ]
+}

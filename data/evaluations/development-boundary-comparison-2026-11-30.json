@@ -1,0 +1,363 @@
+{
+  "date": "2026-11-30",
+  "before_report": "data/evaluations/development-baseline-2026-11-30-full.json",
+  "before_report_sha256": "0f2e990408a2c0018da634579c11d7a739f70c014d786ed7a5c93b6a05e41f39",
+  "after_report": "data/evaluations/development-boundary-improvement-2026-11-30.json",
+  "after_report_sha256": "3becbcd1b166ca62daf9060e73cd6a6e3a7179be874818957c1df543aae67bbf",
+  "comparability": {
+    "same_30_map_ids": true,
+    "same_input_and_annotation_hashes": true,
+    "same_scoring_protocol": true,
+    "same_manifest_hash": true,
+    "current_source_hashes_verified": true,
+    "holdout_executed": false
+  },
+  "aggregate": {
+    "external_29": {
+      "0.5": {
+        "before": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 2157,
+          "tp": 1081,
+          "macro": {
+            "precision": 0.2721539308423583,
+            "recall": 0.23925032721152892,
+            "f1": 0.2272888057415803
+          },
+          "micro": {
+            "precision": 0.5011590171534539,
+            "recall": 0.2100252574315135,
+            "f1": 0.2960021905805038
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10
+        },
+        "after": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3928,
+          "tp": 2646,
+          "macro": {
+            "precision": 0.3662099992213221,
+            "recall": 0.4376579864136537,
+            "f1": 0.38487091628461023
+          },
+          "micro": {
+            "precision": 0.6736252545824847,
+            "recall": 0.5140858752671459,
+            "f1": 0.5831404958677686
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10
+        }
+      },
+      "0.85": {
+        "before": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 2157,
+          "tp": 806,
+          "macro": {
+            "precision": 0.1936341118676913,
+            "recall": 0.1748038790884641,
+            "f1": 0.16808948672336238
+          },
+          "micro": {
+            "precision": 0.37366713027352805,
+            "recall": 0.15659607538371867,
+            "f1": 0.22070098576122674
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10
+        },
+        "after": {
+          "maps": 29,
+          "expected": 5147,
+          "predicted": 3928,
+          "tp": 2147,
+          "macro": {
+            "precision": 0.29110479584293214,
+            "recall": 0.3491903373212103,
+            "f1": 0.3110267240724889
+          },
+          "micro": {
+            "precision": 0.5465885947046843,
+            "recall": 0.4171361958422382,
+            "f1": 0.473168044077135
+          },
+          "strict_passes_at_85": 0,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10
+        }
+      }
+    },
+    "all_30": {
+      "0.5": {
+        "before": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 2187,
+          "tp": 1111,
+          "macro": {
+            "precision": 0.2964154664809463,
+            "recall": 0.2646086496378113,
+            "f1": 0.25304584555019427
+          },
+          "micro": {
+            "precision": 0.5080018289894833,
+            "recall": 0.21460305196059493,
+            "f1": 0.301738185768604
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10
+        },
+        "after": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3958,
+          "tp": 2676,
+          "macro": {
+            "precision": 0.38733633258061134,
+            "recall": 0.4564027201998652,
+            "f1": 0.40537521907512325
+          },
+          "micro": {
+            "precision": 0.6760990399191511,
+            "recall": 0.5169016805099479,
+            "f1": 0.5858784893267652
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10
+        }
+      },
+      "0.85": {
+        "before": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 2187,
+          "tp": 836,
+          "macro": {
+            "precision": 0.2205129748054349,
+            "recall": 0.20231041645218195,
+            "f1": 0.19581983716591694
+          },
+          "micro": {
+            "precision": 0.38225880201188844,
+            "recall": 0.161483484643616,
+            "f1": 0.22705051602390006
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 88257,
+          "maps_with_overlaps": 10
+        },
+        "after": {
+          "maps": 30,
+          "expected": 5177,
+          "predicted": 3958,
+          "tp": 2177,
+          "macro": {
+            "precision": 0.31473463598150103,
+            "recall": 0.3708839927438366,
+            "f1": 0.33399249993673924
+          },
+          "micro": {
+            "precision": 0.5500252652854978,
+            "recall": 0.4205138110875024,
+            "f1": 0.47662835249042146
+          },
+          "strict_passes_at_85": 1,
+          "overlap_pixels": 40826,
+          "maps_with_overlaps": 10
+        }
+      }
+    }
+  },
+  "changes_at_iou_85": [
+    {
+      "map_id": "afsa-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "before_f1": 0.12121212121212122,
+      "after_f1": 0.972972972972973,
+      "delta_percentage_points": 85.17608517608518
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.08108108108108109,
+      "delta_percentage_points": 8.108108108108109
+    },
+    {
+      "map_id": "bath-book-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "buildex-2024",
+      "before_f1": 0.13432835820895522,
+      "after_f1": 0.9709401709401709,
+      "delta_percentage_points": 83.66118127312157
+    },
+    {
+      "map_id": "ceatec-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "before_f1": 0.7417218543046358,
+      "after_f1": 0.4890829694323144,
+      "delta_percentage_points": -25.26388848723214
+    },
+    {
+      "map_id": "cfdna-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "crca-2024",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "ebme-2025",
+      "before_f1": 0.8923076923076924,
+      "after_f1": 0.8328611898016998,
+      "delta_percentage_points": -5.94465025059926
+    },
+    {
+      "map_id": "education-korea-2025",
+      "before_f1": 0.31547619047619047,
+      "after_f1": 0.868,
+      "delta_percentage_points": 55.25238095238095
+    },
+    {
+      "map_id": "efttex-2025",
+      "before_f1": 0.8200836820083682,
+      "after_f1": 0.825,
+      "delta_percentage_points": 0.49163179916317246
+    },
+    {
+      "map_id": "fhca-2025",
+      "before_f1": 0.7724665391969407,
+      "after_f1": 0.921146953405018,
+      "delta_percentage_points": 14.868041420807721
+    },
+    {
+      "map_id": "foodweek-2025",
+      "before_f1": 0.008298755186721992,
+      "after_f1": 0.030837004405286344,
+      "delta_percentage_points": 2.253824921856435
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "before_f1": 0.04878048780487805,
+      "after_f1": 0.5454545454545454,
+      "delta_percentage_points": 49.66740576496674
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "klibf-2025",
+      "before_f1": 0.18,
+      "after_f1": 0.0,
+      "delta_percentage_points": -18.0
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "before_f1": 0.10650887573964497,
+      "after_f1": 0.8,
+      "delta_percentage_points": 69.3491124260355
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "before_f1": 0.18115942028985507,
+      "after_f1": 0.4534005037783375,
+      "delta_percentage_points": 27.22410834884824
+    },
+    {
+      "map_id": "leadingage-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "megazoo-2025",
+      "before_f1": 0.11538461538461539,
+      "after_f1": 0.899919935948759,
+      "delta_percentage_points": 78.45353205641436
+    },
+    {
+      "map_id": "mwe-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "before_f1": 0.13953488372093023,
+      "after_f1": 0.0,
+      "delta_percentage_points": -13.953488372093023
+    },
+    {
+      "map_id": "original-sample",
+      "before_f1": 1.0,
+      "after_f1": 1.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "ors-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "pifa-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "soracom-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.031746031746031744,
+      "delta_percentage_points": 3.1746031746031744
+    },
+    {
+      "map_id": "spe-well-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "tceq-etfc-2025",
+      "before_f1": 0.0,
+      "after_f1": 0.0,
+      "delta_percentage_points": 0.0
+    },
+    {
+      "map_id": "world-dental-2025",
+      "before_f1": 0.29733163913595934,
+      "after_f1": 0.29733163913595934,
+      "delta_percentage_points": 0.0
+    }
+  ]
+}
