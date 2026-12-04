@@ -1,0 +1,4224 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "scope": "Six previously unresolved candidates from the frozen fragment-recovery run; source review is not independent adjudication.",
+  "parent_validation": "data/evaluations/development-fragment-recovery-validation-2026-12-02.json",
+  "parent_validation_sha256": "9fa5735e13dbaef043015956fb7e35a2834bb31005ad55b7d57dd69720b55a44",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "supplemental_sources": [
+    {
+      "path": "outputs/source-review-2026-12-03/kpet-layout.pdf",
+      "url": "https://d5bvmdkxgb6q.cloudfront.net/wp-content/uploads/2025/03/11035716/25PET_Sbooth_0310_1900.pdf",
+      "sha256": "46da932cd0d67033e334b50606a6d0cd5de45bdd2f1360b95f54f9fb614f8fa9",
+      "bytes": 970015
+    },
+    {
+      "path": "outputs/source-review-2026-12-03/kpet-list.pdf",
+      "url": "https://d5bvmdkxgb6q.cloudfront.net/wp-content/uploads/2025/03/11035700/25PET_Sbooth_list_0310_1900.pdf",
+      "sha256": "c30be0cd9e6b55d643471592cf4f8459ec2f9f48afa7133ab23633689613179d",
+      "bytes": 1440232
+    },
+    {
+      "path": "outputs/source-review-2026-12-03/megazoo-list.pdf",
+      "url": "https://d3d4noupcxrf4g.cloudfront.net/app/uploads/2025/11/15020332/2025megazoo-boothmap-list.pdf",
+      "sha256": "7a2205ff69c0f9fd1953549fa3f5cb85585aa80d52fd815dcf357c9ccbba2e13",
+      "bytes": 4945341
+    }
+  ],
+  "source_checks": {
+    "foodweek_rerender_same_hash": true,
+    "megazoo_rerender_same_hash": true
+  },
+  "cases": [
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 60,
+      "previous_prediction_index": 60,
+      "historical_prediction_index": 62,
+      "historical_prediction_sha256": "25db1cb08bfddf549a2b35cf704e3997c235c31063e4134be99b6162f60db682",
+      "prior_prediction_sha256": "567f9847b66f8864d8629d7c7c51e93cb5f72f90fb5f5a17727ba04816812f9b",
+      "current_prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "unresolved",
+      "geometry_unchanged": true,
+      "status": "unresolved",
+      "unit": "무번호 빈 영역; 독립 부스 여부 미확정",
+      "evidence": "고정 PDF 2페이지를 다시 렌더해 입력과 SHA-256 일치를 확인했다. 주변 경로 428·694·426·414·789가 경계를 이루지만 해당 빈칸 자체의 별도 부스 경로·번호·Available 표기를 확인하지 못했다. 색 채움은 주변 구역 배경과 같다.",
+      "action": "정답과 FP를 유지한다. 미판매 부스 또는 부스 사이 폐쇄 공백인지 주최사 확인/독립 검수가 필요하다. 비부스 음성 예시로 사용하지 않는다.",
+      "source_page": "https://www.foodweek.co.kr/booth?hl=ko",
+      "source_asset_url": "https://cdn.ems.coex.co.kr/event/1137/@20261137/cms/2025%20%ED%91%B8%EB%93%9C%EC%9C%84%ED%81%AC%20%EC%BD%94%EB%A6%AC%EC%95%84%20%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf",
+      "source_path": "data/external/raw/foodweek-2025.pdf",
+      "source_sha256": "62db9b99a6b1ca6ac90f763921421f35830ff40b2d33b7646b3f4bf703fac83f",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/foodweek-2025-60-source.png",
+      "source_crop_sha256": "d7bc3c35420ee2404f700d3fd349a861326ef69c88deffebf12d574631a44855"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 75,
+      "previous_prediction_index": 75,
+      "historical_prediction_index": 75,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "non_booth",
+      "geometry_unchanged": true,
+      "status": "resolved",
+      "unit": "E14 PHOTO BOOTH",
+      "evidence": "동일한 고정 원본 하단 우측 목록의 E14 행이 PHOTO BOOTH로 명시돼 있다. 해당 목록은 E11 THE LOUNGE, F11 K Beauty Lab 등 서비스 구역도 구분한다.",
+      "action": "기존 제외 영역 region-075와 FP를 유지하고 공용 서비스 공간으로 분류한다.",
+      "source_page": "https://www.k-expo.org/floorplan-2025",
+      "source_asset_url": "https://cdn.imweb.me/thumbnail/20250603/bff94c894dfce.jpg",
+      "source_path": "data/external/raw/korea-expo-2025.jpg",
+      "source_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "input": "data/external/raw/korea-expo-2025.jpg",
+      "input_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/korea-expo-2025-75-source.png",
+      "source_crop_sha256": "b3e46ec00bde795c9182f827b9f0bac5fac44d9b53f9ce58d1caf2fc69bd654a"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 158,
+      "previous_prediction_index": 158,
+      "historical_prediction_index": 158,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "non_booth",
+      "geometry_unchanged": true,
+      "status": "resolved",
+      "unit": "I01 Organizer Office",
+      "evidence": "동일 원본 하단 우측 목록의 I01 행은 Organizer Office다. 다른 연도·배치의 온라인 검색 결과에 있는 I01 용도는 사용하지 않았다.",
+      "action": "기존 제외 영역 region-158과 FP를 유지하고 운영사무실로 분류한다.",
+      "source_page": "https://www.k-expo.org/floorplan-2025",
+      "source_asset_url": "https://cdn.imweb.me/thumbnail/20250603/bff94c894dfce.jpg",
+      "source_path": "data/external/raw/korea-expo-2025.jpg",
+      "source_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "input": "data/external/raw/korea-expo-2025.jpg",
+      "input_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/korea-expo-2025-158-source.png",
+      "source_crop_sha256": "3bc2c2067bc0db66d463c1b2ea3eebccbf606693c70166df0a81807cbfe1f669"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 160,
+      "previous_prediction_index": 160,
+      "historical_prediction_index": 160,
+      "historical_prediction_sha256": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "prior_prediction_sha256": "c471c83dd2d865b34eadd42b83bd7238701fa3e60e77c1a991c54b434379e15e",
+      "current_prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "non_booth",
+      "geometry_unchanged": true,
+      "status": "resolved",
+      "unit": "I02 Meeting Room",
+      "evidence": "동일 원본 하단 우측 목록의 I02 행은 Meeting Room이다.",
+      "action": "기존 제외 영역 region-160과 FP를 유지하고 회의실로 분류한다.",
+      "source_page": "https://www.k-expo.org/floorplan-2025",
+      "source_asset_url": "https://cdn.imweb.me/thumbnail/20250603/bff94c894dfce.jpg",
+      "source_path": "data/external/raw/korea-expo-2025.jpg",
+      "source_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "input": "data/external/raw/korea-expo-2025.jpg",
+      "input_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/korea-expo-2025-160-source.png",
+      "source_crop_sha256": "305810608fde1af45965d467fc6f3363dd4ee77de0177c29c51b4de0c325c74f"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 140,
+      "previous_prediction_index": 142,
+      "historical_prediction_index": 142,
+      "historical_prediction_sha256": "99d7f445759d47b49204f57f1348e3f8800d07ef187a35ce913388d7bdff08bd",
+      "prior_prediction_sha256": "2a4669e310256dc837e3ed1dc102611e888523db67892bde3a1751de0ef1d793",
+      "current_prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "geometry",
+      "geometry_unchanged": true,
+      "status": "resolved",
+      "unit": "B-08 / CHONGKER 한 부스의 하단 조각",
+      "evidence": "공식 페이지의 같은 0310_1900 버전 PDF 경로 94는 내부 구분선 없는 사각형 1개다. 참가 목록도 CHONGKER와 B-08을 연결한다. 기존 정답 region-148은 글자 위까지만 포함했다.",
+      "action": "v3에서 기존 region-148의 하단을 원본 전체 부스 경계까지 복원한다. 부스 수 191은 유지한다. 현재 후보 140은 전체 부스 IoU 0.386이므로 기하 FP로 남는다.",
+      "source_page": "https://k-pet.co.kr/visitor/25pet_s_booth/",
+      "source_asset_url": "https://d5bvmdkxgb6q.cloudfront.net/wp-content/uploads/2025/03/11035714/25PET_Sbooth_0310_1900-scaled.jpg",
+      "source_path": "data/external/raw/kpet-setec-2025.jpg",
+      "source_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "input": "data/external/raw/kpet-setec-2025.jpg",
+      "input_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/kpet-setec-2025-140-source.png",
+      "source_crop_sha256": "b664d4624966433ae6f4d3b7679658abf086c1cc8d378e08039a222032ea060e"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 437,
+      "previous_prediction_index": 438,
+      "historical_prediction_index": 438,
+      "historical_prediction_sha256": "93b35124373c21a08dd0340dc5197cfda6ded9346517f249048ea9b919667a2d",
+      "prior_prediction_sha256": "3f2156ec48909cb209b97b2a7aeebecf2d13e4b4f5662d889a9b6f4235c18924",
+      "current_prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "historical_category": "ambiguous_needs_review",
+      "historical_spatial_class": "outside_reference",
+      "group": "restored_reference_match",
+      "geometry_unchanged": true,
+      "status": "resolved",
+      "unit": "3117 / 한국관광공사 독립 전시 부스",
+      "evidence": "고정 PDF 경로 541은 번호 3117·한국관광공사가 적힌 닫힌 보라색 사각형이다. 경품 지급처는 다른 위치의 별도 구역이다. 공식 목록 포함 PDF에도 같은 표기가 있다. 재렌더 해시는 입력과 같다.",
+      "action": "v3에 3117-part-1을 원본 경로 좌표로 추가한다. 현재 예측은 수정 정답과 대응하며 FP에서 TP로 바뀐다. 추출기 개선 효과가 아니다.",
+      "source_page": "https://megazoo.co.kr/booth/",
+      "source_asset_url": "https://d3d4noupcxrf4g.cloudfront.net/app/uploads/2025/11/15020331/2025megazoo-boothmap.pdf",
+      "source_path": "data/external/raw/megazoo-2025.pdf",
+      "source_sha256": "1fffd76b44cda47ffa6e6f1e093c8c55e5778b1a65ba3ad87c23a8fd7961b28b",
+      "input": "data/external/rendered/megazoo-2025-p01.png",
+      "input_sha256": "c85aefd5b0f8df6c74dc1372d709ed2d8dbd8432b3620ac2b97afd32c63f726a",
+      "reviewer": "Codex source review; same reviewer lineage",
+      "independent_review_completed": false,
+      "source_crop": "outputs/source-review-2026-12-03/megazoo-2025-437-source.png",
+      "source_crop_sha256": "793357e52cb9b1e5ce03739b79c66dc65080fb4f943e580819d2d4bc5c48cd45"
+    }
+  ],
+  "summary": {
+    "reviewed": 6,
+    "resolved": 5,
+    "unresolved": 1,
+    "confirmed_non_booth": 3,
+    "booth_fragment_with_corrected_reference": 1,
+    "restored_missing_reference": 1
+  },
+  "remaining_fp_groups": {
+    "non_booth": 429,
+    "geometry": 238,
+    "unresolved": 1
+  },
+  "notes": "Food Week remains a known reference uncertainty outside the scored booth set, as in v2. Do not silently count it as a confirmed negative. Canonical annotations, prior revision and historical reports remain unchanged. The revised count increases by one, from 5177 to 5178 across development30.",
+  "remaining_false_positives": [
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "dacaccbb8d8ad389ff1f51c0f9725b49705b278097ab27f5419841b8dc338fc0",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "dacaccbb8d8ad389ff1f51c0f9725b49705b278097ab27f5419841b8dc338fc0",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 29,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 30,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "geometry"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 32,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 33,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 34,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "prediction_index": 35,
+      "prediction_sha256": "057bfe079cd4a5b5f1f879ee6709b60103448f10e155dfbc01297785ff269ba1",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 0,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 11,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 12,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 21,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 28,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 94,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 104,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 120,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 144,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 164,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "geometry"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 256,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 295,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 296,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "buildex-2024",
+      "prediction_index": 297,
+      "prediction_sha256": "c2d987dd01e2701e88a83154327df29166ef757941f4cfb19fef52dcec0f7694",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "geometry"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 21,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "6fb79deabf1976ed2e75b3f05a8606995b89b7a3438f08c1fcef5680440c7dac",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 65,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 66,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 67,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 68,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 69,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "prediction_index": 70,
+      "prediction_sha256": "07bc07ed15e0e10a35aa9ebb53ea1f19340ca8eef0258bcbf71fec7b64c1e6f5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 0,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 1,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 2,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 3,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 4,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 5,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 6,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 7,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 8,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 9,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 10,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 11,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 12,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 13,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 14,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 15,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 16,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 17,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 18,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 19,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 20,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 21,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 22,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 23,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "geometry"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 24,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 25,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 26,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "crca-2024",
+      "prediction_index": 27,
+      "prediction_sha256": "c4e00640b2650655c7ebd2db7a597458ab05fb3b3769c48a9d3026905db67690",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 39,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 118,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 164,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 165,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 166,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 167,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 168,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 169,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 170,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 171,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 172,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ebme-2025",
+      "prediction_index": 173,
+      "prediction_sha256": "c17a9573931103d1a2c43ce1badcfa338da6b4c32947666ccc0a9c751f241efb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 45,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 47,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "geometry"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 52,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "geometry"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 54,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "geometry"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 56,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "geometry"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 57,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "geometry"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 76,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 77,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 78,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 79,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 80,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 81,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "education-korea-2025",
+      "prediction_index": 88,
+      "prediction_sha256": "8ecf679f4ebfca10a4236cb3f559d52eb457ee443630fb497889bc08241da17c",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 49,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 50,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 79,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 80,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 106,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 108,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 109,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 110,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 111,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "efttex-2025",
+      "prediction_index": 112,
+      "prediction_sha256": "568bcd30a21492dec02e95843cd0d4d033cc22cd0cbc47d95a71145dd070ba12",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "fhca-2025",
+      "prediction_index": 250,
+      "prediction_sha256": "77b6163f0c85128a761fc4d2478664ba47cb4ecc5a92c14082d6fdf6391091f5",
+      "group": "geometry"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 32,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 33,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 34,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 35,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 36,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 37,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 38,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 39,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 40,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 41,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 42,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 43,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 44,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 45,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 46,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 47,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 59,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "geometry"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 60,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "unresolved"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 64,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "geometry"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 80,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "geometry"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 215,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 222,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 225,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 226,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 227,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 228,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 229,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 230,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 231,
+      "prediction_sha256": "4dee143a618666335c60947d47ae619926602ac7a793f95e29c490174a28d5ea",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 21,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 26,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 27,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 29,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 30,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 31,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 32,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 33,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 34,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 35,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 36,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 37,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 38,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 39,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 40,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 41,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 42,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 56,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 67,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prediction_index": 77,
+      "prediction_sha256": "216d3d8ff04c6345ebd3f3d29107cefd0c084f3f48227673cc9eb46568dd55dc",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 26,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 27,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 30,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 31,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 32,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 36,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "klibf-2025",
+      "prediction_index": 39,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 51,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 64,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 75,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 79,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 86,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 89,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 97,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 158,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 159,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 160,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 161,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 162,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "prediction_index": 163,
+      "prediction_sha256": "6367fe750cc30d7b9fa110d7ac8aed98fce6bedbeaee40c281e4eff62ce1e843",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 91,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 111,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 120,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 140,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 148,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 154,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 168,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 169,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "leadingage-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "4fbacf65f9115707abf4af739a2b38429c11835cf0a0226f085d1225d0e41d0e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "leadingage-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "4fbacf65f9115707abf4af739a2b38429c11835cf0a0226f085d1225d0e41d0e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "leadingage-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "4fbacf65f9115707abf4af739a2b38429c11835cf0a0226f085d1225d0e41d0e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "leadingage-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "4fbacf65f9115707abf4af739a2b38429c11835cf0a0226f085d1225d0e41d0e",
+      "group": "geometry"
+    },
+    {
+      "map_id": "leadingage-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "4fbacf65f9115707abf4af739a2b38429c11835cf0a0226f085d1225d0e41d0e",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 179,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 185,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 200,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 209,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 214,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 241,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 251,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 255,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 256,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 277,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 347,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 351,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 352,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 393,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 394,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 395,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 396,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 415,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 416,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 432,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 436,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 438,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 441,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 442,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 453,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 456,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 458,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 464,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 468,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 471,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 478,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 495,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 496,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 510,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 521,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 525,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 531,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 534,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prediction_index": 535,
+      "prediction_sha256": "616b326fba06a5bca523b6db93264f814e06ff06f919e3247730f5daf28ca6ef",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 21,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "geometry"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 26,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "prediction_index": 27,
+      "prediction_sha256": "e220f47d60602d9ffa035363a49d843f6a6e910ca991af7a7f9973720bdc9af7",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "ors-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "1d95b141e2aec192abb4eefb02775a3fc14ffaa78d1118af4d49f800160ed9ce",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 21,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "pifa-2025",
+      "prediction_index": 26,
+      "prediction_sha256": "5a023b1d84a6e436abb197446d224e73667a83a0bd88c4866ea12eb8e0cd6cb5",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "geometry"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "soracom-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "fbe38c09392d5b55a3e7d91d883ed9164a3297faead5af498eee2694ba60e9d2",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "spe-well-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "6b2a26e154c72eaf539f5596f8e880005222352586af327ab40e0c6d70e55bcb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "spe-well-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "6b2a26e154c72eaf539f5596f8e880005222352586af327ab40e0c6d70e55bcb",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 0,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 1,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 2,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 3,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 4,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 5,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 6,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 7,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 8,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 9,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 10,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 11,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 12,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 13,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 14,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 15,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 16,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 17,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 18,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 19,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 20,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 21,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 22,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 23,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 24,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 25,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 26,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 27,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 28,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 29,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 45,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 46,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 47,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 48,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 49,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 50,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 51,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 52,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 53,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 54,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 55,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 56,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 57,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 58,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 59,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 79,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 80,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 81,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 83,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 89,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 101,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 102,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 103,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 104,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 105,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 106,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 107,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 117,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 122,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 126,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 127,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 128,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 130,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 131,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 132,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 152,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 153,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 154,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 155,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 175,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 176,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 177,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 178,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 179,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 180,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 181,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 182,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 183,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 184,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 185,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 198,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 205,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 206,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 207,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 208,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 209,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 210,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 211,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 212,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 213,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 236,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 237,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 238,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 239,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 240,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 243,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 247,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 248,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 261,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 262,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 263,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 264,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 265,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 266,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 267,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 268,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 269,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 270,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 271,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 272,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 273,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 274,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 275,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 276,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 277,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 278,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 279,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 284,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 302,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 303,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 304,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 305,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 328,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 331,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 336,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 337,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 341,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 345,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 346,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 347,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 348,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 350,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 351,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 352,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 353,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 354,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 355,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 356,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 357,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 358,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 359,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 360,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 361,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 362,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 363,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 364,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 365,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 366,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 367,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 368,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 369,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 370,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 371,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 372,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 373,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 374,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 375,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 376,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 377,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 378,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 379,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 380,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 381,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 382,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 383,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 384,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 385,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 386,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 387,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 388,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 389,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 390,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 391,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 392,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 393,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 394,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 395,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 396,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 397,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 398,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 399,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 400,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 401,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 402,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 403,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 404,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 405,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 406,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 407,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 408,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 409,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 410,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 411,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 412,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 413,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 414,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 415,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 416,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 417,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 418,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 419,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 420,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 421,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 422,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "geometry"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 423,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 424,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 425,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 426,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 427,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 428,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 429,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 430,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 431,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 432,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 433,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 434,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 435,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 436,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 437,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 438,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 439,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 440,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 441,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 442,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 443,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 444,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 445,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 446,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 447,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 448,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 449,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 450,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 451,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 452,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 453,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 454,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 455,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 456,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 457,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 458,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 459,
+      "prediction_sha256": "64e25aa56c747f2b88211e9986e8948f38777040704ddd54774e8741fe1e9330",
+      "group": "non_booth"
+    }
+  ]
+}

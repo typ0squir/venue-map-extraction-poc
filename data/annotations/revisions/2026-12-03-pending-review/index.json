@@ -1,0 +1,26 @@
+{
+  "version": "2026-12-03-pending-review-v3",
+  "date": "2026-12-03",
+  "split": "development",
+  "base_manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "overrides": {
+    "ai-summit-seoul-2025": {
+      "path": "data/annotations/revisions/2026-12-01-source-review/ai-summit-seoul-2025.json",
+      "sha256": "c048d62988cd003b7589d656b0f1ef15351555e6e0201b05aa7521eacdd55f0c",
+      "parent_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6"
+    },
+    "kpet-setec-2025": {
+      "path": "data/annotations/revisions/2026-12-03-pending-review/kpet-setec-2025.json",
+      "sha256": "99d62f75a3e91e2aeb3b75a6871c9fb6062d674cd240f1c755e7fc23f172c4dc",
+      "parent_sha256": "630a0632e9ceed1d5fd9f12053b271ad0f0fc6a40824ccdedfb86cf3b2ba4127"
+    },
+    "megazoo-2025": {
+      "path": "data/annotations/revisions/2026-12-03-pending-review/megazoo-2025.json",
+      "sha256": "dc366a4d94a2828ab73bd27eb60e882029dcb7fa7e1be7458431b25050c350a0",
+      "parent_sha256": "d41d0edfcc70c2b7cc9d83d1becf9b092c9e4a5f465746c5823e31345a00f443"
+    }
+  },
+  "independent_review_completed": false,
+  "previous_index": "data/annotations/revisions/2026-12-01-source-review/index.json",
+  "previous_index_sha256": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4"
+}

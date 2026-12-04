@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "Codex visual source review; not independent adjudication",
+  "reviews": {
+    "ai-summit-seoul-2025": {
+      "map_key_or_directory": [
+        0,
+        1
+      ],
+      "common_service_zone": [
+        14
+      ]
+    },
+    "asset-performance-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "common_service_zone": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "map_key_or_directory": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "ambiguous_needs_review": []
+    },
+    "buildex-2024": {
+      "common_service_zone": [
+        0,
+        11,
+        12,
+        21,
+        28,
+        94,
+        104,
+        120,
+        256
+      ],
+      "map_key_or_directory": [
+        295,
+        296,
+        297
+      ],
+      "ambiguous_needs_review": [],
+      "text_logo_or_symbol": [
+        144
+      ]
+    },
+    "ceatec-2025": {
+      "text_logo_or_symbol": [
+        1,
+        7,
+        8,
+        9,
+        13,
+        16,
+        25
+      ],
+      "common_service_zone": [
+        0,
+        3,
+        5,
+        6,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        21,
+        23,
+        24
+      ],
+      "architecture_furniture_or_background": [
+        2,
+        4,
+        20,
+        22
+      ]
+    },
+    "ces-unveiled-2025": {
+      "architecture_furniture_or_background": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "ambiguous_needs_review": [],
+      "text_logo_or_symbol": [
+        2
+      ]
+    },
+    "crca-2024": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        13,
+        21,
+        24,
+        25,
+        26
+      ],
+      "booth_interior_artifact": [
+        16,
+        22
+      ],
+      "map_key_or_directory": [
+        27
+      ]
+    },
+    "ebme-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        166,
+        167,
+        168
+      ],
+      "common_service_zone": [
+        11,
+        14,
+        15,
+        16,
+        17,
+        39,
+        118,
+        164,
+        165,
+        169,
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    "education-korea-2025": {
+      "map_key_or_directory": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "common_service_zone": [
+        0,
+        1,
+        6,
+        45,
+        77,
+        78,
+        79,
+        82,
+        89,
+        80,
+        81
+      ],
+      "ambiguous_needs_review": []
+    },
+    "efttex-2025": {
+      "common_service_zone": [
+        11,
+        13,
+        16,
+        18,
+        49,
+        50,
+        79,
+        80,
+        106
+      ],
+      "map_key_or_directory": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    "fhca-2025": {
+      "ambiguous_needs_review": [],
+      "boundary_or_segmentation_artifact": [
+        250
+      ]
+    },
+    "foodweek-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        16,
+        17,
+        34,
+        35,
+        36,
+        37,
+        40,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        224
+      ],
+      "architecture_furniture_or_background": [
+        3,
+        5,
+        6,
+        8,
+        25,
+        26,
+        27
+      ],
+      "common_service_zone": [
+        4,
+        9,
+        38,
+        39,
+        217,
+        227,
+        228,
+        229,
+        230
+      ],
+      "map_key_or_directory": [
+        41,
+        49,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
+      ],
+      "booth_interior_artifact": [
+        82
+      ],
+      "ambiguous_needs_review": [
+        62
+      ]
+    },
+    "interbattery-europe-2025": {
+      "architecture_furniture_or_background": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "common_service_zone": [
+        41,
+        42,
+        56,
+        67,
+        77
+      ],
+      "ambiguous_needs_review": [],
+      "map_key_or_directory": [
+        40
+      ]
+    },
+    "klibf-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        14,
+        26
+      ],
+      "map_key_or_directory": [
+        13,
+        15,
+        17,
+        28,
+        30,
+        35
+      ]
+    },
+    "korea-expo-2025": {
+      "text_logo_or_symbol": [
+        0
+      ],
+      "common_service_zone": [
+        1,
+        11,
+        12,
+        13,
+        28,
+        51,
+        64,
+        79,
+        86,
+        89,
+        97,
+        159
+      ],
+      "ambiguous_needs_review": [
+        75,
+        158,
+        160
+      ],
+      "map_key_or_directory": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ]
+    },
+    "kpet-setec-2025": {
+      "text_logo_or_symbol": [
+        0
+      ],
+      "common_service_zone": [
+        150,
+        171,
+        172
+      ],
+      "ambiguous_needs_review": [
+        142
+      ]
+    },
+    "leadingage-2025": {
+      "text_logo_or_symbol": [
+        4
+      ]
+    },
+    "megazoo-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "common_service_zone": [
+        209,
+        214,
+        278,
+        348,
+        352,
+        353,
+        396,
+        397,
+        479
+      ],
+      "ambiguous_needs_review": [
+        438
+      ]
+    },
+    "nanotexnology-2025": {
+      "text_logo_or_symbol": [
+        0
+      ],
+      "common_service_zone": [
+        1,
+        2
+      ],
+      "map_key_or_directory": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "ambiguous_needs_review": [],
+      "boundary_or_segmentation_artifact": [
+        18
+      ]
+    },
+    "ors-2025": {
+      "ambiguous_needs_review": [],
+      "text_logo_or_symbol": [
+        0
+      ]
+    },
+    "pifa-2025": {
+      "architecture_furniture_or_background": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "text_logo_or_symbol": [
+        3,
+        4,
+        16,
+        17,
+        18
+      ]
+    },
+    "soracom-2025": {
+      "text_logo_or_symbol": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "common_service_zone": [
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "ambiguous_needs_review": []
+    },
+    "spe-well-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1
+      ]
+    },
+    "world-dental-2025": {
+      "text_logo_or_symbol": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        133,
+        134,
+        136,
+        206,
+        207,
+        208,
+        265,
+        269,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        491,
+        494,
+        495,
+        497,
+        498
+      ],
+      "ambiguous_needs_review": [],
+      "architecture_furniture_or_background": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        110,
+        160,
+        161,
+        183,
+        184,
+        209,
+        300,
+        464,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        492,
+        493,
+        496,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        46,
+        47
+      ],
+      "common_service_zone": [
+        471
+      ],
+      "boundary_or_segmentation_artifact": [
+        77,
+        83,
+        86,
+        87,
+        131,
+        132,
+        212,
+        213,
+        214,
+        234,
+        235,
+        266,
+        267,
+        268,
+        298,
+        299
+      ]
+    }
+  },
+  "provenance": {
+    "report_path": "data/evaluations/development-local-frames-2026-12-01.json",
+    "report_sha256": "ff1c5d223aa682f25b20736fc62ec3ed83643e99cf6659ce6ccebec7920e740e",
+    "revision_sha256": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "prediction_hashes": {
+      "ai-summit-seoul-2025": "d3921f7989a236b3784f174cdc40ea5496d6a31356fcfd0f5e2119e7d32fa06b",
+      "asset-performance-2025": "309c61ba732726ed8fd2b290386245a57e4d22a8da945d4baeb3c31e47f46888",
+      "buildex-2024": "e081562b1e3c241a0c17c8560035bdab1e86e4241fd9b4739b6bb9fd9c42f15f",
+      "ceatec-2025": "26bb50fc5bfae01c3729d58128bb86ed8c2aa463f27e4ede9eb6550195c8aa05",
+      "ces-unveiled-2025": "39f9ff26ca4dd5f48a12b701e4a6e428bfb47d1a580f486737dc2f5f0f37d131",
+      "crca-2024": "03a1cc4bb8c0088d840396225590619f845f78834e37742ae42e48b6adb98453",
+      "ebme-2025": "6dd4025dd7facfc79c935ee4cbcd3adef2dd30be939289d4b2ddf63085d5db17",
+      "education-korea-2025": "54c8ed686cfce3dee770eb8ce4623c5b84aff3780839ad777de9aec4e0dd6024",
+      "efttex-2025": "ceadc3508e225b66899f6424ddb511a3b0de3cabf045e5ffd74926eaa956811a",
+      "fhca-2025": "7e5e66e06a778300a41f4547070b321a9b0760313f2d73d00559db51f7fe3b3e",
+      "foodweek-2025": "25db1cb08bfddf549a2b35cf704e3997c235c31063e4134be99b6162f60db682",
+      "interbattery-europe-2025": "64403ef44079f0bf63f0ac8401d5e304b0194da0646b82013aa6cf9c6191ef8d",
+      "klibf-2025": "5374ce2b3212d16b6030a00b94bc4c9c1fb0896845a50632e13b8045c5435420",
+      "korea-expo-2025": "5a4fecbddef3decdbd7dff44e760f9e76e09f4194e2a57698431f48e68754491",
+      "kpet-setec-2025": "99d7f445759d47b49204f57f1348e3f8800d07ef187a35ce913388d7bdff08bd",
+      "leadingage-2025": "43b31e01ef9f244974b7a726b5fb75baa622bfa1f49685d917e767eb2408d76d",
+      "megazoo-2025": "93b35124373c21a08dd0340dc5197cfda6ded9346517f249048ea9b919667a2d",
+      "nanotexnology-2025": "4b6da6cfa698fe4538e42c8e773e8a055503b698c13b8c3608ed37754ffda54c",
+      "original-sample": "b4c108ebb97ae1e9847309c25ae68ebdc96bdf4f51bea53381831c03193784dd",
+      "ors-2025": "2f1ccef44fe630af480c733ab1abc4d685afdf930ce19d9291e923a7a541ece1",
+      "pifa-2025": "201b587fc8749d3c6911f9c5e8c22bbe22037e2f8a13d960003efef2009a42c7",
+      "soracom-2025": "40fdf5dd51dedf6bb6861a2f1f0256784ccd98b3da67e6b70a66187844aec37a",
+      "spe-well-2025": "f5378c0f5f43b5059554f1e04ffad6f6eabb03a23c4264af343f2e53dbb300ce",
+      "world-dental-2025": "ac435d708316def76795336828e22c1a58f71c181f5e560a37401c58df4b2304"
+    }
+  }
+}

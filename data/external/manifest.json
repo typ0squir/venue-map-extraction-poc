@@ -1,0 +1,2806 @@
+{
+  "schema_version": 2,
+  "collection_date": "2026-11-30",
+  "timezone": "Asia/Seoul",
+  "split_frozen_on": "2026-11-30",
+  "extractor_baseline_commit": "79a84b3d84741886c8af904c4eb4208999a88c1c",
+  "counting_unit": "one_event_floorplan_asset; PDF pages, hall panels and derivatives are not separate maps",
+  "paths_relative_to": "data/external",
+  "maps": [
+    {
+      "id": "afsa-2025",
+      "title": "AFSA Independents Conference 2025",
+      "source_page": "https://independents-conference.afsaonline.org/wp-content/uploads/sites/3/2024/12/6-IN25-Floorplan_102424.pdf",
+      "asset_url": "https://independents-conference.afsaonline.org/wp-content/uploads/sites/3/2024/12/6-IN25-Floorplan_102424.pdf",
+      "year": 2025,
+      "original_path": "raw/afsa-2025.pdf",
+      "bytes": 227751,
+      "sha256": "c47726f1428b0cd38d5bfae9217eab8a26383d48cfbfdc555c8cab0dbf9f0ea9",
+      "split": "development",
+      "group_id": "afsa",
+      "event_group": "afsa-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/afsa-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "3de7130665b6f90fe112f572ecbc7946cd9193685e52813a4d89d8fe72a70127"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/afsa-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "af51739f18865d9a01e1be425d3a2db3a45961972daef5e1dc913e8e785d00a4",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "ai-summit-seoul-2025",
+      "title": "AI Summit Seoul Expo 2025",
+      "source_page": "https://www.aisummit.co.kr/floor-plan",
+      "asset_url": "https://www.aisummit.co.kr/s/2025-AI.pdf",
+      "year": 2025,
+      "original_path": "raw/ai-summit-seoul-2025.pdf",
+      "bytes": 484389,
+      "sha256": "dba61ad06bcb47534d6fbc49b96fc1c162dac238e8f34994c1db418a7d63d424",
+      "split": "development",
+      "group_id": "coex-related",
+      "event_group": "ai-summit-seoul-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/ai-summit-seoul-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3469,
+          4000
+        ],
+        "sha256": "7d50355375945729c0a9ea78a2d6deefcd53f1597fdc47403a382af355b511c8"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/ai-summit-seoul-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "asset-performance-2025",
+      "title": "Asset Performance 2025",
+      "source_page": "https://assetperformance.eu/wp-content/uploads/2025/02/AP2025-Sponsorship-Brochure-Asset-Performance-2025.pdf",
+      "asset_url": "https://assetperformance.eu/wp-content/uploads/2025/02/AP2025-Sponsorship-Brochure-Asset-Performance-2025.pdf",
+      "year": 2025,
+      "original_path": "raw/asset-performance-2025.pdf",
+      "bytes": 1135158,
+      "sha256": "bde5e31b0250c9a1bf3fdad8776b250d1dda03f604ec59d9594a389728482e54",
+      "split": "development",
+      "group_id": "asset-performance",
+      "event_group": "asset-performance-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 17,
+      "map_page": 16,
+      "render": {
+        "path": "rendered/asset-performance-2025-p16.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2832
+        ],
+        "sha256": "1fbeeb512a08f7790b3dbc28a3d6b47c15b9bdd0a4bd970755bae213c8485565"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/asset-performance-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "d8f1d741962b676710dd58125db46a0846e0c3ff200a968a097668a13e2fd361",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "bath-book-2025",
+      "title": "Bath Book Fair 2025",
+      "source_page": "https://www.pbfa.org/storage/P2cNkIJjWxxxcLdvv3zbmnIFkxuUGPoZeWM6oyID.pdf",
+      "asset_url": "https://www.pbfa.org/storage/P2cNkIJjWxxxcLdvv3zbmnIFkxuUGPoZeWM6oyID.pdf",
+      "year": 2025,
+      "original_path": "raw/bath-book-2025.pdf",
+      "bytes": 515285,
+      "sha256": "cdb64bb6a1e0da71820b79903e866535e63d521d7ce18224b01092d100141d16",
+      "split": "development",
+      "group_id": "bath-book",
+      "event_group": "bath-book-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 3,
+      "map_page": 3,
+      "render": {
+        "path": "rendered/bath-book-2025-p03.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "169c2c105b9e0e465316024451a7cbcfc975701d83160a6c70dbfcef8d62dad3"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/bath-book-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "f52d75a1ddd76e746b5784ae824447a65cefee21a9ad72792b97edf25994bb28",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "buildex-2024",
+      "title": "BUILDEX Vancouver 2024",
+      "source_page": "https://assets.informa.com/core/buildexvancouver/BXV24/BXV24-Floorplan-230908.pdf",
+      "asset_url": "https://assets.informa.com/core/buildexvancouver/BXV24/BXV24-Floorplan-230908.pdf",
+      "year": 2024,
+      "original_path": "raw/buildex-2024.pdf",
+      "bytes": 1835741,
+      "sha256": "4e6f85d9f578bfc846a280f87f16f50ae7916e1dbfaf21d3deea2ebd102093b0",
+      "split": "development",
+      "group_id": "buildex",
+      "event_group": "buildex-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/buildex-2024-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "5f5e912598a0fc0eed22a93778c3862e3396a4418c632eed7f2bb1514ba7a1c7"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/buildex-2024.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "018a1ddaf51c0270c1645a02a095c94bdf4f20f1458f72fec166fe9f37c06ce2",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "ceatec-2025",
+      "title": "CEATEC 2025",
+      "source_page": "https://www.ceatec.com/2025/download/ja/CEATEC_2025_floormap_venue.pdf",
+      "asset_url": "https://www.ceatec.com/2025/download/ja/CEATEC_2025_floormap_venue.pdf",
+      "year": 2025,
+      "original_path": "raw/ceatec-2025.pdf",
+      "bytes": 6927514,
+      "sha256": "f7bde55bdffde1086d04123c6abacc11ab7b14c484c0b173dbdfc458e1fc0902",
+      "split": "development",
+      "group_id": "ceatec",
+      "event_group": "ceatec-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 3,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/ceatec-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2828
+        ],
+        "sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "전체 두 홀을 포함한 1쪽 사용; 뒤의 확대 페이지는 별도 지도로 세지 않음",
+      "annotation_path": "data/annotations/development/ceatec-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "ces-unveiled-2025",
+      "title": "CES Unveiled Europe 2025",
+      "source_page": "https://www.ces.tech/media/m21hnv5k/ces-unveiled-europe-exhibitor-floorplan_v3.pdf",
+      "asset_url": "https://www.ces.tech/media/m21hnv5k/ces-unveiled-europe-exhibitor-floorplan_v3.pdf",
+      "year": 2025,
+      "original_path": "raw/ces-unveiled-2025.pdf",
+      "bytes": 297009,
+      "sha256": "adc557e9f1ffe4fc0bdca4b43fc43532ab39f765d21c2431b393787f64b0d347",
+      "split": "development",
+      "group_id": "ces-unveiled",
+      "event_group": "ces-unveiled-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 2,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/ces-unveiled-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "de8901f8e26f3a8533da8b2572f675465377575b74c6c10b0f73a7439a359fdc"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/ces-unveiled-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "d602f75a05e57596d4ad9db4ca42cfec53b8de90ab04fcaae5217c5e06bfa51b",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "cfdna-2025",
+      "title": "cfDNA 2025 Copenhagen",
+      "source_page": "https://www.cfdna2025.eu/sponsors.html",
+      "asset_url": "https://www.cfdna2025.eu/billeder/floor%20plan.jpg",
+      "year": 2025,
+      "original_path": "raw/cfdna-2025.jpg",
+      "bytes": 45988,
+      "sha256": "a7c262374419edcaa9e44c745dc82e50aef731aacf081a188e409af125c2d2c2",
+      "split": "development",
+      "group_id": "cfdna",
+      "event_group": "cfdna-2025",
+      "format": "jpeg",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        842,
+        595
+      ],
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "원본 842×595px; 저해상도 표본으로 유지하고 모호한 경계는 주석 단계에서 표시",
+      "annotation_path": "data/annotations/development/cfdna-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "a627b48ed760fe5a544566c9bb43c19a4044fe1fa0aed5c9af3d068e5f67fd16",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "crca-2024",
+      "title": "CRCA Trade Show 2024",
+      "source_page": "https://www.crca.org/Portals/0/2024%20CRCA%20Trade%20Floor%20Plan%20with%20Listing_1.pdf",
+      "asset_url": "https://www.crca.org/Portals/0/2024%20CRCA%20Trade%20Floor%20Plan%20with%20Listing_1.pdf",
+      "year": 2024,
+      "original_path": "raw/crca-2024.pdf",
+      "bytes": 343686,
+      "sha256": "3d9a3b1ee01f9303106fc3032d201069113101b3ca18c98a81f31ab65b08a88d",
+      "split": "development",
+      "group_id": "crca",
+      "event_group": "crca-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 2,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/crca-2024-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "96ebe2e727f475707b3c46f1a517b0ddda8f173f1e0e0cdab12a62023e46d478"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/crca-2024.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "fc57bd3d8b5c0b1f91e057f0e58baaa9c09f2f2ecef57468b2f73d6836434806",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "ebme-2025",
+      "title": "EBME Expo 2025",
+      "source_page": "https://www.ebme-expo.com/Uploads/Documents/EBME%20Expo%202025%20-%20Floorplan%20%28Issue%20No.%2034%29.PDF",
+      "asset_url": "https://www.ebme-expo.com/Uploads/Documents/EBME%20Expo%202025%20-%20Floorplan%20%28Issue%20No.%2034%29.PDF",
+      "year": 2025,
+      "original_path": "raw/ebme-2025.pdf",
+      "bytes": 853415,
+      "sha256": "38ddce6a252f9888f72d4fbfcbc8312e4799b26f53f08b16f7fb830e20403700",
+      "split": "development",
+      "group_id": "showlite-floorplanlive",
+      "event_group": "ebme-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/ebme-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3415
+        ],
+        "sha256": "5cb318fd68c029b9950112798b6f0e96098e905436bb172cb57196070a350655"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/ebme-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "9c1cfb4731b64fe3b8c5bbaa677959543caba571ea21096700e15ae1380396ed",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "education-korea-2025",
+      "title": "Education Korea 2025",
+      "source_page": "https://www.educationkorea.kr/floor-plan",
+      "asset_url": "https://cdn.imweb.me/thumbnail/20250114/bab9b9829c208.jpg",
+      "year": 2025,
+      "original_path": "raw/education-korea-2025.jpg",
+      "bytes": 361141,
+      "sha256": "7e3b44e1850e3d8c9bceb0bf9c610cf9f096ada132b5212bc007f2c2906b0ec3",
+      "split": "development",
+      "group_id": "education-korea",
+      "event_group": "education-korea-2025",
+      "format": "jpeg",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        1920,
+        2096
+      ],
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/education-korea-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "7dcf6b7e6a3bcc4e77d6aedb02e69dfa0120a2dff42f8cc095bbb39ae0bcce63",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "efttex-2025",
+      "title": "EFTTEX 2025",
+      "split": "development",
+      "group_id": "showlite-floorplanlive",
+      "event_group": "efttex-2025",
+      "format": "pdf",
+      "source_page": "https://www.efttex.com/media/968737/efttex-2025-floor-plan-21-aug-25.pdf",
+      "asset_url": "https://www.efttex.com/media/968737/efttex-2025-floor-plan-21-aug-25.pdf",
+      "layout_features": [
+        "colored_and_unfilled_booths",
+        "adjacent_booths_with_lines",
+        "architectural_lines",
+        "non_booth_feature_zones"
+      ],
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/efttex-2025-p01.png",
+        "long_edge_pixels": 2200,
+        "image_size": [
+          1959,
+          2200
+        ],
+        "sha256": "7bc464b9592dafad70f7d7442c8f008a02ebaf1eca1cb8c89bc99cf3435e6e1b"
+      },
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/efttex-2025.pdf",
+      "bytes": 2659506,
+      "sha256": "fc4c5b235808b8edb094822c3b9edf3cca46728231cf88f0132b1bebaf7d35ce",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/efttex-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "5ca54b4b297b9f937063b002b4689934ee342a3308216fe69cb20e80162e8d1b",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "fhca-2025",
+      "title": "Florida Health Care Association 2025",
+      "source_page": "https://fhcaconference.org/uploads/2025_Floor_Plan__working_043025.pdf",
+      "asset_url": "https://fhcaconference.org/uploads/2025_Floor_Plan__working_043025.pdf",
+      "year": 2025,
+      "original_path": "raw/fhca-2025.pdf",
+      "bytes": 1723145,
+      "sha256": "1ac1d367be5ee01bcd53df018efa1e0687fe071f3f80faf8ab3485d7abf5e6df",
+      "split": "development",
+      "group_id": "cad-fhca-ors-review",
+      "event_group": "fhca-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/fhca-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2562
+        ],
+        "sha256": "586bb0346aa7ed7396b2a121d4061dd2651d4d0ec9fe6ab305029f1729a67482"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/fhca-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "b50fcfa4efa16308905eb71df2b111ecb252dd3b4b71a162cf770afa03c8ee6b",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "foodweek-2025",
+      "title": "Food Week Korea 2025",
+      "source_page": "https://www.foodweek.co.kr/booth?hl=ko",
+      "asset_url": "https://cdn.ems.coex.co.kr/event/1137/@20261137/cms/2025%20%ED%91%B8%EB%93%9C%EC%9C%84%ED%81%AC%20%EC%BD%94%EB%A6%AC%EC%95%84%20%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf",
+      "year": 2025,
+      "original_path": "raw/foodweek-2025.pdf",
+      "bytes": 6830106,
+      "sha256": "62db9b99a6b1ca6ac90f763921421f35830ff40b2d33b7646b3f4bf703fac83f",
+      "split": "development",
+      "group_id": "coex-related",
+      "event_group": "foodweek-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 2,
+      "map_page": 2,
+      "render": {
+        "path": "rendered/foodweek-2025-p02.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2718,
+          4000
+        ],
+        "sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "공동 전시·여러 홀과 업체 목록을 포함한 2쪽 전체 사용",
+      "annotation_path": "data/annotations/development/foodweek-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "interbattery-europe-2025",
+      "title": "InterBattery Europe 2025",
+      "source_page": "https://interbartteryeurope2025.ems.coex.co.kr/sub-1-4?hl=ko",
+      "asset_url": "https://cdn.ems.coex.co.kr/event/1322/%4020251322/cms/migrated/interbatteryeuro/IB%20Europe%202025_Floor%20Plan.pdf",
+      "year": 2025,
+      "original_path": "raw/interbattery-europe-2025.pdf",
+      "bytes": 450317,
+      "sha256": "022985843707d5c9d808424304c16808b676afcf145cda262634de302d96b6b8",
+      "split": "development",
+      "group_id": "coex-related",
+      "event_group": "interbattery-europe-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/interbattery-europe-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2403
+        ],
+        "sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/interbattery-europe-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "6259e58b2a308eb33c17e75669e05f66b0cb8ee5a852c04c12ebc82107ffa0ac",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "k-edu-wave-2025",
+      "title": "K-EDU WAVE Busan 2025",
+      "source_page": "https://k-smartedutech.com/wp-content/uploads/2025/05/%EB%B6%80%EC%8A%A4%EC%8B%A0%EC%B2%AD-%EC%95%88%EB%82%B4-2025-K-%EC%97%90%EB%93%80-%EC%9B%A8%EC%9D%B4%EB%B8%8C-%EB%B6%80%EC%82%B0-%EB%B0%95%EB%9E%8C%ED%9A%8C.pdf",
+      "asset_url": "https://k-smartedutech.com/wp-content/uploads/2025/05/%EB%B6%80%EC%8A%A4%EC%8B%A0%EC%B2%AD-%EC%95%88%EB%82%B4-2025-K-%EC%97%90%EB%93%80-%EC%9B%A8%EC%9D%B4%EB%B8%8C-%EB%B6%80%EC%82%B0-%EB%B0%95%EB%9E%8C%ED%9A%8C.pdf",
+      "year": 2025,
+      "original_path": "raw/k-edu-wave-2025.pdf",
+      "bytes": 770233,
+      "sha256": "ac508b4c417a464d0c700324bbae60d0e4dd3af599b3d7904f24a7041cb3f492",
+      "split": "development",
+      "group_id": "k-edu-wave",
+      "event_group": "k-edu-wave-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 13,
+      "map_page": 4,
+      "render": {
+        "path": "rendered/k-edu-wave-2025-p04.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2250
+        ],
+        "sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/k-edu-wave-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "e723081c31ad3e35d6541e9b28564c0dab2e64c2761ed05b23ce62feb6bf2934",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "klibf-2025",
+      "title": "Kuala Lumpur International Book Fair 2025",
+      "source_page": "https://klibf.my/v2/wp-content/uploads/2024/10/FINAL02_Edit03_30102024_PBAKL-STAR_Sesi-Taklimat_ver02-02-1.pdf",
+      "asset_url": "https://klibf.my/v2/wp-content/uploads/2024/10/FINAL02_Edit03_30102024_PBAKL-STAR_Sesi-Taklimat_ver02-02-1.pdf",
+      "year": 2025,
+      "original_path": "raw/klibf-2025.pdf",
+      "bytes": 5398057,
+      "sha256": "eebcdbc3994f071fd7ab072720696457f57537e7bde37a690b2254bedef132d5",
+      "split": "development",
+      "group_id": "klibf",
+      "event_group": "klibf-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 29,
+      "map_page": 21,
+      "render": {
+        "path": "rendered/klibf-2025-p21.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2250
+        ],
+        "sha256": "516965daea3736409f65854cdfcf52bcc1fc0e73cae292797560f616ed31d104"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "예약 화면에 삽입된 홀 배치도; 화면 UI도 입력에 남김. 픽셀 정답 작성 시 판독성 추가 검수",
+      "annotation_path": "data/annotations/development/klibf-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "d473499c6a7e9eca053ea407a0b6ac32a75d6da136eda5c25aa0423ecf1bc50e",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "korea-expo-2025",
+      "title": "Korea Expo in Paris 2025",
+      "split": "development",
+      "group_id": "messe-esang",
+      "event_group": "korea-expo-paris-2025",
+      "format": "jpeg",
+      "source_page": "https://www.k-expo.org/floorplan-2025",
+      "asset_url": "https://cdn.imweb.me/thumbnail/20250603/bff94c894dfce.jpg",
+      "layout_features": [
+        "single_hall",
+        "single_color_booths",
+        "exhibitor_list",
+        "non_booth_feature_zones"
+      ],
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/korea-expo-2025.jpg",
+      "bytes": 1100604,
+      "sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        1405,
+        1829
+      ],
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/korea-expo-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "9944e12ec7a9a28c252c17d6e1e5e273152b5acb01265bd5f35cff5faffceb00",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "kpet-setec-2025",
+      "title": "2025 케이펫페어 세텍",
+      "split": "development",
+      "group_id": "messe-esang",
+      "event_group": "kpet-setec-2025-march",
+      "format": "jpeg",
+      "source_page": "https://k-pet.co.kr/visitor/25pet_s_booth/",
+      "asset_url": "https://d5bvmdkxgb6q.cloudfront.net/wp-content/uploads/2025/03/11035714/25PET_Sbooth_0310_1900-scaled.jpg",
+      "layout_features": [
+        "multiple_halls",
+        "pale_colors",
+        "small_text",
+        "legend"
+      ],
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/kpet-setec-2025.jpg",
+      "bytes": 308338,
+      "sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        2560,
+        1072
+      ],
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/kpet-setec-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "630a0632e9ceed1d5fd9f12053b271ad0f0fc6a40824ccdedfb86cf3b2ba4127",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "leadingage-2025",
+      "title": "LeadingAge New Jersey Delaware 2025",
+      "source_page": "https://leadingagenjde.org/wp-content/uploads/EXPO-Floorplan-Updated-2.14.pdf",
+      "asset_url": "https://leadingagenjde.org/wp-content/uploads/EXPO-Floorplan-Updated-2.14.pdf",
+      "year": 2025,
+      "original_path": "raw/leadingage-2025.pdf",
+      "bytes": 466734,
+      "sha256": "fcc2c4e76e32fd954a01f7c74d8b38aac2ca77f1cf9803b1d35a2eaff24df995",
+      "split": "development",
+      "group_id": "leadingage",
+      "event_group": "leadingage-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/leadingage-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3091,
+          4000
+        ],
+        "sha256": "8d38a54b81f156a4d2f93940a36fc8d5258cdab72f188d65b5bf331129472ca2"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "삼각형 부스가 모여 섬을 이루는 배치",
+      "annotation_path": "data/annotations/development/leadingage-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "eaf2da02e4fc71540e3fa9260e02e48c3065f28c7a1ad278fc146f0861553847",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "megazoo-2025",
+      "title": "MEGAZOO 2025",
+      "source_page": "https://megazoo.co.kr/booth/",
+      "asset_url": "https://d3d4noupcxrf4g.cloudfront.net/app/uploads/2025/11/15020331/2025megazoo-boothmap.pdf",
+      "year": 2025,
+      "original_path": "raw/megazoo-2025.pdf",
+      "bytes": 4159310,
+      "sha256": "1fffd76b44cda47ffa6e6f1e093c8c55e5778b1a65ba3ad87c23a8fd7961b28b",
+      "split": "development",
+      "group_id": "messe-esang",
+      "event_group": "megazoo-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/megazoo-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2833
+        ],
+        "sha256": "c85aefd5b0f8df6c74dc1372d709ed2d8dbd8432b3620ac2b97afd32c63f726a"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/megazoo-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "d41d0edfcc70c2b7cc9d83d1becf9b092c9e4a5f465746c5823e31345a00f443",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "mwe-2025",
+      "title": "Microwave Exhibition MWE 2025",
+      "source_page": "https://www.apmc-mwe.org/mwe2025/index.html",
+      "asset_url": "https://www.apmc-mwe.org/mwe2025/pdf/mwe2025_layout.pdf",
+      "year": 2025,
+      "original_path": "raw/mwe-2025.pdf",
+      "bytes": 155601,
+      "sha256": "2cd1b424d5b77dbf9269c424fadb94558636a60b653e810429030ffb448c947d",
+      "split": "development",
+      "group_id": "mwe",
+      "event_group": "mwe-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/mwe-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2829,
+          4000
+        ],
+        "sha256": "bb21fe7a16e1e6061a6e96bd910633c69b1727fa6521bbe10908b78aa7d0a019"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/mwe-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "6535c4dc9fa87448bfe55905bfaa19f0ded493f8cc94582154875cca825c682b",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "nanotexnology-2025",
+      "title": "NANOTEXNOLOGY 2025",
+      "source_page": "https://www.nanotexnology.com/2025/index.php/floor-plan-expo",
+      "asset_url": "https://www.nanotexnology.com/2025/images/stories/expo_images/expo25_floor_plan.jpg",
+      "year": 2025,
+      "original_path": "raw/nanotexnology-2025.jpg",
+      "bytes": 125478,
+      "sha256": "c64a0741ac763baa1235ac4068818574bb0299141aaa219107c0ffd8e9c40fff",
+      "split": "development",
+      "group_id": "nanotexnology",
+      "event_group": "nanotexnology-2025",
+      "format": "jpeg",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        1000,
+        727
+      ],
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/nanotexnology-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "36b725837043e8e88d2615c28680d7687a8f01fde05848f8e686160442552bc6",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "ors-2025",
+      "title": "Orthopaedic Research Society 2025",
+      "source_page": "https://www.ors.org/wp-content/uploads/2024/09/ORS-2025-Exhibitor-Floor-Plan.pdf",
+      "asset_url": "https://www.ors.org/wp-content/uploads/2024/09/ORS-2025-Exhibitor-Floor-Plan.pdf",
+      "year": 2025,
+      "original_path": "raw/ors-2025.pdf",
+      "bytes": 206033,
+      "sha256": "d3f23d3e14a1b1b65b153cd7dd6b7f2cb89aba30d8c1057939feff205356532b",
+      "split": "development",
+      "group_id": "cad-fhca-ors-review",
+      "event_group": "ors-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/ors-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2589
+        ],
+        "sha256": "becf2041b8d0de97c4a6f500a591fc901f12992f2bf14d76f537721f7c6128d9"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "known_organizer_or_template_link_or_conservative_visual_grouping",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/ors-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "4c66ebaa364b1cf3c342c6a9229d6a3caa72360ec9f74bb4e299f8db13285d49",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "pifa-2025",
+      "title": "Pro Integration Future Asia 2025",
+      "source_page": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/PIFA2025/media/PIFA-Show-Guide-as-of-11-Nov.pdf",
+      "asset_url": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/PIFA2025/media/PIFA-Show-Guide-as-of-11-Nov.pdf",
+      "year": 2025,
+      "original_path": "raw/pifa-2025.pdf",
+      "bytes": 31423078,
+      "sha256": "7a67e3199c3991bdb522ecd65c818d38cef30c4829c938057aa19816353f4f1e",
+      "split": "development",
+      "group_id": "pifa",
+      "event_group": "pifa-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 36,
+      "map_page": 2,
+      "render": {
+        "path": "rendered/pifa-2025-p02.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2824
+        ],
+        "sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/pifa-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "76e6fc6ccaa08120723a4203d042d63f9c8947341c0829366fbf5b0ad08ac5f7",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "soracom-2025",
+      "title": "SORACOM Discovery 2025",
+      "source_page": "https://discovery.soracom.jp/2025/exhibition/",
+      "asset_url": "https://discovery.soracom.jp/2025/static_assets/pdf/map-discovery2025.pdf",
+      "year": 2025,
+      "original_path": "raw/soracom-2025.pdf",
+      "bytes": 102421,
+      "sha256": "b9f7f2f495221b35adce836317c0dae1b6a434c82778841c6b02c07b164ee9ca",
+      "split": "development",
+      "group_id": "soracom",
+      "event_group": "soracom-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/soracom-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "068c466a5ee8c4ddbfb55699509984dfa6b70318e62a5486e65c444f0a366900"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "팔각형·마름모·사각형 부스가 섞여 있음",
+      "annotation_path": "data/annotations/development/soracom-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "7c4b0aac2d0044f076fc4fe0088f3ebc38aaee54a7b5d155b0c633f12fd790ec",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "spe-well-2025",
+      "title": "SPE Workshop: The Future of Well Integrity 2025",
+      "source_page": "https://cdn.asp.events/CLIENT_SPE__29FE44FF_5056_B733_49EC4D60A02A6A7D/sites/25AWEL/media/2.1_2_25AWEL-Sponsorship-and-Exhibition.pdf",
+      "asset_url": "https://cdn.asp.events/CLIENT_SPE__29FE44FF_5056_B733_49EC4D60A02A6A7D/sites/25AWEL/media/2.1_2_25AWEL-Sponsorship-and-Exhibition.pdf",
+      "year": 2025,
+      "original_path": "raw/spe-well-2025.pdf",
+      "bytes": 5998061,
+      "sha256": "ca5930da53d3641daaf03aad220019428f784732921ad743d7c5815e72bb3808",
+      "split": "development",
+      "group_id": "spe-well",
+      "event_group": "spe-well-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 8,
+      "map_page": 7,
+      "render": {
+        "path": "rendered/spe-well-2025-p07.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2829,
+          4000
+        ],
+        "sha256": "5eb1bbd520734560a724a1209e81482c90bef7b8fdda1628f74f87284202acc3"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/spe-well-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "883d61b1e4b5da45b12ef544dbdc776e907b074a12ccb083aa852a2ebc72d08e",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "tceq-etfc-2025",
+      "title": "TCEQ Environmental Trade Fair 2025",
+      "source_page": "https://www.tceq.texas.gov/downloads/p2/events/trade-fair-etfc/floor-plan.pdf",
+      "asset_url": "https://www.tceq.texas.gov/downloads/p2/events/trade-fair-etfc/floor-plan.pdf",
+      "year": 2025,
+      "original_path": "raw/tceq-etfc-2025.pdf",
+      "bytes": 479848,
+      "sha256": "b646f0233a320978355aa3ee2d068d259b8b178ad503d66502ebc6b87fc8ec6f",
+      "split": "development",
+      "group_id": "tceq-etfc",
+      "event_group": "tceq-etfc-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/tceq-etfc-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2589,
+          4000
+        ],
+        "sha256": "b15ac65f01f7cf282149945e306da4d743ca9068024b1ee3086a51c2a5649b4d"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/tceq-etfc-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "d2dc5e7ec6278cfa1bd0b9ceff5971f65cf7c9a6a10a5f1541362d8e8217eefc",
+      "baseline_execution_status": "extraction_failed",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "world-dental-2025",
+      "title": "World Dental Show 2025",
+      "source_page": "https://wds.org.in/pdf/WDS/ExhibitionLayout-2025.pdf",
+      "asset_url": "https://wds.org.in/pdf/WDS/ExhibitionLayout-2025.pdf",
+      "year": 2025,
+      "original_path": "raw/world-dental-2025.pdf",
+      "bytes": 2204850,
+      "sha256": "3538eb3bd0381d15704594b4ba0905dec56895434da60df28bad7fcaad309fe6",
+      "split": "development",
+      "group_id": "world-dental",
+      "event_group": "world-dental-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "first_pass_reviewed",
+      "extraction_status": "development_baseline_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/world-dental-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2673
+        ],
+        "sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전",
+      "annotation_path": "data/annotations/development/world-dental-2025.json",
+      "annotation_paths_relative_to": "repository_root",
+      "annotation_sha256": "6533d9f1390b68ca95842232cac86e4c1760befe79ce5de6755445116927f6ca",
+      "baseline_execution_status": "succeeded",
+      "baseline_report": "data/evaluations/development-baseline-2026-11-30-full.json"
+    },
+    {
+      "id": "am-korea-2025",
+      "title": "NANO KOREA·AM KOREA 등 2025 공동 전시 배치도",
+      "split": "holdout",
+      "group_id": "nano-korea-joint",
+      "event_group": "nano-korea-joint-2025",
+      "format": "jpeg",
+      "source_page": "https://amkorea.or.kr/board/notice.php?admin_mode=read&no=1168",
+      "asset_url": "https://amkorea.or.kr/webedit_naver/upload/250702/20250702160249_d60ee2421839d0a67124.jpg",
+      "layout_features": [
+        "pale_colors",
+        "dense_text",
+        "mixed_booth_sizes",
+        "lecture_zones"
+      ],
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/am-korea-2025.jpg",
+      "bytes": 3581019,
+      "sha256": "5cf76f0df5703f003765f373bdd14f9762c77c8c5e1cac76cbcb470bf2daa165",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        2918,
+        3638
+      ],
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "anga-com-2025",
+      "title": "ANGA COM 2025 Hall 7",
+      "source_page": "https://angacom.de/fileadmin/Upload/2025/PDF/AC25_Hall7_2025-05-09.pdf",
+      "asset_url": "https://angacom.de/fileadmin/Upload/2025/PDF/AC25_Hall7_2025-05-09.pdf",
+      "year": 2025,
+      "original_path": "raw/anga-com-2025.pdf",
+      "bytes": 245960,
+      "sha256": "8aab45a4e65b6b9507a236255846745004f745097028aa4ba7332bdf85b14251",
+      "split": "holdout",
+      "group_id": "anga-com",
+      "event_group": "anga-com-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/anga-com-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "bc40b934f3343165f39cb7be7c786a3b7f8af4aa939a9755caf38e77668b5cae"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "Hall 7 한 페이지를 평가 단위로 사용"
+    },
+    {
+      "id": "aocr-2025",
+      "title": "Asian Oceanian Congress of Radiology 2025",
+      "source_page": "https://aocr2025.org/assets/pdf/Exhibitor%20Manual.pdf",
+      "asset_url": "https://aocr2025.org/assets/pdf/Exhibitor%20Manual.pdf",
+      "year": 2025,
+      "original_path": "raw/aocr-2025.pdf",
+      "bytes": 1952143,
+      "sha256": "0943322d95998d8c3d61547d20134795ab93106f8c7450a92de4fcc955b85f7e",
+      "split": "holdout",
+      "group_id": "aocr",
+      "event_group": "aocr-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 16,
+      "map_page": 14,
+      "render": {
+        "path": "rendered/aocr-2025-p14.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2830
+        ],
+        "sha256": "95463c33c9442d49ad087cdbc4daeaa2b015c2e39da21f3889d37beaf8b38185"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "apex-asia-2025",
+      "title": "APEX Asia 2025",
+      "source_page": "https://www.apexasiashow.cn/wp-content/uploads/APEX%20Asia%202025%20Floorplan%2029-09-25.pdf",
+      "asset_url": "https://www.apexasiashow.cn/wp-content/uploads/APEX%20Asia%202025%20Floorplan%2029-09-25.pdf",
+      "year": 2025,
+      "original_path": "raw/apex-asia-2025.pdf",
+      "bytes": 1070650,
+      "sha256": "92bda5dae06a91f05d8d6495ddf3dbee3e2e2c8e5e71671d7788f71659b42b13",
+      "split": "holdout",
+      "group_id": "apex-asia",
+      "event_group": "apex-asia-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/apex-asia-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "6b59ead9cc24025c927b67cec773b6d971140cc6f0121f8ec13205505bb65015"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "bbts-2024",
+      "title": "British Blood Transfusion Society 2024",
+      "source_page": "https://www.bbts.org.uk/downloads/bbts_sponsorship_prospectus_2024_final.pdf",
+      "asset_url": "https://www.bbts.org.uk/downloads/bbts_sponsorship_prospectus_2024_final.pdf",
+      "year": 2024,
+      "original_path": "raw/bbts-2024.pdf",
+      "bytes": 471092,
+      "sha256": "0d160a55d6dfe185c1ec1fd880b12423731ec759c85fe3dbf9326eb5261edc94",
+      "split": "holdout",
+      "group_id": "bbts",
+      "event_group": "bbts-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 15,
+      "map_page": 11,
+      "render": {
+        "path": "rendered/bbts-2024-p11.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2829,
+          4000
+        ],
+        "sha256": "9ea2c449611baf14ee0cf0c4b55a920786b8866d2ee3f24c05c51344d8abf929"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "belgrade-book-2025",
+      "title": "Belgrade Book Fair 2025 Hall 4",
+      "source_page": "https://sajamknjiga.rs/wp-content/uploads/2025/09/raspodela2025_hala_4.pdf",
+      "asset_url": "https://sajamknjiga.rs/wp-content/uploads/2025/09/raspodela2025_hala_4.pdf",
+      "year": 2025,
+      "original_path": "raw/belgrade-book-2025.pdf",
+      "bytes": 452915,
+      "sha256": "8f2f5adf50745956c06efa34c4da170cc7a1ebd01997246736293071de096671",
+      "split": "holdout",
+      "group_id": "belgrade-book",
+      "event_group": "belgrade-book-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/belgrade-book-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2827
+        ],
+        "sha256": "928c370faf65c189911a74a047c4964bc628c66c661b17474b2ca8ed39726ad5"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "Hall 4 배치도"
+    },
+    {
+      "id": "cbpm-2025",
+      "title": "Car Body Parts Materials Forming 2025",
+      "source_page": "https://www.automotive-circle.com/wp-content/uploads/2024/11/Exhibition-Floor-Plan-CBPM-2025.pdf",
+      "asset_url": "https://www.automotive-circle.com/wp-content/uploads/2024/11/Exhibition-Floor-Plan-CBPM-2025.pdf",
+      "year": 2025,
+      "original_path": "raw/cbpm-2025.pdf",
+      "bytes": 100025,
+      "sha256": "4e5d41b0e1cf0a5c3cdabec4f75f214ecfbd4affbe2e8f68cfaac0fa6ba6c165",
+      "split": "holdout",
+      "group_id": "cbpm",
+      "event_group": "cbpm-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/cbpm-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2830
+        ],
+        "sha256": "3318c29406b6f13552989dc97199714e99d00821e51e5a9a1c13767523911ca3"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "cd-world-2025",
+      "title": "C&D World 2025",
+      "source_page": "https://giecdn.blob.core.windows.net/fileuploads/document/2024/09/26/cd-world-floorplan.pdf",
+      "asset_url": "https://giecdn.blob.core.windows.net/fileuploads/document/2024/09/26/cd-world-floorplan.pdf",
+      "year": 2025,
+      "original_path": "raw/cd-world-2025.pdf",
+      "bytes": 114619,
+      "sha256": "ee31c9cdccbdcfd556b848e162f7f1e88b0fe6cbe5753de8cf9e50d8984d0a11",
+      "split": "holdout",
+      "group_id": "cd-world",
+      "event_group": "cd-world-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/cd-world-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "0af00d05ea50468256a3d1b3e47268535f53412c10db542bac80e6945adc9d9a"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "cherrytech-2025",
+      "title": "CherryTech Convention 2025",
+      "source_page": "https://www.cherrytechconvention.com/wp-content/uploads/2025/06/CT-BROCHURE-2025-ingles-30-05-c.pdf",
+      "asset_url": "https://www.cherrytechconvention.com/wp-content/uploads/2025/06/CT-BROCHURE-2025-ingles-30-05-c.pdf",
+      "year": 2025,
+      "original_path": "raw/cherrytech-2025.pdf",
+      "bytes": 1778786,
+      "sha256": "57dede4b58610bde295b60d2e050a091725de3f37f063f47a6e9f47df3e0c148",
+      "split": "holdout",
+      "group_id": "cherrytech",
+      "event_group": "cherrytech-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 12,
+      "map_page": 4,
+      "render": {
+        "path": "rendered/cherrytech-2025-p04.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3119
+        ],
+        "sha256": "d4f9831193684d15108f5af718ddf5ba4dae951dfea854b0ac6a60d2eb24abe3"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "dprte-2024",
+      "title": "DPRTE 2024",
+      "source_page": "https://www.dprte.co.uk/wp-content/uploads/2024/01/DPRTE24.Floorplan.pdf",
+      "asset_url": "https://www.dprte.co.uk/wp-content/uploads/2024/01/DPRTE24.Floorplan.pdf",
+      "year": 2024,
+      "original_path": "raw/dprte-2024.pdf",
+      "bytes": 3195186,
+      "sha256": "219857993460edf9a16d6a117f713cca4ee60ed4c1bbdea7c661a78561474164",
+      "split": "holdout",
+      "group_id": "dprte",
+      "event_group": "dprte-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/dprte-2024-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2250
+        ],
+        "sha256": "7310ced884cfa4701f529348be586aa32fb15d552c1359b6d81a66b165f232c5"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "elecs-2025",
+      "title": "ELECS KOREA 2025",
+      "source_page": "https://www.ksga.org/common/file.do?file=JPKnAQWQYrsQ3Lskm4WXvUPRLFiu9JxPBOfqn6FFvW02JcYfn5pl6Euks12A6Gky",
+      "asset_url": "https://www.ksga.org/common/file.do?file=JPKnAQWQYrsQ3Lskm4WXvUPRLFiu9JxPBOfqn6FFvW02JcYfn5pl6Euks12A6Gky",
+      "year": 2025,
+      "original_path": "raw/elecs-2025.pdf",
+      "bytes": 473308,
+      "sha256": "c54dac4c93719568fae68155fcb726ac8ea36e547993714bf58bb2ea08fbafdd",
+      "split": "holdout",
+      "group_id": "elecs",
+      "event_group": "elecs-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/elecs-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "9a85af6c26c14d5bd98fdee27c66e1ca5b0ef528cef95b7b7141edeee7d80558"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "escrs-winter-2025",
+      "title": "ESCRS Winter Meeting Athens 2025",
+      "source_page": "https://wintermeeting.escrs.org/wp-content/uploads/2025/01/ESCRS-Athens-2025-A4-Sales-Manual_b14_15Jan.pdf",
+      "asset_url": "https://wintermeeting.escrs.org/wp-content/uploads/2025/01/ESCRS-Athens-2025-A4-Sales-Manual_b14_15Jan.pdf",
+      "year": 2025,
+      "original_path": "raw/escrs-winter-2025.pdf",
+      "bytes": 5120362,
+      "sha256": "8fd0f42ed36be65979122cae3195e731e335fe584a4edfe111dfd888509b818d",
+      "split": "holdout",
+      "group_id": "escrs-winter",
+      "event_group": "escrs-winter-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 30,
+      "map_page": 16,
+      "render": {
+        "path": "rendered/escrs-winter-2025-p16.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "3ca73ad1b2b1a3101167476e306f0e4b04ef5552c06bb36529289f591957e040"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "espn-2025",
+      "title": "European Symposium on Poultry Nutrition 2025",
+      "source_page": "https://www.espn2025.eu/exhibition-floorplan/",
+      "asset_url": "https://www.espn2025.eu/wp-content/uploads/2025/05/ESPN-2025-Floor-Plan-version-May-2025.jpg",
+      "year": 2025,
+      "original_path": "raw/espn-2025.jpg",
+      "bytes": 148637,
+      "sha256": "c53b78d4b9de8f83530335b931dd467dc6da0ca03a10067f3afa516451faa923",
+      "split": "holdout",
+      "group_id": "espn",
+      "event_group": "espn-2025",
+      "format": "jpeg",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        1280,
+        720
+      ],
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "gastro-2025",
+      "title": "GASTRO Conference 2025",
+      "source_page": "https://d1avzchzyjv1ta.cloudfront.net/images/GASTRO/2025/Gastro-Conference-2025-Sponsorship-exhibition-prospectus.pdf",
+      "asset_url": "https://d1avzchzyjv1ta.cloudfront.net/images/GASTRO/2025/Gastro-Conference-2025-Sponsorship-exhibition-prospectus.pdf",
+      "year": 2025,
+      "original_path": "raw/gastro-2025.pdf",
+      "bytes": 2676327,
+      "sha256": "c9d30719e5bb564034337984a4583b2beabf891da07b1e15a26cb474ff8efb89",
+      "split": "holdout",
+      "group_id": "gastro",
+      "event_group": "gastro-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 16,
+      "map_page": 14,
+      "render": {
+        "path": "rendered/gastro-2025-p14.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "f0c23a4e653d512ec811e992e3f3a5022c75e0091af3a902bff9be2ccfdde9e0"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "gisc-2025",
+      "title": "Green Industry Show Conference 2025",
+      "source_page": "https://www.greenindustryshow.com/wp-content/uploads/2025/10/2025-Exhibitor-Info-Package.pdf",
+      "asset_url": "https://www.greenindustryshow.com/wp-content/uploads/2025/10/2025-Exhibitor-Info-Package.pdf",
+      "year": 2025,
+      "original_path": "raw/gisc-2025.pdf",
+      "bytes": 24175512,
+      "sha256": "ca0d42e29b450d1a34b5f8ffb3b7ee4e7673b9a03d1a197fb1b745e1d3bf5c7f",
+      "split": "holdout",
+      "group_id": "gisc",
+      "event_group": "gisc-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 59,
+      "map_page": 14,
+      "render": {
+        "path": "rendered/gisc-2025-p14.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3091,
+          4000
+        ],
+        "sha256": "fa39286fdbc2980698eb756c93e961db0da0221b6268e5bdedd68f6579846320"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "glassbuild-2024",
+      "title": "GlassBuild America 2024",
+      "source_page": "https://www.glassmagazine.com/sites/gm/files/2024-09/ShowCatalog_2024.pdf",
+      "asset_url": "https://www.glassmagazine.com/sites/gm/files/2024-09/ShowCatalog_2024.pdf",
+      "year": 2024,
+      "original_path": "raw/glassbuild-2024.pdf",
+      "bytes": 25191988,
+      "sha256": "eb1ab1230e5b1ba41928da4485e744108d5d868f1ff0e10c0110d7be55bd933a",
+      "split": "holdout",
+      "group_id": "glassbuild",
+      "event_group": "glassbuild-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 192,
+      "map_page": 85,
+      "render": {
+        "path": "rendered/glassbuild-2024-p85.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2728
+        ],
+        "sha256": "dd1d5a674f3c290e503ad3092c7c40c2608a20a0b7dc27df065c9a1c48b52303"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "Hall A/B가 있는 85쪽 사용; 다른 홀 페이지는 이번 평가 범위 밖"
+    },
+    {
+      "id": "gscn-2025",
+      "title": "German Stem Cell Network 2025",
+      "source_page": "https://gscn-conferences.org/Portals/2/Documents/Conference%202025/GSCN_Program_2025_web.pdf?ver=2025-09-29-180300-310",
+      "asset_url": "https://gscn-conferences.org/Portals/2/Documents/Conference%202025/GSCN_Program_2025_web.pdf?ver=2025-09-29-180300-310",
+      "year": 2025,
+      "original_path": "raw/gscn-2025.pdf",
+      "bytes": 11592859,
+      "sha256": "c2c57097c5eeaf6714f72dc78c0fdb4b46af48039b5cf92df7acc94edcbe134c",
+      "split": "holdout",
+      "group_id": "gscn",
+      "event_group": "gscn-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 329,
+      "map_page": 10,
+      "render": {
+        "path": "rendered/gscn-2025-p10.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2820,
+          4000
+        ],
+        "sha256": "509c47359bea69747f5bac7092ee73c9b1ce9bf77ab976881dbfe54e06c5ed9d"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "전시 배치도가 있는 10쪽 사용; 다른 방의 11쪽은 추가 표본으로 세지 않음"
+    },
+    {
+      "id": "hcr-2025",
+      "title": "International Home Care Rehabilitation Exhibition 2025",
+      "source_page": "https://hcr.or.jp/past_exhibitions/",
+      "asset_url": "https://hcr.or.jp/data/hcr2025_map.pdf",
+      "year": 2025,
+      "original_path": "raw/hcr-2025.pdf",
+      "bytes": 1097382,
+      "sha256": "7a98e09354cd263da8e06951e70e0f3b63c4ee6df85bd6da25ea54f4e7565b74",
+      "split": "holdout",
+      "group_id": "hcr",
+      "event_group": "hcr-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 3,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/hcr-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2833
+        ],
+        "sha256": "a0f9195d04728a106d6e4f0353800f00234561b8b3409ede7672b17d113bb64d"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "West Hall 1/2 배치도가 있는 1쪽 사용"
+    },
+    {
+      "id": "icns-2025",
+      "title": "ICNS 2025 exhibition floor plan",
+      "split": "holdout",
+      "group_id": "icns",
+      "event_group": "icns-2025",
+      "format": "pdf",
+      "source_page": "https://icns2025.dk/images/Invitation_ICNS_2025.pdf",
+      "asset_url": "https://icns2025.dk/images/Invitation_ICNS_2025.pdf",
+      "layout_features": [
+        "unfilled_booths",
+        "architectural_lines",
+        "posterboards",
+        "tables_and_chairs"
+      ],
+      "pdf_pages": 9,
+      "map_page": 8,
+      "render": {
+        "path": "rendered/icns-2025-p08.png",
+        "long_edge_pixels": 2200,
+        "image_size": [
+          1556,
+          2200
+        ],
+        "sha256": "10b6d084a79edd74c6de565a7f3f4b18982499ef876c8056f0331608ab3ed40e"
+      },
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/icns-2025.pdf",
+      "bytes": 832541,
+      "sha256": "96e24bc2c9308e10d62e370168ea37c025694334f987959f3c3b8a02239964cb",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "imx-2025",
+      "title": "Inland Marine Expo 2025",
+      "source_page": "https://inlandmarineexpo.com/wp-content/uploads/2024/06/2025Floorplan_UPDATED.pdf",
+      "asset_url": "https://inlandmarineexpo.com/wp-content/uploads/2024/06/2025Floorplan_UPDATED.pdf",
+      "year": 2025,
+      "original_path": "raw/imx-2025.pdf",
+      "bytes": 451303,
+      "sha256": "19b80eee42ae5ae495e2d6a5a6bbec52063df695d0a6926829f6df792c3f91b4",
+      "split": "holdout",
+      "group_id": "imx",
+      "event_group": "imx-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/imx-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3091,
+          4000
+        ],
+        "sha256": "b3c6d0d3c0b5ef0ffe9302f81432716572cf3b7ee5528caf1d22d449840761b3"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "intergraf-2025",
+      "title": "Intergraf Currency Identity 2025",
+      "source_page": "https://intergrafconference.com/dwl/2025_C%2BI_Milan_ExhibitionFloorPlan.pdf",
+      "asset_url": "https://intergrafconference.com/dwl/2025_C%2BI_Milan_ExhibitionFloorPlan.pdf",
+      "year": 2025,
+      "original_path": "raw/intergraf-2025.pdf",
+      "bytes": 1191978,
+      "sha256": "17135043976dab29df4dc1f20cd9f856b8584baff39a165ef21dfb7ecef71227",
+      "split": "holdout",
+      "group_id": "intergraf",
+      "event_group": "intergraf-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/intergraf-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2829
+        ],
+        "sha256": "fa7a9a3dd4ea64249747795b781f302a20941c54d2fc291d02a976ba2760fea8"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "kinpex-2025",
+      "title": "2025 대한민국발명특허대전 게시 부스배치도",
+      "split": "holdout",
+      "group_id": "kipa-ip-exhibitions",
+      "event_group": "kipa-ip-exhibitions-2025",
+      "format": "jpeg",
+      "source_page": "https://www.kipa.org/kinpex/sub02.jsp?article_no=113660&board_no=859&board_wrapper=/kinpex/sub02.jsp&mode=view&pager.offset=60",
+      "asset_url": "https://www.kipa.org/_attach/editor_image/2025-12/rjmdyutvcajp.jpg",
+      "layout_features": [
+        "colored_zones",
+        "adjacent_booths_with_lines",
+        "large_exhibitor_list"
+      ],
+      "year": 2025,
+      "collected_on": "2026-11-30",
+      "original_path": "raw/kinpex-2025.jpg",
+      "bytes": 4292919,
+      "sha256": "bc74a89d15880988a2b4b1db2ed19c90c42332e18d0e682a3488a090b113ab45",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "image_size": [
+        5433,
+        2362
+      ],
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "kiss-2025",
+      "title": "KISS Safety Show 2025",
+      "source_page": "https://www.safetyshow.co.kr/m/kor/media/notice_view.asp?NUM=484",
+      "asset_url": "https://www.safetyshow.co.kr/homelib/board_file_down.asp?B_CODE=TB_NOTICE_KR&B_FILE=20250701181119.pdf&R_FILE=250701_KISS+2025_%25uD604%25uD669%25uD310_QR.pdf",
+      "year": 2025,
+      "original_path": "raw/kiss-2025.pdf",
+      "bytes": 3964793,
+      "sha256": "178afff4501b1680f91fee9cce50b3c828b56d7d1b4a0f8273efde857530e9e7",
+      "split": "holdout",
+      "group_id": "kiss",
+      "event_group": "kiss-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/kiss-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2161
+        ],
+        "sha256": "d049bb04cb7eaf878b2dca9b47cac9a397aa5f7418f92b4d18c727902b06c834"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "kofish-2025",
+      "title": "KIBS KOFISH 2025",
+      "source_page": "https://www.kofish.kr/customer/notice.php?admin_mode=read&no=149",
+      "asset_url": "https://www.kofish.kr/lib/download.php?file_name=KIBS+%26+KOFISH+2025_%EB%B6%80%EC%8A%A4%EB%B0%B0%EC%B9%98%EB%8F%84+%ED%86%B5%ED%95%A9%EB%B3%B8.pdf&meta=free&save_file=a_202502251743310.pdf",
+      "year": 2025,
+      "original_path": "raw/kofish-2025.pdf",
+      "bytes": 1275756,
+      "sha256": "972dde965492423d92a9883bd93f11c1405c29f1f5d55b839c6c8ade25e5dc86",
+      "split": "holdout",
+      "group_id": "kofish",
+      "event_group": "kofish-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/kofish-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2174
+        ],
+        "sha256": "24c7f9b65b6d6d99fdda7c648e1ba551c599cbfd64df45caaaa17a39c4bf53fc"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "maa-2025",
+      "title": "MAA Expo 2025",
+      "source_page": "https://www.maaexpo.com/uploads/1/1/2/5/112592817/2025_maa_expo_floorplan_v1_in_prog_4.8.25.pdf",
+      "asset_url": "https://www.maaexpo.com/uploads/1/1/2/5/112592817/2025_maa_expo_floorplan_v1_in_prog_4.8.25.pdf",
+      "year": 2025,
+      "original_path": "raw/maa-2025.pdf",
+      "bytes": 181432,
+      "sha256": "b58a79220ad32c04ce08d2cedfc61ab95ec4968a522125f38a3671b87d607c1a",
+      "split": "holdout",
+      "group_id": "maa",
+      "event_group": "maa-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 4,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/maa-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3091,
+          4000
+        ],
+        "sha256": "47e1904287cae19a4bd0ec37cd44b56268d57607c6bb05c0ce278b06f4a78d82"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "Hall C 배치도 1쪽 사용"
+    },
+    {
+      "id": "mow-2025",
+      "title": "MOW 2025 Hall 20",
+      "source_page": "https://www.mow.de/fileadmin/Medien/Messehallen/Hallenplaene/2025/Halle_20_2025.pdf",
+      "asset_url": "https://www.mow.de/fileadmin/Medien/Messehallen/Hallenplaene/2025/Halle_20_2025.pdf",
+      "year": 2025,
+      "original_path": "raw/mow-2025.pdf",
+      "bytes": 832477,
+      "sha256": "bd052d24815c6b7dc6210da939de3340f340294a09444e8d50680138d938ff97",
+      "split": "holdout",
+      "group_id": "mow",
+      "event_group": "mow-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 1,
+      "map_page": 1,
+      "render": {
+        "path": "rendered/mow-2025-p01.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          4000
+        ],
+        "sha256": "fc9bcbc6253988a397512280692e62e2082fc8c144f70f1a92853a7a204d462e"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "Hall 20 배치도와 업체 목록 포함"
+    },
+    {
+      "id": "oara-2025",
+      "title": "Ontario Automotive Recyclers Association 2025",
+      "source_page": "https://oara.com/wp-content/uploads/OARA2025-Exhibitor-Contract-full.pdf",
+      "asset_url": "https://oara.com/wp-content/uploads/OARA2025-Exhibitor-Contract-full.pdf",
+      "year": 2025,
+      "original_path": "raw/oara-2025.pdf",
+      "bytes": 696824,
+      "sha256": "ba9e7b806697aebdf5efcd638f89a15ae024b81c3a262aa23e7e6ef98d7ae621",
+      "split": "holdout",
+      "group_id": "oara",
+      "event_group": "oara-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 4,
+      "map_page": 2,
+      "render": {
+        "path": "rendered/oara-2025-p02.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          3091
+        ],
+        "sha256": "119a03d51c05584426ef5134c0e03aab264256795b80eec94257dcf347cac16a"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "racs-2026",
+      "title": "RACS Annual Scientific Congress 2026",
+      "source_page": "https://asc.surgeons.org/wp-content/uploads/2025/09/RACS-ASC-2026-Prospectus.pdf",
+      "asset_url": "https://asc.surgeons.org/wp-content/uploads/2025/09/RACS-ASC-2026-Prospectus.pdf",
+      "year": 2026,
+      "original_path": "raw/racs-2026.pdf",
+      "bytes": 5538189,
+      "sha256": "05f7dc3a242c42195d9c3641e29c8ac365205dfdcf83932cf4973e360d09bcc7",
+      "split": "holdout",
+      "group_id": "racs",
+      "event_group": "racs-2026",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 30,
+      "map_page": 21,
+      "render": {
+        "path": "rendered/racs-2026-p21.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          2829,
+          4000
+        ],
+        "sha256": "c5a83e45194eeed4560eef57c9cf34461265baf1d981e06db81f747d5cbf9c41"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "stle-2024",
+      "title": "STLE Annual Meeting 2024",
+      "source_page": "https://www.stle.org/images/pdf/STLE_ORG/AM/2024/Program/STLE2024_Advance_Program_12.12.2023.pdf",
+      "asset_url": "https://www.stle.org/images/pdf/STLE_ORG/AM/2024/Program/STLE2024_Advance_Program_12.12.2023.pdf",
+      "year": 2024,
+      "original_path": "raw/stle-2024.pdf",
+      "bytes": 5593783,
+      "sha256": "66d41ec90ac8180dd5503b8ab8f5938ebe7f9b3f8934b2ef2082437709406212",
+      "split": "holdout",
+      "group_id": "stle",
+      "event_group": "stle-2024",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 60,
+      "map_page": 54,
+      "render": {
+        "path": "rendered/stle-2024-p54.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          3044,
+          4000
+        ],
+        "sha256": "8377b1ac0fb4e90c3868d44503dd9c0ada178b910e84284229da5d5b2126b99a"
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "부스 배치도 존재와 페이지 확인 완료; 경계·번호 정답 검수 전"
+    },
+    {
+      "id": "wcn-2025",
+      "title": "World Congress of Nephrology 2025",
+      "source_page": "https://www.theisn.org/wcn/wp-content/uploads/sites/7/2024/06/WCN25-Floorplan.pdf",
+      "asset_url": "https://www.theisn.org/wcn/wp-content/uploads/sites/7/2024/06/WCN25-Floorplan.pdf",
+      "year": 2025,
+      "original_path": "raw/wcn-2025.pdf",
+      "bytes": 1973312,
+      "sha256": "bcc139705dc33e32a8364a45aa4566f7c4c765d19949a13229e9c7ef17e347cb",
+      "split": "holdout",
+      "group_id": "wcn",
+      "event_group": "wcn-2025",
+      "format": "pdf",
+      "collected_on": "2026-11-30",
+      "visual_check": "booth_floorplan_present",
+      "annotation_status": "not_started",
+      "extraction_status": "not_run",
+      "redistribution_license": "not_confirmed",
+      "pdf_pages": 8,
+      "map_page": 8,
+      "render": {
+        "path": "rendered/wcn-2025-p08.png",
+        "long_edge_pixels": 4000,
+        "image_size": [
+          4000,
+          2531
+        ],
+        "sha256": "7bf31c4382a0e74203d801f0abaa32a53a390cbd46f0d0e54d72e891fefb4062"
+      },
+      "screening_categories": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "layout_features": [
+        "colored_grid",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "group_basis": "event_family; broader organizer and template links not exhaustively verified",
+      "screening_note": "6층 전시 배치도 8쪽 사용; 포스터 격자는 부스와 분리해 주석해야 함"
+    }
+  ],
+  "selection_method": "purposive_public_event_floorplans",
+  "group_review_status": "known_links_grouped; exhaustive template and organizer audit pending",
+  "target_counts": {
+    "development": 30,
+    "holdout": 30
+  },
+  "actual_counts": {
+    "development": 30,
+    "holdout": 30,
+    "external": 59,
+    "legacy": 1,
+    "reserve_not_counted": 3
+  },
+  "legacy_development_maps": [
+    {
+      "id": "original-sample",
+      "title": "기존 개발 원본 지도",
+      "split": "development",
+      "group_id": "original-sample-unknown",
+      "event_group": "original-sample-unknown",
+      "original_path": "data/samples/map.png",
+      "paths_relative_to": "repository_root",
+      "source_page": null,
+      "source_status": "unknown_legacy_asset",
+      "bytes": 181566,
+      "sha256": "b0e8b77489c66001e0b0eccd92187f5068dadf45ca7de9be071bddf4ceb08aed",
+      "annotation_status": "manual_30_booth_regions",
+      "annotation_path": "tests/fixtures/sample_annotations.json",
+      "extraction_status": "used_in_development",
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ]
+    }
+  ],
+  "reserves": [
+    {
+      "id": "one-of-a-kind-2025",
+      "title": "One of a Kind Spring 2025",
+      "source_page": "https://oneof-akind.files.svdcdn.com/production/downloads/SP25WEBINARFINAL.pdf?dm=1742393984",
+      "asset_url": "https://oneof-akind.files.svdcdn.com/production/downloads/SP25WEBINARFINAL.pdf?dm=1742393984",
+      "original_path": "raw/one-of-a-kind-2025.pdf",
+      "bytes": 8284885,
+      "sha256": "ed790bfe9aa45f452ad063cf7fa43b411e57942bfd01ae259a8a2ad93821c7fc",
+      "status": "reserve_not_counted",
+      "reason": "웹세미나 슬라이드에 삽입된 복잡한 배치도로, 더 직접적인 원본 확보 후 재검토"
+    },
+    {
+      "id": "bnmi-2025",
+      "title": "BNMI 2025",
+      "source_page": "https://bnmi2025.gu.se/assets/BNMI2025_Sponsors_2025.pdf",
+      "asset_url": "https://bnmi2025.gu.se/assets/BNMI2025_Sponsors_2025.pdf",
+      "original_path": "raw/bnmi-2025.pdf",
+      "bytes": 5650406,
+      "sha256": "4f8409e8371da0624017aa0fe2c65e8100c5a73d2033f20116f376f22d7855f3",
+      "status": "reserve_not_counted",
+      "reason": "후원 안내 페이지에 삽입된 배치도가 작아 번호·경계 주석의 판독성을 추가 검토해야 함"
+    },
+    {
+      "id": "grapetech-2025",
+      "title": "GrapeTech Convention 2025",
+      "source_page": "https://s3.amazonaws.com/grapetechconvention.com-uploads/2025/04/BROCHURE-GT-INGLES-2025-25-04-c.pdf",
+      "asset_url": "https://s3.amazonaws.com/grapetechconvention.com-uploads/2025/04/BROCHURE-GT-INGLES-2025-25-04-c.pdf",
+      "original_path": "raw/grapetech-2025.pdf",
+      "bytes": 931892,
+      "sha256": "fd210d17dca6c8b7f63c1bbfcb237f00552ac34c0bbc1dde8cf57961f83885fb",
+      "status": "reserve_not_counted",
+      "reason": "CherryTech와 같은 주최·유사 양식의 연계 행사여서 중복 유형을 줄이기 위해 보류"
+    }
+  ],
+  "renderer": {
+    "tool": "Poppler pdftoppm",
+    "version": "pdftoppm version 26.11.0"
+  },
+  "development_evaluation_status": {
+    "date": "2026-11-30",
+    "external_first_pass_reviewed": 29,
+    "external_unreviewed": 0,
+    "external_reference_booths": 5147,
+    "executed_development_maps": 30,
+    "executed_holdout_maps": 0,
+    "annotation_review_level": "single_agent_source_visual_review; independent adjudication pending"
+  }
+}

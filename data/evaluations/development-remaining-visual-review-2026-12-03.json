@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "analysis": "data/evaluations/development-remaining-errors-2026-12-03.json",
+  "analysis_sha256": "a0202be4ad137d58c64a216ed800fbfed067f9012973bd8d485123dfe20c31ac",
+  "trace": "data/evaluations/development-remaining-stage-trace-2026-12-03.json",
+  "trace_sha256": "dd67fbb20e8fa8c3e1bdd69a5e67d7f9b35c18577c9a99a75da7d4ce69b620c2",
+  "cases": [
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "01A",
+      "printed_code": "2-01A",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.8413461538461539,
+      "bounds_pixels": [
+        2186,
+        826,
+        81,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "01C",
+      "printed_code": "2-01C",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.8250197941409343,
+      "bounds_pixels": [
+        2725,
+        826,
+        81,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "01E",
+      "printed_code": "2-01E",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.7625942684766214,
+      "bounds_pixels": [
+        2810,
+        1106,
+        86,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "01F",
+      "printed_code": "2-01F",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.7656297191180912,
+      "bounds_pixels": [
+        2981,
+        1093,
+        86,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "01G",
+      "printed_code": "2-01G",
+      "automatic_spatial_class": "split_candidates",
+      "visual_category": "boundary_and_secondary_fragment",
+      "note": "주 부스 경계 차이와 하단 작은 추가 예측이 함께 있다. 자동 분류는 split_candidates지만 단순한 두 반쪽 부스와 구분한다.",
+      "max_iou": 0.8117939881294275,
+      "bounds_pixels": [
+        1880,
+        1236,
+        83,
+        63
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "02F",
+      "printed_code": "2-02F",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.8358542582519931,
+      "bounds_pixels": [
+        2104,
+        1106,
+        163,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "02G",
+      "printed_code": "2-02G",
+      "automatic_spatial_class": "split_candidates",
+      "visual_category": "internal_unit_divider_split",
+      "note": "하나의 인쇄 번호 2-02G와 빨간 외곽 테두리 안에 위·아래 두 예측이 남았다. 내부 약한 칸 선과 외곽선 구분 실패다.",
+      "max_iou": 0.45982575024201355,
+      "bounds_pixels": [
+        2776,
+        1271,
+        80,
+        156
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "klibf-2025",
+      "truth_id": "04B",
+      "printed_code": "2-04B",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "원본에 실제 부스가 있고 예측도 있지만 외곽선 포함 범위 또는 글자 결손 때문에 IoU 0.85에 못 미친다. KLIBF 정답은 수동 근사 좌표이므로 임계값 근처 사례는 독립 경계 검수도 필요하다.",
+      "max_iou": 0.8330637988194388,
+      "bounds_pixels": [
+        2186,
+        1029,
+        318,
+        78
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/klibf-2025-fn-1.jpg",
+      "contact_sheet_sha256": "33cf634e25f139f14c1b8f394692097b129b2add5d76e4c6a1acb088c629e145",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-002",
+      "printed_code": "N-19",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.8412698412698413,
+      "bounds_pixels": [
+        1767,
+        303,
+        87,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-007",
+      "printed_code": "R-19",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_after_text_filter",
+      "note": "문자 제거 후 작은 조각만 남고 후속 경계 영역 정리에서 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        2250,
+        303,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-010",
+      "printed_code": "B-19",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.5629251700680272,
+      "bounds_pixels": [
+        265,
+        307,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-030",
+      "printed_code": "N-17",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.8165188470066519,
+      "bounds_pixels": [
+        1775,
+        399,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-035",
+      "printed_code": "R-17",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        2189,
+        399,
+        42,
+        43
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-040",
+      "printed_code": "B-18",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        330,
+        403,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-055",
+      "printed_code": "Q-15",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        2051,
+        443,
+        42,
+        43
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-056",
+      "printed_code": "Q-16",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        2144,
+        443,
+        43,
+        43
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "c81efb2485b126bce2cefc599cdcbf3ffb87d085b77322e80f74785776afb3b5",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-079",
+      "printed_code": "M-14",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        1730,
+        533,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-088",
+      "printed_code": "B-13",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_after_text_filter",
+      "note": "문자 제거 후 작은 조각만 남고 후속 경계 영역 정리에서 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        235,
+        536,
+        42,
+        43
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-098",
+      "printed_code": "A-11",
+      "automatic_spatial_class": "partial_coverage",
+      "visual_category": "text_fragment_partial_booth",
+      "note": "문자 제거로 부스 대부분이 빠지고 일부 채움만 남았다. B-08은 이번에 정답 경계도 바로잡았다.",
+      "max_iou": 0.2305194805194805,
+      "bounds_pixels": [
+        94,
+        551,
+        42,
+        44
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-102",
+      "printed_code": "M-12",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        1730,
+        577,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-104",
+      "printed_code": "N-12",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        1868,
+        577,
+        43,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-120",
+      "printed_code": "G-08",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.8286808976464148,
+      "bounds_pixels": [
+        890,
+        618,
+        42,
+        87
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-123",
+      "printed_code": "D-09",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        514,
+        626,
+        42,
+        41
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-124",
+      "printed_code": "G-09",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        793,
+        626,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "20f7c2acdd397574f712d855682358fa04b349f98c6f0c5c18805f7bc8ad20d2",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-131",
+      "printed_code": "L-05",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.7976718403547672,
+      "bounds_pixels": [
+        1415,
+        663,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-133",
+      "printed_code": "N-09",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        1775,
+        666,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-148",
+      "printed_code": "B-08",
+      "automatic_spatial_class": "partial_coverage",
+      "visual_category": "text_fragment_partial_booth",
+      "note": "문자 제거로 부스 대부분이 빠지고 일부 채움만 남았다. B-08은 이번에 정답 경계도 바로잡았다.",
+      "max_iou": 0.3859357696566999,
+      "bounds_pixels": [
+        330,
+        715,
+        43,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-149",
+      "printed_code": "C-07",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_after_text_filter",
+      "note": "문자 제거 후 작은 조각만 남고 후속 경계 영역 정리에서 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        375,
+        715,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-151",
+      "printed_code": "D-08",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_after_text_filter",
+      "note": "문자 제거 후 작은 조각만 남고 후속 경계 영역 정리에서 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        609,
+        715,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-166",
+      "printed_code": "N-03",
+      "automatic_spatial_class": "boundary_mismatch",
+      "visual_category": "boundary_or_text_notch",
+      "note": "부스 번호·업체명 또는 쿠폰 표지가 모서리/가장자리에 겹쳐 결손이 남았다. 흰 통로·실제 내부 공간을 보존하면서 보완해야 한다.",
+      "max_iou": 0.5130385487528345,
+      "bounds_pixels": [
+        1775,
+        800,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-179",
+      "printed_code": "C-04",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_after_text_filter",
+      "note": "문자 제거 후 작은 조각만 남고 후속 경계 영역 정리에서 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        375,
+        848,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-181",
+      "printed_code": "D-03",
+      "automatic_spatial_class": "no_predicted_overlap",
+      "visual_category": "candidate_removed_as_text",
+      "note": "초기 색 후보가 있고 원본에서 부스 경계·번호가 확인되지만 문자 제거 단계에서 후보 점유가 0이 됐다.",
+      "max_iou": 0.0,
+      "bounds_pixels": [
+        514,
+        848,
+        42,
+        42
+      ],
+      "contact_sheet": "outputs/source-review-2026-12-03/errors/kpet-setec-2025-fn-3.jpg",
+      "contact_sheet_sha256": "d73250e94c4aaf703c166cab1803766bd09e8f185aa7352e6e7ef6523720e842",
+      "reviewer": "Codex source-crop visual review",
+      "independent_review_completed": false
+    }
+  ],
+  "counts_by_map": {
+    "klibf-2025": {
+      "boundary_or_text_notch": 6,
+      "boundary_and_secondary_fragment": 1,
+      "internal_unit_divider_split": 1
+    },
+    "kpet-setec-2025": {
+      "boundary_or_text_notch": 6,
+      "candidate_removed_after_text_filter": 5,
+      "candidate_removed_as_text": 11,
+      "text_fragment_partial_booth": 2
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "9660982bfc1aa2c488d39abab4d15818366472d8595c972b7e2853dfe6195847",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "annotation_revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "annotation_revision_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_validation_sha256": "b07da6bc2468dd2f0b79c688de9e234b6f42f1099d7637b38dfb912dbaa37721",
+  "prior_artifacts_unchanged": true,
+  "changed_production_files": [
+    "src/venue_map_extraction/candidate_support.py",
+    "src/venue_map_extraction/extractor.py"
+  ],
+  "source_support_and_size_thresholds_unchanged": true,
+  "artifacts": {
+    "data/evaluations/development-deferred-fill-2026-12-03.json": "7840d758819d5b78c1311f0cd66f21fba7701c1cbb274510d911076090bd9345",
+    "data/evaluations/development-deferred-fill-comparison-2026-12-03.json": "e220d130f87eedfa7cec851d786e398749f0580c0e5edd829a19fb2112e4a5a2",
+    "data/evaluations/development-deferred-fill-errors-2026-12-03.json": "141e89464a630d0083886a9b5e21a9d1bd69567d7e3031d046d0c829378190d6",
+    "data/evaluations/development-deferred-fill-visual-review-2026-12-03.json": "24e0a9ab5ba9b8a9c059094d60a16937d705dd97e17e9a6a71c6b3b2b5310b64",
+    "data/evaluations/development-deferred-fill-blocker-trace-2026-12-03.json": "c1bec2fa9eedd6f3d1ae58b28eb753dccc6ca92b73bf549ed08d9a0b2611b54f",
+    "scripts/experiments/deferred_fill_ablation.py": "0acc90395c2c0d1054b7a153688e7b8764cae34bc256e6d140b1d57556812ac7",
+    "tests/test_deferred_fill.py": "fc4375add99b411b1319e5aa0e55109c6b87eb6bfb238649fffbaeaf4ff2bfd0",
+    "outputs/deferred-fill-tests-2026-12-03.txt": "e55f2c9195bf579fdd2510ebaff1c39530dc04eee20cfcd8b46ccb6cf902de74",
+    "outputs/deferred-fill-node-tests-2026-12-03.txt": "ec063f1977437ebe0edcd478ec2193fb6081db89bdae12ca09f902f248cfbb7f",
+    "outputs/deferred-fill-review-2026-12-03/kpet-before-after.jpg": "69b495845590d76e9c30c97d57e18a7bd1bfdb27eed19c1d2274004390a16478"
+  },
+  "python_tests_passed": 87,
+  "node_tests_passed": 6,
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 22.847,
+  "ablation": {
+    "restored_candidates": 2,
+    "filled_pixels": 1716,
+    "ablation_maps": 1,
+    "geometry_verified_maps": 24,
+    "unchanged_all_metrics_maps": 29,
+    "f1_improved_maps": 1,
+    "f1_lower_maps": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 1,
+      "0.85": 2
+    }
+  },
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3293,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2699,
+          "fp": 594,
+          "fn": 2479,
+          "macro_f1": 0.4622113534011861,
+          "micro_f1": 0.6372329122889859,
+          "precision": 0.8196173701791679,
+          "recall": 0.5212437234453456
+        },
+        "0.85": {
+          "tp": 2623,
+          "fp": 670,
+          "fn": 2555,
+          "macro_f1": 0.44077374498497485,
+          "micro_f1": 0.6192893401015228,
+          "precision": 0.7965381111448527,
+          "recall": 0.5065662417921978
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3263,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2669,
+          "fp": 594,
+          "fn": 2479,
+          "macro_f1": 0.44366691731157176,
+          "micro_f1": 0.6346451075971942,
+          "precision": 0.8179589334967821,
+          "recall": 0.5184537684537684
+        },
+        "0.85": {
+          "tp": 2593,
+          "fp": 670,
+          "fn": 2555,
+          "macro_f1": 0.4214900810189395,
+          "micro_f1": 0.6165735346569968,
+          "precision": 0.7946674839105118,
+          "recall": 0.5036907536907537
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3293,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2700,
+          "fp": 593,
+          "fn": 2478,
+          "macro_f1": 0.4623863315289201,
+          "micro_f1": 0.6374690119230315,
+          "precision": 0.8199210446401458,
+          "recall": 0.5214368482039398
+        },
+        "0.85": {
+          "tp": 2625,
+          "fp": 668,
+          "fn": 2553,
+          "macro_f1": 0.4411237012404429,
+          "micro_f1": 0.619761539369614,
+          "precision": 0.7971454600668084,
+          "recall": 0.5069524913093859
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3263,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2670,
+          "fp": 593,
+          "fn": 2478,
+          "macro_f1": 0.4438479291678484,
+          "micro_f1": 0.6348828914516704,
+          "precision": 0.8182653999387067,
+          "recall": 0.5186480186480187
+        },
+        "0.85": {
+          "tp": 2595,
+          "fp": 668,
+          "fn": 2553,
+          "macro_f1": 0.4218521047314927,
+          "micro_f1": 0.6170491023659493,
+          "precision": 0.795280416794361,
+          "recall": 0.504079254079254
+        }
+      }
+    }
+  },
+  "remaining_false_positives_with_identical_prior_masks": 668,
+  "resolved_false_positives": [
+    {
+      "map_id": "kpet-setec-2025",
+      "prior_prediction_index": 87,
+      "prior_group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prior_prediction_index": 146,
+      "prior_group": "geometry"
+    }
+  ],
+  "remaining_fp_groups": {
+    "non_booth": 429,
+    "geometry": 238,
+    "unresolved": 1
+  },
+  "unresolved_foodweek": {
+    "prediction_index": 60,
+    "geometry_unchanged": true,
+    "scored_as_false_positive": true
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 446,
+    "boundary_mismatch": 75,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "fn_spatial_counts": {
+    "extraction_failed": 969,
+    "boundary_mismatch": 62,
+    "no_predicted_overlap": 1438,
+    "split_candidates": 41,
+    "partial_coverage": 43
+  },
+  "visual_review_cases": 2,
+  "notes": [
+    "All 668 residual FPs retain identical native masks and remain unmatched. Semantic categories inherited; no independent review of the full corpus.",
+    "Only previously protected candidates whose filling was blocked are retried after size filtering and frame consolidation. Retained blockers still veto filling. No threshold changes, absorption of retained candidates, bbox expansion, or added candidates.",
+    "No GT, manifest, scorer, historical report or holdout input was changed. The web demo was not regenerated.",
+    "The preceding text-filter diagnostics still record the early block. deferredTextFillRepairs records the later successful retry; its candidateIndex refers to final regions before booth serialization, not the sorted prediction index."
+  ]
+}

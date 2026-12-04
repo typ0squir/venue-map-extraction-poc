@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+.env
+.env.*
+!.env.example
+data/external/raw/
+data/external/rendered/
+data/external/previews/
