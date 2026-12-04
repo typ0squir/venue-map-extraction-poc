@@ -1,0 +1,6 @@
+# Keep source/reference hashes stable on Windows and other platforms.
+*.py text eol=lf
+# Frozen references include existing CRLF files; preserve their exact bytes.
+data/external/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/annotations/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/evaluations/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

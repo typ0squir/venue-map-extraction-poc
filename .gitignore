@@ -6,3 +6,6 @@ outputs/
 .env
 .env.*
 !.env.example
+data/external/raw/
+data/external/rendered/
+data/external/previews/
