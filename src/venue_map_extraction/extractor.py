@@ -16,6 +16,7 @@ from .document_regions import document_rejections
 from .boundary_refinement import refine_boundaries
 from .pale_fill_refinement import refine_pale_fills
 from .candidate_support import source_fill_support,unoccupied_fill,restore_deferred_fills
+from .outlined_booths import find_outlined_booths,append_outlined_booths
 
 
 class ExtractionError(ValueError):
@@ -608,8 +609,33 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
         image = source
     if image is None or image.ndim != 3 or image.shape[2] != 3 or image.dtype != np.uint8:
         raise ExtractionError("Input must be a readable 8-bit color image.")
+    if unit_pixels is not None and (not np.isfinite(unit_pixels) or unit_pixels<4):
+        raise ExtractionError("unit_pixels must be a finite number of at least 4.")
+    outlines=find_outlined_booths(image) if partition_mode=='auto' else []
+    outline_regions=[Region(0,r.x,r.y,r.w,r.h,np.ones((r.h,r.w),np.uint8)) for r in outlines]
+    try:
+        data=_extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions)
+    except ExtractionError as error:
+        if not outline_regions:raise
+        unit,method=_pitch(outline_regions,unit_pixels)
+        data=dict(schemaVersion=2,hall=dict(cols=int(np.ceil(image.shape[1]/unit)),
+            rows=int(np.ceil(image.shape[0]/unit)),unitSizePixels=unit,unitSizeMeters=float(unit_meters),
+            originPixels=[0,0],boundsPixels=[0,0,image.shape[1],image.shape[0]]),booths=[],
+            diagnostics=dict(pitchMethod='outline_pitch' if unit_pixels is None else method,
+                partitionMode='boundaries',partitionModeRequested=partition_mode,regions=0,
+                candidateScalePixels=unit,warnings=[str(error)],colorExtractionFailure=str(error)))
+    return append_outlined_booths(data,outlines,image) if outlines else data
+
+
+def _extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions):
+    """Existing colored extraction, with outline pitch only if inference fails."""
     regions, hsv, white = _regions(image)
-    unit, method = _pitch(regions,unit_pixels)
+    try:
+        unit, method = _pitch(regions,unit_pixels)
+    except ExtractionError:
+        if not outline_regions:raise
+        unit,_ = _pitch(outline_regions,unit_pixels)
+        method='outline_pitch'
     mode, grid_support = _partition_mode(regions, unit, partition_mode)
     text_rejected=0;label_joins=0;stroke_rejected=0;frame_count=0;divider_joins=0
     seam_repairs=[];frame_recoveries=[];text_protections=[];deferred=[];deferred_repairs=[]

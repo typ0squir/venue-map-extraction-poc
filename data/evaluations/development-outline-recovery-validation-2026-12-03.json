@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f63291dde47efc199aac637f78f73dc54347cc550031c5865ac9a301628cc085",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "86ee66c6c4396a3a01b8da212c35bf46d0daaf32969fce324b35f5163b093698",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "annotation_revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "annotation_revision_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_validation_sha256": "118f35bb3b04f9a2bdb199fdbd0b283827c1fe73e2e7f92cf3a1b601ffeb4420",
+  "prior_artifacts_unchanged": true,
+  "prior_sources_verified_against_frozen_snapshot": true,
+  "changed_production_files": [
+    "src/venue_map_extraction/extractor.py",
+    "src/venue_map_extraction/outlined_booths.py"
+  ],
+  "scorer_unchanged": true,
+  "artifacts": {
+    "data/evaluations/development-outline-recovery-2026-12-03.json": "e9c9353346457f05e6833adbfc13dd93f62042c05d3741b15e8b4b753d7c8aa5",
+    "data/evaluations/development-outline-recovery-comparison-2026-12-03.json": "e9e70a37e323bc702e55175f00eadf06f401051d9cb7948ee96c7e338891efe5",
+    "data/evaluations/development-outline-recovery-errors-2026-12-03.json": "21de3418141acc1df0e813637dd38642f7754233ac1df59e11fcdaf5fce1d1cb",
+    "data/evaluations/development-outline-recovery-visual-review-2026-12-03.json": "c542bbeacffa5bb61ec324127a77964b67f6d6901e56a81519ee99e2688b3d65",
+    "data/evaluations/development-outline-recovery-rejected-2026-12-03.json": "d5ca7818978c104ab9c0d317fb63b213db77da1e5365ab88f2590a46bf6541a3",
+    "data/evaluations/development-large-recall-trace-2026-12-03.json": "4e325da69681ecc4a33036be9d4d1f6cb9bddb610b735bdea489bcf64b03a6a5",
+    "scripts/experiments/outline_recovery_ablation.py": "36c6444f024024db82372cda270908bdfa7946afc7169271f5e880f356421de6",
+    "tests/test_outlined_booths.py": "286060465aa14c090e90a424b11d28fbfe6635de7c652a1366813212badf29f8",
+    "outputs/outline-recovery-tests-2026-12-03.txt": "13d3988fe6563632fc843fe0333837a6a5a970fdf9ac646bd7358934afc3d132",
+    "outputs/outline-recovery-node-tests-2026-12-03.txt": "abce98cef18dce29e50505407c0b76234788ecbc53557814bf5d0cbe1d164f33"
+  },
+  "python_tests_passed": 98,
+  "node_tests_passed": 6,
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 30.024,
+  "ablation": {
+    "outline_additions": 1043,
+    "ablation_maps": 9,
+    "verified_maps": 30,
+    "unchanged_all_metrics_maps": 21,
+    "f1_improved_maps": 9,
+    "f1_lower_maps": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 1044,
+      "0.85": 1037
+    }
+  },
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3293,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2700,
+          "fp": 593,
+          "fn": 2478,
+          "macro_f1": 0.4623863315289201,
+          "micro_f1": 0.6374690119230315,
+          "precision": 0.8199210446401458,
+          "recall": 0.5214368482039398
+        },
+        "0.85": {
+          "tp": 2625,
+          "fp": 668,
+          "fn": 2553,
+          "macro_f1": 0.4411237012404429,
+          "micro_f1": 0.619761539369614,
+          "precision": 0.7971454600668084,
+          "recall": 0.5069524913093859
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3263,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2670,
+          "fp": 593,
+          "fn": 2478,
+          "macro_f1": 0.4438479291678484,
+          "micro_f1": 0.6348828914516704,
+          "precision": 0.8182653999387067,
+          "recall": 0.5186480186480187
+        },
+        "0.85": {
+          "tp": 2595,
+          "fp": 668,
+          "fn": 2553,
+          "macro_f1": 0.4218521047314927,
+          "micro_f1": 0.6170491023659493,
+          "precision": 0.795280416794361,
+          "recall": 0.504079254079254
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4355,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3744,
+          "fp": 611,
+          "fn": 1434,
+          "macro_f1": 0.6095402317814513,
+          "micro_f1": 0.7854820098604847,
+          "precision": 0.8597014925373134,
+          "recall": 0.7230590961761297
+        },
+        "0.85": {
+          "tp": 3662,
+          "fp": 693,
+          "fn": 1516,
+          "macro_f1": 0.5878479657692208,
+          "micro_f1": 0.7682786111402496,
+          "precision": 0.8408725602755454,
+          "recall": 0.7072228659714175
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4325,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 3714,
+          "fp": 611,
+          "fn": 1434,
+          "macro_f1": 0.5960761018428806,
+          "micro_f1": 0.7841232977937296,
+          "precision": 0.858728323699422,
+          "recall": 0.7214452214452215
+        },
+        "0.85": {
+          "tp": 3632,
+          "fp": 693,
+          "fn": 1516,
+          "macro_f1": 0.5736358266578147,
+          "micro_f1": 0.7668109363454028,
+          "precision": 0.8397687861271677,
+          "recall": 0.7055167055167055
+        }
+      }
+    }
+  },
+  "remaining_false_positives_with_identical_prior_masks": 668,
+  "new_false_positives": 25,
+  "new_fp_groups": {
+    "non_booth": 18,
+    "geometry": 7
+  },
+  "remaining_fp_groups": {
+    "non_booth": 447,
+    "geometry": 245,
+    "unresolved": 1
+  },
+  "unresolved_foodweek": {
+    "prediction_index": 60,
+    "same_native_mask": true,
+    "still_false_positive": true,
+    "status": "unresolved; do not use as a confirmed negative"
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 464,
+    "boundary_mismatch": 82,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "fn_spatial_counts": {
+    "no_predicted_overlap": 1316,
+    "boundary_mismatch": 69,
+    "split_candidates": 41,
+    "partial_coverage": 78,
+    "extraction_failed": 12
+  },
+  "visual_review_cases": 52,
+  "visual_review_scope": "All 25 new strict-threshold false positives, plus 3 gained matches per changed map (27 sampled matches). Source and v3/prediction overlays visually inspected; not an exhaustive or independent review of 1,037 gains.",
+  "rejected_trial": {
+    "report": "data/evaluations/development-outline-recovery-rejected-2026-12-03.json",
+    "frozen_sources_verified": true,
+    "summary_v3": {
+      "all_development": {
+        "maps": 30,
+        "execution_status": {
+          "succeeded": 29,
+          "extraction_failed": 1
+        },
+        "predicted": 4734,
+        "expected": 5178,
+        "overlap_pixels": 23143,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 2,
+        "thresholds": {
+          "0.5": {
+            "tp": 3950,
+            "fp": 784,
+            "fn": 1228,
+            "macro_f1": 0.6836695004668601,
+            "micro_f1": 0.7970137207425343,
+            "precision": 0.8343895226024504,
+            "recall": 0.7628427964465044
+          },
+          "0.85": {
+            "tp": 3778,
+            "fp": 956,
+            "fn": 1400,
+            "macro_f1": 0.6458004353913237,
+            "micro_f1": 0.7623083131557707,
+            "precision": 0.7980566117448247,
+            "recall": 0.7296253379683275
+          }
+        }
+      },
+      "external_development": {
+        "maps": 29,
+        "execution_status": {
+          "succeeded": 28,
+          "extraction_failed": 1
+        },
+        "predicted": 4704,
+        "expected": 5148,
+        "overlap_pixels": 23143,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 1,
+        "thresholds": {
+          "0.5": {
+            "tp": 3920,
+            "fp": 784,
+            "fn": 1228,
+            "macro_f1": 0.6727615522070967,
+            "micro_f1": 0.7957775071051563,
+            "precision": 0.8333333333333334,
+            "recall": 0.7614607614607615
+          },
+          "0.85": {
+            "tp": 3748,
+            "fp": 956,
+            "fn": 1400,
+            "macro_f1": 0.6335866573013693,
+            "micro_f1": 0.7608607389362566,
+            "precision": 0.7967687074829932,
+            "recall": 0.728049728049728
+          }
+        }
+      }
+    },
+    "regressions": [
+      {
+        "map_id": "asset-performance-2025",
+        "prior_tp": 14,
+        "trial_tp": 14,
+        "prior_fp": 22,
+        "trial_fp": 26,
+        "prior_f1": 0.4375,
+        "trial_f1": 0.4117647058823529
+      },
+      {
+        "map_id": "world-dental-2025",
+        "prior_tp": 219,
+        "trial_tp": 219,
+        "prior_fp": 241,
+        "trial_fp": 402,
+        "prior_f1": 0.595108695652174,
+        "trial_f1": 0.4882943143812709
+      }
+    ],
+    "reason": "Pale background grid cells intersecting large captions were emitted. Strong four-edge source support and complete interior lettering are now required; the final run preserves both regressed maps."
+  },
+  "notes": [
+    "Native masks of all 3,293 preceding predictions are retained. New outlines append without overlap or shifting prior geometry.",
+    "1,062 new predictions comprise 1,043 outlined faces plus 19 colored predictions rescued by outline pitch (4 true TCEQ booths and 15 K-EDU WAVE non-booths).",
+    "All 25 new FP and 27 sampled gains were visually reviewed; unchanged prior semantic classifications are inherited, not independently re-reviewed.",
+    "Extraction failures are empty predictions. cfDNA remains the only failed map, with 12 FN.",
+    "Rules were developed on development data. Generalization/overfitting is not resolved without frozen criteria and independent holdout evaluation."
+  ]
+}
