@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "stage": "preceding_text_candidate_protection",
+  "input": "data/external/raw/kpet-setec-2025.jpg",
+  "input_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "488e11d821670851339234075e9fecfcff6332a005020cd944bd7661c91ff511",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f385a1d58c598bbea59386cd6858fc45b6cd07002d96d440e021216665abb048",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "report": "data/evaluations/development-text-candidate-protection-2026-12-03.json",
+  "report_sha256": "c45fcc192252bf14ecb36e377b776323284bddaa3d48cbbfd50c9d3773f3d966",
+  "trace_extraction_equals_saved_complete_json": true,
+  "trace": [
+    {
+      "stage": "text_filter",
+      "candidate": {
+        "bounds": [
+          235,
+          537,
+          41,
+          42
+        ],
+        "color": 1,
+        "area": 946,
+        "framed": false
+      },
+      "blockers": [
+        {
+          "kept_index": 79,
+          "bounds": [
+            251,
+            544,
+            11,
+            9
+          ],
+          "color": 1,
+          "area": 53,
+          "framed": false
+        }
+      ]
+    },
+    {
+      "stage": "text_filter",
+      "candidate": {
+        "bounds": [
+          610,
+          716,
+          41,
+          40
+        ],
+        "color": 1,
+        "area": 700,
+        "framed": false
+      },
+      "blockers": [
+        {
+          "kept_index": 124,
+          "bounds": [
+            620,
+            722,
+            19,
+            11
+          ],
+          "color": 1,
+          "area": 117,
+          "framed": false
+        }
+      ]
+    },
+    {
+      "stage": "boundary_filter",
+      "source_candidate": {
+        "bounds": [
+          235,
+          537,
+          41,
+          42
+        ],
+        "color": 1,
+        "area": 946,
+        "framed": false
+      },
+      "scale": 41.0,
+      "retained": [
+        {
+          "bounds": [
+            235,
+            537,
+            41,
+            42
+          ],
+          "color": 1,
+          "area": 946,
+          "framed": false,
+          "source_fill_support": true,
+          "blockers": []
+        }
+      ]
+    },
+    {
+      "stage": "boundary_filter",
+      "source_candidate": {
+        "bounds": [
+          610,
+          716,
+          41,
+          40
+        ],
+        "color": 1,
+        "area": 700,
+        "framed": false
+      },
+      "scale": 41.0,
+      "retained": [
+        {
+          "bounds": [
+            610,
+            716,
+            41,
+            40
+          ],
+          "color": 1,
+          "area": 700,
+          "framed": false,
+          "source_fill_support": true,
+          "blockers": []
+        }
+      ]
+    }
+  ]
+}

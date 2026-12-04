@@ -15,7 +15,7 @@ from .frames import colored_frames
 from .document_regions import document_rejections
 from .boundary_refinement import refine_boundaries
 from .pale_fill_refinement import refine_pale_fills
-from .candidate_support import source_fill_support,unoccupied_fill
+from .candidate_support import source_fill_support,unoccupied_fill,restore_deferred_fills
 
 
 class ExtractionError(ValueError):
@@ -211,7 +211,7 @@ def _outer_fill(mask, *, bridge_small_breaks=False):
     return filled
 
 
-def _without_text_rows(regions,hsv=None,white=None,*,protection_diagnostics=None):
+def _without_text_rows(regions,hsv=None,white=None,*,protection_diagnostics=None,deferred_regions=None):
     """Reject thin irregular glyphs and their aligned same-color text neighbors.
 
     Rectangular frames and rectilinear L shapes are not glyph seeds. A lone
@@ -265,6 +265,8 @@ def _without_text_rows(regions,hsv=None,white=None,*,protection_diagnostics=None
         mask=unoccupied_fill(r,kept)
         if mask is not None:
             kept[position]=Region(r.color,r.x,r.y,r.w,r.h,mask,r.framed)
+        elif deferred_regions is not None:
+            deferred_regions.append(r)
         if protection_diagnostics is not None:
             protection_diagnostics.append(dict(candidateIndex=index,boundsPixels=[r.x,r.y,r.w,r.h],
                 filledPixels=int(np.count_nonzero(r.mask==0)) if mask is not None else 0,
@@ -610,7 +612,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     unit, method = _pitch(regions,unit_pixels)
     mode, grid_support = _partition_mode(regions, unit, partition_mode)
     text_rejected=0;label_joins=0;stroke_rejected=0;frame_count=0;divider_joins=0
-    seam_repairs=[];frame_recoveries=[];text_protections=[]
+    seam_repairs=[];frame_recoveries=[];text_protections=[];deferred=[];deferred_repairs=[]
     # Only a confirmed cell layout may use the inferred pitch as a size filter.
     # On mixed layouts it can describe aisle/center spacing and exceed a booth.
     if mode == 'grid':
@@ -619,9 +621,11 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     else:
         regions,stroke_rejected = _without_stroke_frames(regions)
         regions,label_joins = _join_label_frames(regions,hsv,white,seam_diagnostics=seam_repairs)
-        regions,text_rejected = _without_text_rows(regions,hsv,white,protection_diagnostics=text_protections)
+        regions,text_rejected = _without_text_rows(regions,hsv,white,
+            protection_diagnostics=text_protections,deferred_regions=deferred)
         regions, candidate_scale = _boundary_regions(regions, unit, hsv, white)
         regions,frame_count,divider_joins = _framed_regions(regions,hsv,white,candidate_scale,recovery_diagnostics=frame_recoveries)
+        regions,deferred_repairs = restore_deferred_fills(regions,deferred,hsv,white)
     if not regions:
         raise ExtractionError("No booth cells at the selected pitch.")
     bounds, warnings = _hall(hsv,white,regions,unit)
@@ -765,7 +769,8 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
                     sourceFillRepairs=len(fill_repairs),fillRepairs=fill_repairs,
                     textSeamJoins=len(seam_repairs),textSeamRepairs=seam_repairs,
                     recoveredColorFrames=len(frame_recoveries),frameRecoveries=frame_recoveries,
-                    sourceProtectedTextCandidates=len(text_protections),textCandidateProtections=text_protections))
+                    sourceProtectedTextCandidates=len(text_protections),textCandidateProtections=text_protections,
+                    deferredSourceFillRepairs=len(deferred_repairs),deferredTextFillRepairs=deferred_repairs))
 
 
 def _resolve_edge_rounding(booths):

@@ -1,5 +1,7 @@
 # Keep source/reference hashes stable on Windows and other platforms.
 *.py text eol=lf
+# Recorded ablation script hashes also include their original line endings.
+scripts/experiments/*_ablation.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 # Frozen references include existing CRLF files; preserve their exact bytes.
 data/external/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/annotations/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,4 +1,6 @@
 """Source-color evidence for candidates that geometric text filtering rejects."""
+from dataclasses import replace
+
 import cv2
 import numpy as np
 
@@ -72,3 +74,24 @@ def unoccupied_fill(region,others):
                 (b.mask[y-b.y:bottom-b.y,x-b.x:right-b.x]>0)):
             return None
     return np.ones_like(r.mask)
+
+
+def restore_deferred_fills(regions,deferred,hsv,white):
+    """Retry blocked fills after normal size filtering and frame consolidation.
+
+    Only previously protected, blocked candidates with unchanged native bounds
+    and color are eligible. Recheck source evidence and ALL surviving masks;
+    never remove a blocker, add a candidate, or expand a candidate's bounds.
+    """
+    def key(r):return r.color,r.x,r.y,r.w,r.h
+    pending={key(r) for r in deferred}
+    result=list(regions);repairs=[]
+    for index,r in enumerate(result):
+        if key(r) not in pending or not np.any(r.mask==0):continue
+        if not source_fill_support(r,hsv,white):continue
+        mask=unoccupied_fill(r,result)
+        if mask is None:continue
+        result[index]=replace(r,mask=mask)
+        repairs.append(dict(candidateIndex=index,boundsPixels=[r.x,r.y,r.w,r.h],
+                            filledPixels=int(np.count_nonzero(r.mask==0))))
+    return result,repairs
