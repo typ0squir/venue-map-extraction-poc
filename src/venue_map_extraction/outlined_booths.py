@@ -14,9 +14,41 @@ class Outline:
     w: int
     h: int
     peers: int
+    contrast_label: bool = False
 
 
-def find_outlined_booths(image):
+def _label_shape(complete,w,h):
+    glyphs=[s for s in complete if 2<=s[3]<=h*.5 and s[2]<=w*.5 and
+            s[4]>=2 and s[4]<s[2]*s[3]*.9]
+    connected=any(ww>=hh*1.5 and 3<=hh<=h*.5 and ww<w and
+                  6<=area<ww*hh*.8 for _,_,ww,hh,area in complete)
+    return len(glyphs)>=2 or connected
+
+
+def _complete_components(mask):
+    _,labels,stats,_=cv2.connectedComponentsWithStats(mask,connectivity=8)
+    complete=[i for i,s in enumerate(stats) if i and s[0]>0 and s[1]>0 and
+              s[0]+s[2]<mask.shape[1] and s[1]+s[3]<mask.shape[0]]
+    return labels,stats,complete
+
+
+def _contrast_label(core,hsv_core,white,w,h):
+    """Recheck blurred lettering without making clipped components complete.
+
+    Pale antialiasing can join a short booth code into a dense solid-looking
+    component. Strong ink may expose its strokes and counters again. Restrict
+    the retry to components already wholly inside the original frame; lowering
+    ink sensitivity must not disconnect a clipped caption from the frame.
+    """
+    labels,stats,complete=_complete_components(core)
+    eligible=[i for i in complete if 3<=stats[i,3]<=h*.5 and stats[i,2]<w and stats[i,4]>=6]
+    if not eligible:return False
+    strong=((hsv_core[:,:,2]<white*.65)|(hsv_core[:,:,1]>128))&np.isin(labels,eligible)
+    _,strong_stats,indices=_complete_components(strong.astype(np.uint8))
+    return _label_shape([strong_stats[i] for i in indices],w,h)
+
+
+def find_outlined_booths(image, *, contrast_labels=True):
     """Require closed rectangles, interior lettering and repeated nearby sizes.
 
     Connected lettering is allowed, but blank furniture, solid blocks, nested
@@ -31,7 +63,7 @@ def find_outlined_booths(image):
     horizontal=cv2.morphologyEx(ink,cv2.MORPH_OPEN,np.ones((1,length),np.uint8))
     vertical=cv2.morphologyEx(ink,cv2.MORPH_OPEN,np.ones((length,1),np.uint8))
     contours,hierarchy=cv2.findContours(horizontal|vertical,cv2.RETR_CCOMP,cv2.CHAIN_APPROX_SIMPLE)
-    raw=[]
+    raw=[];contrast_supported=set()
     if hierarchy is None:return []
     for index,contour in enumerate(contours):
         if hierarchy[0,index,3]<0:continue
@@ -50,14 +82,10 @@ def find_outlined_booths(image):
         # Require complete components inside the frame, using only a one-pixel
         # inset so small booth numbers placed near a border are still legible.
         core=ink[y+1:y+h-1,x+1:x+w-1]
-        _,_,stats,_=cv2.connectedComponentsWithStats(core,connectivity=8)
-        complete=[s for s in stats[1:] if s[0]>0 and s[1]>0 and
-                  s[0]+s[2]<core.shape[1] and s[1]+s[3]<core.shape[0]]
-        glyphs=[s for s in complete if 2<=s[3]<=h*.5 and s[2]<=w*.5 and
-                s[4]>=2 and s[4]<s[2]*s[3]*.9]
-        connected_label=any(ww>=hh*1.5 and 3<=hh<=h*.5 and ww<w and
-                            6<=area<ww*hh*.8 for _,_,ww,hh,area in complete)
-        if len(glyphs)<2 and not connected_label:continue
+        _,stats,indices=_complete_components(core)
+        if not _label_shape([stats[i] for i in indices],w,h):
+            if not contrast_labels or not _contrast_label(core,hsv[y+1:y+h-1,x+1:x+w-1],white,w,h):continue
+            contrast_supported.add((int(x),int(y),int(w),int(h)))
         raw.append((int(x),int(y),int(w),int(h)))
     adjacency=[]
     for i,(x,y,w,h) in enumerate(raw):
@@ -75,7 +103,7 @@ def find_outlined_booths(image):
         if len(seen)<4:continue
         if any(bx<=x and by<=y and bx+bw>=x+w and by+bh>=y+h and
                w*h*2<bw*bh<ink.size*.1 for bx,by,bw,bh in raw):continue
-        selected.append(Outline(x,y,w-1,h-1,len(adjacency[i])))
+        selected.append(Outline(x,y,w-1,h-1,len(adjacency[i]),(x,y,w,h) in contrast_supported))
     if not selected:return []
     typical=float(np.median([min(r.w,r.h) for r in selected]))
     return sorted([r for r in selected if min(r.w,r.h)>=typical*.4],key=lambda r:(r.y,r.x))
@@ -110,6 +138,7 @@ def append_outlined_booths(data,outlines,image):
             name='',description=''))
         coverage[r.y:r.y+r.h,r.x:r.x+r.w]=255
         added.append(dict(candidateIndex=index,boundsPixels=[r.x,r.y,r.w,r.h],peerCount=r.peers))
+        if r.contrast_label:added[-1]['labelEvidence']='contrast_retry'
     data['hall']['cols']=max(data['hall']['cols'],int(np.ceil(max(b['x']+b['width'] for b in data['booths']))))
     data['hall']['rows']=max(data['hall']['rows'],int(np.ceil(max(b['y']+b['height'] for b in data['booths']))))
     data['diagnostics'].update(outlinedCandidates=len(outlines),outlinedBoothsAdded=len(added),
