@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "prior_trace": "data/evaluations/development-foodweek-residual-trace-2026-12-05.json",
+  "prior_trace_sha256": "d620cb3876dbd772c1b0baeb1acf88a79e33d11909275f2232290979c36374bc",
+  "comparison": "data/evaluations/development-foodweek-precision-comparison-2026-12-05.json",
+  "comparison_sha256": "d1ac4d555528784afeb0e7a420ce94727bed716144ef4627bbc5d34287cc0410",
+  "errors": "data/evaluations/development-foodweek-precision-errors-2026-12-05.json",
+  "errors_sha256": "79406315ee3fd8e997919e2070bcd460746d3f6a7e1bbfd6b5a8885538a2cee1",
+  "summary": {
+    "before_missing": 17,
+    "recovered": 12,
+    "after_missing": 5,
+    "remaining_categories": {
+      "reference_unit_review": 3,
+      "boundary_mismatch": 1,
+      "isolated_rounded_frame": 1
+    }
+  },
+  "cases": [
+    {
+      "truth_id": "region-190",
+      "bounds_pixels": [
+        638.958,
+        1109.762,
+        22.920000000000073,
+        22.922000000000025
+      ],
+      "category": "edge_caption",
+      "note": "A5506; number touches the one-pixel inset; no continuing text outside the source border.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 679,
+        "truth_id": "region-190",
+        "iou": 0.8784029038112523
+      },
+      "remaining_error": null,
+      "prior_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+    },
+    {
+      "truth_id": "region-225",
+      "bounds_pixels": [
+        364.036,
+        1178.589,
+        22.906999999999982,
+        45.8420000000001
+      ],
+      "category": "edge_caption",
+      "note": "A3403; number touches the one-pixel inset; adjacent booth text must not count as continuation.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 677,
+        "truth_id": "region-225",
+        "iou": 0.9366130558183539
+      },
+      "remaining_error": null,
+      "prior_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+    },
+    {
+      "truth_id": "region-287",
+      "bounds_pixels": [
+        1214.51,
+        1155.469,
+        22.920000000000073,
+        45.82600000000002
+      ],
+      "category": "reference_unit_review",
+      "note": "v3 combines separately framed and numbered A9117/A9118. Keep separate predictions and unchanged v3; do not merge to improve the score.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-287",
+        "truth_index": 283,
+        "bounds_pixels": [
+          1214,
+          1155,
+          24,
+          47
+        ],
+        "spatial_class": "split_candidates",
+        "max_iou": 0.4676524953789279,
+        "union_prediction_coverage": 1.0,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 58,
+            "iou": 0.0140485312899106,
+            "truth_fraction": 0.021739130434782608,
+            "prediction_fraction": 0.03819444444444445,
+            "substantial_truth_count": 1
+          },
+          {
+            "prediction_index": 63,
+            "iou": 0.4583333333333333,
+            "truth_fraction": 0.4782608695652174,
+            "prediction_fraction": 0.9166666666666666,
+            "substantial_truth_count": 0
+          },
+          {
+            "prediction_index": 79,
+            "iou": 0.4676524953789279,
+            "truth_fraction": 0.5,
+            "prediction_fraction": 0.8784722222222222,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_reason": "no_matching_closed_contour"
+    },
+    {
+      "truth_id": "region-288",
+      "bounds_pixels": [
+        1214.51,
+        1132.548,
+        22.920000000000073,
+        22.92100000000005
+      ],
+      "category": "boundary_mismatch",
+      "note": "A9119; existing pale fill is 24x24 occupied pixels versus 22x22 GT; IoU 0.84028. No speculative contraction of existing shapes.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-288",
+        "truth_index": 284,
+        "bounds_pixels": [
+          1214,
+          1132,
+          24,
+          24
+        ],
+        "spatial_class": "boundary_mismatch",
+        "max_iou": 0.8402777777777778,
+        "union_prediction_coverage": 1.0,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 58,
+            "iou": 0.8402777777777778,
+            "truth_fraction": 1.0,
+            "prediction_fraction": 0.8402777777777778,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_reason": "selected_outline_boundary"
+    },
+    {
+      "truth_id": "region-307",
+      "bounds_pixels": [
+        799.614,
+        1132.696,
+        22.908000000000015,
+        22.920000000000073
+      ],
+      "category": "edge_caption",
+      "note": "A6506; edge caption plus the existing thin-frame inset is required.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 678,
+        "truth_id": "region-307",
+        "iou": 0.9149338374291115
+      },
+      "remaining_error": null,
+      "prior_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+    },
+    {
+      "truth_id": "region-358",
+      "bounds_pixels": [
+        854.025,
+        902.395,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "category": "dense_digit_run",
+      "note": "S1101; a dense short digit run has a separate irregular letter on its baseline.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 680,
+        "truth_id": "region-358",
+        "iou": 0.9565217391304348
+      },
+      "remaining_error": null,
+      "prior_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+    },
+    {
+      "truth_id": "region-375",
+      "bounds_pixels": [
+        756.348,
+        379.187,
+        22.920000000000073,
+        17.610000000000014
+      ],
+      "category": "attached_short_row",
+      "note": "G01; light background continuation on three sides fails, but the face shares edges with the anchored short row.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 681,
+        "truth_id": "region-375",
+        "iou": 0.8502415458937198
+      },
+      "remaining_error": null,
+      "prior_reason": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+    },
+    {
+      "truth_id": "region-376",
+      "bounds_pixels": [
+        733.428,
+        379.187,
+        22.932999999999993,
+        17.610000000000014
+      ],
+      "category": "attached_short_row",
+      "note": "G02; nonmodule short height; shares a complete horizontal edge with an established booth.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 682,
+        "truth_id": "region-376",
+        "iou": 0.8502415458937198
+      },
+      "remaining_error": null,
+      "prior_reason": "repetition_or_size_gate"
+    },
+    {
+      "truth_id": "region-377",
+      "bounds_pixels": [
+        710.898,
+        379.2,
+        22.528999999999996,
+        17.569999999999993
+      ],
+      "category": "attached_short_row",
+      "note": "G03; nonmodule short height; shares a complete horizontal edge with an established booth.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 683,
+        "truth_id": "region-377",
+        "iou": 0.9444444444444444
+      },
+      "remaining_error": null,
+      "prior_reason": "repetition_or_size_gate"
+    },
+    {
+      "truth_id": "region-378",
+      "bounds_pixels": [
+        687.979,
+        379.2,
+        22.91999999999996,
+        17.569999999999993
+      ],
+      "category": "attached_short_row",
+      "note": "G04; nonmodule short height; shares a complete horizontal edge with an established booth.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 684,
+        "truth_id": "region-378",
+        "iou": 0.9033816425120773
+      },
+      "remaining_error": null,
+      "prior_reason": "repetition_or_size_gate"
+    },
+    {
+      "truth_id": "region-382",
+      "bounds_pixels": [
+        761.697,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "category": "reference_unit_review",
+      "note": "Source label Ticket bar is a facility. v3 includes this region; preserve v3 and leave FN pending a separate revision.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-382",
+        "truth_index": 378,
+        "bounds_pixels": [
+          761,
+          309,
+          19,
+          24
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02109181141439206,
+        "union_prediction_coverage": 0.043478260869565216,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 6,
+            "iou": 0.02109181141439206,
+            "truth_fraction": 0.043478260869565216,
+            "prediction_fraction": 0.03935185185185185,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_reason": "repetition_or_size_gate"
+    },
+    {
+      "truth_id": "region-481",
+      "bounds_pixels": [
+        1854.522,
+        1393.635,
+        22.853000000000065,
+        22.919000000000096
+      ],
+      "category": "reference_unit_review",
+      "note": "Central C-grid face has no visible booth number. Insufficient evidence to recover as an actual stand; preserve v3 FN.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-481",
+        "truth_index": 476,
+        "bounds_pixels": [
+          1854,
+          1393,
+          24,
+          24
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_reason": "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))"
+    },
+    {
+      "truth_id": "L009",
+      "bounds_pixels": [
+        1487.736,
+        712.215,
+        44.89799999999991,
+        50.743999999999915
+      ],
+      "category": "oblique_frame",
+      "note": "Double-length closed teal quadrilateral; same short side and angle as the three adjacent faces.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 688,
+        "truth_id": "L009",
+        "iou": 0.9211026615969582
+      },
+      "remaining_error": null,
+      "prior_reason": "no_matching_closed_contour"
+    },
+    {
+      "truth_id": "L008",
+      "bounds_pixels": [
+        1474.693,
+        693.297,
+        31.90800000000013,
+        31.906999999999925
+      ],
+      "category": "oblique_frame",
+      "note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 687,
+        "truth_id": "L008",
+        "iou": 0.8956356736242884
+      },
+      "remaining_error": null,
+      "prior_reason": "no_matching_closed_contour"
+    },
+    {
+      "truth_id": "L007",
+      "bounds_pixels": [
+        1461.514,
+        674.285,
+        31.896000000000186,
+        31.89300000000003
+      ],
+      "category": "oblique_frame",
+      "note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 686,
+        "truth_id": "L007",
+        "iou": 0.888468809073724
+      },
+      "remaining_error": null,
+      "prior_reason": "no_matching_closed_contour"
+    },
+    {
+      "truth_id": "L006",
+      "bounds_pixels": [
+        1448.403,
+        655.434,
+        31.895999999999958,
+        31.89300000000003
+      ],
+      "category": "oblique_frame",
+      "note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 685,
+        "truth_id": "L006",
+        "iou": 0.8849056603773585
+      },
+      "remaining_error": null,
+      "prior_reason": "no_matching_closed_contour"
+    },
+    {
+      "truth_id": "B4001-House-of-Sauce",
+      "bounds_pixels": [
+        959.637,
+        681.011,
+        114.59000000000015,
+        45.839000000000055
+      ],
+      "category": "isolated_rounded_frame",
+      "note": "Source code B4101, retained historical GT ID B4001-House-of-Sauce. Orange rounded frame has no sufficient same-color layout anchors among surrounding teal frames.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "B4001-House-of-Sauce",
+        "truth_index": 651,
+        "bounds_pixels": [
+          959,
+          681,
+          116,
+          46
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_reason": "repetition_or_size_gate"
+    }
+  ]
+}

@@ -18,6 +18,9 @@ from .pale_fill_refinement import refine_pale_fills
 from .candidate_support import source_fill_support,unoccupied_fill,restore_deferred_fills
 from .outlined_booths import find_outlined_booths,append_outlined_booths
 from .drawing_clutter import filter_drawing_clutter
+from .precise_frames import append_precise_frames
+from .oriented_booths import append_oriented_frames
+from .facility_labels import filter_facility_labels
 
 
 class ExtractionError(ValueError):
@@ -627,7 +630,11 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
                 partitionMode='boundaries',partitionModeRequested=partition_mode,regions=0,
                 candidateScalePixels=unit,warnings=[str(error)],colorExtractionFailure=str(error)))
     if outlines:data=append_outlined_booths(data,outlines,image)
+    if partition_mode=='auto':
+        data=append_precise_frames(data,image,outlines)
+        data=append_oriented_frames(data,image)
     data=filter_drawing_clutter(image,data)
+    data=filter_facility_labels(image,data)
     if not data['booths']:
         raise ExtractionError('No booths remain after drawing clutter filtering.')
     return data

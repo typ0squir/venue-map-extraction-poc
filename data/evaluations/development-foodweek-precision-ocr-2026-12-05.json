@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-05",
+  "scope": "Local crop classifier perturbations, not a full-image benchmark or holdout",
+  "model": {
+    "status": "enabled",
+    "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+    "runtime": "1.32.0",
+    "provider": "CPUExecutionProvider"
+  },
+  "input": "data/external/rendered/ceatec-2025-p01.png",
+  "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+  "prediction_sha256": "9789052695cd40862daa80ee2bb163c3d379a010ff04544837c89b29fc2a1beb",
+  "script_sha256": "a6c46baafb92f4cfe9cdd070e723359dc8f541c756382c2d0b487cd2bca5e338",
+  "cases": [
+    {
+      "prior_prediction": 163,
+      "variant": "native",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9691464304924011,
+            "minimum_confidence": 0.913041889667511
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.986642062664032,
+            "minimum_confidence": 0.9658438563346863
+          }
+        ],
+        "labelBoundsPixels": [
+          22,
+          52,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 163,
+      "variant": "translation",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9691464304924011,
+            "minimum_confidence": 0.913041889667511
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.986642062664032,
+            "minimum_confidence": 0.9658438563346863
+          }
+        ],
+        "labelBoundsPixels": [
+          35,
+          65,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 163,
+      "variant": "scale_1.3",
+      "recognized": false,
+      "evidence": null
+    },
+    {
+      "prior_prediction": 163,
+      "variant": "brightness_85",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9713737964630127,
+            "minimum_confidence": 0.9051888585090637
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9713214039802551,
+            "minimum_confidence": 0.9262885451316833
+          }
+        ],
+        "labelBoundsPixels": [
+          22,
+          52,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 163,
+      "variant": "jpeg_90",
+      "recognized": false,
+      "evidence": null
+    },
+    {
+      "prior_prediction": 167,
+      "variant": "native",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9691464304924011,
+            "minimum_confidence": 0.913041889667511
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.986642062664032,
+            "minimum_confidence": 0.9658438563346863
+          }
+        ],
+        "labelBoundsPixels": [
+          22,
+          39,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 167,
+      "variant": "translation",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9691464304924011,
+            "minimum_confidence": 0.913041889667511
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.986642062664032,
+            "minimum_confidence": 0.9658438563346863
+          }
+        ],
+        "labelBoundsPixels": [
+          35,
+          52,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 167,
+      "variant": "scale_1.3",
+      "recognized": false,
+      "evidence": null
+    },
+    {
+      "prior_prediction": 167,
+      "variant": "brightness_85",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9713737964630127,
+            "minimum_confidence": 0.9051888585090637
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9713214039802551,
+            "minimum_confidence": 0.9262885451316833
+          }
+        ],
+        "labelBoundsPixels": [
+          22,
+          39,
+          31,
+          6
+        ]
+      }
+    },
+    {
+      "prior_prediction": 167,
+      "variant": "jpeg_90",
+      "recognized": true,
+      "evidence": {
+        "reason": "facility_caption",
+        "term": "ラウンジ",
+        "reads": [
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9598116278648376,
+            "minimum_confidence": 0.914592444896698
+          },
+          {
+            "text": "ラウンジ",
+            "confidence": 0.9782918691635132,
+            "minimum_confidence": 0.9461549520492554
+          }
+        ],
+        "labelBoundsPixels": [
+          22,
+          39,
+          31,
+          6
+        ]
+      }
+    }
+  ]
+}

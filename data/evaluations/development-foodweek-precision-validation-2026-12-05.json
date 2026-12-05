@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "510a8f1",
+  "work_start_commit": "510a8f16c25a66ce1eb7577cc2e8edab76ea6b04",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "279a809955f54f77976cff9243eb8aaf03b1fa8f205a256fe69f69149348903b",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "2981d5da12c3d69de58111efc04d61ba9d20863761608e3d3bb3de15e7a400a4",
+    "src/venue_map_extraction/facility_labels.py": "1088c08feefdf08b1b0c539f583a2063b66c46b04ca93d887663459fba84dff9",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "preserved_booth_json": 4747,
+  "removed_prior_predictions": [
+    [
+      "ceatec-2025",
+      163
+    ],
+    [
+      "ceatec-2025",
+      167
+    ]
+  ],
+  "existing_match_iou_changes": [],
+  "source_files_changed": [
+    "src/venue_map_extraction/drawing_clutter.py",
+    "src/venue_map_extraction/extractor.py",
+    "src/venue_map_extraction/facility_labels.py",
+    "src/venue_map_extraction/oriented_booths.py",
+    "src/venue_map_extraction/precise_frames.py"
+  ],
+  "python_tests": 171,
+  "node_tests": 6,
+  "execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "max_elapsed_seconds": 50.164,
+  "model_manifest_sha256": "c8ce34c73de63da00f17ebd045b78b2db50781d913043dbc03158961b12e0471",
+  "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+  "local_ocr_perturbations": {
+    "tested": 10,
+    "recognized": 7,
+    "unresolved": 3
+  },
+  "artifacts": {
+    "data/evaluations/development-foodweek-precision-2026-12-05.json": "7f908d53cb91c821854eb8715e29992792901dddb1004762bb1ff5190ea1659e",
+    "data/evaluations/development-foodweek-precision-comparison-2026-12-05.json": "d1ac4d555528784afeb0e7a420ce94727bed716144ef4627bbc5d34287cc0410",
+    "data/evaluations/development-foodweek-precision-trace-2026-12-05.json": "649affd0f68f286062d1a6a65adcde94371ea50ed44a883cb0b70ed8aa916fba",
+    "data/evaluations/development-foodweek-precision-visual-review-2026-12-05.json": "f38738d733493fb57a4b0b13eeeeb3ce0e70debf9fd50c01352457629de63b06",
+    "outputs/foodweek-precision-work-2026-12-05/python-tests.txt": "5e26ccb3149b95e3f16aa262ed03f44505c0748949408fad5a3c032d037f2040",
+    "outputs/foodweek-precision-work-2026-12-05/node-tests.txt": "d2bf387a706e06d3ad50b71567aa170a71346eaa5445306bad6fc0ca484d29a3",
+    "data/evaluations/development-foodweek-precision-errors-2026-12-05.json": "79406315ee3fd8e997919e2070bcd460746d3f6a7e1bbfd6b5a8885538a2cee1",
+    "data/models/manifest.json": "c8ce34c73de63da00f17ebd045b78b2db50781d913043dbc03158961b12e0471",
+    "requirements-ocr.txt": "79159b20d33b68638bddcacab3b4bd6fffaa8e8844f3b3c7c35d3f6e2e7730b7",
+    "tests/test_precision_recovery.py": "fed7514339d4b08f03446410374da24b799f343286c07f41aff080b66613bcbd",
+    "scripts/experiments/foodweek_precision_ablation.py": "fce1b51cdcfac15cf1b0a200c4a521d826a687126875fbe54e601208269b1ad9",
+    "scripts/experiments/foodweek_precision_trace.py": "79fe7c81017f9b37d658e3db386b0a8b8a25834685f55e85b435fe16d2f24519",
+    "scripts/render_foodweek_precision_review.py": "6bff06eaafbf73462d48058f9486883cb9393c414c126b33b6e472d6ce2102c9",
+    "scripts/setup_facility_ocr.py": "6bbe8617c8c28e17eee3ccebfa1816aa434195dce306e80de556e9b39110d8cf",
+    "scripts/experiments/validate_foodweek_precision.py": "42d92733b09d6e4290bcb3293f9d551bfdf3af9ab7b4c89cf604b3dd51c731dd",
+    "data/evaluations/development-foodweek-precision-ocr-2026-12-05.json": "9b7f01c4659ab18edd7eb4327c35bff96fcccc0711ec377bf82716eb4c6e4e7b",
+    "scripts/experiments/facility_ocr_probe.py": "a6c46baafb92f4cfe9cdd070e723359dc8f541c756382c2d0b487cd2bca5e338"
+  },
+  "checks": {
+    "same_v3": true,
+    "all30_executed": true,
+    "old_sources_verified_from_git": true,
+    "old_artifacts_unchanged": true,
+    "source_and_input_hashes_checked": true,
+    "full_on_off_json_replay": true,
+    "no_lost_truth": true,
+    "no_new_fp": true,
+    "no_new_overlap": true,
+    "surviving_json_and_hall_unchanged": true,
+    "new_and_remaining_sources_reviewed": true
+  }
+}

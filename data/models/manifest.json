@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "models": [{
+    "id": "japan_PP-OCRv4_rec_mobile",
+    "file": "japan_PP-OCRv4_rec_mobile.onnx",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/rec/japan_PP-OCRv4_rec_mobile.onnx",
+    "sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+    "bytes": 9753335,
+    "upstream": "Baidu / PaddleOCR",
+    "onnx_conversion": "RapidAI / RapidOCR",
+    "license": "Apache-2.0",
+    "license_source": "https://rapidai.github.io/RapidOCRDocs/main/en/model_licenses/",
+    "registry_source": "https://github.com/RapidAI/RapidOCR/blob/main/python/rapidocr/default_models.yaml",
+    "purpose": "Offline exact facility caption recognition; Japanese and Latin characters; not a general booth OCR pipeline",
+    "input_height": 32,
+    "normalization": "BGR / 127.5 - 1; NCHW",
+    "decoder": "Greedy CTC; embedded character dictionary"
+  }]
+}

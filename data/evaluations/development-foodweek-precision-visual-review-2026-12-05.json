@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "Codex implementation author; not an independent second reviewer",
+  "review_basis": "Viewed both source/before/after new-booth sheets, the five-case residual sheet, and enlarged source panels of both removed lounges. Decisions are explicit visual judgments, not inferred solely from IoU.",
+  "comparison": "data/evaluations/development-foodweek-precision-comparison-2026-12-05.json",
+  "comparison_sha256": "d1ac4d555528784afeb0e7a420ce94727bed716144ef4627bbc5d34287cc0410",
+  "errors": "data/evaluations/development-foodweek-precision-errors-2026-12-05.json",
+  "errors_sha256": "79406315ee3fd8e997919e2070bcd460746d3f6a7e1bbfd6b5a8885538a2cee1",
+  "trace": "data/evaluations/development-foodweek-precision-trace-2026-12-05.json",
+  "trace_sha256": "649affd0f68f286062d1a6a65adcde94371ea50ed44a883cb0b70ed8aa916fba",
+  "summary": {
+    "new_booths_reviewed": 12,
+    "removed_non_booths_reviewed": 2,
+    "remaining_foodweek_reviewed": 5,
+    "inherited_fp_semantic_counts": {
+      "non_booth": 377,
+      "geometry_related": 241,
+      "confirmed_reference_omission": 2,
+      "pending": 1
+    },
+    "final_fp_semantic_counts": {
+      "non_booth": 375,
+      "geometry_related": 241,
+      "confirmed_reference_omission": 2,
+      "pending": 1
+    }
+  },
+  "cases": [
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 677,
+      "truth_id": "region-225",
+      "truth_index": 221,
+      "max_iou": 0.9366130558183539,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        364,
+        1178,
+        23,
+        47
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "A3403; number touches the one-pixel inset; adjacent booth text must not count as continuation."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 678,
+      "truth_id": "region-307",
+      "truth_index": 303,
+      "max_iou": 0.9149338374291115,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        800,
+        1132,
+        23,
+        24
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "A6506; edge caption plus the existing thin-frame inset is required."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 679,
+      "truth_id": "region-190",
+      "truth_index": 186,
+      "max_iou": 0.8784029038112523,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        639,
+        1109,
+        23,
+        24
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "A5506; number touches the one-pixel inset; no continuing text outside the source border."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 680,
+      "truth_id": "region-358",
+      "truth_index": 354,
+      "max_iou": 0.9565217391304348,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        854,
+        902,
+        23,
+        24
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "S1101; a dense short digit run has a separate irregular letter on its baseline."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 681,
+      "truth_id": "region-375",
+      "truth_index": 371,
+      "max_iou": 0.8502415458937198,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        757,
+        380,
+        23,
+        17
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "G01; light background continuation on three sides fails, but the face shares edges with the anchored short row."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 682,
+      "truth_id": "region-376",
+      "truth_index": 372,
+      "max_iou": 0.8502415458937198,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        734,
+        380,
+        23,
+        17
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "G02; nonmodule short height; shares a complete horizontal edge with an established booth."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 683,
+      "truth_id": "region-377",
+      "truth_index": 373,
+      "max_iou": 0.9444444444444444,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        711,
+        378,
+        23,
+        19
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "G03; nonmodule short height; shares a complete horizontal edge with an established booth."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 684,
+      "truth_id": "region-378",
+      "truth_index": 374,
+      "max_iou": 0.9033816425120773,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        688,
+        378,
+        23,
+        19
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c46a9260112a3179fdf958887047d537a49cf4ce1c60669c721a4feec0079375",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "G04; nonmodule short height; shares a complete horizontal edge with an established booth."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 685,
+      "truth_id": "L006",
+      "truth_index": 650,
+      "max_iou": 0.8849056603773585,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1448,
+        655,
+        31,
+        31
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-2.jpg",
+      "contact_sheet_sha256": "8ca34331955bb43c6625ccc25cdaf52481e9c99817ea48c685f69bcd915eda2b",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 686,
+      "truth_id": "L007",
+      "truth_index": 649,
+      "max_iou": 0.888468809073724,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1461,
+        674,
+        32,
+        31
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-2.jpg",
+      "contact_sheet_sha256": "8ca34331955bb43c6625ccc25cdaf52481e9c99817ea48c685f69bcd915eda2b",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 687,
+      "truth_id": "L008",
+      "truth_index": 648,
+      "max_iou": 0.8956356736242884,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1475,
+        693,
+        31,
+        31
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-2.jpg",
+      "contact_sheet_sha256": "8ca34331955bb43c6625ccc25cdaf52481e9c99817ea48c685f69bcd915eda2b",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "Closed teal quadrilateral with a source-contained caption; belongs to a chain of four."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 688,
+      "truth_id": "L009",
+      "truth_index": 647,
+      "max_iou": 0.9211026615969582,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1488,
+        712,
+        44,
+        50
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "52d8359309fc56e54365e7dc540a66139cb17b6eb3b0df836750735dad4466c1",
+      "prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-precision-review-2026-12-05/foodweek-2025-2.jpg",
+      "contact_sheet_sha256": "8ca34331955bb43c6625ccc25cdaf52481e9c99817ea48c685f69bcd915eda2b",
+      "source_visually_reviewed": true,
+      "semantic_class": "actual_booth",
+      "review_note": "Double-length closed teal quadrilateral; same short side and angle as the three adjacent faces."
+    }
+  ],
+  "remaining_foodweek": [
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-287",
+      "truth_index": 283,
+      "bounds_pixels": [
+        1214,
+        1155,
+        24,
+        47
+      ],
+      "spatial_class": "split_candidates",
+      "max_iou": 0.4676524953789279,
+      "union_prediction_coverage": 1.0,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 58,
+          "iou": 0.0140485312899106,
+          "truth_fraction": 0.021739130434782608,
+          "prediction_fraction": 0.03819444444444445,
+          "substantial_truth_count": 1
+        },
+        {
+          "prediction_index": 63,
+          "iou": 0.4583333333333333,
+          "truth_fraction": 0.4782608695652174,
+          "prediction_fraction": 0.9166666666666666,
+          "substantial_truth_count": 0
+        },
+        {
+          "prediction_index": 79,
+          "iou": 0.4676524953789279,
+          "truth_fraction": 0.5,
+          "prediction_fraction": 0.8784722222222222,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "review_note": "v3 combines separately framed and numbered A9117/A9118. Keep separate predictions and unchanged v3; do not merge to improve the score.",
+      "contact_sheet_sha256": "a9479866c1f7f49e2d70817e8ae1da245ee338e8c2f9ffff39fc40cd0de7b1d9"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-288",
+      "truth_index": 284,
+      "bounds_pixels": [
+        1214,
+        1132,
+        24,
+        24
+      ],
+      "spatial_class": "boundary_mismatch",
+      "max_iou": 0.8402777777777778,
+      "union_prediction_coverage": 1.0,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 58,
+          "iou": 0.8402777777777778,
+          "truth_fraction": 1.0,
+          "prediction_fraction": 0.8402777777777778,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "review_note": "A9119; existing pale fill is 24x24 occupied pixels versus 22x22 GT; IoU 0.84028. No speculative contraction of existing shapes.",
+      "contact_sheet_sha256": "a9479866c1f7f49e2d70817e8ae1da245ee338e8c2f9ffff39fc40cd0de7b1d9"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-382",
+      "truth_index": 378,
+      "bounds_pixels": [
+        761,
+        309,
+        19,
+        24
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.02109181141439206,
+      "union_prediction_coverage": 0.043478260869565216,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 6,
+          "iou": 0.02109181141439206,
+          "truth_fraction": 0.043478260869565216,
+          "prediction_fraction": 0.03935185185185185,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "review_note": "Source label Ticket bar is a facility. v3 includes this region; preserve v3 and leave FN pending a separate revision.",
+      "contact_sheet_sha256": "a9479866c1f7f49e2d70817e8ae1da245ee338e8c2f9ffff39fc40cd0de7b1d9"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-481",
+      "truth_index": 476,
+      "bounds_pixels": [
+        1854,
+        1393,
+        24,
+        24
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "review_note": "Central C-grid face has no visible booth number. Insufficient evidence to recover as an actual stand; preserve v3 FN.",
+      "contact_sheet_sha256": "a9479866c1f7f49e2d70817e8ae1da245ee338e8c2f9ffff39fc40cd0de7b1d9"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "B4001-House-of-Sauce",
+      "truth_index": 651,
+      "bounds_pixels": [
+        959,
+        681,
+        116,
+        46
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/foodweek-precision-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "review_note": "Source code B4101, retained historical GT ID B4001-House-of-Sauce. Orange rounded frame has no sufficient same-color layout anchors among surrounding teal frames.",
+      "contact_sheet_sha256": "a9479866c1f7f49e2d70817e8ae1da245ee338e8c2f9ffff39fc40cd0de7b1d9"
+    }
+  ],
+  "removed_facilities": [
+    {
+      "candidateIndex": 163,
+      "boothId": "booth_163",
+      "boundsPixels": [
+        3500.0,
+        916.0,
+        55.0,
+        83.999
+      ],
+      "reason": "facility_caption",
+      "term": "ラウンジ",
+      "reads": [
+        {
+          "text": "ラウンジ",
+          "confidence": 0.9691464304924011,
+          "minimum_confidence": 0.913041889667511
+        },
+        {
+          "text": "ラウンジ",
+          "confidence": 0.986642062664032,
+          "minimum_confidence": 0.9658438563346863
+        }
+      ],
+      "labelBoundsPixels": [
+        3512,
+        958,
+        31,
+        6
+      ],
+      "map_id": "ceatec-2025",
+      "source_visually_reviewed": true,
+      "semantic_class": "non_booth",
+      "source_code": "1H113",
+      "review_note": "Source reads Inter BEE ラウンジ, a lounge facility; source numbering does not make it an exhibitor booth.",
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prediction_sha256": "9789052695cd40862daa80ee2bb163c3d379a010ff04544837c89b29fc2a1beb",
+      "source_panel": "outputs/foodweek-residual-work-2026-12-05/new-ceatec-163.png",
+      "source_panel_sha256": "785d8fa3da2600130eaf817c22580e1cfd54832c69d6bf8865f483e8bc6b494b"
+    },
+    {
+      "candidateIndex": 167,
+      "boothId": "booth_167",
+      "boundsPixels": [
+        3500.0,
+        1059.0,
+        55.0,
+        55.0
+      ],
+      "reason": "facility_caption",
+      "term": "ラウンジ",
+      "reads": [
+        {
+          "text": "ラウンジ",
+          "confidence": 0.9691464304924011,
+          "minimum_confidence": 0.913041889667511
+        },
+        {
+          "text": "ラウンジ",
+          "confidence": 0.986642062664032,
+          "minimum_confidence": 0.9658438563346863
+        }
+      ],
+      "labelBoundsPixels": [
+        3512,
+        1088,
+        31,
+        6
+      ],
+      "map_id": "ceatec-2025",
+      "source_visually_reviewed": true,
+      "semantic_class": "non_booth",
+      "source_code": "1H106",
+      "review_note": "Source reads Inter BEE ラウンジ, a lounge facility; source numbering does not make it an exhibitor booth.",
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prediction_sha256": "9789052695cd40862daa80ee2bb163c3d379a010ff04544837c89b29fc2a1beb",
+      "source_panel": "outputs/foodweek-residual-work-2026-12-05/new-ceatec-167.png",
+      "source_panel_sha256": "d137b0627ef37ddb862a0aa175135f552e6a30bf5062dbe6a6ae51e3806112b4"
+    }
+  ]
+}
