@@ -1,0 +1,1405 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "report": "data/evaluations/development-foodweek-residual-2026-12-05.json",
+  "report_sha256": "8849de981095c20605447551585124b2a920b260a31d610cbc2caf0253ce1ae5",
+  "prior_trace": "data/evaluations/development-foodweek-layout-trace-2026-12-05.json",
+  "prior_trace_sha256": "fe1402620ac0fb414dbfe84bc2c84b9d184db504ee455cb252a58af0cb7ea3a7",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "a980b259a1f78e249e868c809461a6cb51edc7efda2076fbb1b6fbc3c5d1cda3",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+  "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+  "annotation_revision": "v3; Food Week unchanged from v1",
+  "instrumented_all_passes_equal_control": true,
+  "protocol": "Stage geometry diagnosis, not semantic labeling. Every previous omission and any new omission included. Full JSON replay is audited separately in the comparison.",
+  "summary": {
+    "targeted_layout_before": 12,
+    "targeted_collision_before": 0,
+    "before_missing": 29,
+    "recovered": 12,
+    "after_missing": 17,
+    "new_missing_ids": [],
+    "residual_reasons": {
+      "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))": 4,
+      "no_matching_closed_contour": 5,
+      "selected_outline_boundary": 1,
+      "local_background and (not _shared_light_background(image, (x, y, w, h)))": 1,
+      "repetition_or_size_gate": 5,
+      "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))": 1
+    },
+    "residual_spatial": {
+      "partial_coverage": 6,
+      "no_predicted_overlap": 9,
+      "split_candidates": 1,
+      "boundary_mismatch": 1
+    }
+  },
+  "cases": [
+    {
+      "truth_id": "region-137",
+      "bounds_pixels": [
+        998.715,
+        151.484,
+        22.91999999999996,
+        22.906999999999982
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 668,
+        "truth_id": "region-137",
+        "iou": 0.9149338374291115
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              998,
+              151,
+              24,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9115077083333311,
+          "selected_bbox_iou": 0.9218548237120283
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              998,
+              151,
+              24,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9115077083333311,
+          "selected_bbox_iou": 0.9218548237120283
+        }
+      },
+      "selected_outline_bbox_iou": 0.9218548237120283
+    },
+    {
+      "truth_id": "region-140",
+      "bounds_pixels": [
+        1021.649,
+        151.484,
+        206.255,
+        22.906999999999982
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 667,
+        "truth_id": "region-140",
+        "iou": 0.9903381642512077
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              1021,
+              151,
+              207,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9510232055152974,
+          "selected_bbox_iou": 0.9555038137052814
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              1021,
+              151,
+              207,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9510232055152974,
+          "selected_bbox_iou": 0.9555038137052814
+        }
+      },
+      "selected_outline_bbox_iou": 0.9555038137052814
+    },
+    {
+      "truth_id": "region-190",
+      "bounds_pixels": [
+        638.958,
+        1109.762,
+        22.920000000000073,
+        22.922000000000025
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.014267185473411154,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              639,
+              1109,
+              23,
+              24
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9483632318043932,
+          "selected_bbox_iou": 0.00975653386871372
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              639,
+              1109,
+              23,
+              24
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9483632318043932,
+          "selected_bbox_iou": 0.00975653386871372
+        }
+      },
+      "selected_outline_bbox_iou": 0.00975653386871372
+    },
+    {
+      "truth_id": "region-225",
+      "bounds_pixels": [
+        364.036,
+        1178.589,
+        22.906999999999982,
+        45.8420000000001
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              364,
+              1178,
+              23,
+              47
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9714178482886231,
+          "selected_bbox_iou": 0.004560762601072987
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              364,
+              1178,
+              23,
+              47
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9714178482886231,
+          "selected_bbox_iou": 0.004560762601072987
+        }
+      },
+      "selected_outline_bbox_iou": 0.004560762601072987
+    },
+    {
+      "truth_id": "region-241",
+      "bounds_pixels": [
+        203.621,
+        1293.216,
+        45.84,
+        22.920000000000073
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 666,
+        "truth_id": "region-241",
+        "iou": 0.9366130558183539
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              203,
+              1293,
+              47,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9606196361144828,
+          "selected_bbox_iou": 0.9203247367178038
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              203,
+              1293,
+              47,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9606196361144828,
+          "selected_bbox_iou": 0.9203247367178038
+        }
+      },
+      "selected_outline_bbox_iou": 0.9203247367178038
+    },
+    {
+      "truth_id": "region-278",
+      "bounds_pixels": [
+        659.196,
+        1525.905,
+        45.827999999999975,
+        45.83899999999994
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 674,
+        "truth_id": "region-278",
+        "iou": 0.9569943289224953
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9876531045831325,
+          "selected_bbox_iou": 0.955748576398801
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9876531045831325,
+          "selected_bbox_iou": 0.955748576398801
+        }
+      },
+      "selected_outline_bbox_iou": 0.955748576398801
+    },
+    {
+      "truth_id": "region-279",
+      "bounds_pixels": [
+        552.302,
+        1525.823,
+        91.668,
+        45.840999999999894
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 672,
+        "truth_id": "region-279",
+        "iou": 0.9472588480222068
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9718207187789062,
+          "selected_bbox_iou": 0.9549662804500982
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9718207187789062,
+          "selected_bbox_iou": 0.9549662804500982
+        }
+      },
+      "selected_outline_bbox_iou": 0.9549662804500982
+    },
+    {
+      "truth_id": "region-280",
+      "bounds_pixels": [
+        720.263,
+        1525.905,
+        114.58799999999997,
+        45.83899999999994
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 675,
+        "truth_id": "region-280",
+        "iou": 0.9697542533081286
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9888372642681249,
+          "selected_bbox_iou": 0.9722155652866837
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9888372642681249,
+          "selected_bbox_iou": 0.9722155652866837
+        }
+      },
+      "selected_outline_bbox_iou": 0.9722155652866837
+    },
+    {
+      "truth_id": "region-282",
+      "bounds_pixels": [
+        240.459,
+        1525.851,
+        45.827999999999975,
+        22.91899999999987
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 673,
+        "truth_id": "region-282",
+        "iou": 0.9565217391304348
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              240,
+              1526,
+              47,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9592538555337506,
+          "selected_bbox_iou": 0.9448073557395643
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              240,
+              1526,
+              47,
+              23
+            ],
+            "failed": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9592538555337506,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.9448073557395643
+    },
+    {
+      "truth_id": "region-287",
+      "bounds_pixels": [
+        1214.51,
+        1155.469,
+        22.920000000000073,
+        45.82600000000002
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "no_matching_closed_contour",
+      "after_reason": "no_matching_closed_contour",
+      "spatial_class": "split_candidates",
+      "max_prediction_iou": 0.4676524953789279,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              1221,
+              1043,
+              46,
+              572
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.028295297004386172,
+          "selected_bbox_iou": 0.46080671336733076
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              1214,
+              1155,
+              24,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.4961635927975796,
+          "selected_bbox_iou": 0.46080671336733076
+        }
+      },
+      "selected_outline_bbox_iou": 0.46080671336733076
+    },
+    {
+      "truth_id": "region-288",
+      "bounds_pixels": [
+        1214.51,
+        1132.548,
+        22.920000000000073,
+        22.92100000000005
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "selected_outline_boundary",
+      "after_reason": "selected_outline_boundary",
+      "spatial_class": "boundary_mismatch",
+      "max_prediction_iou": 0.8402777777777778,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              1221,
+              1043,
+              46,
+              572
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.01423209569827101,
+          "selected_bbox_iou": 0.9212917606898158
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              1214,
+              1132,
+              24,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9120647916666714,
+          "selected_bbox_iou": 0.9212917606898158
+        }
+      },
+      "selected_outline_bbox_iou": 0.9212917606898158
+    },
+    {
+      "truth_id": "region-307",
+      "bounds_pixels": [
+        799.614,
+        1132.696,
+        22.908000000000015,
+        22.920000000000073
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              799,
+              1132,
+              24,
+              24
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9115475000000034,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              799,
+              1132,
+              24,
+              24
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9115475000000034,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "region-325",
+      "bounds_pixels": [
+        745.244,
+        768.972,
+        45.827999999999975,
+        45.84000000000003
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 671,
+        "truth_id": "region-325",
+        "iou": 0.9569943289224953
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              745,
+              769,
+              46,
+              46
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9884900560075007,
+          "selected_bbox_iou": 0.9537273872250805
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              745,
+              769,
+              46,
+              46
+            ],
+            "failed": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9884900560075007,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.9537273872250805
+    },
+    {
+      "truth_id": "region-326",
+      "bounds_pixels": [
+        699.405,
+        768.972,
+        45.827,
+        22.920000000000073
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 670,
+        "truth_id": "region-326",
+        "iou": 0.9565217391304348
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9693135093012581,
+          "selected_bbox_iou": 0.9469680877919046
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9693135093012581,
+          "selected_bbox_iou": 0.9469680877919046
+        }
+      },
+      "selected_outline_bbox_iou": 0.9469680877919046
+    },
+    {
+      "truth_id": "region-358",
+      "bounds_pixels": [
+        854.025,
+        902.395,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              854,
+              902,
+              23,
+              24
+            ],
+            "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True)) AND NOT (residual_details and contrast_labels and adaptive_labels and _source_label(ink[y:y + h, x:x + w], patch, white, w, h))"
+          },
+          "contour_bbox_iou": 0.9516782608695713,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "region-375",
+      "bounds_pixels": [
+        756.348,
+        379.187,
+        22.920000000000073,
+        17.610000000000014
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "local_background and (not _shared_light_background(image, (x, y, w, h)))",
+      "after_reason": "local_background and (not _shared_light_background(image, (x, y, w, h)))",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.025,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              756,
+              396,
+              24,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.019001575652739414,
+          "selected_bbox_iou": 0.019740087959123485
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              756,
+              379,
+              24,
+              18
+            ],
+            "failed": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9343083333333368,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.019740087959123485
+    },
+    {
+      "truth_id": "region-376",
+      "bounds_pixels": [
+        733.428,
+        379.187,
+        22.932999999999993,
+        17.610000000000014
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "repetition_or_size_gate",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.016129032258064516,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.012270366594549748,
+          "selected_bbox_iou": 0.012661262112614965
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              733,
+              379,
+              24,
+              18
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9348382638888892,
+          "selected_bbox_iou": 0.012661262112614965
+        }
+      },
+      "selected_outline_bbox_iou": 0.012661262112614965
+    },
+    {
+      "truth_id": "region-377",
+      "bounds_pixels": [
+        710.898,
+        379.2,
+        22.528999999999996,
+        17.569999999999993
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "repetition_or_size_gate",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.015613910574875798,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.01164790844283209,
+          "selected_bbox_iou": 0.01221647462961263
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              711,
+              379,
+              23,
+              18
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9476908101245026,
+          "selected_bbox_iou": 0.01221647462961263
+        }
+      },
+      "selected_outline_bbox_iou": 0.01221647462961263
+    },
+    {
+      "truth_id": "region-378",
+      "bounds_pixels": [
+        687.979,
+        379.2,
+        22.91999999999996,
+        17.569999999999993
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "repetition_or_size_gate",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.024498886414253896,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              688,
+              396,
+              23,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.01881629885561492,
+          "selected_bbox_iou": 0.018996048732153478
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              688,
+              379,
+              23,
+              18
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9709593602049896,
+          "selected_bbox_iou": 0.018996048732153478
+        }
+      },
+      "selected_outline_bbox_iou": 0.018996048732153478
+    },
+    {
+      "truth_id": "region-380",
+      "bounds_pixels": [
+        642.151,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 676,
+        "truth_id": "region-380",
+        "iou": 0.9444444444444444
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.9309075578604844
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              642,
+              309,
+              18,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9349642986111135,
+          "selected_bbox_iou": 0.9309075578604844
+        }
+      },
+      "selected_outline_bbox_iou": 0.9309075578604844
+    },
+    {
+      "truth_id": "region-382",
+      "bounds_pixels": [
+        761.697,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "repetition_or_size_gate",
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02109181141439206,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              761,
+              309,
+              19,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.8857556513157917,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "region-396",
+      "bounds_pixels": [
+        676.471,
+        768.972,
+        22.91999999999996,
+        22.920000000000073
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 669,
+        "truth_id": "region-396",
+        "iou": 0.9565217391304348
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              676,
+              769,
+              24,
+              23
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9494118576924041,
+          "selected_bbox_iou": 0.9252356407194912
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              676,
+              769,
+              24,
+              23
+            ],
+            "failed": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9494118576924041,
+          "selected_bbox_iou": 0.005626913523457316
+        }
+      },
+      "selected_outline_bbox_iou": 0.9252356407194912
+    },
+    {
+      "truth_id": "region-481",
+      "bounds_pixels": [
+        1854.522,
+        1393.635,
+        22.853000000000065,
+        22.919000000000096
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "after_reason": "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              1854,
+              1393,
+              24,
+              24
+            ],
+            "failed": "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9093192829861176,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              1854,
+              1393,
+              24,
+              24
+            ],
+            "failed": "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9093192829861176,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "region-626",
+      "bounds_pixels": [
+        2083.468,
+        1125.522,
+        45.82900000000018,
+        22.86500000000001
+      ],
+      "was_missing": true,
+      "recovered": true,
+      "before_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "after_reason": "recovered",
+      "spatial_class": null,
+      "max_prediction_iou": null,
+      "matched_prediction": {
+        "prediction": 665,
+        "truth_id": "region-626",
+        "iou": 0.9782608695652174
+      },
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              2083,
+              1125,
+              47,
+              24
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9289717065602879,
+          "selected_bbox_iou": 0.9447645910743648
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              2083,
+              1125,
+              47,
+              24
+            ],
+            "failed": "local_background and (not _shared_light_background(image, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.9289717065602879,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.9447645910743648
+    },
+    {
+      "truth_id": "L009",
+      "bounds_pixels": [
+        1487.736,
+        712.215,
+        44.89799999999991,
+        50.743999999999915
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "no_matching_closed_contour",
+      "after_reason": "no_matching_closed_contour",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              259,
+              3893,
+              8,
+              3
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "L008",
+      "bounds_pixels": [
+        1474.693,
+        693.297,
+        31.90800000000013,
+        31.906999999999925
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "no_matching_closed_contour",
+      "after_reason": "no_matching_closed_contour",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              259,
+              3893,
+              8,
+              3
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "L007",
+      "bounds_pixels": [
+        1461.514,
+        674.285,
+        31.896000000000186,
+        31.89300000000003
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "no_matching_closed_contour",
+      "after_reason": "no_matching_closed_contour",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              259,
+              3893,
+              8,
+              3
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "L006",
+      "bounds_pixels": [
+        1448.403,
+        655.434,
+        31.895999999999958,
+        31.89300000000003
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "no_matching_closed_contour",
+      "after_reason": "no_matching_closed_contour",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              341,
+              3891,
+              3,
+              4
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              259,
+              3893,
+              8,
+              3
+            ],
+            "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * (16 if residual_details else 8) or cv2.contourArea(contour) < w * h * 0.85"
+          },
+          "contour_bbox_iou": 0.0,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    },
+    {
+      "truth_id": "B4001-House-of-Sauce",
+      "bounds_pixels": [
+        959.637,
+        681.011,
+        114.59000000000015,
+        45.839000000000055
+      ],
+      "was_missing": true,
+      "recovered": false,
+      "before_reason": "repetition_or_size_gate",
+      "after_reason": "repetition_or_size_gate",
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "matched_prediction": null,
+      "stages": {
+        "global_modular": {
+          "nearest_contour": {
+            "bounds": [
+              960,
+              682,
+              113,
+              44
+            ],
+            "failed": "not 0.015 <= float(core.mean()) <= 0.35 AND not (residual_details and 0.35 < float(core.mean()) <= 0.55 and _printed_interior(ink, (x, y, w, h)))"
+          },
+          "contour_bbox_iou": 0.946562436384391,
+          "selected_bbox_iou": 0.0
+        },
+        "local": {
+          "nearest_contour": {
+            "bounds": [
+              960,
+              681,
+              114,
+              45
+            ],
+            "failed": null
+          },
+          "contour_bbox_iou": 0.9761704757545596,
+          "selected_bbox_iou": 0.0
+        }
+      },
+      "selected_outline_bbox_iou": 0.0
+    }
+  ]
+}

@@ -613,7 +613,8 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     if unit_pixels is not None and (not np.isfinite(unit_pixels) or unit_pixels<4):
         raise ExtractionError("unit_pixels must be a finite number of at least 4.")
     outlines=find_outlined_booths(image) if partition_mode=='auto' else []
-    outline_regions=[Region(0,r.x,r.y,r.w,r.h,np.ones((r.h,r.w),np.uint8)) for r in outlines]
+    # Detail retries may add booths, but cannot redefine the established scale.
+    outline_regions=[Region(0,r.x,r.y,r.w,r.h,np.ones((r.h,r.w),np.uint8)) for r in outlines if not r.detail_recovery]
     try:
         data=_extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions)
     except ExtractionError as error:
