@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "prior_trace": "data/evaluations/development-foodweek-precision-trace-2026-12-05.json",
+  "prior_trace_sha256": "649affd0f68f286062d1a6a65adcde94371ea50ed44a883cb0b70ed8aa916fba",
+  "comparison": "data/evaluations/development-foodweek-final-guarded-comparison-2026-12-05.json",
+  "comparison_sha256": "621b347bec4e919cbce084804a5937ff4cd0db119b1dfcb8a29731790bc472e2",
+  "errors": "data/evaluations/development-foodweek-final-guarded-errors-2026-12-05.json",
+  "errors_sha256": "317dd7b9a04658a042ccad492620b1d77b168d937bc65f6294aac35a837be89b",
+  "source_review": "data/evaluations/foodweek-unit-review-2026-12-05.json",
+  "source_review_sha256": "bfe7bb12fe570f422dbe9382e3b6d4ae222b7f7859b6452b13c99c60f2c95bf6",
+  "summary": {
+    "before_missing": 5,
+    "recovered": 2,
+    "after_missing": 3,
+    "remaining_categories": {
+      "confirmed_reference_unit_error": 1,
+      "confirmed_reference_facility": 1,
+      "unresolved_reference_unit": 1
+    }
+  },
+  "cases": [
+    {
+      "truth_id": "region-287",
+      "bounds_pixels": [
+        1214.51,
+        1155.469,
+        22.920000000000073,
+        45.82600000000002
+      ],
+      "category": "confirmed_reference_unit_error",
+      "note": "v3 combines A9118 and A9117. Source PDF internal divider and two distinct numbers confirm separate units; corrected only in supplemental v5.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-287",
+        "truth_index": 283,
+        "bounds_pixels": [
+          1214,
+          1155,
+          24,
+          47
+        ],
+        "spatial_class": "split_candidates",
+        "max_iou": 0.4782608695652174,
+        "union_prediction_coverage": 0.9565217391304348,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 63,
+            "iou": 0.4583333333333333,
+            "truth_fraction": 0.4782608695652174,
+            "prediction_fraction": 0.9166666666666666,
+            "substantial_truth_count": 0
+          },
+          {
+            "prediction_index": 79,
+            "iou": 0.4782608695652174,
+            "truth_fraction": 0.4782608695652174,
+            "prediction_fraction": 1.0,
+            "substantial_truth_count": 0
+          }
+        ],
+        "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_category": "reference_unit_review"
+    },
+    {
+      "truth_id": "region-288",
+      "bounds_pixels": [
+        1214.51,
+        1132.548,
+        22.920000000000073,
+        22.92100000000005
+      ],
+      "category": "boundary_mismatch",
+      "note": "A9119: contract only an existing solid pale rectangle to its contained, four-sided vivid source frame.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 58,
+        "truth_id": "region-288",
+        "iou": 1.0
+      },
+      "remaining_error": null,
+      "prior_category": "boundary_mismatch"
+    },
+    {
+      "truth_id": "region-382",
+      "bounds_pixels": [
+        761.697,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "category": "confirmed_reference_facility",
+      "note": "Source high-resolution label is Ticket box, not Ticket bar. Excluded only in supplemental v5; v3 unchanged.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-382",
+        "truth_index": 378,
+        "bounds_pixels": [
+          761,
+          309,
+          19,
+          24
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02109181141439206,
+        "union_prediction_coverage": 0.043478260869565216,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 6,
+            "iou": 0.02109181141439206,
+            "truth_fraction": 0.043478260869565216,
+            "prediction_fraction": 0.03935185185185185,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_category": "reference_unit_review"
+    },
+    {
+      "truth_id": "region-481",
+      "bounds_pixels": [
+        1854.522,
+        1393.635,
+        22.853000000000065,
+        22.919000000000096
+      ],
+      "category": "unresolved_reference_unit",
+      "note": "Unnumbered closed C-grid face. No conclusive exhibitor, availability or facility evidence. Retained in both v3 and v5; do not recover speculatively.",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "foodweek-2025",
+        "truth_id": "region-481",
+        "truth_index": 476,
+        "bounds_pixels": [
+          1854,
+          1393,
+          24,
+          24
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg"
+      },
+      "prior_category": "reference_unit_review"
+    },
+    {
+      "truth_id": "B4001-House-of-Sauce",
+      "bounds_pixels": [
+        959.637,
+        681.011,
+        114.59000000000015,
+        45.839000000000055
+      ],
+      "category": "isolated_rounded_frame",
+      "note": "Source B4101, historical GT ID retained: recover rounded outline using established neighboring modules, a large enclosed caption and compact footer; preserve rounded corners.",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 689,
+        "truth_id": "B4001-House-of-Sauce",
+        "iou": 0.9118993135011442
+      },
+      "remaining_error": null,
+      "prior_category": "isolated_rounded_frame"
+    }
+  ]
+}
