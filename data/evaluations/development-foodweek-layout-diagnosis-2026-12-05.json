@@ -1,0 +1,5120 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "comparison": "data/evaluations/development-foodweek-layout-comparison-2026-12-05.json",
+  "comparison_sha256": "fef8beff2c3567eb32ea4c802b147d9ce2ced9c6cd5957b891877223337a3f37",
+  "prior_commit": "98a31c0",
+  "prior_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "044674ec8b50bffdcf60dc51e54fcb1c55a977064da309ee746a1f991a5697ff",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "current_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "48b6d973a46a6c2ccaec84b4c9fa584c8ddc37cefcee4e403761c6558bbfbb0d",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "prior_trace": "data/evaluations/development-foodweek-background-trace-2026-12-05.json",
+  "prior_trace_sha256": "517f6116b1cb4037f2ca847290e3b9367dda89c9f9080fcdd961e0df2cb713e2",
+  "input": "data/external/rendered/foodweek-2025-p02.png",
+  "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+  "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+  "profiling_preserves_candidates": true,
+  "summary": {
+    "repetition_or_size_gate": {
+      "before": 43,
+      "recovered": 31
+    },
+    "selected_outline_blocked_or_mismatched": {
+      "before": 8,
+      "recovered": 8
+    }
+  },
+  "remaining_reasons": {
+    "insufficient_connected_same_color_anchors": 8,
+    "off_module_dimensions": 4
+  },
+  "cases": [
+    {
+      "truth_id": "region-049",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1120.283,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 661,
+        "truth_id": "region-049",
+        "iou": 1.0
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1120,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1120,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1120,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1120,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1120,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 20,
+          "intersection_pixels": 23,
+          "bounds_pixels": [
+            1120,
+            442,
+            24,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 662,
+        "boundsPixels": [
+          1120,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 11,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1120,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 661
+      }
+    },
+    {
+      "truth_id": "region-056",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1051.415,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 659,
+        "truth_id": "region-056",
+        "iou": 1.0
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1051,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1051,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 14,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1051,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1051,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 14,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1051,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 17,
+          "intersection_pixels": 1,
+          "bounds_pixels": [
+            1028,
+            442,
+            24,
+            24
+          ]
+        },
+        {
+          "prediction_index": 18,
+          "intersection_pixels": 22,
+          "bounds_pixels": [
+            1052,
+            442,
+            22,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 660,
+        "boundsPixels": [
+          1051,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 13,
+        "labelEvidence": "adaptive_contrast",
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1051,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 659
+      }
+    },
+    {
+      "truth_id": "region-073",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1165.827,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 662,
+        "truth_id": "region-073",
+        "iou": 0.9166666666666666
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1165,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 12,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1165,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 14,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1165,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 12,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1165,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 14,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1165,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 21,
+          "intersection_pixels": 22,
+          "bounds_pixels": [
+            1166,
+            442,
+            22,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 663,
+        "boundsPixels": [
+          1165,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 12,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1165,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 662
+      }
+    },
+    {
+      "truth_id": "region-077",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1188.639,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 663,
+        "truth_id": "region-077",
+        "iou": 0.9166666666666666
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1188,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1188,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1188,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1188,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333354,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1188,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 22,
+          "intersection_pixels": 23,
+          "bounds_pixels": [
+            1188,
+            442,
+            24,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 664,
+        "boundsPixels": [
+          1188,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 11,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1188,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 663
+      }
+    },
+    {
+      "truth_id": "region-095",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1097.268,
+        465.558,
+        22.9079999999999,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 660,
+        "truth_id": "region-095",
+        "iou": 0.9565217391304348
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1097,
+              465,
+              23,
+              24
+            ],
+            "frame_iou": 0.9369839755624624,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1097,
+              465,
+              23,
+              24
+            ],
+            "frame_iou": 0.9369839755624624,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1097,
+              465,
+              23,
+              24
+            ],
+            "frame_iou": 0.9369839755624624,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1097,
+              465,
+              23,
+              24
+            ],
+            "frame_iou": 0.9369839755624624,
+            "eligible": true,
+            "same_size_neighbor_count": 13,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1097,
+        465,
+        22,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 19,
+          "intersection_pixels": 21,
+          "bounds_pixels": [
+            1098,
+            442,
+            22,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 661,
+        "boundsPixels": [
+          1097,
+          466,
+          22,
+          22
+        ],
+        "peerCount": 11,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1097,
+          465,
+          22,
+          23
+        ],
+        "finalPredictionIndex": 660
+      }
+    },
+    {
+      "truth_id": "region-097",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        1028.48,
+        465.558,
+        22.922000000000025,
+        22.918999999999983
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 658,
+        "truth_id": "region-097",
+        "iou": 1.0
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1028,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9120647881944449,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1028,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9120647881944449,
+            "eligible": true,
+            "same_size_neighbor_count": 12,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1028,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9120647881944449,
+            "eligible": true,
+            "same_size_neighbor_count": 11,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1028,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.9120647881944449,
+            "eligible": true,
+            "same_size_neighbor_count": 12,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        1028,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 17,
+          "intersection_pixels": 23,
+          "bounds_pixels": [
+            1028,
+            442,
+            24,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 659,
+        "boundsPixels": [
+          1028,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 11,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          1028,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 658
+      }
+    },
+    {
+      "truth_id": "region-110",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        959.599,
+        465.571,
+        22.91999999999996,
+        45.839
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 664,
+        "truth_id": "region-110",
+        "iou": 0.9166666666666666
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.007531666290019974,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              959,
+              465,
+              24,
+              47
+            ],
+            "frame_iou": 0.9314094680851047,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 9,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.007531666290019974,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              959,
+              465,
+              24,
+              47
+            ],
+            "frame_iou": 0.9314094680851047,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 9,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        959,
+        465,
+        23,
+        46
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 16,
+          "intersection_pixels": 22,
+          "bounds_pixels": [
+            960,
+            442,
+            46,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 665,
+        "boundsPixels": [
+          959,
+          466,
+          23,
+          45
+        ],
+        "peerCount": 9,
+        "layoutEvidence": "mixed_size_neighbors",
+        "backgroundEvidence": "shared_light_surface",
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          959,
+          465,
+          23,
+          46
+        ],
+        "finalPredictionIndex": 664
+      }
+    },
+    {
+      "truth_id": "region-195",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        710.278,
+        1384.41,
+        137.50799999999992,
+        91.66599999999994
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 646,
+        "truth_id": "region-195",
+        "iou": 0.981962822936358
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              710,
+              1384,
+              138,
+              92
+            ],
+            "frame_iou": 0.9911782690966864,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              710,
+              1384,
+              138,
+              92
+            ],
+            "frame_iou": 0.9911782690966864,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              710,
+              1384,
+              138,
+              92
+            ],
+            "frame_iou": 0.9911782690966864,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 78,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              710,
+              1384,
+              138,
+              92
+            ],
+            "frame_iou": 0.9911782690966864,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              17.0,
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-202",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        916.695,
+        1109.574,
+        22.920999999999935,
+        45.84199999999987
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 627,
+        "truth_id": "region-202",
+        "iou": 0.9565217391304348
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              916,
+              1109,
+              24,
+              47
+            ],
+            "frame_iou": 0.9315110656028317,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              916,
+              1109,
+              24,
+              47
+            ],
+            "frame_iou": 0.9315110656028317,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              916,
+              1109,
+              24,
+              47
+            ],
+            "frame_iou": 0.9315110656028317,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 78,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              916,
+              1109,
+              24,
+              47
+            ],
+            "frame_iou": 0.9315110656028317,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-206",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        870.88,
+        1384.41,
+        114.59000000000003,
+        91.66599999999994
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 647,
+        "truth_id": "region-206",
+        "iou": 0.9891304347826086
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              871,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9891136217139065,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              871,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9891136217139065,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              871,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9891136217139065,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 78,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              871,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9891136217139065,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              17.0,
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-227",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        570.385,
+        1384.41,
+        114.58799999999997,
+        91.66599999999994
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 645,
+        "truth_id": "region-227",
+        "iou": 0.9805293005671077
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              570,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9911609837650851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              570,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9911609837650851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              570,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9911609837650851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 78,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              570,
+              1384,
+              115,
+              92
+            ],
+            "frame_iou": 0.9911609837650851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              17.0,
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-274",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        829.608,
+        1063.87,
+        91.68200000000002,
+        22.919000000000096
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 626,
+        "truth_id": "region-274",
+        "iou": 0.9465721040189126
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              829,
+              1064,
+              93,
+              23
+            ],
+            "frame_iou": 0.9713715059778179,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              829,
+              1064,
+              93,
+              23
+            ],
+            "frame_iou": 0.9713715059778179,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              829,
+              1064,
+              93,
+              23
+            ],
+            "frame_iou": 0.9713715059778179,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 78,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              829,
+              1064,
+              93,
+              23
+            ],
+            "frame_iou": 0.9713715059778179,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-278",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        659.196,
+        1525.905,
+        45.827999999999975,
+        45.83899999999994
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "frame_iou": 0.9876531045831325,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "frame_iou": 0.9876531045831325,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "frame_iou": 0.9876531045831325,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              659,
+              1526,
+              46,
+              46
+            ],
+            "frame_iou": 0.9876531045831325,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-279",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        552.302,
+        1525.823,
+        91.668,
+        45.840999999999894
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "frame_iou": 0.9718207187789062,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "frame_iou": 0.9718207187789062,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "frame_iou": 0.9718207187789062,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              552,
+              1525,
+              92,
+              47
+            ],
+            "frame_iou": 0.9718207187789062,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-280",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        720.263,
+        1525.905,
+        114.58799999999997,
+        45.83899999999994
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.9888372642681249,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.9888372642681249,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.9888372642681249,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.9888372642681249,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-282",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        240.459,
+        1525.851,
+        45.827999999999975,
+        22.91899999999987
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              240,
+              1526,
+              47,
+              23
+            ],
+            "frame_iou": 0.9592538555337506,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1031,
+              1564,
+              69,
+              23
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              240,
+              1526,
+              47,
+              23
+            ],
+            "frame_iou": 0.9592538555337506,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1031,
+              1564,
+              69,
+              23
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 165,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-325",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        745.244,
+        768.972,
+        45.827999999999975,
+        45.84000000000003
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              745,
+              769,
+              46,
+              46
+            ],
+            "frame_iou": 0.9884900560075007,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.005494936947146818,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              745,
+              769,
+              46,
+              46
+            ],
+            "frame_iou": 0.9884900560075007,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.005494936947146818,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-326",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        699.405,
+        768.972,
+        45.827,
+        22.920000000000073
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.9693135093012581,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.9693135093012581,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.9693135093012581,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.9693135093012581,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-376",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        733.428,
+        379.187,
+        22.932999999999993,
+        17.610000000000014
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "frame_iou": 0.012270366594549748,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 12,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              733,
+              379,
+              24,
+              18
+            ],
+            "frame_iou": 0.9348382638888892,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "frame_iou": 0.012270366594549748,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 12,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              733,
+              379,
+              24,
+              18
+            ],
+            "frame_iou": 0.9348382638888892,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": []
+          }
+        }
+      },
+      "diagnosis": "off_module_dimensions"
+    },
+    {
+      "truth_id": "region-377",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        710.898,
+        379.2,
+        22.528999999999996,
+        17.569999999999993
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "frame_iou": 0.01164790844283209,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 12,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              711,
+              379,
+              23,
+              18
+            ],
+            "frame_iou": 0.9476908101245026,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              711,
+              396,
+              46,
+              24
+            ],
+            "frame_iou": 0.01164790844283209,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 12,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              711,
+              379,
+              23,
+              18
+            ],
+            "frame_iou": 0.9476908101245026,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": []
+          }
+        }
+      },
+      "diagnosis": "off_module_dimensions"
+    },
+    {
+      "truth_id": "region-378",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        687.979,
+        379.2,
+        22.91999999999996,
+        17.569999999999993
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              688,
+              396,
+              23,
+              24
+            ],
+            "frame_iou": 0.01881629885561492,
+            "eligible": true,
+            "same_size_neighbor_count": 6,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              688,
+              379,
+              23,
+              18
+            ],
+            "frame_iou": 0.9709593602049896,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              688,
+              396,
+              23,
+              24
+            ],
+            "frame_iou": 0.01881629885561492,
+            "eligible": true,
+            "same_size_neighbor_count": 6,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              688,
+              379,
+              23,
+              18
+            ],
+            "frame_iou": 0.9709593602049896,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": []
+          }
+        }
+      },
+      "diagnosis": "off_module_dimensions"
+    },
+    {
+      "truth_id": "region-382",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        761.697,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              761,
+              309,
+              19,
+              24
+            ],
+            "frame_iou": 0.8857556513157917,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              761,
+              309,
+              19,
+              24
+            ],
+            "frame_iou": 0.8857556513157917,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": []
+          }
+        }
+      },
+      "diagnosis": "off_module_dimensions"
+    },
+    {
+      "truth_id": "region-396",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        676.471,
+        768.972,
+        22.91999999999996,
+        22.920000000000073
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              676,
+              769,
+              24,
+              23
+            ],
+            "frame_iou": 0.9494118576924041,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.005603423417199626,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              676,
+              769,
+              24,
+              23
+            ],
+            "frame_iou": 0.9494118576924041,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              699,
+              769,
+              47,
+              23
+            ],
+            "frame_iou": 0.005603423417199626,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    },
+    {
+      "truth_id": "region-417",
+      "before_reason": "selected_outline_blocked_or_mismatched",
+      "bounds_pixels": [
+        982.532,
+        465.571,
+        22.906999999999925,
+        22.906999999999982
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 657,
+        "truth_id": "region-417",
+        "iou": 0.9565217391304348
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.910990710069441,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.910990710069441,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.910990710069441,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              982,
+              465,
+              24,
+              24
+            ],
+            "frame_iou": 0.910990710069441,
+            "eligible": true,
+            "same_size_neighbor_count": 10,
+            "originally_selected": true,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "old_selected_bounds": [
+        982,
+        465,
+        23,
+        23
+      ],
+      "prior_occupants": [
+        {
+          "prediction_index": 16,
+          "intersection_pixels": 23,
+          "bounds_pixels": [
+            960,
+            442,
+            46,
+            24
+          ]
+        }
+      ],
+      "diagnosis": "Existing colored neighbor occupies one source edge row; no interior blockage.",
+      "after_repair": {
+        "candidateIndex": 658,
+        "boundsPixels": [
+          982,
+          466,
+          23,
+          22
+        ],
+        "peerCount": 10,
+        "labelEvidence": "adaptive_contrast",
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          982,
+          465,
+          23,
+          23
+        ],
+        "finalPredictionIndex": 657
+      }
+    },
+    {
+      "truth_id": "region-514",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2496.518,
+        1210.754,
+        22.922000000000025,
+        45.830000000000155
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 636,
+        "truth_id": "region-514",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2496,
+              1210,
+              24,
+              47
+            ],
+            "frame_iou": 0.9313078546099333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2496,
+              1210,
+              24,
+              47
+            ],
+            "frame_iou": 0.9313078546099333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2496,
+              1210,
+              24,
+              47
+            ],
+            "frame_iou": 0.9313078546099333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2496,
+              1210,
+              24,
+              47
+            ],
+            "frame_iou": 0.9313078546099333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-536",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2152.526,
+        1286.742,
+        45.86799999999994,
+        45.85200000000009
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 640,
+        "truth_id": "region-536",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2152,
+              1286,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2152,
+              1286,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2152,
+              1286,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2152,
+              1286,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-539",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2221.382,
+        1393.635,
+        45.86799999999994,
+        45.85200000000009
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 649,
+        "truth_id": "region-539",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1393,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1393,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1393,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1393,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520776532367594,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-540",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2221.382,
+        1370.714,
+        45.86799999999994,
+        22.92100000000005
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 643,
+        "truth_id": "region-540",
+        "iou": 0.9357277882797732
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1370,
+              47,
+              24
+            ],
+            "frame_iou": 0.9320393865248234,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1370,
+              47,
+              24
+            ],
+            "frame_iou": 0.9320393865248234,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1370,
+              47,
+              24
+            ],
+            "frame_iou": 0.9320393865248234,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1370,
+              47,
+              24
+            ],
+            "frame_iou": 0.9320393865248234,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-542",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.129,
+        1393.635,
+        91.71300000000019,
+        45.85200000000009
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 648,
+        "truth_id": "region-542",
+        "iou": 0.967856298747341
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1393,
+              92,
+              47
+            ],
+            "frame_iou": 0.9725310999074968,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1393,
+              92,
+              47
+            ],
+            "frame_iou": 0.9725310999074968,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1393,
+              92,
+              47
+            ],
+            "frame_iou": 0.9725310999074968,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1393,
+              92,
+              47
+            ],
+            "frame_iou": 0.9725310999074968,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-543",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.127,
+        1370.714,
+        91.71500000000015,
+        22.92100000000005
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 642,
+        "truth_id": "region-543",
+        "iou": 0.907113729043951
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1370,
+              92,
+              24
+            ],
+            "frame_iou": 0.9520831136775401,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1370,
+              92,
+              24
+            ],
+            "frame_iou": 0.9520831136775401,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1370,
+              92,
+              24
+            ],
+            "frame_iou": 0.9520831136775401,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1370,
+              92,
+              24
+            ],
+            "frame_iou": 0.9520831136775401,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-544",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.129,
+        1485.772,
+        91.71300000000019,
+        68.75700000000006
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 652,
+        "truth_id": "region-544",
+        "iou": 0.9610187917378475
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1485,
+              92,
+              70
+            ],
+            "frame_iou": 0.9791786864906863,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1485,
+              92,
+              70
+            ],
+            "frame_iou": 0.9791786864906863,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1485,
+              92,
+              70
+            ],
+            "frame_iou": 0.9791786864906863,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1485,
+              92,
+              70
+            ],
+            "frame_iou": 0.9791786864906863,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              17.0,
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-545",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.128,
+        1462.851,
+        68.79399999999987,
+        22.921999999999798
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 650,
+        "truth_id": "region-545",
+        "iou": 0.9426591052299937
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1463,
+              69,
+              23
+            ],
+            "frame_iou": 0.9808392310929369,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1463,
+              69,
+              23
+            ],
+            "frame_iou": 0.9808392310929369,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1463,
+              69,
+              23
+            ],
+            "frame_iou": 0.9808392310929369,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1463,
+              69,
+              23
+            ],
+            "frame_iou": 0.9808392310929369,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-546",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2377.922,
+        1462.851,
+        22.920000000000073,
+        22.921999999999798
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 651,
+        "truth_id": "region-546",
+        "iou": 0.9149338374291115
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2378,
+              1463,
+              23,
+              23
+            ],
+            "frame_iou": 0.973772493001737,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2378,
+              1463,
+              23,
+              23
+            ],
+            "frame_iou": 0.973772493001737,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2378,
+              1463,
+              23,
+              23
+            ],
+            "frame_iou": 0.973772493001737,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2378,
+              1463,
+              23,
+              23
+            ],
+            "frame_iou": 0.973772493001737,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-548",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2221.382,
+        1171.671,
+        45.866999999999734,
+        68.77399999999989
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 630,
+        "truth_id": "region-548",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1171,
+              47,
+              70
+            ],
+            "frame_iou": 0.9588015373860113,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1171,
+              47,
+              70
+            ],
+            "frame_iou": 0.9588015373860113,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2221,
+              1171,
+              47,
+              70
+            ],
+            "frame_iou": 0.9588015373860113,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2221,
+              1171,
+              47,
+              70
+            ],
+            "frame_iou": 0.9588015373860113,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-549",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.128,
+        1194.591,
+        68.78800000000001,
+        45.85400000000004
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 632,
+        "truth_id": "region-549",
+        "iou": 0.9643870154427986
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1194,
+              69,
+              47
+            ],
+            "frame_iou": 0.972619473327167,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1194,
+              69,
+              47
+            ],
+            "frame_iou": 0.972619473327167,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1194,
+              69,
+              47
+            ],
+            "frame_iou": 0.972619473327167,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1194,
+              69,
+              47
+            ],
+            "frame_iou": 0.972619473327167,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-550",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.128,
+        1171.671,
+        68.78800000000001,
+        22.919999999999845
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 629,
+        "truth_id": "region-550",
+        "iou": 0.9039274924471299
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1171,
+              69,
+              24
+            ],
+            "frame_iou": 0.9520657971014431,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1171,
+              69,
+              24
+            ],
+            "frame_iou": 0.9520657971014431,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1171,
+              69,
+              24
+            ],
+            "frame_iou": 0.9520657971014431,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1171,
+              69,
+              24
+            ],
+            "frame_iou": 0.9520657971014431,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-551",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2404.865,
+        1194.591,
+        45.86700000000019,
+        45.85400000000004
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 634,
+        "truth_id": "region-551",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1194,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520984237211457,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1194,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520984237211457,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1194,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520984237211457,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1194,
+              47,
+              47
+            ],
+            "frame_iou": 0.9520984237211457,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-552",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2450.732,
+        1217.538,
+        22.920000000000073,
+        22.906999999999925
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 637,
+        "truth_id": "region-552",
+        "iou": 0.9565217391304348
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1217,
+              24,
+              24
+            ],
+            "frame_iou": 0.911507708333333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1217,
+              24,
+              24
+            ],
+            "frame_iou": 0.911507708333333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1217,
+              24,
+              24
+            ],
+            "frame_iou": 0.911507708333333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1217,
+              24,
+              24
+            ],
+            "frame_iou": 0.911507708333333,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-553",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2450.732,
+        1194.591,
+        22.920000000000073,
+        22.947000000000116
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 635,
+        "truth_id": "region-553",
+        "iou": 0.9149338374291115
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1194,
+              24,
+              24
+            ],
+            "frame_iou": 0.9130993750000075,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1194,
+              24,
+              24
+            ],
+            "frame_iou": 0.9130993750000075,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1194,
+              24,
+              24
+            ],
+            "frame_iou": 0.9130993750000075,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1194,
+              24,
+              24
+            ],
+            "frame_iou": 0.9130993750000075,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-554",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2404.864,
+        1171.671,
+        68.78800000000001,
+        22.919999999999845
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 631,
+        "truth_id": "region-554",
+        "iou": 0.9426591052299937
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1171,
+              70,
+              24
+            ],
+            "frame_iou": 0.938464857142851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1171,
+              70,
+              24
+            ],
+            "frame_iou": 0.938464857142851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1171,
+              70,
+              24
+            ],
+            "frame_iou": 0.938464857142851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1171,
+              70,
+              24
+            ],
+            "frame_iou": 0.938464857142851,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-555",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2309.128,
+        1263.823,
+        68.78800000000001,
+        68.77299999999991
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 638,
+        "truth_id": "region-555",
+        "iou": 0.9575481466142058
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1263,
+              69,
+              70
+            ],
+            "frame_iou": 0.9794528207039326,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1263,
+              69,
+              70
+            ],
+            "frame_iou": 0.9794528207039326,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2309,
+              1263,
+              69,
+              70
+            ],
+            "frame_iou": 0.9794528207039326,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2309,
+              1263,
+              69,
+              70
+            ],
+            "frame_iou": 0.9794528207039326,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              17.0,
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-557",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2404.864,
+        1286.742,
+        68.78800000000001,
+        45.85200000000009
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 641,
+        "truth_id": "region-557",
+        "iou": 0.9640831758034026
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1286,
+              70,
+              47
+            ],
+            "frame_iou": 0.9586830930091207,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1286,
+              70,
+              47
+            ],
+            "frame_iou": 0.9586830930091207,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2404,
+              1286,
+              70,
+              47
+            ],
+            "frame_iou": 0.9586830930091207,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2404,
+              1286,
+              70,
+              47
+            ],
+            "frame_iou": 0.9586830930091207,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-558",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2450.732,
+        1263.823,
+        22.920000000000073,
+        22.91899999999987
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 639,
+        "truth_id": "region-558",
+        "iou": 0.9149338374291115
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1263,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333311,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1263,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333311,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2450,
+              1263,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333311,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2450,
+              1263,
+              24,
+              24
+            ],
+            "frame_iou": 0.9119852083333311,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-560",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2175.473,
+        1194.591,
+        22.920000000000073,
+        45.85400000000004
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 633,
+        "truth_id": "region-560",
+        "iou": 0.9565217391304348
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2175,
+              1194,
+              24,
+              47
+            ],
+            "frame_iou": 0.9317142553191526,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2175,
+              1194,
+              24,
+              47
+            ],
+            "frame_iou": 0.9317142553191526,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2175,
+              1194,
+              24,
+              47
+            ],
+            "frame_iou": 0.9317142553191526,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2175,
+              1194,
+              24,
+              47
+            ],
+            "frame_iou": 0.9317142553191526,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-592",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2496.518,
+        1164.934,
+        22.922000000000025,
+        45.819999999999936
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 628,
+        "truth_id": "region-592",
+        "iou": 0.9366130558183539
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2496,
+              1165,
+              24,
+              46
+            ],
+            "frame_iou": 0.9486757083851596,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2496,
+              1165,
+              24,
+              46
+            ],
+            "frame_iou": 0.9486757083851596,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2496,
+              1165,
+              24,
+              46
+            ],
+            "frame_iou": 0.9486757083851596,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2496,
+              1165,
+              24,
+              46
+            ],
+            "frame_iou": 0.9486757083851596,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-599",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        1739.976,
+        1508.57,
+        22.94699999999989,
+        22.90800000000013
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 653,
+        "truth_id": "region-599",
+        "iou": 0.9166666666666666
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1740,
+              1508,
+              23,
+              24
+            ],
+            "frame_iou": 0.9503579434882955,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.00504774035313878,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1740,
+              1508,
+              23,
+              24
+            ],
+            "frame_iou": 0.9503579434882955,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.00504774035313878,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-603",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        1739.975,
+        1531.462,
+        68.721,
+        22.759000000000015
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 655,
+        "truth_id": "region-603",
+        "iou": 0.9855072463768116
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.9437894151072082,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.9437894151072082,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.9437894151072082,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              1740,
+              1531,
+              69,
+              24
+            ],
+            "frame_iou": 0.9437894151072082,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-619",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2174.921,
+        1056.709,
+        23.188000000000102,
+        22.919999999999845
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 625,
+        "truth_id": "region-619",
+        "iou": 0.8784029038112523
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2175,
+              1056,
+              23,
+              24
+            ],
+            "frame_iou": 0.9476029291349077,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2175,
+              1056,
+              23,
+              24
+            ],
+            "frame_iou": 0.9476029291349077,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2175,
+              1056,
+              23,
+              24
+            ],
+            "frame_iou": 0.9476029291349077,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2175,
+              1056,
+              23,
+              24
+            ],
+            "frame_iou": 0.9476029291349077,
+            "eligible": true,
+            "same_size_neighbor_count": 1,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-628",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2427.784,
+        1370.714,
+        45.76299999999992,
+        45.78500000000008
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 644,
+        "truth_id": "region-628",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2427,
+              1370,
+              47,
+              47
+            ],
+            "frame_iou": 0.9485101652331372,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2427,
+              1370,
+              47,
+              47
+            ],
+            "frame_iou": 0.9485101652331372,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2427,
+              1370,
+              47,
+              47
+            ],
+            "frame_iou": 0.9485101652331372,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2427,
+              1370,
+              47,
+              47
+            ],
+            "frame_iou": 0.9485101652331372,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "region-632",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        2427.784,
+        1508.624,
+        45.76299999999992,
+        45.78399999999988
+      ],
+      "recovered": true,
+      "after_match": {
+        "prediction": 654,
+        "truth_id": "region-632",
+        "iou": 0.9782608695652174
+      },
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              2427,
+              1508,
+              47,
+              47
+            ],
+            "frame_iou": 0.9484894486192806,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2427,
+              1508,
+              47,
+              47
+            ],
+            "frame_iou": 0.9484894486192806,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              2427,
+              1508,
+              47,
+              47
+            ],
+            "frame_iou": 0.9484894486192806,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 37,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              2427,
+              1508,
+              47,
+              47
+            ],
+            "frame_iou": 0.9484894486192806,
+            "eligible": true,
+            "same_size_neighbor_count": 2,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 51,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0,
+              46.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "mixed_size_component_connected_to_established_anchors"
+    },
+    {
+      "truth_id": "B4001-House-of-Sauce",
+      "before_reason": "repetition_or_size_gate",
+      "bounds_pixels": [
+        959.637,
+        681.011,
+        114.59000000000015,
+        45.839000000000055
+      ],
+      "recovered": false,
+      "after_match": null,
+      "passes": {
+        "before": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          },
+          "local": {
+            "nearest_valid_frame": [
+              960,
+              681,
+              114,
+              45
+            ],
+            "frame_iou": 0.9761704757545596,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0
+          }
+        },
+        "after": {
+          "global": {
+            "nearest_valid_frame": [
+              720,
+              1526,
+              115,
+              46
+            ],
+            "frame_iou": 0.0,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          },
+          "local": {
+            "nearest_valid_frame": [
+              960,
+              681,
+              114,
+              45
+            ],
+            "frame_iou": 0.9761704757545596,
+            "eligible": true,
+            "same_size_neighbor_count": 0,
+            "originally_selected": false,
+            "mixed_support": 0,
+            "linked_support": 0,
+            "established_modules": [
+              17.0,
+              22.0,
+              46.0
+            ],
+            "fitting_modules": [
+              22.0
+            ]
+          }
+        }
+      },
+      "diagnosis": "insufficient_connected_same_color_anchors"
+    }
+  ]
+}

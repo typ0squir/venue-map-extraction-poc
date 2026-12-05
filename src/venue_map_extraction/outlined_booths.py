@@ -1,5 +1,5 @@
 """Repeated, labeled light booth interiors enclosed by orthogonal source lines."""
-from dataclasses import dataclass
+from dataclasses import dataclass,replace
 
 import cv2
 import numpy as np
@@ -21,6 +21,7 @@ class Outline:
     local_background: bool = False
     modular_layout: bool = False
     leading_inset: bool = False
+    linked_layout: bool = False
 
 
 def _label_shape(complete,w,h):
@@ -128,6 +129,53 @@ def _modular_support(box,anchors,hsv):
     return support if support>=3 else 0
 
 
+def _linked_support(raw,eligible,selected,hsv):
+    """Validate a whole mixed-size layout against established cell sizes.
+
+    Every face must already pass frame and label checks. A connected component
+    needs three established anchors, one common module, aligned edges and short
+    gaps. Membership is computed together, not by promoting proposals in order.
+    """
+    colors={}
+    for i in eligible:
+        x,y,w,h=raw[i]
+        colors[i]=np.median(np.concatenate([hsv[y,x:x+w],hsv[y+h-1,x:x+w],
+            hsv[y:y+h,x],hsv[y:y+h,x+w-1]]),axis=0)
+    sizes=sorted(min(raw[i][2]-1,raw[i][3]-1) for i in selected)
+    groups=[]
+    for size in sizes:
+        if not groups or size>groups[-1][0]*1.12:groups.append([size])
+        else:groups[-1].append(size)
+    supported={};seeds=set(selected)
+    for group in groups:
+        if len(group)<3:continue
+        unit=float(np.median(group));tol=max(1.5,unit*.08)
+        def fits(box):
+            dims=[box[2]-1,box[3]-1];counts=[round(d/unit) for d in dims]
+            return all(1<=n<=8 and abs(d-n*unit)<=tol*n for d,n in zip(dims,counts))
+        nodes=[i for i in eligible if fits(raw[i])];neighbors={i:[] for i in nodes}
+        for position,i in enumerate(nodes):
+            x,y,w,h=raw[i];color=colors[i]
+            for j in nodes[position+1:]:
+                bx,by,bw,bh=raw[j];other=colors[j]
+                if max(bx-x-w,x-bx-bw,0)>unit*4 or max(by-y-h,y-by-bh,0)>unit*4:continue
+                if min(abs(a-b) for a in [x,x+w-1] for b in [bx,bx+bw-1])>tol and min(
+                    abs(a-b) for a in [y,y+h-1] for b in [by,by+bh-1])>tol:continue
+                hue=abs(color[0]-other[0]);hue=min(hue,180-hue)
+                if (color[1]>30)!=(other[1]>30) or (color[1]>30 and hue>12):continue
+                neighbors[i].append(j);neighbors[j].append(i)
+        unseen=set(nodes)
+        while unseen:
+            start=min(unseen);component={start};todo=[start];unseen.remove(start)
+            while todo:
+                for j in neighbors[todo.pop()]:
+                    if j in unseen:unseen.remove(j);component.add(j);todo.append(j)
+            count=len(component&seeds)
+            if count>=3:
+                for i in component-seeds:supported[i]=max(count,supported.get(i,0))
+    return supported
+
+
 def _shared_light_background(image,box):
     """A local-contrast retry must not turn a distinct filled panel into a booth.
 
@@ -189,7 +237,8 @@ def _diagonal_divider(box,ink):
 
 
 def _find_outlined_booths(image, *, contrast_labels=True, adaptive_labels=True, mixed_sizes=True,
-                          inset_frames=True, local_background=False, modular_sizes=False,new_frame_interiors=True):
+                          inset_frames=True, local_background=False, modular_sizes=False,new_frame_interiors=True,
+                          linked_sizes=False):
     """Require closed rectangles, interior lettering and repeated nearby sizes.
 
     Connected lettering is allowed, but blank furniture, solid blocks, nested
@@ -264,33 +313,37 @@ def _find_outlined_booths(image, *, contrast_labels=True, adaptive_labels=True, 
                 count=_modular_support(raw[i],anchors,hsv)
                 if count:modular.add(i)
             if count:mixed[i]=count
-    typical=float(np.median([min(w-1,h-1) for x,y,w,h in anchors]));result=[];extra=[]
-    for i in selected+list(mixed):
+    linked=_linked_support(raw,eligible,selected,hsv) if mixed_sizes and linked_sizes else {}
+    linked={i:count for i,count in linked.items() if i not in mixed}
+    typical=float(np.median([min(w-1,h-1) for x,y,w,h in anchors]));result=[];extra=[];linked_extra=[]
+    for i in selected+list(mixed)+list(linked):
         x,y,w,h=raw[i]
         if min(w-1,h-1)<typical*.4:continue
-        if (local_background or i in modular) and _diagonal_divider(raw[i],ink):continue
+        if (local_background or i in modular or i in linked) and _diagonal_divider(raw[i],ink):continue
         inset=inset_frames and _thin_frame_inset(raw[i],ink)
-        leading=inset_frames and new_frame_interiors and not inset and (local_background or i in modular) and _leading_stroke_inset(raw[i],ink,hsv)
+        leading=inset_frames and new_frame_interiors and not inset and (local_background or i in modular or i in linked) and _leading_stroke_inset(raw[i],ink,hsv)
         inset=inset or leading
-        target=extra if i in modular else result
+        target=linked_extra if i in linked else extra if i in modular else result
         target.append(Outline(x+int(inset),y+int(inset),w-1-int(inset),h-1-int(inset),
-            mixed.get(i,len(adjacency[i])),raw[i] in contrast_supported,raw[i] in adaptive_supported,
-            i in mixed,bool(inset),local_background,i in modular,bool(leading)))
-    return sorted(result,key=lambda r:(r.y,r.x))+sorted(extra,key=lambda r:(r.y,r.x))
+            linked.get(i,mixed.get(i,len(adjacency[i]))),raw[i] in contrast_supported,raw[i] in adaptive_supported,
+            i in mixed,bool(inset),local_background,i in modular,bool(leading),i in linked))
+    return sorted(result,key=lambda r:(r.y,r.x))+sorted(extra,key=lambda r:(r.y,r.x))+sorted(linked_extra,key=lambda r:(r.y,r.x))
 
 
 def find_outlined_booths(image, *, contrast_labels=True, adaptive_labels=True, mixed_sizes=True,
-                         inset_frames=True, local_background=True, modular_sizes=True,new_frame_interiors=True):
+                         inset_frames=True, local_background=True, modular_sizes=True,new_frame_interiors=True,
+                         linked_sizes=True):
     """Keep the original faces first; add evidence from missing light interiors."""
     options=dict(contrast_labels=contrast_labels,adaptive_labels=adaptive_labels,
-                 mixed_sizes=mixed_sizes,inset_frames=inset_frames,new_frame_interiors=new_frame_interiors)
+                 mixed_sizes=mixed_sizes,inset_frames=inset_frames,new_frame_interiors=new_frame_interiors,linked_sizes=linked_sizes)
     original=_find_outlined_booths(image,modular_sizes=modular_sizes,**options)
     if not local_background:return original
     proposals=[]
     if local_background:
         proposals.extend(_find_outlined_booths(image,local_background=True,modular_sizes=modular_sizes,**options))
-    result=list(original)
-    for candidate in proposals:
+    result=[r for r in original if not r.linked_layout]
+    pending=[r for r in original+proposals if r.linked_layout]
+    for candidate in [r for r in proposals if not r.linked_layout]+pending:
         def duplicate(other):
             area=max(0,min(candidate.x+candidate.w,other.x+other.w)-max(candidate.x,other.x))*max(
                 0,min(candidate.y+candidate.h,other.y+other.h)-max(candidate.y,other.y))
@@ -299,7 +352,32 @@ def find_outlined_booths(image, *, contrast_labels=True, adaptive_labels=True, m
     return result
 
 
-def append_outlined_booths(data,outlines,image):
+def _unoccupied_frame_interior(r,coverage,image):
+    """Trim only occupied source strokes at the edge of a new rectangle."""
+    occupied=coverage[r.y:r.y+r.h,r.x:r.x+r.w]>0
+    limit=max(1,min(3,round(min(r.w,r.h)*.05)))
+    if occupied[limit:-limit,limit:-limit].any():return None
+    left=right=top=bottom=0
+    for n in range(limit):
+        if occupied[:,n].any():left=n+1
+        if occupied[:,-n-1].any():right=n+1
+        if occupied[n,:].any():top=n+1
+        if occupied[-n-1,:].any():bottom=n+1
+    # Corner pixels must not cause unnecessary trimming of a second side.
+    options=[(left,top,right,bottom),(0,top,0,bottom),(left,0,right,0)]
+    hsv=cv2.cvtColor(image[r.y:r.y+r.h,r.x:r.x+r.w],cv2.COLOR_BGR2HSV)
+    ink=(hsv[:,:,1]>30)|(hsv[:,:,2]<np.percentile(hsv[:,:,2],95)*.8)
+    choices=[]
+    for l,t,rr,b in options:
+        w=r.w-l-rr;h=r.h-t-b
+        if w*h<r.w*r.h*.9 or occupied[t:r.h-b,l:r.w-rr].any():continue
+        bands=[ink[:, :l],ink[:,r.w-rr:],ink[:t,:],ink[r.h-b:,:]]
+        if any(size and np.mean(band)<.8 for size,band in zip([l,rr,t,b],bands)):continue
+        choices.append(replace(r,x=r.x+l,y=r.y+t,w=w,h=h))
+    return max(choices,key=lambda p:p.w*p.h,default=None)
+
+
+def append_outlined_booths(data,outlines,image, *, edge_collisions=True):
     """Add only unoccupied faces, preserving all previous booth geometry/IDs."""
     unit=data['hall']['unitSizePixels'];origin=data['hall']['originPixels']
     coverage=np.zeros(image.shape[:2],np.uint8)
@@ -312,12 +390,9 @@ def append_outlined_booths(data,outlines,image):
         mask=booth_mask(dict(x=0,y=0,polygons=[(p-[left,top]).tolist() for p in polygons]),
                         (bottom-top,right-left),1)
         coverage[top:bottom,left:right]|=mask
-    added=[];blocked=0
+    added=[];blocked=0;collisions=[]
     hx,hy,hw,hh=data['hall']['boundsPixels']
-    for r in outlines:
-        if (r.x<max(hx,origin[0]) or r.y<max(hy,origin[1]) or r.x+r.w>hx+hw or r.y+r.h>hy+hh):
-            blocked+=1;continue
-        if coverage[r.y:r.y+r.h,r.x:r.x+r.w].any():blocked+=1;continue
+    def add(r,clipped_from=None):
         # Native integer edges stay away from pixel centers after serialization.
         w=round(r.w/unit,4);h=round(r.h/unit,4)
         color=np.median(image[r.y:r.y+r.h,r.x:r.x+r.w].reshape(-1,3),axis=0).astype(int)
@@ -335,6 +410,20 @@ def append_outlined_booths(data,outlines,image):
         if r.leading_inset:added[-1]['boundaryEvidence']='leading_stroke_interior'
         if r.local_background:added[-1]['backgroundEvidence']='shared_light_surface'
         if r.modular_layout:added[-1]['layoutEvidence']='modular_rectangular_neighbors'
+        if r.linked_layout:added[-1]['layoutEvidence']='anchored_modular_component'
+        if clipped_from is not None:
+            added[-1]['boundaryEvidence']='occupied_source_edge_interior'
+            added[-1]['originalBoundsPixels']=[clipped_from.x,clipped_from.y,clipped_from.w,clipped_from.h]
+    for r in outlines:
+        if (r.x<max(hx,origin[0]) or r.y<max(hy,origin[1]) or r.x+r.w>hx+hw or r.y+r.h>hy+hh):
+            blocked+=1;continue
+        if coverage[r.y:r.y+r.h,r.x:r.x+r.w].any():
+            blocked+=1;collisions.append(r);continue
+        add(r)
+    if edge_collisions:
+        for r in collisions:
+            clipped=_unoccupied_frame_interior(r,coverage,image)
+            if clipped is not None:add(clipped,r);blocked-=1
     data['hall']['cols']=max(data['hall']['cols'],int(np.ceil(max(b['x']+b['width'] for b in data['booths']))))
     data['hall']['rows']=max(data['hall']['rows'],int(np.ceil(max(b['y']+b['height'] for b in data['booths']))))
     data['diagnostics'].update(outlinedCandidates=len(outlines),outlinedBoothsAdded=len(added),
