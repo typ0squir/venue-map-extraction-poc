@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "split": "development",
+  "holdout_executed": false,
+  "report_sha256": "f27bc4cca68b61fc4bd9fcebd340083f0e9ebe4293a40afaef7d157a329b5bfa",
+  "diagnosis_sha256": "8ac83696335d53b9babf20c781ab2ccba74aaa9bb9b06203884dfc024b658777",
+  "comparison_sha256": "bf7bc29664226f8c43967dfb6e3813d58541bfb109294cf93e4f8297f39ba4ca",
+  "prediction_sha256": "c68f8c5677f2cdbc884811850dd8f6c94db2b9ecef96b11c28617b94f6febb1d",
+  "complete_json_replay_verified": true,
+  "scope": "Accepted proposals for targeted truth IDs still unmatched at 0.85; actual occupancy before open-CAD append, before final clutter and OCR filters.",
+  "cases": [
+    {
+      "truth_id": "region-135",
+      "bounds_pixels": [
+        2566,
+        943,
+        28,
+        57
+      ],
+      "reason": "preexisting_occupancy",
+      "intersections": [
+        {
+          "pre_stage_index": 190,
+          "booth_id": "booth_190",
+          "pixels": 28
+        }
+      ],
+      "appended": false
+    },
+    {
+      "truth_id": "region-214",
+      "bounds_pixels": [
+        2537,
+        972,
+        28,
+        28
+      ],
+      "reason": "preexisting_occupancy",
+      "intersections": [
+        {
+          "pre_stage_index": 193,
+          "booth_id": "booth_193",
+          "pixels": 27
+        }
+      ],
+      "appended": false
+    }
+  ]
+}
