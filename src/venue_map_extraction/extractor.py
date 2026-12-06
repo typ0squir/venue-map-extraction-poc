@@ -22,6 +22,7 @@ from .precise_frames import append_precise_frames
 from .oriented_booths import append_oriented_frames
 from .facility_labels import filter_facility_labels
 from .frame_reconciliation import reconcile_pale_frames,append_rounded_frames
+from .cad_frames import reconcile_cad_edges,append_cad_frames
 
 
 class ExtractionError(ValueError):
@@ -636,6 +637,8 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
         data=append_oriented_frames(data,image)
         data=reconcile_pale_frames(data,image,outlines)
         data=append_rounded_frames(data,image,outlines)
+        data=reconcile_cad_edges(data,image,outlines)
+        data=append_cad_frames(data,image,outlines)
     data=filter_drawing_clutter(image,data)
     data=filter_facility_labels(image,data)
     if not data['booths']:
