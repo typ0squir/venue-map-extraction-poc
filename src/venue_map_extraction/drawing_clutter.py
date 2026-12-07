@@ -178,7 +178,7 @@ def filter_drawing_clutter(image, data):
     final_indices = {old: new for new, old in enumerate(kept)}
     # Existing candidateIndex remains an append-stage index. Provide a separate
     # final index (null for rejected callouts) rather than silently changing it.
-    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions']:
+    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions']:
         for addition in diagnostics.get(key, []):
             addition['finalPredictionIndex'] = final_indices.get(addition['candidateIndex'])
     if 'outlinedBoothAdditions' in diagnostics:

@@ -1,0 +1,7884 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "4d3e104",
+  "diagnosis": "data/evaluations/development-ceatec-residual-diagnosis-2026-12-08.json",
+  "diagnosis_sha256": "913fbfa6ab4aec51538aca8968b9ddcaa10d023d15b2f7e6356eae10eb95f902",
+  "comparison": "data/evaluations/development-ceatec-residual-comparison-2026-12-08.json",
+  "comparison_sha256": "e81e4599e154f2c1781d7d7ff3cf388ed710c637d12fe47c4c89ddfcbf85253f",
+  "errors": "data/evaluations/development-ceatec-residual-errors-2026-12-08.json",
+  "errors_sha256": "146252d3c4a7aed3edb5c5d33288c8616e3fc43cfc4b7c0738f552c1aec5c46b",
+  "input": "data/external/rendered/ceatec-2025-p01.png",
+  "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+  "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+  "detail_stage_input": "outputs/ceatec-residual-ablation-2026-12-08/ceatec-2025/detail-input.json",
+  "detail_stage_input_sha256": "85181cf8a2c6e05a4a88f4f5385a13d3c1e83ea24666240be13bab66d9369b88",
+  "observed_algorithm": "src/venue_map_extraction/cad_detail_frames.py",
+  "observed_algorithm_sha256": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+  "observations_do_not_change_candidates": true,
+  "protocol": "Actual pre-detail pipeline input captured in enabled complete-JSON replay. Source-only candidate observations; reference IDs and boxes used only to diagnose final results.",
+  "summary": {
+    "before_missing": 104,
+    "recovered": 76,
+    "after_missing": 28,
+    "groups": {
+      "caption_row": {
+        "before": 30,
+        "recovered": 30,
+        "remaining": 0
+      },
+      "no_matching_proposal": {
+        "before": 10,
+        "recovered": 0,
+        "remaining": 10
+      },
+      "nonrectangular_booth": {
+        "before": 3,
+        "recovered": 0,
+        "remaining": 3
+      },
+      "occupancy_after_accepted_candidate": {
+        "before": 3,
+        "recovered": 3,
+        "remaining": 0
+      },
+      "old_neighbors": {
+        "before": 19,
+        "recovered": 18,
+        "remaining": 1
+      },
+      "reference_review_gray_structure": {
+        "before": 9,
+        "recovered": 0,
+        "remaining": 9
+      },
+      "reference_review_stage": {
+        "before": 1,
+        "recovered": 0,
+        "remaining": 1
+      },
+      "shallow_booth_below_12": {
+        "before": 5,
+        "recovered": 5,
+        "remaining": 0
+      },
+      "short_tick_stems": {
+        "before": 1,
+        "recovered": 1,
+        "remaining": 0
+      },
+      "source_corners": {
+        "before": 4,
+        "recovered": 3,
+        "remaining": 1
+      },
+      "white_surface": {
+        "before": 19,
+        "recovered": 16,
+        "remaining": 3
+      }
+    },
+    "remaining_spatial_classes": {
+      "no_predicted_overlap": 23,
+      "partial_coverage": 5
+    },
+    "remaining_candidate_stages": {
+      "no_matching_proposal": 18,
+      "interior_partition": 3,
+      "accepted": 1,
+      "detail_size": 3,
+      "source_edges": 2,
+      "caption_row": 1
+    },
+    "proposal_count": 572,
+    "proposal_reasons": {
+      "detail_size": 2475,
+      "shallow_without_structure": 351,
+      "caption_row": 357,
+      "source_edges": 1595,
+      "source_corners": 412,
+      "diagonal_partition": 7,
+      "white_surface": 2,
+      "interior_partition": 12,
+      "accepted": 572,
+      "old_neighbors": 2
+    },
+    "clipped_source_edges": 11
+  },
+  "cases": [
+    {
+      "truth_id": "region-005",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        663.999,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1343,
+          19,
+          14
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.6754085440151124,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-005",
+        "truth_index": 4,
+        "bounds_pixels": [
+          663,
+          1343,
+          21,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-008",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        3360.92,
+        734.343,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          3385,
+          727,
+          57,
+          26
+        ],
+        "source_edge_support": [
+          0.7368421052631579,
+          1.0,
+          0.8076923076923077,
+          0.9615384615384616
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.03775793992664035,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-008",
+        "truth_index": 5,
+        "bounds_pixels": [
+          3360,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-011",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        943.797,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2670,
+          963,
+          10,
+          38
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.01852700266523433,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-011",
+        "truth_index": 7,
+        "bounds_pixels": [
+          2651,
+          943,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-012",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1315.102,
+        19.041000000000167,
+        28.561999999999898
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2188,
+          1294,
+          50,
+          58
+        ],
+        "source_edge_support": [
+          0.52,
+          1.0,
+          0.8275862068965517,
+          0.8793103448275862
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.016292780361969735,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-012",
+        "truth_index": 8,
+        "bounds_pixels": [
+          2170,
+          1315,
+          20,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-035",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2137.572,
+        805.748,
+        28.559999999999945,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 430,
+        "truth_id": "region-035",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2137,
+          805,
+          29,
+          30
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5476923076923077,
+        "reason": "accepted",
+        "output_bounds": [
+          2138,
+          806,
+          28,
+          29
+        ],
+        "peers": 35,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9292609783077609,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 432,
+          "boundsPixels": [
+            2138,
+            806,
+            28,
+            28
+          ],
+          "peerCount": 35,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            2138,
+            806,
+            28,
+            29
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              2137,
+              805,
+              29,
+              30
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5476923076923077,
+            "reason": "accepted",
+            "output_bounds": [
+              2138,
+              806,
+              28,
+              29
+            ],
+            "peers": 35,
+            "group": 6
+          },
+          "finalPredictionIndex": 430
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-044",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1181.813,
+        28.56100000000015,
+        66.644
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2182,
+          1224,
+          158,
+          82
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.029575327446626793,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-044",
+        "truth_index": 37,
+        "bounds_pixels": [
+          2170,
+          1181,
+          30,
+          68
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-135",
+      "category": "occupancy_after_accepted_candidate",
+      "baseline_gate": "accepted",
+      "reference_bounds": [
+        2565.982,
+        943.797,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 372,
+        "truth_id": "region-135",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2566,
+          943,
+          29,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7758620689655172
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8037037037037037,
+        "reason": "accepted",
+        "output_bounds": [
+          2566,
+          944,
+          29,
+          57
+        ],
+        "peers": 47,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9687497672350361,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 374,
+          "boundsPixels": [
+            2566,
+            944,
+            29,
+            57
+          ],
+          "peerCount": 47,
+          "sourceEvidence": {
+            "bounds": [
+              2566,
+              943,
+              29,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7758620689655172
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8037037037037037,
+            "reason": "accepted",
+            "output_bounds": [
+              2566,
+              944,
+              29,
+              57
+            ],
+            "peers": 47,
+            "group": 8
+          },
+          "finalPredictionIndex": 372
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-161",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2727.826,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2728,
+          1305,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5488,
+        "reason": "interior_partition"
+      },
+      "proposal_bbox_iou": 0.949028500541041,
+      "current_candidate_stage": "interior_partition",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-161",
+        "truth_index": 151,
+        "bounds_pixels": [
+          2727,
+          1305,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-162",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2865.869,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 379,
+        "truth_id": "region-162",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1305,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.6551724137931034
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.544,
+        "reason": "accepted",
+        "output_bounds": [
+          2866,
+          1306,
+          29,
+          28
+        ],
+        "peers": 70,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9518344930082782,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 381,
+          "boundsPixels": [
+            2866,
+            1306,
+            29,
+            28
+          ],
+          "peerCount": 70,
+          "sourceEvidence": {
+            "bounds": [
+              2866,
+              1305,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.6551724137931034
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.544,
+            "reason": "accepted",
+            "output_bounds": [
+              2866,
+              1306,
+              29,
+              28
+            ],
+            "peers": 70,
+            "group": 6
+          },
+          "finalPredictionIndex": 379
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-178",
+      "category": "source_corners",
+      "baseline_gate": "source_corners",
+      "reference_bounds": [
+        3075.314,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          3075,
+          1305,
+          28,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.43333333333333335,
+        "reason": "interior_partition"
+      },
+      "proposal_bbox_iou": 0.9356494019710299,
+      "current_candidate_stage": "interior_partition",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-178",
+        "truth_index": 168,
+        "bounds_pixels": [
+          3075,
+          1305,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-187",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        3394.241,
+        1115.168,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 433,
+        "truth_id": "region-187",
+        "iou": 0.9322235434007135
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          1115,
+          28,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.4816666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          3394,
+          1115,
+          28,
+          29
+        ],
+        "peers": 64,
+        "group": 4
+      },
+      "proposal_bbox_iou": 0.9496301026316807,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 435,
+          "boundsPixels": [
+            3394,
+            1115,
+            28,
+            28
+          ],
+          "peerCount": 64,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            3394,
+            1115,
+            28,
+            29
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              3394,
+              1115,
+              28,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.9655172413793104,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.4816666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              3394,
+              1115,
+              28,
+              29
+            ],
+            "peers": 64,
+            "group": 4
+          },
+          "finalPredictionIndex": 433
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-189",
+      "category": "short_tick_stems",
+      "baseline_gate": "short_tick_stems",
+      "reference_bounds": [
+        3394.241,
+        1172.292,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 391,
+        "truth_id": "region-189",
+        "iou": 0.8989298454221165
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          1172,
+          28,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.5862068965517241,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.72,
+        "reason": "accepted",
+        "output_bounds": [
+          3395,
+          1173,
+          27,
+          28
+        ],
+        "peers": 58,
+        "group": 2
+      },
+      "proposal_bbox_iou": 0.9496301026316807,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 393,
+          "boundsPixels": [
+            3395,
+            1173,
+            27,
+            28
+          ],
+          "peerCount": 58,
+          "sourceEvidence": {
+            "bounds": [
+              3394,
+              1172,
+              28,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.5862068965517241,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.72,
+            "reason": "accepted",
+            "output_bounds": [
+              3395,
+              1173,
+              27,
+              28
+            ],
+            "peers": 58,
+            "group": 2
+          },
+          "finalPredictionIndex": 391
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-194",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        3318.079,
+        1248.457,
+        28.560999999999694,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 387,
+        "truth_id": "region-194",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3318,
+          1248,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 6.0,
+        "white_fraction": 0.4496,
+        "reason": "accepted",
+        "output_bounds": [
+          3318,
+          1249,
+          29,
+          28
+        ],
+        "peers": 63,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9687169322690129,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 389,
+          "boundsPixels": [
+            3318,
+            1249,
+            29,
+            28
+          ],
+          "peerCount": 63,
+          "sourceEvidence": {
+            "bounds": [
+              3318,
+              1248,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 6.0,
+            "white_fraction": 0.4496,
+            "reason": "accepted",
+            "output_bounds": [
+              3318,
+              1249,
+              29,
+              28
+            ],
+            "peers": 63,
+            "group": 5
+          },
+          "finalPredictionIndex": 387
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-196",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        3103.874,
+        1334.143,
+        28.56100000000015,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 432,
+        "truth_id": "region-196",
+        "iou": 0.901072705601907
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3104,
+          1335,
+          29,
+          28
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8571428571428571
+        ],
+        "caption_height": 4.5,
+        "white_fraction": 0.7833333333333333,
+        "reason": "accepted",
+        "output_bounds": [
+          3104,
+          1335,
+          29,
+          28
+        ],
+        "peers": 77,
+        "group": 3
+      },
+      "proposal_bbox_iou": 0.9378833998297172,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 434,
+          "boundsPixels": [
+            3104,
+            1335,
+            29,
+            27
+          ],
+          "peerCount": 77,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            3104,
+            1335,
+            29,
+            28
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              3104,
+              1335,
+              29,
+              28
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8571428571428571
+            ],
+            "caption_height": 4.5,
+            "white_fraction": 0.7833333333333333,
+            "reason": "accepted",
+            "output_bounds": [
+              3104,
+              1335,
+              29,
+              28
+            ],
+            "peers": 77,
+            "group": 3
+          },
+          "finalPredictionIndex": 432
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-202",
+      "category": "occupancy_after_accepted_candidate",
+      "baseline_gate": "accepted",
+      "reference_bounds": [
+        2456.499,
+        943.797,
+        28.56100000000015,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 371,
+        "truth_id": "region-202",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2456,
+          943,
+          29,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7413793103448276
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8125925925925926,
+        "reason": "accepted",
+        "output_bounds": [
+          2457,
+          944,
+          28,
+          57
+        ],
+        "peers": 48,
+        "group": 3
+      },
+      "proposal_bbox_iou": 0.9659811424453938,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 373,
+          "boundsPixels": [
+            2457,
+            944,
+            28,
+            57
+          ],
+          "peerCount": 48,
+          "sourceEvidence": {
+            "bounds": [
+              2456,
+              943,
+              29,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7413793103448276
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8125925925925926,
+            "reason": "accepted",
+            "output_bounds": [
+              2457,
+              944,
+              28,
+              57
+            ],
+            "peers": 48,
+            "group": 3
+          },
+          "finalPredictionIndex": 371
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-206",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2727.826,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2728,
+          858,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7586206896551724,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.544,
+        "reason": "accepted",
+        "output_bounds": [
+          2728,
+          858,
+          29,
+          29
+        ],
+        "peers": 49,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9583804806041137,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-206",
+        "truth_index": 196,
+        "bounds_pixels": [
+          2727,
+          858,
+          30,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.017543859649122806,
+        "union_prediction_coverage": 0.034482758620689655,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 140,
+            "iou": 0.017543859649122806,
+            "truth_fraction": 0.034482758620689655,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      },
+      "single_candidate_append_probe": {
+        "input": "captured pre-detail stage; no other new detail candidates",
+        "added": 0,
+        "blocked": 1,
+        "source_edge_collision_retry": true
+      }
+    },
+    {
+      "truth_id": "region-209",
+      "category": "source_corners",
+      "baseline_gate": "source_corners",
+      "reference_bounds": [
+        2565.982,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 383,
+        "truth_id": "region-209",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2566,
+          858,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7241379310344828
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5072,
+        "reason": "accepted",
+        "output_bounds": [
+          2566,
+          858,
+          29,
+          29
+        ],
+        "peers": 45,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9687497672350361,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 385,
+          "boundsPixels": [
+            2566,
+            858,
+            29,
+            29
+          ],
+          "peerCount": 45,
+          "sourceEvidence": {
+            "bounds": [
+              2566,
+              858,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7241379310344828
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5072,
+            "reason": "accepted",
+            "output_bounds": [
+              2566,
+              858,
+              29,
+              29
+            ],
+            "peers": 45,
+            "group": 5
+          },
+          "finalPredictionIndex": 383
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-212",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2537.421,
+        915.235,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 381,
+        "truth_id": "region-212",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2537,
+          915,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.592,
+        "reason": "accepted",
+        "output_bounds": [
+          2538,
+          915,
+          28,
+          29
+        ],
+        "peers": 47,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.9699872556480437,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 383,
+          "boundsPixels": [
+            2538,
+            915,
+            28,
+            29
+          ],
+          "peerCount": 47,
+          "sourceEvidence": {
+            "bounds": [
+              2537,
+              915,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.7931034482758621,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.592,
+            "reason": "accepted",
+            "output_bounds": [
+              2538,
+              915,
+              28,
+              29
+            ],
+            "peers": 47,
+            "group": 9
+          },
+          "finalPredictionIndex": 381
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-214",
+      "category": "occupancy_after_accepted_candidate",
+      "baseline_gate": "accepted",
+      "reference_bounds": [
+        2537.421,
+        972.359,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 382,
+        "truth_id": "region-214",
+        "iou": 0.9322235434007135
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2537,
+          972,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.896551724137931,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7632,
+        "reason": "accepted",
+        "output_bounds": [
+          2538,
+          973,
+          28,
+          28
+        ],
+        "peers": 47,
+        "group": 4
+      },
+      "proposal_bbox_iou": 0.9699872556480437,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 384,
+          "boundsPixels": [
+            2538,
+            973,
+            28,
+            28
+          ],
+          "peerCount": 47,
+          "sourceEvidence": {
+            "bounds": [
+              2538,
+              972,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.8620689655172413,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7648,
+            "reason": "accepted",
+            "output_bounds": [
+              2538,
+              973,
+              28,
+              28
+            ],
+            "peers": 47,
+            "group": 4
+          },
+          "finalPredictionIndex": 382
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-216",
+      "category": "source_corners",
+      "baseline_gate": "source_corners",
+      "reference_bounds": [
+        2999.152,
+        886.673,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 386,
+        "truth_id": "region-216",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2999,
+          886,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7241379310344828
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6128,
+        "reason": "accepted",
+        "output_bounds": [
+          2999,
+          887,
+          29,
+          28
+        ],
+        "peers": 82,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9543565523935242,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 388,
+          "boundsPixels": [
+            2999,
+            887,
+            29,
+            28
+          ],
+          "peerCount": 82,
+          "sourceEvidence": {
+            "bounds": [
+              2999,
+              886,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7241379310344828
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6128,
+            "reason": "accepted",
+            "output_bounds": [
+              2999,
+              887,
+              29,
+              28
+            ],
+            "peers": 82,
+            "group": 6
+          },
+          "finalPredictionIndex": 386
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-225",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        3289.519,
+        972.359,
+        28.5600000000004,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          3289,
+          972,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "caption_height": 5.5,
+        "white_fraction": 0.4288,
+        "reason": "interior_partition"
+      },
+      "proposal_bbox_iou": 0.9646820634025022,
+      "current_candidate_stage": "interior_partition",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-225",
+        "truth_index": 215,
+        "bounds_pixels": [
+          3289,
+          972,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-226",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        3394.241,
+        886.673,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 388,
+        "truth_id": "region-226",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          886,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7241379310344828,
+          1.0
+        ],
+        "caption_height": 5.5,
+        "white_fraction": 0.5952,
+        "reason": "accepted",
+        "output_bounds": [
+          3395,
+          887,
+          28,
+          28
+        ],
+        "peers": 50,
+        "group": 4
+      },
+      "proposal_bbox_iou": 0.9543897036662272,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 390,
+          "boundsPixels": [
+            3395,
+            887,
+            28,
+            28
+          ],
+          "peerCount": 50,
+          "sourceEvidence": {
+            "bounds": [
+              3394,
+              886,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.7241379310344828,
+              1.0
+            ],
+            "caption_height": 5.5,
+            "white_fraction": 0.5952,
+            "reason": "accepted",
+            "output_bounds": [
+              3395,
+              887,
+              28,
+              28
+            ],
+            "peers": 50,
+            "group": 4
+          },
+          "finalPredictionIndex": 388
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-230",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        3422.802,
+        915.235,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 389,
+        "truth_id": "region-230",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3423,
+          915,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8275862068965517
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.552,
+        "reason": "accepted",
+        "output_bounds": [
+          3423,
+          915,
+          29,
+          29
+        ],
+        "peers": 47,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9567948927539743,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 391,
+          "boundsPixels": [
+            3423,
+            915,
+            29,
+            29
+          ],
+          "peerCount": 47,
+          "sourceEvidence": {
+            "bounds": [
+              3423,
+              915,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8275862068965517
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.552,
+            "reason": "accepted",
+            "output_bounds": [
+              3423,
+              915,
+              29,
+              29
+            ],
+            "peers": 47,
+            "group": 5
+          },
+          "finalPredictionIndex": 389
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-231",
+      "category": "reference_review_stage",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        944.876,
+        1293.204,
+        244.00299999999993,
+        161.8510000000001
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          945,
+          1293,
+          244,
+          136
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.8371887016805513,
+      "current_candidate_stage": "detail_size",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-231",
+        "truth_index": 221,
+        "bounds_pixels": [
+          944,
+          1293,
+          245,
+          163
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.04144823066841415,
+        "union_prediction_coverage": 0.04144823066841415,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 18,
+            "iou": 0.04144823066841415,
+            "truth_fraction": 0.04144823066841415,
+            "prediction_fraction": 1.0,
+            "substantial_truth_count": 0
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-234",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        549.756,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 408,
+        "truth_id": "region-234",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          848,
+          20,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.48828125,
+        "reason": "accepted",
+        "output_bounds": [
+          550,
+          849,
+          19,
+          19
+        ],
+        "peers": 46,
+        "group": 12
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 410,
+          "boundsPixels": [
+            550,
+            849,
+            19,
+            19
+          ],
+          "peerCount": 46,
+          "sourceEvidence": {
+            "bounds": [
+              549,
+              848,
+              20,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.48828125,
+            "reason": "accepted",
+            "output_bounds": [
+              550,
+              849,
+              19,
+              19
+            ],
+            "peers": 46,
+            "group": 12
+          },
+          "finalPredictionIndex": 408
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-238",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        606.877,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 409,
+        "truth_id": "region-238",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          848,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7041666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          607,
+          849,
+          19,
+          19
+        ],
+        "peers": 47,
+        "group": 12
+      },
+      "proposal_bbox_iou": 0.9421345222031942,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 411,
+          "boundsPixels": [
+            607,
+            849,
+            19,
+            19
+          ],
+          "peerCount": 47,
+          "sourceEvidence": {
+            "bounds": [
+              607,
+              848,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7041666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              607,
+              849,
+              19,
+              19
+            ],
+            "peers": 47,
+            "group": 12
+          },
+          "finalPredictionIndex": 409
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-239",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        625.918,
+        848.591,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 436,
+        "truth_id": "region-239",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          848,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6833333333333333,
+        "reason": "accepted",
+        "output_bounds": [
+          626,
+          849,
+          19,
+          19
+        ],
+        "peers": 49,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.946058259431411,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 438,
+          "boundsPixels": [
+            626,
+            849,
+            19,
+            18
+          ],
+          "peerCount": 49,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            626,
+            849,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              626,
+              848,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6833333333333333,
+            "reason": "accepted",
+            "output_bounds": [
+              626,
+              849,
+              19,
+              19
+            ],
+            "peers": 49,
+            "group": 9
+          },
+          "finalPredictionIndex": 436
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-240",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        644.958,
+        848.591,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 393,
+        "truth_id": "region-240",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          848,
+          38,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6231617647058824,
+        "reason": "accepted",
+        "output_bounds": [
+          645,
+          849,
+          38,
+          19
+        ],
+        "peers": 53,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9501218514683144,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 395,
+          "boundsPixels": [
+            645,
+            849,
+            38,
+            19
+          ],
+          "peerCount": 53,
+          "sourceEvidence": {
+            "bounds": [
+              645,
+              848,
+              38,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6231617647058824,
+            "reason": "accepted",
+            "output_bounds": [
+              645,
+              849,
+              38,
+              19
+            ],
+            "peers": 53,
+            "group": 8
+          },
+          "finalPredictionIndex": 393
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-241",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        606.877,
+        867.632,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 410,
+        "truth_id": "region-241",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          606,
+          867,
+          20,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.95,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.578125,
+        "reason": "accepted",
+        "output_bounds": [
+          607,
+          868,
+          19,
+          19
+        ],
+        "peers": 52,
+        "group": 16
+      },
+      "proposal_bbox_iou": 0.9063992025000053,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 412,
+          "boundsPixels": [
+            607,
+            868,
+            19,
+            19
+          ],
+          "peerCount": 52,
+          "sourceEvidence": {
+            "bounds": [
+              606,
+              867,
+              20,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.95,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.578125,
+            "reason": "accepted",
+            "output_bounds": [
+              607,
+              868,
+              19,
+              19
+            ],
+            "peers": 52,
+            "group": 16
+          },
+          "finalPredictionIndex": 410
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-243",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        644.958,
+        867.632,
+        38.08100000000002,
+        19.041000000000054
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 394,
+        "truth_id": "region-243",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          867,
+          38,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.85
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7426470588235294,
+        "reason": "accepted",
+        "output_bounds": [
+          645,
+          868,
+          38,
+          19
+        ],
+        "peers": 58,
+        "group": 11
+      },
+      "proposal_bbox_iou": 0.9501218514683201,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 396,
+          "boundsPixels": [
+            645,
+            868,
+            38,
+            19
+          ],
+          "peerCount": 58,
+          "sourceEvidence": {
+            "bounds": [
+              645,
+              867,
+              38,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.85
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7426470588235294,
+            "reason": "accepted",
+            "output_bounds": [
+              645,
+              868,
+              38,
+              19
+            ],
+            "peers": 58,
+            "group": 11
+          },
+          "finalPredictionIndex": 394
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-249",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        549.756,
+        943.797,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 411,
+        "truth_id": "region-249",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          943,
+          20,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5390625,
+        "reason": "accepted",
+        "output_bounds": [
+          550,
+          944,
+          19,
+          19
+        ],
+        "peers": 67,
+        "group": 7
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 413,
+          "boundsPixels": [
+            550,
+            944,
+            19,
+            19
+          ],
+          "peerCount": 67,
+          "sourceEvidence": {
+            "bounds": [
+              549,
+              943,
+              20,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5390625,
+            "reason": "accepted",
+            "output_bounds": [
+              550,
+              944,
+              19,
+              19
+            ],
+            "peers": 67,
+            "group": 7
+          },
+          "finalPredictionIndex": 411
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-250",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        606.877,
+        924.756,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 420,
+        "truth_id": "region-250",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          924,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6958333333333333,
+        "reason": "accepted",
+        "output_bounds": [
+          607,
+          925,
+          19,
+          19
+        ],
+        "peers": 58,
+        "group": 14
+      },
+      "proposal_bbox_iou": 0.9421345222032,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 422,
+          "boundsPixels": [
+            607,
+            925,
+            19,
+            19
+          ],
+          "peerCount": 58,
+          "sourceEvidence": {
+            "bounds": [
+              607,
+              924,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6958333333333333,
+            "reason": "accepted",
+            "output_bounds": [
+              607,
+              925,
+              19,
+              19
+            ],
+            "peers": 58,
+            "group": 14
+          },
+          "finalPredictionIndex": 420
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-251",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        625.918,
+        924.756,
+        19.039999999999964,
+        19.041000000000054
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 437,
+        "truth_id": "region-251",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          924,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6916666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          626,
+          925,
+          19,
+          19
+        ],
+        "peers": 60,
+        "group": 10
+      },
+      "proposal_bbox_iou": 0.946058259431416,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 439,
+          "boundsPixels": [
+            626,
+            925,
+            19,
+            18
+          ],
+          "peerCount": 60,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            626,
+            925,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              626,
+              924,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6916666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              626,
+              925,
+              19,
+              19
+            ],
+            "peers": 60,
+            "group": 10
+          },
+          "finalPredictionIndex": 437
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-265",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        644.958,
+        1096.127,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 398,
+        "truth_id": "region-265",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1096,
+          38,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8947368421052632
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.711764705882353,
+        "reason": "accepted",
+        "output_bounds": [
+          645,
+          1096,
+          38,
+          19
+        ],
+        "peers": 97,
+        "group": 20
+      },
+      "proposal_bbox_iou": 0.9825293038035348,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 400,
+          "boundsPixels": [
+            645,
+            1096,
+            38,
+            19
+          ],
+          "peerCount": 97,
+          "sourceEvidence": {
+            "bounds": [
+              645,
+              1096,
+              38,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8947368421052632
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.711764705882353,
+            "reason": "accepted",
+            "output_bounds": [
+              645,
+              1096,
+              38,
+              19
+            ],
+            "peers": 97,
+            "group": 20
+          },
+          "finalPredictionIndex": 398
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-270",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        606.877,
+        1096.127,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 413,
+        "truth_id": "region-270",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          1096,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.8947368421052632,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5911111111111111,
+        "reason": "accepted",
+        "output_bounds": [
+          607,
+          1096,
+          19,
+          19
+        ],
+        "peers": 92,
+        "group": 25
+      },
+      "proposal_bbox_iou": 0.9741328001379034,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 415,
+          "boundsPixels": [
+            607,
+            1096,
+            19,
+            19
+          ],
+          "peerCount": 92,
+          "sourceEvidence": {
+            "bounds": [
+              607,
+              1096,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.8947368421052632,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5911111111111111,
+            "reason": "accepted",
+            "output_bounds": [
+              607,
+              1096,
+              19,
+              19
+            ],
+            "peers": 92,
+            "group": 25
+          },
+          "finalPredictionIndex": 413
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-271",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        625.918,
+        1096.127,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 423,
+        "truth_id": "region-271",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1096,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6888888888888889,
+        "reason": "accepted",
+        "output_bounds": [
+          626,
+          1096,
+          19,
+          19
+        ],
+        "peers": 94,
+        "group": 19
+      },
+      "proposal_bbox_iou": 0.9782582301733554,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 425,
+          "boundsPixels": [
+            626,
+            1096,
+            19,
+            19
+          ],
+          "peerCount": 94,
+          "sourceEvidence": {
+            "bounds": [
+              626,
+              1096,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6888888888888889,
+            "reason": "accepted",
+            "output_bounds": [
+              626,
+              1096,
+              19,
+              19
+            ],
+            "peers": 94,
+            "group": 19
+          },
+          "finalPredictionIndex": 423
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-273",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        606.877,
+        1115.168,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 405,
+        "truth_id": "region-273",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          1115,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5066666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          607,
+          1115,
+          19,
+          19
+        ],
+        "peers": 89,
+        "group": 17
+      },
+      "proposal_bbox_iou": 0.969913639179824,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 407,
+          "boundsPixels": [
+            607,
+            1115,
+            19,
+            19
+          ],
+          "peerCount": 89,
+          "sourceEvidence": {
+            "bounds": [
+              607,
+              1115,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5066666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              607,
+              1115,
+              19,
+              19
+            ],
+            "peers": 89,
+            "group": 17
+          },
+          "finalPredictionIndex": 405
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-274",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        625.918,
+        1115.168,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 414,
+        "truth_id": "region-274",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1115,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.72,
+        "reason": "accepted",
+        "output_bounds": [
+          626,
+          1115,
+          19,
+          19
+        ],
+        "peers": 91,
+        "group": 13
+      },
+      "proposal_bbox_iou": 0.9740123866194639,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 416,
+          "boundsPixels": [
+            626,
+            1115,
+            19,
+            19
+          ],
+          "peerCount": 91,
+          "sourceEvidence": {
+            "bounds": [
+              626,
+              1115,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.72,
+            "reason": "accepted",
+            "output_bounds": [
+              626,
+              1115,
+              19,
+              19
+            ],
+            "peers": 91,
+            "group": 13
+          },
+          "finalPredictionIndex": 414
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-275",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        644.958,
+        1019.962,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 415,
+        "truth_id": "region-275",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1020,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.68,
+        "reason": "accepted",
+        "output_bounds": [
+          645,
+          1020,
+          19,
+          19
+        ],
+        "peers": 84,
+        "group": 12
+      },
+      "proposal_bbox_iou": 0.9955935605601725,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 417,
+          "boundsPixels": [
+            645,
+            1020,
+            19,
+            19
+          ],
+          "peerCount": 84,
+          "sourceEvidence": {
+            "bounds": [
+              645,
+              1020,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.68,
+            "reason": "accepted",
+            "output_bounds": [
+              645,
+              1020,
+              19,
+              19
+            ],
+            "peers": 84,
+            "group": 12
+          },
+          "finalPredictionIndex": 415
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-288",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        549.756,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 412,
+        "truth_id": "region-288",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          1324,
+          20,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.578125,
+        "reason": "accepted",
+        "output_bounds": [
+          550,
+          1325,
+          19,
+          19
+        ],
+        "peers": 65,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 414,
+          "boundsPixels": [
+            550,
+            1325,
+            19,
+            19
+          ],
+          "peerCount": 65,
+          "sourceEvidence": {
+            "bounds": [
+              549,
+              1324,
+              20,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.578125,
+            "reason": "accepted",
+            "output_bounds": [
+              550,
+              1325,
+              19,
+              19
+            ],
+            "peers": 65,
+            "group": 8
+          },
+          "finalPredictionIndex": 412
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-289",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        492.635,
+        1343.664,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          507,
+          1343,
+          24,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.6,
+          1.0
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.5992859908576352,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-289",
+        "truth_index": 279,
+        "bounds_pixels": [
+          492,
+          1343,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-291",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        549.756,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          1343,
+          20,
+          13
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.6059014975640202,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-291",
+        "truth_index": 281,
+        "bounds_pixels": [
+          549,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-294",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        663.999,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 421,
+        "truth_id": "region-294",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1419,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7791666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          664,
+          1420,
+          19,
+          19
+        ],
+        "peers": 59,
+        "group": 11
+      },
+      "proposal_bbox_iou": 0.9501456081552742,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 423,
+          "boundsPixels": [
+            664,
+            1420,
+            19,
+            19
+          ],
+          "peerCount": 59,
+          "sourceEvidence": {
+            "bounds": [
+              664,
+              1419,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7791666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              664,
+              1420,
+              19,
+              19
+            ],
+            "peers": 59,
+            "group": 11
+          },
+          "finalPredictionIndex": 421
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-300",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        721.12,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1254,
+          19,
+          14
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.0152788865884202,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-300",
+        "truth_index": 290,
+        "bounds_pixels": [
+          721,
+          1267,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02631578947368421,
+        "union_prediction_coverage": 0.05,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 198,
+            "iou": 0.02631578947368421,
+            "truth_fraction": 0.05,
+            "prediction_fraction": 0.05263157894736842,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-304",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        721.12,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1045,
+          76,
+          401
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.011794794147917691,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-304",
+        "truth_index": 294,
+        "bounds_pixels": [
+          721,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-306",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        721.12,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 422,
+        "truth_id": "region-306",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1419,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6791666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          721,
+          1420,
+          19,
+          19
+        ],
+        "peers": 59,
+        "group": 11
+      },
+      "proposal_bbox_iou": 0.9385127489462363,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 424,
+          "boundsPixels": [
+            721,
+            1420,
+            19,
+            19
+          ],
+          "peerCount": 59,
+          "sourceEvidence": {
+            "bounds": [
+              721,
+              1419,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6791666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              721,
+              1420,
+              19,
+              19
+            ],
+            "peers": 59,
+            "group": 11
+          },
+          "finalPredictionIndex": 422
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-307",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        740.16,
+        1419.829,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 440,
+        "truth_id": "region-307",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          740,
+          1419,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6916666666666667,
+        "reason": "accepted",
+        "output_bounds": [
+          740,
+          1420,
+          19,
+          19
+        ],
+        "peers": 59,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9346195415035669,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 442,
+          "boundsPixels": [
+            740,
+            1420,
+            19,
+            18
+          ],
+          "peerCount": 59,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            740,
+            1420,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              740,
+              1419,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6916666666666667,
+            "reason": "accepted",
+            "output_bounds": [
+              740,
+              1420,
+              19,
+              19
+            ],
+            "peers": 59,
+            "group": 8
+          },
+          "finalPredictionIndex": 440
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-308",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        721.12,
+        1438.87,
+        19.039999999999964,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 407,
+        "truth_id": "region-308",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1439,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5688888888888889,
+        "reason": "accepted",
+        "output_bounds": [
+          721,
+          1439,
+          19,
+          19
+        ],
+        "peers": 51,
+        "group": 13
+      },
+      "proposal_bbox_iou": 0.9741848425171917,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 409,
+          "boundsPixels": [
+            721,
+            1439,
+            19,
+            19
+          ],
+          "peerCount": 51,
+          "sourceEvidence": {
+            "bounds": [
+              721,
+              1439,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5688888888888889,
+            "reason": "accepted",
+            "output_bounds": [
+              721,
+              1439,
+              19,
+              19
+            ],
+            "peers": 51,
+            "group": 13
+          },
+          "finalPredictionIndex": 407
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-309",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        740.16,
+        1438.87,
+        19.041000000000054,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 435,
+        "truth_id": "region-309",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          740,
+          1439,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.52,
+        "reason": "accepted",
+        "output_bounds": [
+          740,
+          1439,
+          19,
+          19
+        ],
+        "peers": 51,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.9700683197373914,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 437,
+          "boundsPixels": [
+            740,
+            1439,
+            18,
+            19
+          ],
+          "peerCount": 51,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            740,
+            1439,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              740,
+              1439,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.52,
+            "reason": "accepted",
+            "output_bounds": [
+              740,
+              1439,
+              19,
+              19
+            ],
+            "peers": 51,
+            "group": 9
+          },
+          "finalPredictionIndex": 435
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-311",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        759.201,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          759,
+          1267,
+          20,
+          13
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.6190004410675491,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-311",
+        "truth_index": 301,
+        "bounds_pixels": [
+          759,
+          1267,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02564102564102564,
+        "union_prediction_coverage": 0.05,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 199,
+            "iou": 0.02564102564102564,
+            "truth_fraction": 0.05,
+            "prediction_fraction": 0.05,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-313",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        759.201,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          759,
+          1347,
+          20,
+          16
+        ],
+        "source_edge_support": [
+          0.95,
+          1.0,
+          1.0,
+          0.875
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.7796860554763767,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-313",
+        "truth_index": 303,
+        "bounds_pixels": [
+          759,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-314",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        759.201,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 434,
+        "truth_id": "region-314",
+        "iou": 0.9023746701846965
+      },
+      "nearest_proposal": {
+        "bounds": [
+          759,
+          1419,
+          20,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.46875,
+        "reason": "accepted",
+        "output_bounds": [
+          759,
+          1420,
+          20,
+          19
+        ],
+        "peers": 59,
+        "group": 11
+      },
+      "proposal_bbox_iou": 0.9063515999999956,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 436,
+          "boundsPixels": [
+            759,
+            1420,
+            20,
+            18
+          ],
+          "peerCount": 59,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            759,
+            1420,
+            20,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              759,
+              1419,
+              20,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.46875,
+            "reason": "accepted",
+            "output_bounds": [
+              759,
+              1420,
+              20,
+              19
+            ],
+            "peers": 59,
+            "group": 11
+          },
+          "finalPredictionIndex": 434
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-317",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        816.322,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          816,
+          1324,
+          20,
+          10
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.4649525349484694,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-317",
+        "truth_index": 307,
+        "bounds_pixels": [
+          816,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-318",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        816.322,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          816,
+          1342,
+          20,
+          21
+        ],
+        "source_edge_support": [
+          0.85,
+          1.0,
+          0.9523809523809523,
+          1.0
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.8632373357142854,
+      "current_candidate_stage": "source_edges",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-318",
+        "truth_index": 308,
+        "bounds_pixels": [
+          816,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-322",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        835.363,
+        1343.664,
+        38.080999999999904,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          846,
+          1343,
+          28,
+          13
+        ],
+        "reason": "shallow_without_structure"
+      },
+      "proposal_bbox_iou": 0.45106744538847016,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-322",
+        "truth_index": 312,
+        "bounds_pixels": [
+          835,
+          1343,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-323",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        911.524,
+        1419.829,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 395,
+        "truth_id": "region-323",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          911,
+          1419,
+          39,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7517857142857143,
+        "reason": "accepted",
+        "output_bounds": [
+          912,
+          1420,
+          38,
+          19
+        ],
+        "peers": 22,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9296157961538437,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 397,
+          "boundsPixels": [
+            912,
+            1420,
+            38,
+            19
+          ],
+          "peerCount": 22,
+          "sourceEvidence": {
+            "bounds": [
+              911,
+              1419,
+              39,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7517857142857143,
+            "reason": "accepted",
+            "output_bounds": [
+              912,
+              1420,
+              38,
+              19
+            ],
+            "peers": 22,
+            "group": 5
+          },
+          "finalPredictionIndex": 395
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-324",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        911.524,
+        1438.87,
+        38.08100000000002,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 392,
+        "truth_id": "region-324",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          911,
+          1439,
+          39,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6933333333333334,
+        "reason": "accepted",
+        "output_bounds": [
+          912,
+          1439,
+          38,
+          19
+        ],
+        "peers": 20,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.965412265341508,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 394,
+          "boundsPixels": [
+            912,
+            1439,
+            38,
+            19
+          ],
+          "peerCount": 20,
+          "sourceEvidence": {
+            "bounds": [
+              911,
+              1439,
+              39,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6933333333333334,
+            "reason": "accepted",
+            "output_bounds": [
+              912,
+              1439,
+              38,
+              19
+            ],
+            "peers": 20,
+            "group": 9
+          },
+          "finalPredictionIndex": 392
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-325",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        721.12,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 416,
+        "truth_id": "region-325",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1020,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6666666666666666,
+        "reason": "accepted",
+        "output_bounds": [
+          721,
+          1020,
+          19,
+          19
+        ],
+        "peers": 86,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9832777005160719,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 418,
+          "boundsPixels": [
+            721,
+            1020,
+            19,
+            19
+          ],
+          "peerCount": 86,
+          "sourceEvidence": {
+            "bounds": [
+              721,
+              1020,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6666666666666666,
+            "reason": "accepted",
+            "output_bounds": [
+              721,
+              1020,
+              19,
+              19
+            ],
+            "peers": 86,
+            "group": 8
+          },
+          "finalPredictionIndex": 416
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-327",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        721.12,
+        1039.003,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 406,
+        "truth_id": "region-327",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1039,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6666666666666666,
+        "reason": "accepted",
+        "output_bounds": [
+          721,
+          1039,
+          19,
+          19
+        ],
+        "peers": 86,
+        "group": 10
+      },
+      "proposal_bbox_iou": 0.9829185451911393,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 408,
+          "boundsPixels": [
+            721,
+            1039,
+            19,
+            19
+          ],
+          "peerCount": 86,
+          "sourceEvidence": {
+            "bounds": [
+              721,
+              1039,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6666666666666666,
+            "reason": "accepted",
+            "output_bounds": [
+              721,
+              1039,
+              19,
+              19
+            ],
+            "peers": 86,
+            "group": 10
+          },
+          "finalPredictionIndex": 406
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-329",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        844.883,
+        1495.994,
+        95.202,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 368,
+        "truth_id": "region-329",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          845,
+          1496,
+          95,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8476190476190476,
+        "reason": "accepted",
+        "output_bounds": [
+          845,
+          1496,
+          95,
+          19
+        ],
+        "peers": 27,
+        "group": 7
+      },
+      "proposal_bbox_iou": 0.9957295163535556,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 370,
+          "boundsPixels": [
+            845,
+            1496,
+            95,
+            19
+          ],
+          "peerCount": 27,
+          "sourceEvidence": {
+            "bounds": [
+              845,
+              1496,
+              95,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8476190476190476,
+            "reason": "accepted",
+            "output_bounds": [
+              845,
+              1496,
+              95,
+              19
+            ],
+            "peers": 27,
+            "group": 7
+          },
+          "finalPredictionIndex": 368
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-330",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        940.085,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 425,
+        "truth_id": "region-330",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          940,
+          1496,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6666666666666666,
+        "reason": "accepted",
+        "output_bounds": [
+          940,
+          1496,
+          19,
+          19
+        ],
+        "peers": 11,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9868478473383949,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 427,
+          "boundsPixels": [
+            940,
+            1496,
+            19,
+            19
+          ],
+          "peerCount": 11,
+          "sourceEvidence": {
+            "bounds": [
+              940,
+              1496,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6666666666666666,
+            "reason": "accepted",
+            "output_bounds": [
+              940,
+              1496,
+              19,
+              19
+            ],
+            "peers": 11,
+            "group": 6
+          },
+          "finalPredictionIndex": 425
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-331",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        959.126,
+        1495.994,
+        19.040000000000077,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 417,
+        "truth_id": "region-331",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          958,
+          1496,
+          21,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6823529411764706,
+        "reason": "accepted",
+        "output_bounds": [
+          959,
+          1496,
+          19,
+          19
+        ],
+        "peers": 11,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9048962451008096,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 419,
+          "boundsPixels": [
+            959,
+            1496,
+            19,
+            19
+          ],
+          "peerCount": 11,
+          "sourceEvidence": {
+            "bounds": [
+              958,
+              1496,
+              21,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6823529411764706,
+            "reason": "accepted",
+            "output_bounds": [
+              959,
+              1496,
+              19,
+              19
+            ],
+            "peers": 11,
+            "group": 6
+          },
+          "finalPredictionIndex": 417
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-332",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        978.166,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 426,
+        "truth_id": "region-332",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          978,
+          1496,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8421052631578947
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5911111111111111,
+        "reason": "accepted",
+        "output_bounds": [
+          978,
+          1496,
+          19,
+          19
+        ],
+        "peers": 11,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9784867741931591,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 428,
+          "boundsPixels": [
+            978,
+            1496,
+            19,
+            19
+          ],
+          "peerCount": 11,
+          "sourceEvidence": {
+            "bounds": [
+              978,
+              1496,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8421052631578947
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5911111111111111,
+            "reason": "accepted",
+            "output_bounds": [
+              978,
+              1496,
+              19,
+              19
+            ],
+            "peers": 11,
+            "group": 6
+          },
+          "finalPredictionIndex": 426
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-353",
+      "category": "shallow_booth_below_12",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2189.933,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 429,
+        "truth_id": "region-353",
+        "iou": 0.9
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2190,
+          1248,
+          19,
+          10
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.4444444444444444,
+        "reason": "accepted",
+        "output_bounds": [
+          2190,
+          1249,
+          19,
+          9
+        ],
+        "peers": 9,
+        "group": 1
+      },
+      "proposal_bbox_iou": 0.9476155967239018,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 431,
+          "boundsPixels": [
+            2190,
+            1249,
+            19,
+            9
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              2190,
+              1248,
+              19,
+              10
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.4444444444444444,
+            "reason": "accepted",
+            "output_bounds": [
+              2190,
+              1249,
+              19,
+              9
+            ],
+            "peers": 9,
+            "group": 1
+          },
+          "finalPredictionIndex": 429
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-354",
+      "category": "shallow_booth_below_12",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 427,
+        "truth_id": "region-354",
+        "iou": 0.9
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2171,
+          1248,
+          19,
+          10
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.5111111111111111,
+        "reason": "accepted",
+        "output_bounds": [
+          2171,
+          1249,
+          19,
+          9
+        ],
+        "peers": 9,
+        "group": 1
+      },
+      "proposal_bbox_iou": 0.943635697937635,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 429,
+          "boundsPixels": [
+            2171,
+            1249,
+            19,
+            9
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              2171,
+              1248,
+              19,
+              10
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.5111111111111111,
+            "reason": "accepted",
+            "output_bounds": [
+              2171,
+              1249,
+              19,
+              9
+            ],
+            "peers": 9,
+            "group": 1
+          },
+          "finalPredictionIndex": 427
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-360",
+      "category": "shallow_booth_below_12",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2161.372,
+        1172.292,
+        38.08100000000013,
+        9.521000000000186
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 418,
+        "truth_id": "region-360",
+        "iou": 0.8560411311053985
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2161,
+          1172,
+          39,
+          10
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.7476190476190476,
+        "reason": "accepted",
+        "output_bounds": [
+          2162,
+          1173,
+          38,
+          9
+        ],
+        "peers": 14,
+        "group": 0
+      },
+      "proposal_bbox_iou": 0.9296646179487393,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 420,
+          "boundsPixels": [
+            2162,
+            1173,
+            38,
+            9
+          ],
+          "peerCount": 14,
+          "sourceEvidence": {
+            "bounds": [
+              2161,
+              1172,
+              39,
+              10
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.7476190476190476,
+            "reason": "accepted",
+            "output_bounds": [
+              2162,
+              1173,
+              38,
+              9
+            ],
+            "peers": 14,
+            "group": 0
+          },
+          "finalPredictionIndex": 418
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-362",
+      "category": "shallow_booth_below_12",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2161.372,
+        1343.664,
+        38.08100000000013,
+        9.519999999999982
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 419,
+        "truth_id": "region-362",
+        "iou": 0.9487179487179487
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2161,
+          1343,
+          39,
+          10
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.7428571428571429,
+        "reason": "accepted",
+        "output_bounds": [
+          2162,
+          1344,
+          38,
+          9
+        ],
+        "peers": 10,
+        "group": 3
+      },
+      "proposal_bbox_iou": 0.8955114191162852,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 421,
+          "boundsPixels": [
+            2162,
+            1344,
+            38,
+            9
+          ],
+          "peerCount": 10,
+          "sourceEvidence": {
+            "bounds": [
+              2161,
+              1343,
+              39,
+              10
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.7428571428571429,
+            "reason": "accepted",
+            "output_bounds": [
+              2162,
+              1344,
+              38,
+              9
+            ],
+            "peers": 10,
+            "group": 3
+          },
+          "finalPredictionIndex": 419
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-367",
+      "category": "shallow_booth_below_12",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1305.581,
+        19.041000000000167,
+        9.521000000000186
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 428,
+        "truth_id": "region-367",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2171,
+          1305,
+          19,
+          10
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.5444444444444444,
+        "reason": "accepted",
+        "output_bounds": [
+          2171,
+          1306,
+          18,
+          9
+        ],
+        "peers": 9,
+        "group": 2
+      },
+      "proposal_bbox_iou": 0.9241835099910102,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 430,
+          "boundsPixels": [
+            2171,
+            1306,
+            18,
+            9
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              2171,
+              1305,
+              18,
+              10
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.5119047619047619,
+            "reason": "accepted",
+            "output_bounds": [
+              2171,
+              1306,
+              18,
+              9
+            ],
+            "peers": 9,
+            "group": 2
+          },
+          "finalPredictionIndex": 428
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-376",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        858.111,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2670,
+          896,
+          10,
+          19
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.01058006068601588,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-376",
+        "truth_index": 366,
+        "bounds_pixels": [
+          2651,
+          858,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-377",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        1248.457,
+        19.039999999999964,
+        57.123999999999796
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.011029787803165924,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-377",
+        "truth_index": 367,
+        "bounds_pixels": [
+          2651,
+          1248,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-378",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        1334.143,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.01102978780316597,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-378",
+        "truth_index": 368,
+        "bounds_pixels": [
+          2651,
+          1334,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-379",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2104.251,
+        1191.334,
+        9.519999999999982,
+        171.37099999999987
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2098,
+          588,
+          242,
+          948
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.007111325801164677,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-379",
+        "truth_index": 369,
+        "bounds_pixels": [
+          2104,
+          1191,
+          10,
+          172
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-383",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1364.674,
+        1400.788,
+        28.560999999999922,
+        57.12300000000005
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 369,
+        "truth_id": "region-383",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1364,
+          1400,
+          30,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.9145299145299145,
+        "reason": "accepted",
+        "output_bounds": [
+          1365,
+          1401,
+          29,
+          57
+        ],
+        "peers": 4,
+        "group": 4
+      },
+      "proposal_bbox_iou": 0.9376379327586188,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 371,
+          "boundsPixels": [
+            1365,
+            1401,
+            29,
+            57
+          ],
+          "peerCount": 4,
+          "sourceEvidence": {
+            "bounds": [
+              1364,
+              1400,
+              30,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.9145299145299145,
+            "reason": "accepted",
+            "output_bounds": [
+              1365,
+              1401,
+              29,
+              57
+            ],
+            "peers": 4,
+            "group": 4
+          },
+          "finalPredictionIndex": 369
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-385",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        1340.874,
+        1400.788,
+        23.799999999999955,
+        57.12300000000005
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 375,
+        "truth_id": "region-385",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1400,
+          25,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.908289241622575,
+        "reason": "accepted",
+        "output_bounds": [
+          1341,
+          1401,
+          24,
+          57
+        ],
+        "peers": 4,
+        "group": 2
+      },
+      "proposal_bbox_iou": 0.9376051034482749,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 377,
+          "boundsPixels": [
+            1341,
+            1401,
+            24,
+            57
+          ],
+          "peerCount": 4,
+          "sourceEvidence": {
+            "bounds": [
+              1340,
+              1400,
+              25,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.908289241622575,
+            "reason": "accepted",
+            "output_bounds": [
+              1341,
+              1401,
+              24,
+              57
+            ],
+            "peers": 4,
+            "group": 2
+          },
+          "finalPredictionIndex": 375
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-386",
+      "category": "nonrectangular_booth",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        1154.286,
+        1400.788,
+        163.711,
+        85.68499999999995
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          1156,
+          1401,
+          162,
+          85
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.9816017874782044,
+      "current_candidate_stage": "detail_size",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-386",
+        "truth_index": 376,
+        "bounds_pixels": [
+          1154,
+          1400,
+          164,
+          87
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-387",
+      "category": "nonrectangular_booth",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        1220.244,
+        1315.102,
+        119.67800000000011,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          1221,
+          1315,
+          119,
+          57
+        ],
+        "source_edge_support": [
+          0.7478991596638656,
+          1.0,
+          0.10526315789473684,
+          1.0
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.9873577448250832,
+      "current_candidate_stage": "source_edges",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-387",
+        "truth_index": 377,
+        "bounds_pixels": [
+          1220,
+          1315,
+          120,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-388",
+      "category": "nonrectangular_booth",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        1269.712,
+        1210.375,
+        189.22399999999993,
+        76.16499999999996
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          1271,
+          1210,
+          188,
+          76
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.9810233422766869,
+      "current_candidate_stage": "detail_size",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-388",
+        "truth_index": 378,
+        "bounds_pixels": [
+          1269,
+          1210,
+          190,
+          77
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-389",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1458.925,
+        1210.375,
+        23.80100000000016,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 377,
+        "truth_id": "region-389",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1459,
+          1210,
+          24,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.8796296296296297,
+        "reason": "accepted",
+        "output_bounds": [
+          1459,
+          1211,
+          24,
+          57
+        ],
+        "peers": 9,
+        "group": 1
+      },
+      "proposal_bbox_iou": 0.9706648022899093,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 379,
+          "boundsPixels": [
+            1459,
+            1211,
+            24,
+            57
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              1459,
+              1210,
+              24,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.8796296296296297,
+            "reason": "accepted",
+            "output_bounds": [
+              1459,
+              1211,
+              24,
+              57
+            ],
+            "peers": 9,
+            "group": 1
+          },
+          "finalPredictionIndex": 377
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-390",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1458.936,
+        1267.499,
+        23.79000000000019,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 404,
+        "truth_id": "region-390",
+        "iou": 0.95
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1459,
+          1267,
+          24,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.75625,
+        "reason": "accepted",
+        "output_bounds": [
+          1459,
+          1268,
+          24,
+          19
+        ],
+        "peers": 9,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9387973438035501,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 406,
+          "boundsPixels": [
+            1459,
+            1268,
+            24,
+            19
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              1459,
+              1267,
+              24,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.75625,
+            "reason": "accepted",
+            "output_bounds": [
+              1459,
+              1268,
+              24,
+              19
+            ],
+            "peers": 9,
+            "group": 6
+          },
+          "finalPredictionIndex": 404
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-398",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1339.922,
+        1315.102,
+        57.12200000000007,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 373,
+        "truth_id": "region-398",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1315,
+          57,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.7947169811320755,
+        "reason": "accepted",
+        "output_bounds": [
+          1340,
+          1315,
+          57,
+          29
+        ],
+        "peers": 6,
+        "group": 2
+      },
+      "proposal_bbox_iou": 0.9828247334033063,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 375,
+          "boundsPixels": [
+            1340,
+            1315,
+            57,
+            29
+          ],
+          "peerCount": 6,
+          "sourceEvidence": {
+            "bounds": [
+              1340,
+              1315,
+              57,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.7947169811320755,
+            "reason": "accepted",
+            "output_bounds": [
+              1340,
+              1315,
+              57,
+              29
+            ],
+            "peers": 6,
+            "group": 2
+          },
+          "finalPredictionIndex": 373
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-404",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1397.044,
+        1315.102,
+        57.12099999999987,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 370,
+        "truth_id": "region-404",
+        "iou": 0.9827586206896551
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1397,
+          1315,
+          58,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.7229629629629629,
+        "reason": "accepted",
+        "output_bounds": [
+          1397,
+          1315,
+          58,
+          29
+        ],
+        "peers": 9,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9699702746730027,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 372,
+          "boundsPixels": [
+            1397,
+            1315,
+            58,
+            29
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              1397,
+              1315,
+              58,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.7229629629629629,
+            "reason": "accepted",
+            "output_bounds": [
+              1397,
+              1315,
+              58,
+              29
+            ],
+            "peers": 9,
+            "group": 5
+          },
+          "finalPredictionIndex": 370
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-405",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1454.165,
+        1315.102,
+        28.567999999999984,
+        28.561999999999898
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 380,
+        "truth_id": "region-405",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1454,
+          1315,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8275862068965517
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.64,
+        "reason": "accepted",
+        "output_bounds": [
+          1455,
+          1315,
+          28,
+          29
+        ],
+        "peers": 9,
+        "group": 4
+      },
+      "proposal_bbox_iou": 0.9702249892984504,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 382,
+          "boundsPixels": [
+            1455,
+            1315,
+            28,
+            29
+          ],
+          "peerCount": 9,
+          "sourceEvidence": {
+            "bounds": [
+              1454,
+              1315,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.8275862068965517
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.64,
+            "reason": "accepted",
+            "output_bounds": [
+              1455,
+              1315,
+              28,
+              29
+            ],
+            "peers": 9,
+            "group": 4
+          },
+          "finalPredictionIndex": 380
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-406",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1339.922,
+        1343.664,
+        114.24299999999994,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 366,
+        "truth_id": "region-406",
+        "iou": 0.9571214392803599
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1343,
+          115,
+          30
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.8811503811503811,
+        "reason": "accepted",
+        "output_bounds": [
+          1340,
+          1344,
+          115,
+          29
+        ],
+        "peers": 7,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9445438959724596,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 368,
+          "boundsPixels": [
+            1340,
+            1344,
+            115,
+            29
+          ],
+          "peerCount": 7,
+          "sourceEvidence": {
+            "bounds": [
+              1340,
+              1343,
+              115,
+              30
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.8811503811503811,
+            "reason": "accepted",
+            "output_bounds": [
+              1340,
+              1344,
+              115,
+              29
+            ],
+            "peers": 7,
+            "group": 8
+          },
+          "finalPredictionIndex": 366
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-407",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1454.165,
+        1343.664,
+        28.567999999999984,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 378,
+        "truth_id": "region-407",
+        "iou": 0.9333333333333333
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1454,
+          1343,
+          29,
+          30
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "white_fraction": 0.8061538461538461,
+        "reason": "accepted",
+        "output_bounds": [
+          1455,
+          1344,
+          28,
+          29
+        ],
+        "peers": 7,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9378841563218427,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 380,
+          "boundsPixels": [
+            1455,
+            1344,
+            28,
+            29
+          ],
+          "peerCount": 7,
+          "sourceEvidence": {
+            "bounds": [
+              1454,
+              1343,
+              29,
+              30
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.0,
+            "white_fraction": 0.8061538461538461,
+            "reason": "accepted",
+            "output_bounds": [
+              1455,
+              1344,
+              28,
+              29
+            ],
+            "peers": 7,
+            "group": 5
+          },
+          "finalPredictionIndex": 378
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-408",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        797.282,
+        1019.962,
+        57.12099999999998,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 367,
+        "truth_id": "region-408",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          797,
+          1020,
+          58,
+          57
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9473684210526315,
+          0.9298245614035088
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8843466107617051,
+        "reason": "accepted",
+        "output_bounds": [
+          798,
+          1020,
+          57,
+          57
+        ],
+        "peers": 57,
+        "group": 3
+      },
+      "proposal_bbox_iou": 0.982739338576498,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 369,
+          "boundsPixels": [
+            798,
+            1020,
+            57,
+            57
+          ],
+          "peerCount": 57,
+          "sourceEvidence": {
+            "bounds": [
+              797,
+              1020,
+              58,
+              57
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              0.9473684210526315,
+              0.9298245614035088
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8843466107617051,
+            "reason": "accepted",
+            "output_bounds": [
+              798,
+              1020,
+              57,
+              57
+            ],
+            "peers": 57,
+            "group": 3
+          },
+          "finalPredictionIndex": 367
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-409",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1530.334,
+        1429.35,
+        85.68200000000002,
+        57.12300000000005
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 365,
+        "truth_id": "region-409",
+        "iou": 0.9544816522959695
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1530,
+          1429,
+          86,
+          58
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.5,
+        "white_fraction": 0.9374435411020777,
+        "reason": "accepted",
+        "output_bounds": [
+          1531,
+          1430,
+          85,
+          57
+        ],
+        "peers": 4,
+        "group": 0
+      },
+      "proposal_bbox_iou": 0.9808745850074749,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 367,
+          "boundsPixels": [
+            1531,
+            1430,
+            85,
+            57
+          ],
+          "peerCount": 4,
+          "sourceEvidence": {
+            "bounds": [
+              1530,
+              1429,
+              86,
+              58
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 4.5,
+            "white_fraction": 0.9374435411020777,
+            "reason": "accepted",
+            "output_bounds": [
+              1531,
+              1430,
+              85,
+              57
+            ],
+            "peers": 4,
+            "group": 0
+          },
+          "finalPredictionIndex": 365
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-410",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        644.958,
+        1172.292,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 439,
+        "truth_id": "region-410",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1172,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7208333333333333,
+        "reason": "accepted",
+        "output_bounds": [
+          645,
+          1173,
+          19,
+          19
+        ],
+        "peers": 88,
+        "group": 11
+      },
+      "proposal_bbox_iou": 0.9500503734555953,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 441,
+          "boundsPixels": [
+            645,
+            1173,
+            19,
+            18
+          ],
+          "peerCount": 88,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            645,
+            1173,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              645,
+              1172,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7208333333333333,
+            "reason": "accepted",
+            "output_bounds": [
+              645,
+              1173,
+              19,
+              19
+            ],
+            "peers": 88,
+            "group": 11
+          },
+          "finalPredictionIndex": 439
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-415",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        663.999,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 424,
+        "truth_id": "region-415",
+        "iou": 1.0
+      },
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1020,
+          19,
+          19
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.6844444444444444,
+        "reason": "accepted",
+        "output_bounds": [
+          664,
+          1020,
+          19,
+          19
+        ],
+        "peers": 86,
+        "group": 17
+      },
+      "proposal_bbox_iou": 0.9957504350408878,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 426,
+          "boundsPixels": [
+            664,
+            1020,
+            19,
+            19
+          ],
+          "peerCount": 86,
+          "sourceEvidence": {
+            "bounds": [
+              664,
+              1020,
+              19,
+              19
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6844444444444444,
+            "reason": "accepted",
+            "output_bounds": [
+              664,
+              1020,
+              19,
+              19
+            ],
+            "peers": 86,
+            "group": 17
+          },
+          "finalPredictionIndex": 424
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-416",
+      "category": "reference_review_gray_structure",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        3165.755,
+        734.343,
+        28.560999999999694,
+        28.562000000000012
+      ],
+      "source_decision": "pending_reference_review",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          2339,
+          584,
+          1323,
+          179
+        ],
+        "reason": "detail_size"
+      },
+      "proposal_bbox_iou": 0.003444682104747512,
+      "current_candidate_stage": "no_matching_proposal",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-416",
+        "truth_index": 401,
+        "bounds_pixels": [
+          3165,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-419",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1018.553,
+        1197.998,
+        57.12099999999998,
+        23.801999999999907
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 374,
+        "truth_id": "region-419",
+        "iou": 0.9047619047619048
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1018,
+          1198,
+          59,
+          25
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.9367965367965368,
+        "reason": "accepted",
+        "output_bounds": [
+          1019,
+          1199,
+          58,
+          24
+        ],
+        "peers": 18,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9216098396262378,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 376,
+          "boundsPixels": [
+            1019,
+            1199,
+            58,
+            24
+          ],
+          "peerCount": 18,
+          "sourceEvidence": {
+            "bounds": [
+              1018,
+              1198,
+              59,
+              25
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.9367965367965368,
+            "reason": "accepted",
+            "output_bounds": [
+              1019,
+              1199,
+              58,
+              24
+            ],
+            "peers": 18,
+            "group": 8
+          },
+          "finalPredictionIndex": 374
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-420",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        1075.674,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 399,
+        "truth_id": "region-420",
+        "iou": 0.8589211618257261
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1076,
+          1198,
+          29,
+          25
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8380952380952381,
+        "reason": "accepted",
+        "output_bounds": [
+          1077,
+          1199,
+          28,
+          24
+        ],
+        "peers": 14,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.9170010910325129,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 401,
+          "boundsPixels": [
+            1077,
+            1199,
+            28,
+            24
+          ],
+          "peerCount": 14,
+          "sourceEvidence": {
+            "bounds": [
+              1076,
+              1198,
+              29,
+              25
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8380952380952381,
+            "reason": "accepted",
+            "output_bounds": [
+              1077,
+              1199,
+              28,
+              24
+            ],
+            "peers": 14,
+            "group": 9
+          },
+          "finalPredictionIndex": 399
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-421",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        1104.235,
+        1197.998,
+        28.560000000000173,
+        23.801999999999907
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 396,
+        "truth_id": "region-421",
+        "iou": 0.8609625668449198
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1104,
+          1198,
+          30,
+          25
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.847985347985348,
+        "reason": "accepted",
+        "output_bounds": [
+          1105,
+          1199,
+          29,
+          24
+        ],
+        "peers": 14,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.9062349811438415,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 398,
+          "boundsPixels": [
+            1105,
+            1199,
+            29,
+            24
+          ],
+          "peerCount": 14,
+          "sourceEvidence": {
+            "bounds": [
+              1104,
+              1198,
+              30,
+              25
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.847985347985348,
+            "reason": "accepted",
+            "output_bounds": [
+              1105,
+              1199,
+              29,
+              24
+            ],
+            "peers": 14,
+            "group": 9
+          },
+          "finalPredictionIndex": 396
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-422",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        1132.795,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 400,
+        "truth_id": "region-422",
+        "iou": 0.8589211618257261
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1133,
+          1198,
+          29,
+          25
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8514285714285714,
+        "reason": "accepted",
+        "output_bounds": [
+          1134,
+          1199,
+          28,
+          24
+        ],
+        "peers": 12,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.924564190837512,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 402,
+          "boundsPixels": [
+            1134,
+            1199,
+            28,
+            24
+          ],
+          "peerCount": 12,
+          "sourceEvidence": {
+            "bounds": [
+              1134,
+              1198,
+              29,
+              25
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8609523809523809,
+            "reason": "accepted",
+            "output_bounds": [
+              1134,
+              1199,
+              28,
+              24
+            ],
+            "peers": 12,
+            "group": 8
+          },
+          "finalPredictionIndex": 400
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-423",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1161.356,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 397,
+        "truth_id": "region-423",
+        "iou": 0.8609625668449198
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1161,
+          1198,
+          30,
+          25
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.84
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7087912087912088,
+        "reason": "accepted",
+        "output_bounds": [
+          1162,
+          1199,
+          29,
+          24
+        ],
+        "peers": 13,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9062667096440128,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 399,
+          "boundsPixels": [
+            1162,
+            1199,
+            29,
+            24
+          ],
+          "peerCount": 13,
+          "sourceEvidence": {
+            "bounds": [
+              1162,
+              1198,
+              29,
+              25
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.84
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.6971428571428572,
+            "reason": "accepted",
+            "output_bounds": [
+              1162,
+              1199,
+              29,
+              24
+            ],
+            "peers": 13,
+            "group": 6
+          },
+          "finalPredictionIndex": 397
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-424",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1018.553,
+        1221.8,
+        28.561000000000035,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 401,
+        "truth_id": "region-424",
+        "iou": 0.9266187050359712
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1018,
+          1222,
+          30,
+          24
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8403846153846154,
+        "reason": "accepted",
+        "output_bounds": [
+          1019,
+          1223,
+          29,
+          23
+        ],
+        "peers": 11,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9288367496095599,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 403,
+          "boundsPixels": [
+            1019,
+            1223,
+            29,
+            23
+          ],
+          "peerCount": 11,
+          "sourceEvidence": {
+            "bounds": [
+              1018,
+              1222,
+              30,
+              24
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8403846153846154,
+            "reason": "accepted",
+            "output_bounds": [
+              1019,
+              1223,
+              29,
+              23
+            ],
+            "peers": 11,
+            "group": 6
+          },
+          "finalPredictionIndex": 401
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-425",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1104.235,
+        1221.8,
+        28.560000000000173,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "nearest_proposal": {
+        "bounds": [
+          1104,
+          1222,
+          30,
+          24
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9288044844235813,
+      "current_candidate_stage": "caption_row",
+      "nearby_stage_additions": [],
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-425",
+        "truth_index": 410,
+        "bounds_pixels": [
+          1104,
+          1221,
+          29,
+          25
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.020527859237536656,
+        "union_prediction_coverage": 0.041666666666666664,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 396,
+            "iou": 0.020527859237536656,
+            "truth_fraction": 0.040229885057471264,
+            "prediction_fraction": 0.040229885057471264,
+            "substantial_truth_count": 1
+          },
+          {
+            "prediction_index": 399,
+            "iou": 0.000731528895391368,
+            "truth_fraction": 0.0014367816091954023,
+            "prediction_fraction": 0.001488095238095238,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-residual-errors-2026-12-08/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-426",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1132.795,
+        1221.8,
+        57.121999999999844,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 376,
+        "truth_id": "region-426",
+        "iou": 0.9259525521207764
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1133,
+          1222,
+          58,
+          24
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.775,
+        "reason": "accepted",
+        "output_bounds": [
+          1134,
+          1223,
+          57,
+          23
+        ],
+        "peers": 7,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9538690527112329,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 378,
+          "boundsPixels": [
+            1134,
+            1223,
+            57,
+            23
+          ],
+          "peerCount": 7,
+          "sourceEvidence": {
+            "bounds": [
+              1133,
+              1222,
+              58,
+              24
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.775,
+            "reason": "accepted",
+            "output_bounds": [
+              1134,
+              1223,
+              57,
+              23
+            ],
+            "peers": 7,
+            "group": 8
+          },
+          "finalPredictionIndex": 376
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-430",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1047.113,
+        1221.8,
+        28.560999999999922,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 402,
+        "truth_id": "region-430",
+        "iou": 0.8956884561891516
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1047,
+          1222,
+          30,
+          24
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.8384615384615385,
+        "reason": "accepted",
+        "output_bounds": [
+          1048,
+          1223,
+          29,
+          23
+        ],
+        "peers": 8,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9288367496095561,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 404,
+          "boundsPixels": [
+            1048,
+            1223,
+            29,
+            23
+          ],
+          "peerCount": 8,
+          "sourceEvidence": {
+            "bounds": [
+              1047,
+              1222,
+              30,
+              24
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.8384615384615385,
+            "reason": "accepted",
+            "output_bounds": [
+              1048,
+              1223,
+              29,
+              23
+            ],
+            "peers": 8,
+            "group": 6
+          },
+          "finalPredictionIndex": 402
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-431",
+      "category": "old_neighbors",
+      "baseline_gate": "old_neighbors",
+      "reference_bounds": [
+        1080.434,
+        1221.8,
+        19.04099999999994,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 403,
+        "truth_id": "region-431",
+        "iou": 0.8643006263048016
+      },
+      "nearest_proposal": {
+        "bounds": [
+          1080,
+          1222,
+          20,
+          24
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.76875,
+        "reason": "accepted",
+        "output_bounds": [
+          1081,
+          1223,
+          19,
+          23
+        ],
+        "peers": 8,
+        "group": 9
+      },
+      "proposal_bbox_iou": 0.9288528821958784,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 405,
+          "boundsPixels": [
+            1081,
+            1223,
+            19,
+            23
+          ],
+          "peerCount": 8,
+          "sourceEvidence": {
+            "bounds": [
+              1080,
+              1222,
+              20,
+              24
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.76875,
+            "reason": "accepted",
+            "output_bounds": [
+              1081,
+              1223,
+              19,
+              23
+            ],
+            "peers": 8,
+            "group": 9
+          },
+          "finalPredictionIndex": 403
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-434",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2865.869,
+        1086.607,
+        28.559999999999945,
+        28.560999999999922
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 384,
+        "truth_id": "region-434",
+        "iou": 0.9655172413793104
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1086,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.6206896551724138
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5888,
+        "reason": "accepted",
+        "output_bounds": [
+          2866,
+          1087,
+          29,
+          28
+        ],
+        "peers": 87,
+        "group": 6
+      },
+      "proposal_bbox_iou": 0.9501682274225214,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 386,
+          "boundsPixels": [
+            2866,
+            1087,
+            29,
+            28
+          ],
+          "peerCount": 87,
+          "sourceEvidence": {
+            "bounds": [
+              2866,
+              1086,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.6206896551724138
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5888,
+            "reason": "accepted",
+            "output_bounds": [
+              2866,
+              1087,
+              29,
+              28
+            ],
+            "peers": 87,
+            "group": 6
+          },
+          "finalPredictionIndex": 384
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-435",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2865.869,
+        1115.168,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 431,
+        "truth_id": "region-435",
+        "iou": 0.9333333333333333
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1115,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.896551724137931
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5168,
+        "reason": "accepted",
+        "output_bounds": [
+          2866,
+          1115,
+          29,
+          29
+        ],
+        "peers": 88,
+        "group": 8
+      },
+      "proposal_bbox_iou": 0.9612277610727341,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 433,
+          "boundsPixels": [
+            2866,
+            1115,
+            29,
+            28
+          ],
+          "peerCount": 88,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            2866,
+            1115,
+            29,
+            29
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              2866,
+              1115,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.896551724137931
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5168,
+            "reason": "accepted",
+            "output_bounds": [
+              2866,
+              1115,
+              29,
+              29
+            ],
+            "peers": 88,
+            "group": 8
+          },
+          "finalPredictionIndex": 431
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-437",
+      "category": "white_surface",
+      "baseline_gate": "white_surface",
+      "reference_bounds": [
+        2865.869,
+        1172.292,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 385,
+        "truth_id": "region-437",
+        "iou": 0.9333333333333333
+      },
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1172,
+          29,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7586206896551724
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.5792,
+        "reason": "accepted",
+        "output_bounds": [
+          2866,
+          1173,
+          29,
+          28
+        ],
+        "peers": 76,
+        "group": 5
+      },
+      "proposal_bbox_iou": 0.9612277610727341,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 387,
+          "boundsPixels": [
+            2866,
+            1173,
+            29,
+            28
+          ],
+          "peerCount": 76,
+          "sourceEvidence": {
+            "bounds": [
+              2866,
+              1172,
+              29,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7586206896551724
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.5792,
+            "reason": "accepted",
+            "output_bounds": [
+              2866,
+              1173,
+              29,
+              28
+            ],
+            "peers": 76,
+            "group": 5
+          },
+          "finalPredictionIndex": 385
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-448",
+      "category": "source_corners",
+      "baseline_gate": "source_corners",
+      "reference_bounds": [
+        3360.92,
+        705.781,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 390,
+        "truth_id": "region-448",
+        "iou": 0.9310344827586207
+      },
+      "nearest_proposal": {
+        "bounds": [
+          3362,
+          705,
+          28,
+          29
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7586206896551724
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.645,
+        "reason": "accepted",
+        "output_bounds": [
+          3362,
+          706,
+          28,
+          28
+        ],
+        "peers": 37,
+        "group": 1
+      },
+      "proposal_bbox_iou": 0.9099037407785108,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 392,
+          "boundsPixels": [
+            3362,
+            706,
+            28,
+            28
+          ],
+          "peerCount": 37,
+          "sourceEvidence": {
+            "bounds": [
+              3362,
+              705,
+              28,
+              29
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              0.7586206896551724
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.645,
+            "reason": "accepted",
+            "output_bounds": [
+              3362,
+              706,
+              28,
+              28
+            ],
+            "peers": 37,
+            "group": 1
+          },
+          "finalPredictionIndex": 390
+        }
+      ],
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-455",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        625.918,
+        1324.623,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 438,
+        "truth_id": "region-455",
+        "iou": 0.9473684210526315
+      },
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1324,
+          19,
+          20
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "white_fraction": 0.7375,
+        "reason": "accepted",
+        "output_bounds": [
+          626,
+          1325,
+          19,
+          19
+        ],
+        "peers": 67,
+        "group": 7
+      },
+      "proposal_bbox_iou": 0.946058259431411,
+      "current_candidate_stage": "accepted",
+      "nearby_stage_additions": [
+        {
+          "candidateIndex": 440,
+          "boundsPixels": [
+            626,
+            1325,
+            19,
+            18
+          ],
+          "peerCount": 67,
+          "boundaryEvidence": "occupied_source_edge_interior",
+          "originalBoundsPixels": [
+            626,
+            1325,
+            19,
+            19
+          ],
+          "sourceEvidence": {
+            "bounds": [
+              626,
+              1324,
+              19,
+              20
+            ],
+            "source_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "caption_height": 5.0,
+            "white_fraction": 0.7375,
+            "reason": "accepted",
+            "output_bounds": [
+              626,
+              1325,
+              19,
+              19
+            ],
+            "peers": 67,
+            "group": 7
+          },
+          "finalPredictionIndex": 438
+        }
+      ],
+      "remaining_error": null
+    }
+  ]
+}
