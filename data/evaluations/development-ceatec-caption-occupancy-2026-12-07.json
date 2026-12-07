@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "split": "development",
+  "holdout_executed": false,
+  "report_sha256": "e0c524182bfad14aa4a29febef24a1acfb95d6e3627a777476a81f7e7aba9f34",
+  "diagnosis_sha256": "ea0ed1a8e4fb6f64526115d68f7c4284e5fe67fa397f50a4729b7f200ff2ced4",
+  "comparison_sha256": "9f17dc2f6714edd933a97ac5d0b83aae1559a211ac9b8ed89a1334967c7f3805",
+  "prediction_sha256": "c825e7a77e8d2c09abbf99fac98e6096010613747d3a988852d1608e8a367ca9",
+  "complete_json_replay_verified": true,
+  "scope": "Nearest accepted proposal for targeted truth IDs unmatched at 0.85; actual occupancy after caption append, before final clutter/OCR filters. Not all alternative proposals.",
+  "cases": [
+    {
+      "truth_id": "region-202",
+      "bounds_pixels": [
+        2456,
+        943,
+        28,
+        57
+      ],
+      "reason": "occupied_by_prior_or_earlier_candidate",
+      "intersections": [
+        {
+          "stage_index": 305,
+          "booth_id": "booth_305",
+          "pixels": 56,
+          "existed_before_stage": false
+        }
+      ],
+      "appended": false
+    }
+  ]
+}

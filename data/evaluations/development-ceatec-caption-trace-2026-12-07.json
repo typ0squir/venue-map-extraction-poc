@@ -1,0 +1,5373 @@
+{
+  "date": "2026-12-07",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "prior_trace": "data/evaluations/development-ceatec-open-vertical-trace-2026-12-06.json",
+  "prior_trace_sha256": "0bdef6e8bf2aefd507ce047dfbb21ae11ced8fd386bf3c468accd6ef9ffe3b8a",
+  "diagnosis": "data/evaluations/development-ceatec-caption-diagnosis-2026-12-07.json",
+  "diagnosis_sha256": "ea0ed1a8e4fb6f64526115d68f7c4284e5fe67fa397f50a4729b7f200ff2ced4",
+  "comparison": "data/evaluations/development-ceatec-caption-comparison-2026-12-07.json",
+  "comparison_sha256": "9f17dc2f6714edd933a97ac5d0b83aae1559a211ac9b8ed89a1334967c7f3805",
+  "errors": "data/evaluations/development-ceatec-caption-errors-2026-12-07.json",
+  "errors_sha256": "ef0711fb6e1b912bb948ffdbc03504ad9f0b9e94fb5be3dffd18717001199094",
+  "summary": {
+    "before_missing": 182,
+    "target_before_missing": 84,
+    "recovered": 40,
+    "after_missing": 142,
+    "groups": {
+      "no_matching_proposal": {
+        "before": 64,
+        "recovered": 4,
+        "remaining": 60
+      },
+      "corner_caption": {
+        "before": 20,
+        "recovered": 13,
+        "remaining": 7
+      },
+      "other_prior_omission": {
+        "before": 98,
+        "recovered": 23,
+        "remaining": 75
+      }
+    },
+    "remaining_target_stages": {
+      "no_matching_proposal": 50,
+      "source_corners": 2,
+      "short_tick_stems": 1,
+      "caption_row": 7,
+      "accepted": 1,
+      "white_surface": 6
+    },
+    "remaining_spatial_classes": {
+      "no_predicted_overlap": 127,
+      "partial_coverage": 15
+    }
+  },
+  "cases": [
+    {
+      "truth_id": "region-005",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        663.999,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-005",
+        "truth_index": 4,
+        "bounds_pixels": [
+          663,
+          1343,
+          21,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-008",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3360.92,
+        734.343,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-008",
+        "truth_index": 5,
+        "bounds_pixels": [
+          3360,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-011",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2651.664,
+        943.797,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-011",
+        "truth_index": 7,
+        "bounds_pixels": [
+          2651,
+          943,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-012",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2170.892,
+        1315.102,
+        19.041000000000167,
+        28.561999999999898
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-012",
+        "truth_index": 8,
+        "bounds_pixels": [
+          2170,
+          1315,
+          20,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-015",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1035.283,
+        505.848,
+        285.606,
+        142.80900000000003
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 319,
+        "truth_id": "region-015",
+        "iou": 0.9895349405838917
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-029",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2208.974,
+        743.864,
+        28.559999999999945,
+        28.560999999999922
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 295,
+        "truth_id": "region-029",
+        "iou": 0.9655172413793104
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-035",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2137.572,
+        805.748,
+        28.559999999999945,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-035",
+        "truth_index": 29,
+        "bounds_pixels": [
+          2137,
+          805,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-040",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        492.635,
+        715.302,
+        114.24199999999996,
+        85.68499999999995
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 315,
+        "truth_id": "region-040",
+        "iou": 0.9712812215593083
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-042",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        2427.939,
+        1248.457,
+        57.121000000000095,
+        142.80999999999995
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 314,
+        "truth_id": "region-042",
+        "iou": 0.9755858176910809
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-044",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2170.892,
+        1181.813,
+        28.56100000000015,
+        66.644
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-044",
+        "truth_index": 37,
+        "bounds_pixels": [
+          2170,
+          1181,
+          30,
+          68
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-067",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        787.762,
+        715.302,
+        57.121000000000095,
+        85.68499999999995
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 312,
+        "truth_id": "region-067",
+        "iou": 0.9544816522959695
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-078",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3498.963,
+        1305.581,
+        57.121999999999844,
+        85.68600000000015
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 311,
+        "truth_id": "region-078",
+        "iou": 0.9598041216078351
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-079",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2727.826,
+        1115.168,
+        57.121000000000095,
+        85.68600000000015
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 310,
+        "truth_id": "region-079",
+        "iou": 0.971032231742146
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-095",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        909.07,
+        1019.962,
+        57.12199999999996,
+        57.124000000000024
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 308,
+        "truth_id": "region-095",
+        "iou": 0.9652200677131425
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-096",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        909.07,
+        1106.6,
+        57.12199999999996,
+        57.124000000000024
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 309,
+        "truth_id": "region-096",
+        "iou": 0.9488653555219364
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-098",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3403.761,
+        1448.391,
+        85.68200000000024,
+        57.124000000000024
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 313,
+        "truth_id": "region-098",
+        "iou": 0.9715259675155404
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-102",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        2427.939,
+        1115.168,
+        28.559999999999945,
+        85.68600000000015
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 307,
+        "truth_id": "region-102",
+        "iou": 0.9883720930232558
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-124",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3422.802,
+        1058.045,
+        28.559999999999945,
+        57.12299999999982
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 301,
+        "truth_id": "region-124",
+        "iou": 0.9649122807017544
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-127",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        2865.869,
+        1248.457,
+        28.559999999999945,
+        57.123999999999796
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 304,
+        "truth_id": "region-127",
+        "iou": 0.9827586206896551
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-134",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2427.939,
+        943.797,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 303,
+        "truth_id": "region-134",
+        "iou": 0.9655172413793104
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-135",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2565.982,
+        943.797,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "accepted",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-135",
+        "truth_index": 125,
+        "bounds_pixels": [
+          2565,
+          943,
+          30,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-148",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3208.597,
+        943.797,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 305,
+        "truth_id": "region-148",
+        "iou": 0.9
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-150",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3422.802,
+        858.111,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 302,
+        "truth_id": "region-150",
+        "iou": 0.9824561403508771
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-153",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2565.982,
+        1172.292,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 324,
+        "truth_id": "region-153",
+        "iou": 0.9322235434007135
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-161",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2727.826,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-161",
+        "truth_index": 151,
+        "bounds_pixels": [
+          2727,
+          1305,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-162",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2865.869,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-162",
+        "truth_index": 152,
+        "bounds_pixels": [
+          2865,
+          1305,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-165",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        2837.308,
+        1248.457,
+        28.56100000000015,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 296,
+        "truth_id": "region-165",
+        "iou": 0.9322235434007135
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-178",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        3075.314,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "source_corners",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-178",
+        "truth_index": 168,
+        "bounds_pixels": [
+          3075,
+          1305,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-179",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3180.036,
+        1248.457,
+        28.56100000000015,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 326,
+        "truth_id": "region-179",
+        "iou": 0.9322235434007135
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-182",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3208.597,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 297,
+        "truth_id": "region-182",
+        "iou": 0.8688915375446961
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-187",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3394.241,
+        1115.168,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-187",
+        "truth_index": 177,
+        "bounds_pixels": [
+          3394,
+          1115,
+          29,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.016906700062617408,
+        "union_prediction_coverage": 0.03210463733650416,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 211,
+            "iou": 0.016906700062617408,
+            "truth_fraction": 0.03210463733650416,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-189",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        3394.241,
+        1172.292,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "short_tick_stems",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-189",
+        "truth_index": 179,
+        "bounds_pixels": [
+          3394,
+          1172,
+          29,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-190",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3498.963,
+        1248.457,
+        28.560999999999694,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 299,
+        "truth_id": "region-190",
+        "iou": 0.9322235434007135
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-192",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3422.802,
+        1248.457,
+        28.559999999999945,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 298,
+        "truth_id": "region-192",
+        "iou": 0.9655172413793104
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-194",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3318.079,
+        1248.457,
+        28.560999999999694,
+        28.561999999999898
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-194",
+        "truth_index": 184,
+        "bounds_pixels": [
+          3318,
+          1248,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-196",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3103.874,
+        1334.143,
+        28.56100000000015,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-196",
+        "truth_index": 186,
+        "bounds_pixels": [
+          3103,
+          1334,
+          30,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.017857142857142856,
+        "union_prediction_coverage": 0.034482758620689655,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 325,
+            "iou": 0.017857142857142856,
+            "truth_fraction": 0.034482758620689655,
+            "prediction_fraction": 0.03571428571428571,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-197",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        3103.874,
+        1362.705,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 325,
+        "truth_id": "region-197",
+        "iou": 0.9310344827586207
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-202",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        2456.499,
+        943.797,
+        28.56100000000015,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-202",
+        "truth_index": 192,
+        "bounds_pixels": [
+          2456,
+          943,
+          30,
+          58
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.017543859649122806,
+        "union_prediction_coverage": 0.034482758620689655,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 303,
+            "iou": 0.017543859649122806,
+            "truth_fraction": 0.034482758620689655,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-206",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2727.826,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-206",
+        "truth_index": 196,
+        "bounds_pixels": [
+          2727,
+          858,
+          30,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.017543859649122806,
+        "union_prediction_coverage": 0.034482758620689655,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 140,
+            "iou": 0.017543859649122806,
+            "truth_fraction": 0.034482758620689655,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-209",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2565.982,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "source_corners",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-209",
+        "truth_index": 199,
+        "bounds_pixels": [
+          2565,
+          858,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-212",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2537.421,
+        915.235,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-212",
+        "truth_index": 202,
+        "bounds_pixels": [
+          2537,
+          915,
+          29,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-214",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2537.421,
+        972.359,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "accepted",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-214",
+        "truth_index": 204,
+        "bounds_pixels": [
+          2537,
+          972,
+          29,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.01723076923076923,
+        "union_prediction_coverage": 0.03329369797859691,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 191,
+            "iou": 0.01723076923076923,
+            "truth_fraction": 0.03329369797859691,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-216",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2999.152,
+        886.673,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "source_corners",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-216",
+        "truth_index": 206,
+        "bounds_pixels": [
+          2999,
+          886,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-225",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        3289.519,
+        972.359,
+        28.5600000000004,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-225",
+        "truth_index": 215,
+        "bounds_pixels": [
+          3289,
+          972,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-226",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        3394.241,
+        886.673,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-226",
+        "truth_index": 216,
+        "bounds_pixels": [
+          3394,
+          886,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-230",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3422.802,
+        915.235,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-230",
+        "truth_index": 220,
+        "bounds_pixels": [
+          3422,
+          915,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-231",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        944.876,
+        1293.204,
+        244.00299999999993,
+        161.8510000000001
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-231",
+        "truth_index": 221,
+        "bounds_pixels": [
+          944,
+          1293,
+          245,
+          163
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.04144823066841415,
+        "union_prediction_coverage": 0.04144823066841415,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 18,
+            "iou": 0.04144823066841415,
+            "truth_fraction": 0.04144823066841415,
+            "prediction_fraction": 1.0,
+            "substantial_truth_count": 0
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-3.jpg"
+      }
+    },
+    {
+      "truth_id": "region-233",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        530.716,
+        848.591,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 288,
+        "truth_id": "region-233",
+        "iou": 1.0
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-234",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        549.756,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-234",
+        "truth_index": 224,
+        "bounds_pixels": [
+          549,
+          848,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-238",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        606.877,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-238",
+        "truth_index": 228,
+        "bounds_pixels": [
+          606,
+          848,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-239",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        848.591,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-239",
+        "truth_index": 229,
+        "bounds_pixels": [
+          625,
+          848,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.026277372262773723,
+        "union_prediction_coverage": 0.04986149584487535,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 106,
+            "iou": 0.026277372262773723,
+            "truth_fraction": 0.04986149584487535,
+            "prediction_fraction": 0.05263157894736842,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-240",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        644.958,
+        848.591,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-240",
+        "truth_index": 230,
+        "bounds_pixels": [
+          644,
+          848,
+          40,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-241",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        606.877,
+        867.632,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-241",
+        "truth_index": 231,
+        "bounds_pixels": [
+          606,
+          867,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-243",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        644.958,
+        867.632,
+        38.08100000000002,
+        19.041000000000054
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-243",
+        "truth_index": 233,
+        "bounds_pixels": [
+          644,
+          867,
+          40,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-249",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        549.756,
+        943.797,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-249",
+        "truth_index": 239,
+        "bounds_pixels": [
+          549,
+          943,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-250",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        606.877,
+        924.756,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-250",
+        "truth_index": 240,
+        "bounds_pixels": [
+          606,
+          924,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-4.jpg"
+      }
+    },
+    {
+      "truth_id": "region-251",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        924.756,
+        19.039999999999964,
+        19.041000000000054
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-251",
+        "truth_index": 241,
+        "bounds_pixels": [
+          625,
+          924,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.026277372262773723,
+        "union_prediction_coverage": 0.04986149584487535,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 111,
+            "iou": 0.026277372262773723,
+            "truth_fraction": 0.04986149584487535,
+            "prediction_fraction": 0.05263157894736842,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-259",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        530.716,
+        1039.003,
+        38.08100000000002,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 291,
+        "truth_id": "region-259",
+        "iou": 0.9
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-263",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        606.877,
+        1039.003,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 320,
+        "truth_id": "region-263",
+        "iou": 0.9025
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-265",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        644.958,
+        1096.127,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-265",
+        "truth_index": 255,
+        "bounds_pixels": [
+          644,
+          1096,
+          40,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-269",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        530.716,
+        1115.168,
+        38.08100000000002,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 292,
+        "truth_id": "region-269",
+        "iou": 0.9
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-270",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        606.877,
+        1096.127,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-270",
+        "truth_index": 260,
+        "bounds_pixels": [
+          606,
+          1096,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-271",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        1096.127,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-271",
+        "truth_index": 261,
+        "bounds_pixels": [
+          625,
+          1096,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-273",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        606.877,
+        1115.168,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-273",
+        "truth_index": 263,
+        "bounds_pixels": [
+          606,
+          1115,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-274",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        1115.168,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-274",
+        "truth_index": 264,
+        "bounds_pixels": [
+          625,
+          1115,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-275",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        644.958,
+        1019.962,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-275",
+        "truth_index": 265,
+        "bounds_pixels": [
+          644,
+          1019,
+          20,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-277",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        530.716,
+        1172.292,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 289,
+        "truth_id": "region-277",
+        "iou": 0.9
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-280",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        492.635,
+        1248.457,
+        38.08100000000002,
+        19.041999999999916
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 293,
+        "truth_id": "region-280",
+        "iou": 0.9487179487179487
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-285",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        606.877,
+        1267.499,
+        76.16200000000003,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 300,
+        "truth_id": "region-285",
+        "iou": 0.9375
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-288",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        549.756,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-288",
+        "truth_index": 278,
+        "bounds_pixels": [
+          549,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-5.jpg"
+      }
+    },
+    {
+      "truth_id": "region-289",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        492.635,
+        1343.664,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-289",
+        "truth_index": 279,
+        "bounds_pixels": [
+          492,
+          1343,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-291",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        549.756,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "background_surface",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-291",
+        "truth_index": 281,
+        "bounds_pixels": [
+          549,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-294",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        663.999,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-294",
+        "truth_index": 284,
+        "bounds_pixels": [
+          663,
+          1419,
+          21,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-299",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        740.16,
+        1248.457,
+        19.041000000000054,
+        19.041999999999916
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 287,
+        "truth_id": "region-299",
+        "iou": 0.9473684210526315
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-300",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        721.12,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-300",
+        "truth_index": 290,
+        "bounds_pixels": [
+          721,
+          1267,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02631578947368421,
+        "union_prediction_coverage": 0.05,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 198,
+            "iou": 0.02631578947368421,
+            "truth_fraction": 0.05,
+            "prediction_fraction": 0.05263157894736842,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-304",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        721.12,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-304",
+        "truth_index": 294,
+        "bounds_pixels": [
+          721,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-306",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        721.12,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-306",
+        "truth_index": 296,
+        "bounds_pixels": [
+          721,
+          1419,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-307",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        740.16,
+        1419.829,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-307",
+        "truth_index": 297,
+        "bounds_pixels": [
+          740,
+          1419,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.0013157894736842105,
+        "union_prediction_coverage": 0.002770083102493075,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 321,
+            "iou": 0.0013157894736842105,
+            "truth_fraction": 0.002770083102493075,
+            "prediction_fraction": 0.0025,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-308",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        721.12,
+        1438.87,
+        19.039999999999964,
+        19.041000000000167
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-308",
+        "truth_index": 298,
+        "bounds_pixels": [
+          721,
+          1438,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-6.jpg"
+      }
+    },
+    {
+      "truth_id": "region-309",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        740.16,
+        1438.87,
+        19.041000000000054,
+        19.041000000000167
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-309",
+        "truth_index": 299,
+        "bounds_pixels": [
+          740,
+          1438,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.025606469002695417,
+        "union_prediction_coverage": 0.05263157894736842,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 321,
+            "iou": 0.025606469002695417,
+            "truth_fraction": 0.05263157894736842,
+            "prediction_fraction": 0.0475,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-311",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        759.201,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-311",
+        "truth_index": 301,
+        "bounds_pixels": [
+          759,
+          1267,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.02564102564102564,
+        "union_prediction_coverage": 0.05,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 199,
+            "iou": 0.02564102564102564,
+            "truth_fraction": 0.05,
+            "prediction_fraction": 0.05,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-313",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        759.201,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-313",
+        "truth_index": 303,
+        "bounds_pixels": [
+          759,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-314",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        759.201,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-314",
+        "truth_index": 304,
+        "bounds_pixels": [
+          759,
+          1419,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.025606469002695417,
+        "union_prediction_coverage": 0.05263157894736842,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 321,
+            "iou": 0.025606469002695417,
+            "truth_fraction": 0.05263157894736842,
+            "prediction_fraction": 0.0475,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-315",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        759.201,
+        1438.87,
+        19.039999999999964,
+        19.041000000000167
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 321,
+        "truth_id": "region-315",
+        "iou": 0.9025
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-317",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        816.322,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-317",
+        "truth_index": 307,
+        "bounds_pixels": [
+          816,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-318",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        816.322,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-318",
+        "truth_index": 308,
+        "bounds_pixels": [
+          816,
+          1343,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-321",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        835.363,
+        1324.623,
+        38.080999999999904,
+        19.04099999999994
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 294,
+        "truth_id": "region-321",
+        "iou": 0.9743589743589743
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-322",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        835.363,
+        1343.664,
+        38.080999999999904,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-322",
+        "truth_index": 312,
+        "bounds_pixels": [
+          835,
+          1343,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-323",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        911.524,
+        1419.829,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-323",
+        "truth_index": 313,
+        "bounds_pixels": [
+          911,
+          1419,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-7.jpg"
+      }
+    },
+    {
+      "truth_id": "region-324",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        911.524,
+        1438.87,
+        38.08100000000002,
+        19.041000000000167
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-324",
+        "truth_index": 314,
+        "bounds_pixels": [
+          911,
+          1438,
+          39,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-325",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        721.12,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-325",
+        "truth_index": 315,
+        "bounds_pixels": [
+          721,
+          1019,
+          20,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-327",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        721.12,
+        1039.003,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-327",
+        "truth_index": 317,
+        "bounds_pixels": [
+          721,
+          1039,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-329",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        844.883,
+        1495.994,
+        95.202,
+        19.041000000000167
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-329",
+        "truth_index": 319,
+        "bounds_pixels": [
+          844,
+          1495,
+          97,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-330",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        940.085,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-330",
+        "truth_index": 320,
+        "bounds_pixels": [
+          940,
+          1495,
+          20,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-331",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        959.126,
+        1495.994,
+        19.040000000000077,
+        19.041000000000167
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-331",
+        "truth_index": 321,
+        "bounds_pixels": [
+          959,
+          1495,
+          20,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-332",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        978.166,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-332",
+        "truth_index": 322,
+        "bounds_pixels": [
+          978,
+          1495,
+          20,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-333",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        896.194,
+        9.519999999999982,
+        19.041000000000054
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-333",
+        "truth_index": 323,
+        "bounds_pixels": [
+          2670,
+          896,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-8.jpg"
+      }
+    },
+    {
+      "truth_id": "region-334",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        858.111,
+        9.519999999999982,
+        38.08299999999997
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-334",
+        "truth_index": 324,
+        "bounds_pixels": [
+          2670,
+          858,
+          11,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-335",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        896.194,
+        9.520000000000437,
+        19.041000000000054
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-335",
+        "truth_index": 325,
+        "bounds_pixels": [
+          2642,
+          896,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-336",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        858.111,
+        9.520000000000437,
+        38.08299999999997
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-336",
+        "truth_index": 326,
+        "bounds_pixels": [
+          2642,
+          858,
+          10,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-337",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        943.797,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-337",
+        "truth_index": 327,
+        "bounds_pixels": [
+          2670,
+          943,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-338",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        962.838,
+        9.519999999999982,
+        38.083000000000084
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-338",
+        "truth_index": 328,
+        "bounds_pixels": [
+          2670,
+          962,
+          11,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-339",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        943.797,
+        9.520000000000437,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-339",
+        "truth_index": 329,
+        "bounds_pixels": [
+          2642,
+          943,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-340",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        962.838,
+        9.520000000000437,
+        19.04200000000003
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-340",
+        "truth_index": 330,
+        "bounds_pixels": [
+          2642,
+          962,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-341",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        981.88,
+        9.520000000000437,
+        19.041000000000054
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-341",
+        "truth_index": 331,
+        "bounds_pixels": [
+          2642,
+          981,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-9.jpg"
+      }
+    },
+    {
+      "truth_id": "region-342",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        1286.54,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-342",
+        "truth_index": 332,
+        "bounds_pixels": [
+          2670,
+          1286,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-343",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        1248.457,
+        9.519999999999982,
+        38.082999999999856
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-343",
+        "truth_index": 333,
+        "bounds_pixels": [
+          2670,
+          1248,
+          11,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-344",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1286.54,
+        9.520000000000437,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-344",
+        "truth_index": 334,
+        "bounds_pixels": [
+          2642,
+          1286,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-345",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1267.499,
+        9.520000000000437,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-345",
+        "truth_index": 335,
+        "bounds_pixels": [
+          2642,
+          1267,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-346",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1248.457,
+        9.520000000000437,
+        19.041999999999916
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-346",
+        "truth_index": 336,
+        "bounds_pixels": [
+          2642,
+          1248,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-347",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1372.226,
+        9.520000000000437,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-347",
+        "truth_index": 337,
+        "bounds_pixels": [
+          2642,
+          1372,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-348",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1353.184,
+        9.520000000000437,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-348",
+        "truth_index": 338,
+        "bounds_pixels": [
+          2642,
+          1353,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-349",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2642.144,
+        1334.143,
+        9.520000000000437,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-349",
+        "truth_index": 339,
+        "bounds_pixels": [
+          2642,
+          1334,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-10.jpg"
+      }
+    },
+    {
+      "truth_id": "region-350",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        1372.226,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-350",
+        "truth_index": 340,
+        "bounds_pixels": [
+          2670,
+          1372,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-351",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        1353.184,
+        9.519999999999982,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-351",
+        "truth_index": 341,
+        "bounds_pixels": [
+          2670,
+          1353,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-352",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2670.704,
+        1334.143,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-352",
+        "truth_index": 342,
+        "bounds_pixels": [
+          2670,
+          1334,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-353",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2189.933,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-353",
+        "truth_index": 343,
+        "bounds_pixels": [
+          2189,
+          1248,
+          20,
+          10
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-354",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2170.892,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-354",
+        "truth_index": 344,
+        "bounds_pixels": [
+          2170,
+          1248,
+          20,
+          10
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-355",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2199.453,
+        1210.375,
+        9.521000000000186,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-355",
+        "truth_index": 345,
+        "bounds_pixels": [
+          2199,
+          1210,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-356",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2161.372,
+        1219.895,
+        9.519999999999982,
+        38.083000000000084
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-356",
+        "truth_index": 346,
+        "bounds_pixels": [
+          2161,
+          1219,
+          10,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-357",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2199.453,
+        1172.292,
+        9.521000000000186,
+        38.083000000000084
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-357",
+        "truth_index": 347,
+        "bounds_pixels": [
+          2199,
+          1172,
+          10,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-11.jpg"
+      }
+    },
+    {
+      "truth_id": "region-358",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2161.372,
+        1200.854,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-358",
+        "truth_index": 348,
+        "bounds_pixels": [
+          2161,
+          1200,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-359",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2199.453,
+        1229.416,
+        9.521000000000186,
+        19.041000000000167
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-359",
+        "truth_index": 349,
+        "bounds_pixels": [
+          2199,
+          1229,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-360",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2161.372,
+        1172.292,
+        38.08100000000013,
+        9.521000000000186
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-360",
+        "truth_index": 350,
+        "bounds_pixels": [
+          2161,
+          1172,
+          39,
+          10
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-361",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2161.372,
+        1181.813,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-361",
+        "truth_index": 351,
+        "bounds_pixels": [
+          2161,
+          1181,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-362",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2161.372,
+        1343.664,
+        38.08100000000013,
+        9.519999999999982
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-362",
+        "truth_index": 352,
+        "bounds_pixels": [
+          2161,
+          1343,
+          39,
+          11
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-363",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2161.372,
+        1324.623,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-363",
+        "truth_index": 353,
+        "bounds_pixels": [
+          2161,
+          1324,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-364",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2161.372,
+        1305.581,
+        9.519999999999982,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-364",
+        "truth_index": 354,
+        "bounds_pixels": [
+          2161,
+          1305,
+          10,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-365",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2189.933,
+        1324.623,
+        9.519999999999982,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-365",
+        "truth_index": 355,
+        "bounds_pixels": [
+          2189,
+          1324,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-12.jpg"
+      }
+    },
+    {
+      "truth_id": "region-366",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2189.933,
+        1305.581,
+        9.519999999999982,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-366",
+        "truth_index": 356,
+        "bounds_pixels": [
+          2189,
+          1305,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-367",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2170.892,
+        1305.581,
+        19.041000000000167,
+        9.521000000000186
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-367",
+        "truth_index": 357,
+        "bounds_pixels": [
+          2170,
+          1305,
+          20,
+          11
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-368",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1191.334,
+        9.52099999999973,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-368",
+        "truth_index": 358,
+        "bounds_pixels": [
+          2113,
+          1191,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-369",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1210.375,
+        9.52099999999973,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-369",
+        "truth_index": 359,
+        "bounds_pixels": [
+          2113,
+          1210,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-370",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1229.416,
+        9.52099999999973,
+        19.041000000000167
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-370",
+        "truth_index": 360,
+        "bounds_pixels": [
+          2113,
+          1229,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-371",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1248.457,
+        9.52099999999973,
+        19.041999999999916
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-371",
+        "truth_index": 361,
+        "bounds_pixels": [
+          2113,
+          1248,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-372",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1267.499,
+        9.52099999999973,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-372",
+        "truth_index": 362,
+        "bounds_pixels": [
+          2113,
+          1267,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-373",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1286.54,
+        9.52099999999973,
+        19.04099999999994
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-373",
+        "truth_index": 363,
+        "bounds_pixels": [
+          2113,
+          1286,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-13.jpg"
+      }
+    },
+    {
+      "truth_id": "region-374",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1305.581,
+        9.52099999999973,
+        19.042000000000144
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-374",
+        "truth_index": 364,
+        "bounds_pixels": [
+          2113,
+          1305,
+          11,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-375",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2113.771,
+        1324.623,
+        9.52099999999973,
+        38.08199999999988
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-375",
+        "truth_index": 365,
+        "bounds_pixels": [
+          2113,
+          1324,
+          11,
+          39
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-376",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2651.664,
+        858.111,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-376",
+        "truth_index": 366,
+        "bounds_pixels": [
+          2651,
+          858,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-377",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2651.664,
+        1248.457,
+        19.039999999999964,
+        57.123999999999796
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-377",
+        "truth_index": 367,
+        "bounds_pixels": [
+          2651,
+          1248,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-378",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2651.664,
+        1334.143,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "prior_category": "interior_print_density",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-378",
+        "truth_index": 368,
+        "bounds_pixels": [
+          2651,
+          1334,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-379",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2104.251,
+        1191.334,
+        9.519999999999982,
+        171.37099999999987
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-379",
+        "truth_index": 369,
+        "bounds_pixels": [
+          2104,
+          1191,
+          10,
+          172
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-380",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        844.883,
+        715.302,
+        28.560999999999922,
+        85.68499999999995
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 306,
+        "truth_id": "region-380",
+        "iou": 0.9546730846369835
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-382",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3441.842,
+        705.781,
+        114.24299999999994,
+        85.68600000000004
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 316,
+        "truth_id": "region-382",
+        "iou": 0.9798021013975313
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-383",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1364.674,
+        1400.788,
+        28.560999999999922,
+        57.12300000000005
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-383",
+        "truth_index": 373,
+        "bounds_pixels": [
+          1364,
+          1400,
+          30,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-385",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1340.874,
+        1400.788,
+        23.799999999999955,
+        57.12300000000005
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-385",
+        "truth_index": 375,
+        "bounds_pixels": [
+          1340,
+          1400,
+          25,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-14.jpg"
+      }
+    },
+    {
+      "truth_id": "region-386",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        1154.286,
+        1400.788,
+        163.711,
+        85.68499999999995
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-386",
+        "truth_index": 376,
+        "bounds_pixels": [
+          1154,
+          1400,
+          164,
+          87
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-387",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        1220.244,
+        1315.102,
+        119.67800000000011,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-387",
+        "truth_index": 377,
+        "bounds_pixels": [
+          1220,
+          1315,
+          120,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-388",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        1269.712,
+        1210.375,
+        189.22399999999993,
+        76.16499999999996
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "no_matching_proposal",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-388",
+        "truth_index": 378,
+        "bounds_pixels": [
+          1269,
+          1210,
+          190,
+          77
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-389",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1458.925,
+        1210.375,
+        23.80100000000016,
+        57.124000000000024
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-389",
+        "truth_index": 379,
+        "bounds_pixels": [
+          1458,
+          1210,
+          25,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-390",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1458.936,
+        1267.499,
+        23.79000000000019,
+        19.04099999999994
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-390",
+        "truth_index": 380,
+        "bounds_pixels": [
+          1458,
+          1267,
+          25,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-394",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1197.131,
+        715.302,
+        199.92499999999995,
+        85.68499999999995
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 317,
+        "truth_id": "region-394",
+        "iou": 1.0
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-398",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1339.922,
+        1315.102,
+        57.12200000000007,
+        28.561999999999898
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-398",
+        "truth_index": 383,
+        "bounds_pixels": [
+          1339,
+          1315,
+          59,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-399",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        1486.473,
+        28.561000000000035,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "short_tick_stems",
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 323,
+        "truth_id": "region-399",
+        "iou": 0.9655172413793104
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-404",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1397.044,
+        1315.102,
+        57.12099999999987,
+        28.561999999999898
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-404",
+        "truth_index": 389,
+        "bounds_pixels": [
+          1397,
+          1315,
+          58,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-405",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1454.165,
+        1315.102,
+        28.567999999999984,
+        28.561999999999898
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "old_neighbors",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-405",
+        "truth_index": 390,
+        "bounds_pixels": [
+          1454,
+          1315,
+          29,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-15.jpg"
+      }
+    },
+    {
+      "truth_id": "region-406",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1339.922,
+        1343.664,
+        114.24299999999994,
+        28.562000000000126
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-406",
+        "truth_index": 391,
+        "bounds_pixels": [
+          1339,
+          1343,
+          116,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-407",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1454.165,
+        1343.664,
+        28.567999999999984,
+        28.562000000000126
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-407",
+        "truth_index": 392,
+        "bounds_pixels": [
+          1454,
+          1343,
+          29,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-408",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        797.282,
+        1019.962,
+        57.12099999999998,
+        57.124000000000024
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "caption_row",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-408",
+        "truth_index": 393,
+        "bounds_pixels": [
+          797,
+          1019,
+          58,
+          59
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-409",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1530.334,
+        1429.35,
+        85.68200000000002,
+        57.12300000000005
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-409",
+        "truth_index": 394,
+        "bounds_pixels": [
+          1530,
+          1429,
+          87,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-410",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        644.958,
+        1172.292,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-410",
+        "truth_index": 395,
+        "bounds_pixels": [
+          644,
+          1172,
+          20,
+          20
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-412",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        549.756,
+        1172.292,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 290,
+        "truth_id": "region-412",
+        "iou": 0.9
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-415",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        663.999,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-415",
+        "truth_index": 400,
+        "bounds_pixels": [
+          663,
+          1019,
+          21,
+          21
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-416",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3165.755,
+        734.343,
+        28.560999999999694,
+        28.562000000000012
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-416",
+        "truth_index": 401,
+        "bounds_pixels": [
+          3165,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-419",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1018.553,
+        1197.998,
+        57.12099999999998,
+        23.801999999999907
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-419",
+        "truth_index": 404,
+        "bounds_pixels": [
+          1018,
+          1197,
+          58,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-16.jpg"
+      }
+    },
+    {
+      "truth_id": "region-420",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1075.674,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-420",
+        "truth_index": 405,
+        "bounds_pixels": [
+          1075,
+          1197,
+          30,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-421",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1104.235,
+        1197.998,
+        28.560000000000173,
+        23.801999999999907
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-421",
+        "truth_index": 406,
+        "bounds_pixels": [
+          1104,
+          1197,
+          29,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-422",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1132.795,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-422",
+        "truth_index": 407,
+        "bounds_pixels": [
+          1132,
+          1197,
+          30,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-423",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1161.356,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "old_neighbors",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-423",
+        "truth_index": 408,
+        "bounds_pixels": [
+          1161,
+          1197,
+          29,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-424",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1018.553,
+        1221.8,
+        28.561000000000035,
+        23.80100000000016
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-424",
+        "truth_index": 409,
+        "bounds_pixels": [
+          1018,
+          1221,
+          30,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-425",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1104.235,
+        1221.8,
+        28.560000000000173,
+        23.80100000000016
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-425",
+        "truth_index": 410,
+        "bounds_pixels": [
+          1104,
+          1221,
+          29,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-426",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1132.795,
+        1221.8,
+        57.121999999999844,
+        23.80100000000016
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-426",
+        "truth_index": 411,
+        "bounds_pixels": [
+          1132,
+          1221,
+          58,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-430",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1047.113,
+        1221.8,
+        28.560999999999922,
+        23.80100000000016
+      ],
+      "prior_category": "layout_or_size",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-430",
+        "truth_index": 415,
+        "bounds_pixels": [
+          1047,
+          1221,
+          29,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-17.jpg"
+      }
+    },
+    {
+      "truth_id": "region-431",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        1080.434,
+        1221.8,
+        19.04099999999994,
+        23.80100000000016
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-431",
+        "truth_index": 416,
+        "bounds_pixels": [
+          1080,
+          1221,
+          20,
+          25
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-434",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2865.869,
+        1086.607,
+        28.559999999999945,
+        28.560999999999922
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-434",
+        "truth_index": 419,
+        "bounds_pixels": [
+          2865,
+          1086,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-435",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        2865.869,
+        1115.168,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "white_surface",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-435",
+        "truth_index": 420,
+        "bounds_pixels": [
+          2865,
+          1115,
+          30,
+          29
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.017543859649122806,
+        "union_prediction_coverage": 0.034482758620689655,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 232,
+            "iou": 0.017543859649122806,
+            "truth_fraction": 0.034482758620689655,
+            "prediction_fraction": 0.034482758620689655,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-437",
+      "target_group": "no_matching_proposal",
+      "bounds_pixels": [
+        2865.869,
+        1172.292,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "no_matching_proposal",
+      "candidate_stage": "white_surface",
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-437",
+        "truth_index": 422,
+        "bounds_pixels": [
+          2865,
+          1172,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-448",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        3360.92,
+        705.781,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "source_corners",
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-448",
+        "truth_index": 433,
+        "bounds_pixels": [
+          3360,
+          705,
+          30,
+          30
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-449",
+      "target_group": "corner_caption",
+      "bounds_pixels": [
+        3360.92,
+        762.905,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "prior_category": "no_closed_contour",
+      "prior_candidate_stage": "corner_caption",
+      "candidate_stage": "accepted",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 322,
+        "truth_id": "region-449",
+        "iou": 0.9642857142857143
+      },
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-455",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        625.918,
+        1324.623,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "prior_category": "size_aspect_or_contour_area",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": false,
+      "matched_prediction": null,
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-455",
+        "truth_index": 438,
+        "bounds_pixels": [
+          625,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.026277372262773723,
+        "union_prediction_coverage": 0.04986149584487535,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 99,
+            "iou": 0.026277372262773723,
+            "truth_fraction": 0.04986149584487535,
+            "prediction_fraction": 0.05263157894736842,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-caption-errors-2026-12-07/ceatec-2025-fn-18.jpg"
+      }
+    },
+    {
+      "truth_id": "region-456",
+      "target_group": "other_prior_omission",
+      "bounds_pixels": [
+        644.958,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "prior_category": "caption_shape_or_contrast",
+      "prior_candidate_stage": null,
+      "candidate_stage": null,
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 286,
+        "truth_id": "region-456",
+        "iou": 0.8548812664907651
+      },
+      "remaining_error": null
+    }
+  ]
+}
