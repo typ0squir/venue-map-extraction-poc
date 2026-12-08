@@ -94,10 +94,12 @@ def filter_facility_labels(image,data):
         boundsPixels=[round(float(v),3) for v in boxes[i]],**e) for i,e in sorted(removed.items())]
     diag['facilityRetainedIndices']=kept
     mapping={old:new for new,old in enumerate(kept)}
-    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions','neighborCadFrameAdditions']:
+    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions','neighborCadFrameAdditions','occludedCadFrameAdditions']:
         for addition in diag.get(key,[]):
             old=addition.get('finalPredictionIndex',addition['candidateIndex'])
             addition['finalPredictionIndex']=mapping.get(old)
+            if 'adjustedBoothIndex' in addition:
+                addition['adjustedBoothFinalIndex']=mapping.get(addition.get('adjustedBoothFinalIndex',addition['adjustedBoothIndex']))
     if 'outlinedBoothAdditions' in diag:
         diag['outlinedBoothsRetained']=sum(a['finalPredictionIndex'] is not None for a in diag['outlinedBoothAdditions'])
     return result

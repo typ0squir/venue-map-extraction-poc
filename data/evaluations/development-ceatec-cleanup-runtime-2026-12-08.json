@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "map_id": "world-dental-2025",
+  "source": "src/venue_map_extraction/drawing_clutter.py",
+  "baseline_source_sha256": "50f1d6c9ed8e0498567066dad8589d57a541ebab57e4f04bb0d249a334a92110",
+  "source_sha256": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+  "input": "data/external/rendered/world-dental-2025-p01.png",
+  "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+  "prediction": "outputs/development-ceatec-final-2026-12-08/world-dental-2025/booths.json",
+  "prediction_sha256": "c04fa640a4fc4337152ae6922e12b011f87c307ca8160001f5c3eafc7d8af6ff",
+  "protocol": "Single ordered run per variant on saved final candidates, same new diagram filter; times are not a repeated benchmark. Exact rejection and input equality asserted.",
+  "exact_rejection_equality": true,
+  "input_unchanged": true,
+  "variants": {
+    "without_early_exit": {
+      "seconds": 17.18517,
+      "rejections": {}
+    },
+    "with_early_exit": {
+      "seconds": 6.40708,
+      "rejections": {}
+    }
+  }
+}

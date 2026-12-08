@@ -107,6 +107,16 @@ class DrawingClutterTests(unittest.TestCase):
         cv2.putText(image, 'AB', (30, 60), 0, .6, (0, 0, 0), 2, cv2.LINE_AA)
         self.assertIsNone(_artwork(cv2.cvtColor(image, cv2.COLOR_BGR2HSV), 255, box, booth))
 
+    def test_original_artwork_contact_on_each_image_edge(self):
+        image=np.full((300,400,3),255,np.uint8)
+        cv2.fillPoly(image,[np.array([[0,20],[90,20],[90,90],[20,90]],np.int32)],(220,160,100))
+        for turns in range(4):
+            rotated=np.ascontiguousarray(np.rot90(image,turns))
+            box=list(cv2.boundingRect((rotated[:,:,0]<255).astype(np.uint8)))
+            booth=data_for([box],[5000])['booths'][0]
+            with self.subTest(edge=turns):
+                self.assertIsNotNone(_artwork(cv2.cvtColor(rotated,cv2.COLOR_BGR2HSV),255,box,booth))
+
     def test_blank_rectangular_booth_at_edge_is_preserved(self):
         image=np.full((700, 1000, 3), 255, np.uint8)
         image[20:90, :90]=(220, 160, 100)

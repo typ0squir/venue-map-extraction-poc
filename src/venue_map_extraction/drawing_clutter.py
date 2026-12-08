@@ -129,6 +129,11 @@ def _artwork(hsv,white,box,booth):
     # Even one fully enclosed contrasting mark may be a booth number or a
     # courtyard. Do not erase an irregular stand merely because it meets an edge.
     if letters:return None
+    # Original affinity ink must touch an image edge in the final test below.
+    # Check that necessary condition before labeling the full image per booth.
+    border=np.concatenate((hsv[0],hsv[-1],hsv[:,0],hsv[:,-1]))
+    delta=np.abs(border[:,0].astype(float)-hue)
+    if not np.any((np.minimum(delta,180-delta)<12)&(border[:,1]>=max(20,sat*.5))&(border[:,2]>=white*.65)):return None
     delta=np.abs(hsv[:,:,0].astype(float)-hue)
     affinity=((np.minimum(delta,180-delta)<12)&(hsv[:,:,1]>=max(20,sat*.5))&(hsv[:,:,2]>=white*.65)).astype(np.uint8)
     size=max(3,round(min(min(w,h)*.75,min(H,W)*.025)))|1
@@ -155,6 +160,8 @@ def drawing_rejections(image,data):
         if i not in out:
             evidence=_callout(hsv,white,box) or _artwork(hsv,white,box,data['booths'][i])
             if evidence:out[i]=evidence
+    from .cad_diagram_filter import diagram_rejections
+    out.update(diagram_rejections(hsv,boxes,data['booths']))
     return out
 
 
@@ -178,9 +185,11 @@ def filter_drawing_clutter(image, data):
     final_indices = {old: new for new, old in enumerate(kept)}
     # Existing candidateIndex remains an append-stage index. Provide a separate
     # final index (null for rejected callouts) rather than silently changing it.
-    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions','neighborCadFrameAdditions']:
+    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions','neighborCadFrameAdditions','occludedCadFrameAdditions']:
         for addition in diagnostics.get(key, []):
             addition['finalPredictionIndex'] = final_indices.get(addition['candidateIndex'])
+            if 'adjustedBoothIndex' in addition:
+                addition['adjustedBoothFinalIndex']=final_indices.get(addition['adjustedBoothIndex'])
     if 'outlinedBoothAdditions' in diagnostics:
         diagnostics['outlinedBoothsRetained'] = sum(
             a['finalPredictionIndex'] is not None for a in diagnostics['outlinedBoothAdditions'])

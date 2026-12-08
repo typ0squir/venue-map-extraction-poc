@@ -28,6 +28,7 @@ from .cad_caption_frames import append_caption_frames
 from .narrow_cad_frames import append_narrow_cad_frames
 from .cad_detail_frames import append_detail_frames
 from .cad_neighbor_frames import append_neighbor_frames
+from .cad_occluded_frames import append_occluded_frames
 
 
 class ExtractionError(ValueError):
@@ -649,6 +650,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
         data=append_narrow_cad_frames(data,image,outlines)
         data=append_detail_frames(data,image,outlines)
         data=append_neighbor_frames(data,image,outlines)
+        data=append_occluded_frames(data,image,outlines)
     data=filter_drawing_clutter(image,data)
     data=filter_facility_labels(image,data)
     if not data['booths']:
