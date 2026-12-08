@@ -103,7 +103,38 @@ def _caption_inserts(hsv,masks,scale):
     return labels
 
 
-def _filled_faces(hsv,dark,data,scale,notes):
+def _concave_enclosures(hsv,dark,polygon,hue,scale):
+    """Use separately closed source faces to refine an already concave unit."""
+    low=np.maximum(0,np.floor(polygon.min(0)-scale*.25)).astype(int)
+    high=np.minimum(dark.shape[1::-1],np.ceil(polygon.max(0)+scale*.25)).astype(int)
+    local=dark[low[1]:high[1],low[0]:high[0]]
+    contours,hierarchy=cv2.findContours(local,cv2.RETR_TREE,cv2.CHAIN_APPROX_SIMPLE)
+    if hierarchy is None:return None
+    original=np.zeros(local.shape,np.uint8);cv2.fillPoly(original,[np.rint(polygon-low).astype(np.int32)],1)
+    faces=[];evidence=[];union=np.zeros_like(original)
+    for contour,relation in zip(contours,hierarchy[0]):
+        x,y,w,h=cv2.boundingRect(contour)
+        if relation[3]<0 or min(w,h)<scale*.55 or cv2.contourArea(contour)<w*h*.9:continue
+        if original[y:y+h,x:x+w].mean()<.75:continue
+        patch=hsv[low[1]+y:low[1]+y+h,low[0]+x:low[0]+x+w]
+        delta=np.abs(patch[:,:,0].astype(float)-hue)
+        if ((np.minimum(delta,180-delta)<9)&(patch[:,:,1]>160)&(patch[:,:,2]>80)).mean()<.5:continue
+        box=(int(low[0]+x),int(low[1]+y),w,h)
+        fit=_edge_fit(dark,box,scale*.16)
+        # A closed inner face is itself a conservative boundary when a side
+        # is too thick to estimate its center reliably.
+        if fit:box=fit[0]
+        xx,yy,ww,hh=box;face=np.array([[xx,yy],[xx+ww,yy],[xx+ww,yy+hh],[xx,yy+hh]],float)
+        faces.append(face);evidence.append(list(box));cv2.fillPoly(union,[np.rint(face-low).astype(np.int32)],1)
+    if len(faces)<2 or union.sum()<original.sum()*.9 or union.sum()>original.sum()*1.3:return None
+    if (union&original).sum()<original.sum()*.9:return None
+    # The recovered unit must remain concave, including its blank quadrant.
+    x,y,w,h=cv2.boundingRect(np.concatenate([p-low for p in faces]).astype(np.int32))
+    if union.sum()>w*h*.85:return None
+    return faces,evidence
+
+
+def _filled_faces(hsv,dark,data,scale,notes,precision=True):
     colors=np.array([list(bytes.fromhex(b['color'].lstrip('#')))[::-1] for b in data['booths']],np.uint8).reshape(-1,1,3)
     palette=cv2.cvtColor(colors,cv2.COLOR_BGR2HSV)[:,0,:]
     hues=sorted({int(round(int(h)/10)*10)%180 for h,s,v in palette if s>=160 and v>120})
@@ -170,6 +201,15 @@ def _filled_faces(hsv,dark,data,scale,notes):
             if raw[face>0].mean()<.5:note['gate']='dominant_source_fill';continue
             panel_inserts=[p for p in company_panels if x<=p[0]+p[2]/2<x+w and y<=p[1]+p[3]/2<y+h]
             fit=_edge_fit(dark,(x,y,w,h),scale*.25,panel_inserts)
+            if precision and fit is None and panel_inserts:
+                # Semi-transparent fill can tint the original dark frame.
+                # Saturation and value contrast are measured from this face.
+                pixels=hsv[y:y+h,x:x+w][raw>0]
+                sat=float(np.median(pixels[:,1]));value=float(np.median(pixels[:,2]))
+                delta=np.abs(hsv[:,:,0].astype(float)-hue)
+                tinted=dark|((np.minimum(delta,180-delta)<9)&(hsv[:,:,1]>sat+24)&(hsv[:,:,2]<value*.96)).astype(np.uint8)
+                fit=_edge_fit(tinted,(x,y,w,h),scale*.25,panel_inserts)
+                if fit:note['tinted_frame']=True
             if not enclosed and fit is None:note['gate']='caption_or_closed_frame';continue
             # Full dark dividers represent separate units. Thin colored grids
             # under a saturated fill do not have this source evidence.
@@ -193,6 +233,10 @@ def _filled_faces(hsv,dark,data,scale,notes):
                 _,_,letters,_=cv2.connectedComponentsWithStats(ink,8)
                 if sum(.3*hh<=s[3]<=hh and s[4]>=3 for s in letters[1:])<2:void=True;break
             if void:note['gate']='enclosed_white_void';continue
+            if precision and area<w*h*.85:
+                bounded=_concave_enclosures(hsv,dark,polygon,hue,scale)
+                if bounded:
+                    polygon,frames=bounded;note['concave_source_frames']=frames
             note.update(gate='proposed',bounds=[x,y,w,h],caption_inserts=enclosed,company_panels=panel_inserts)
             proposals.append((polygon,note))
     return proposals
@@ -205,17 +249,19 @@ def _local(g,box):
     return out
 
 
-def reconcile_colored_frames(data,image,*,pale=True,inserts=True,observations=None):
+def reconcile_colored_frames(data,image,*,pale=True,inserts=True,precision=True,observations=None):
     hsv=cv2.cvtColor(image,cv2.COLOR_BGR2HSV);dark=(hsv[:,:,2]<115).astype(np.uint8)
     boxes=source_boxes(data);anchors=_anchors(hsv,dark,boxes,data['booths'])
     if len(anchors)<6:return data
     scale=float(np.median([min(a['bounds'][2:]) for a in anchors]));notes=[]
     proposals=_pale_faces(hsv,dark,anchors,scale,notes) if pale else []
-    if inserts:proposals+=_filled_faces(hsv,dark,data,scale,notes)
+    if inserts:proposals+=_filled_faces(hsv,dark,data,scale,notes,precision)
     geometry=_geometry(data,image.shape);areas=[int(g[2].sum()) for g in geometry];replaced={};removed=set();changes=[];accepted=[]
     for polygon,note in proposals:
-        lo=np.floor(polygon.min(axis=0)).astype(int);hi=np.ceil(polygon.max(axis=0)).astype(int);x,y=map(int,lo);w,h=map(int,hi-lo)
-        mask=booth_mask(dict(x=0,y=0,polygons=[(polygon-lo).tolist()]),(h,w),1)>0
+        pieces=[polygon] if isinstance(polygon,np.ndarray) else polygon
+        vertices=np.concatenate(pieces)
+        lo=np.floor(vertices.min(axis=0)).astype(int);hi=np.ceil(vertices.max(axis=0)).astype(int);x,y=map(int,lo);w,h=map(int,hi-lo)
+        mask=booth_mask(dict(x=0,y=0,polygons=[(p-lo).tolist() for p in pieces]),(h,w),1)>0
         inside=[];union=np.zeros((h,w),bool);outside=np.zeros_like(union)
         for i,g in enumerate(geometry):
             if g[0]>=x+w or g[1]>=y+h or g[0]+g[2].shape[1]<=x or g[1]+g[2].shape[0]<=y:continue

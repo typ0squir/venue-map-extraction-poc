@@ -22,6 +22,7 @@ from .precise_frames import append_precise_frames
 from .oriented_booths import append_oriented_frames
 from .facility_labels import filter_facility_labels
 from .colored_frame_reconciliation import reconcile_colored_frames
+from .colored_drawing_filter import filter_colored_drawing
 from .frame_reconciliation import reconcile_pale_frames,append_rounded_frames
 from .cad_frames import reconcile_cad_edges,append_cad_frames
 from .open_cad_frames import append_open_cad_frames
@@ -655,6 +656,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     data=filter_drawing_clutter(image,data)
     data=filter_facility_labels(image,data)
     if partition_mode=='auto':data=reconcile_colored_frames(data,image)
+    if partition_mode=='auto':data=filter_colored_drawing(image,data)
     if not data['booths']:
         raise ExtractionError('No booths remain after drawing clutter filtering.')
     return data

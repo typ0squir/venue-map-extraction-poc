@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "094b752",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "125252196e08405e905ca6692c9413a828c16e9bc0fe4648c46ec796f5753270",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f6e0cb7ae488e0eadc7771fbf5839d0f1ad3410e4a77d12fcd68d7c07315251e",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "source_files_changed": [
+    "src/venue_map_extraction/colored_drawing_filter.py",
+    "src/venue_map_extraction/colored_frame_reconciliation.py",
+    "src/venue_map_extraction/extractor.py"
+  ],
+  "preserved_booth_json": 4874,
+  "unchanged_complete_json_maps": [
+    "afsa-2025",
+    "ai-summit-seoul-2025",
+    "asset-performance-2025",
+    "bath-book-2025",
+    "buildex-2024",
+    "ceatec-2025",
+    "ces-unveiled-2025",
+    "crca-2024",
+    "ebme-2025",
+    "education-korea-2025",
+    "efttex-2025",
+    "fhca-2025",
+    "foodweek-2025",
+    "interbattery-europe-2025",
+    "k-edu-wave-2025",
+    "klibf-2025",
+    "korea-expo-2025",
+    "kpet-setec-2025",
+    "leadingage-2025",
+    "megazoo-2025",
+    "mwe-2025",
+    "nanotexnology-2025",
+    "original-sample",
+    "ors-2025",
+    "pifa-2025",
+    "soracom-2025",
+    "spe-well-2025",
+    "tceq-etfc-2025"
+  ],
+  "existing_match_iou_changes": [
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "13A",
+      "threshold": "0.5",
+      "before": 0.8567931456548348,
+      "after": 0.9695290858725761
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "2A",
+      "threshold": "0.5",
+      "before": 0.8508325306178616,
+      "after": 0.9343672236046925
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "13A",
+      "threshold": "0.85",
+      "before": 0.8567931456548348,
+      "after": 0.9695290858725761
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "2A",
+      "threshold": "0.85",
+      "before": 0.8508325306178616,
+      "after": 0.9343672236046925
+    }
+  ],
+  "unchanged_mask_representation_changes": [],
+  "python_tests": 279,
+  "node_tests": 6,
+  "execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "max_elapsed_seconds": 44.351,
+  "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+  "artifacts": {
+    "data/evaluations/development-world-dental-cleanup-2026-12-08.json": "cd3ab9ccd4470e2006f11172f65a1bfea394e0fb5bcebf27e10b975725a57b2c",
+    "data/evaluations/development-world-dental-cleanup-comparison-2026-12-08.json": "663d2880a33d2beafc658e6ec01babb18f616d4eadc083dab4daed2f8bb71290",
+    "data/evaluations/development-world-dental-cleanup-diagnosis-2026-12-08.json": "ff0134928227d4c4ebe215cf8fc5f6fbeb25ca05f87f64c292bb95115f0edd24",
+    "data/evaluations/development-world-dental-cleanup-visual-review-2026-12-08.json": "b529550ce7f77f11fa9c1f526592c2092520080364de8c85dc0b94379643c253",
+    "outputs/world-dental-cleanup-work-2026-12-08/python-tests-final.log": "03c6d10121233ece7610fdddfda80ad064407bdd8eae69eddf83d10ff0816d30",
+    "outputs/world-dental-cleanup-work-2026-12-08/node-tests.log": "a51c600a7ae68383eb4514d03fd79708a14e2139f7b26b58e34407aec33c3286",
+    "data/evaluations/development-world-dental-cleanup-errors-2026-12-08.json": "a82ee170a17409535411d77a667212a55a4ca7ab3889995d8b89180fee821a35",
+    "tests/test_colored_drawing_filter.py": "102d5a83a670c59f14536733979cb6d7444a58c71242d322c867aab033d0b85c",
+    "tests/test_colored_frame_precision.py": "e9d334e4ed78b96627a7259e69519fe7fb3544cd33637dcbf2ad5d13d6796cfb",
+    "data/evaluations/world-dental-cleanup-source-review-2026-12-08.json": "bea525118ec8739c52fd66b5842392b8ff82c15b13cb27071699f2d9f0142ccf",
+    "scripts/experiments/world_dental_cleanup_ablation.py": "c399b55c45dccdfcc92d374d261871bc5e8b93b85bd75f63931435c37c0b7034",
+    "scripts/experiments/world_dental_cleanup_diagnosis.py": "fae0c418ddc523d387bcfed855a31dc3c4590ab87a6d0968855a03ba12a8334f",
+    "scripts/render_world_dental_cleanup_review.py": "cad63278a131a76d818c612fec8e74dd1fa569f19d90664dfeca5a378c9945c8",
+    "scripts/experiments/validate_world_dental_cleanup.py": "0113355559b2c203a227a6c79126e5c06e41a1104160e21f46a5d6ce2a63ce79"
+  },
+  "limitations": {
+    "combined_reapplication_not_idempotent": [
+      "booth_126"
+    ]
+  },
+  "checks": {
+    "same_v3": true,
+    "all30_executed": true,
+    "old_sources_verified_from_git": true,
+    "old_artifacts_unchanged": true,
+    "source_and_input_hashes_checked": true,
+    "four_variant_replay": true,
+    "no_lost_truth": true,
+    "no_new_overlap": true,
+    "no_new_false_positive": true,
+    "unchanged_mask_representation_changes_recorded": true,
+    "retained_ids_and_halls_preserved": true,
+    "all_final_ids_unique": true,
+    "all_changed_sources_reviewed": true,
+    "both_imprecise_boundaries_improved": true,
+    "all_111_prior_extras_accounted": true,
+    "no_annotation_changes": true,
+    "individual_stages_idempotent": true,
+    "combined_reapplication_difference_recorded": true
+  }
+}
