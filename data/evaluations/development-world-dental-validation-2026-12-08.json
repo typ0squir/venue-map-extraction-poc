@@ -1,0 +1,770 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "f075b44",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "502d4eb15572a926ec09d9faf07bd93da37c1f7a4cfdea0bc087f1a794c7ff3c",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "8f0b2d2a2ee1657b9efbde3b5cfcdd332372560b2ee47dd5be7d1a2b6f6d7516",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "source_files_changed": [
+    "src/venue_map_extraction/colored_frame_reconciliation.py",
+    "src/venue_map_extraction/extractor.py"
+  ],
+  "preserved_booth_json": 4864,
+  "unchanged_complete_json_maps": [
+    "afsa-2025",
+    "ai-summit-seoul-2025",
+    "asset-performance-2025",
+    "bath-book-2025",
+    "buildex-2024",
+    "ceatec-2025",
+    "ces-unveiled-2025",
+    "crca-2024",
+    "ebme-2025",
+    "education-korea-2025",
+    "efttex-2025",
+    "fhca-2025",
+    "foodweek-2025",
+    "interbattery-europe-2025",
+    "k-edu-wave-2025",
+    "klibf-2025",
+    "korea-expo-2025",
+    "kpet-setec-2025",
+    "leadingage-2025",
+    "megazoo-2025",
+    "mwe-2025",
+    "nanotexnology-2025",
+    "original-sample",
+    "ors-2025",
+    "pifa-2025",
+    "soracom-2025",
+    "spe-well-2025",
+    "tceq-etfc-2025"
+  ],
+  "existing_match_iou_changes": [
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-163",
+      "threshold": "0.5",
+      "before": 0.7877423822714681,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-224",
+      "threshold": "0.5",
+      "before": 0.611244019138756,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-223",
+      "threshold": "0.5",
+      "before": 0.619286703601108,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-200",
+      "threshold": "0.5",
+      "before": 0.611244019138756,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-199",
+      "threshold": "0.5",
+      "before": 0.619286703601108,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-165",
+      "threshold": "0.5",
+      "before": 0.7877423822714681,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-143",
+      "threshold": "0.5",
+      "before": 0.7118965517241379,
+      "after": 0.9677033492822966
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-150",
+      "threshold": "0.5",
+      "before": 0.8986151478885279,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-161",
+      "threshold": "0.5",
+      "before": 0.8037431318681318,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-168",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-167",
+      "threshold": "0.5",
+      "before": 0.7989958448753463,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-128",
+      "threshold": "0.5",
+      "before": 0.9106288448393711,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-109",
+      "threshold": "0.5",
+      "before": 0.8351800554016621,
+      "after": 1.0
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-116",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-121",
+      "threshold": "0.5",
+      "before": 0.9226108033240997,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-217",
+      "threshold": "0.5",
+      "before": 0.8313711911357341,
+      "after": 0.9665071770334929
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-194",
+      "threshold": "0.5",
+      "before": 0.6512303485987696,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-100",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-099",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-112",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.9873614958448753
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-118",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-111",
+      "threshold": "0.5",
+      "before": 0.8235803324099723,
+      "after": 1.0
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-132",
+      "threshold": "0.5",
+      "before": 0.9106288448393711,
+      "after": 0.9796650717703349
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-221",
+      "threshold": "0.5",
+      "before": 0.9480609418282548,
+      "after": 0.9858168147641831
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-198",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.98257006151743
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-120",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-113",
+      "threshold": "0.5",
+      "before": 0.8003808864265928,
+      "after": 1.0
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "4D",
+      "threshold": "0.5",
+      "before": 0.6703324808184143,
+      "after": 0.9084398976982098
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-086",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-212",
+      "threshold": "0.5",
+      "before": 0.8120300751879699,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-211",
+      "threshold": "0.5",
+      "before": 0.8227146814404432,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-074",
+      "threshold": "0.5",
+      "before": 0.8112880886426593,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-073",
+      "threshold": "0.5",
+      "before": 0.8112880886426593,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-088",
+      "threshold": "0.5",
+      "before": 0.9357484620642516,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-059",
+      "threshold": "0.5",
+      "before": 0.9226108033240997,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-066",
+      "threshold": "0.5",
+      "before": 0.6151315789473685,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-090",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.9492240215924427
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-089",
+      "threshold": "0.5",
+      "before": 0.9110959138314242,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-192",
+      "threshold": "0.5",
+      "before": 0.611244019138756,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-191",
+      "threshold": "0.5",
+      "before": 0.619286703601108,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-096",
+      "threshold": "0.5",
+      "before": 0.9480609418282548,
+      "after": 0.9726589200273411
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-078",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.9723171565276828
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-054",
+      "threshold": "0.5",
+      "before": 0.7977839335180056,
+      "after": 0.9490467352792307
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-053",
+      "threshold": "0.5",
+      "before": 0.7977839335180056,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "3D",
+      "threshold": "0.5",
+      "before": 0.6759247242050617,
+      "after": 0.8707981829980532
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-205",
+      "threshold": "0.5",
+      "before": 0.8313711911357341,
+      "after": 0.9761703565996281
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-182",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.9743589743589743
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-020",
+      "threshold": "0.5",
+      "before": 0.9352493074792244,
+      "after": 0.9741946365322989
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-022",
+      "threshold": "0.5",
+      "before": 0.9477192982456141,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-048",
+      "threshold": "0.5",
+      "before": 0.9231032125768968,
+      "after": 0.9784688995215312
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-030",
+      "threshold": "0.5",
+      "before": 0.9357484620642516,
+      "after": 0.9834244702665755
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-209",
+      "threshold": "0.5",
+      "before": 0.9106288448393711,
+      "after": 0.970310391363023
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-186",
+      "threshold": "0.5",
+      "before": 0.8099173553719008,
+      "after": 0.9709900489121268
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-018",
+      "threshold": "0.5",
+      "before": 0.611244019138756,
+      "after": 0.9716336295283664
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-017",
+      "threshold": "0.5",
+      "before": 0.5128161312371838,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-234",
+      "threshold": "0.5",
+      "before": 0.7674144037780402,
+      "after": 0.9741946365322989
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-233",
+      "threshold": "0.5",
+      "before": 0.7997265892002734,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-012",
+      "threshold": "0.5",
+      "before": 0.7556390977443609,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-011",
+      "threshold": "0.5",
+      "before": 0.8120300751879699,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-024",
+      "threshold": "0.5",
+      "before": 0.7997265892002734,
+      "after": 0.9743589743589743
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-023",
+      "threshold": "0.5",
+      "before": 0.7552973342447027,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "2D",
+      "threshold": "0.5",
+      "before": 0.6500639386189259,
+      "after": 0.8908635224424698
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "16A",
+      "threshold": "0.5",
+      "before": 0.5331125827814569,
+      "after": 0.9802485054507092
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "1A",
+      "threshold": "0.5",
+      "before": 0.5602354612808281,
+      "after": 0.9529730271733681
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "1D",
+      "threshold": "0.5",
+      "before": 0.7657391401327163,
+      "after": 0.9788755458515284
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "unlabelled-south-red",
+      "threshold": "0.5",
+      "before": 0.6602297834732656,
+      "after": 0.9473684210526315
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-150",
+      "threshold": "0.85",
+      "before": 0.8986151478885279,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-168",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-128",
+      "threshold": "0.85",
+      "before": 0.9106288448393711,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-116",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-121",
+      "threshold": "0.85",
+      "before": 0.9226108033240997,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-100",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-099",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-112",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.9873614958448753
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-118",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-132",
+      "threshold": "0.85",
+      "before": 0.9106288448393711,
+      "after": 0.9796650717703349
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-221",
+      "threshold": "0.85",
+      "before": 0.9480609418282548,
+      "after": 0.9858168147641831
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-198",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.98257006151743
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-120",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-086",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-088",
+      "threshold": "0.85",
+      "before": 0.9357484620642516,
+      "after": 0.9615384615384616
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-059",
+      "threshold": "0.85",
+      "before": 0.9226108033240997,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-090",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.9492240215924427
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-089",
+      "threshold": "0.85",
+      "before": 0.9110959138314242,
+      "after": 0.974025974025974
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-096",
+      "threshold": "0.85",
+      "before": 0.9480609418282548,
+      "after": 0.9726589200273411
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-078",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.9723171565276828
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-182",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.9743589743589743
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-020",
+      "threshold": "0.85",
+      "before": 0.9352493074792244,
+      "after": 0.9741946365322989
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-022",
+      "threshold": "0.85",
+      "before": 0.9477192982456141,
+      "after": 0.987012987012987
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-048",
+      "threshold": "0.85",
+      "before": 0.9231032125768968,
+      "after": 0.9784688995215312
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-030",
+      "threshold": "0.85",
+      "before": 0.9357484620642516,
+      "after": 0.9834244702665755
+    },
+    {
+      "map_id": "world-dental-2025",
+      "truth_id": "region-209",
+      "threshold": "0.85",
+      "before": 0.9106288448393711,
+      "after": 0.970310391363023
+    }
+  ],
+  "unchanged_mask_representation_changes": [
+    {
+      "map_id": "world-dental-2025",
+      "booth_id": "booth_252",
+      "pair": {
+        "current": 234,
+        "prior": 247,
+        "native_mask_equal": true,
+        "iou": 1.0
+      }
+    }
+  ],
+  "python_tests": 268,
+  "node_tests": 6,
+  "execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "max_elapsed_seconds": 48.954,
+  "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+  "artifacts": {
+    "data/evaluations/development-world-dental-2026-12-08.json": "8a7c68a362570c5cb31640e79b605397a342b2de668937233d17e0dd31de931f",
+    "data/evaluations/development-world-dental-initial-2026-12-08.json": "c2113d3e6e929716f8fe1fe6da104dc833afbb7bb1c92cb83d1270f49b1ed640",
+    "data/evaluations/development-world-dental-comparison-2026-12-08.json": "6f8d5e056907759b46ecb020665bdf262a17ab69b4560dced325f1002956a96d",
+    "data/evaluations/development-world-dental-diagnosis-2026-12-08.json": "eca035c175f65b1a5b631f06487b2cd9a53f13c5e4d8f8d6b3ec287d1845b165",
+    "data/evaluations/development-world-dental-visual-review-2026-12-08.json": "dc980878a07751c6b479e7d87b9f35d254b85c44cd6b5c7b786e5b8706e73e79",
+    "outputs/world-dental-work-2026-12-08/python-tests-final.log": "07e37325033fd4d1d68d7535e59f8c8705953424c0e7a79624f6c3fa9127a552",
+    "outputs/world-dental-work-2026-12-08/node-tests.log": "c887fe58b81a1a8481e9aea6a8adb6f44a5785858ecf373b745de44f7a6188c8",
+    "data/evaluations/development-world-dental-errors-2026-12-08.json": "d3653f5ba1d393a914ab7642856c4e17db2f20660e988e8213f9b853893374db",
+    "tests/test_colored_frame_reconciliation.py": "26d1947abc12d9745edd8e4919acda7bff44470de377cf8d694cdfb56a8d3d0a",
+    "scripts/experiments/world_dental_ablation.py": "56bbc9cc6e681f1678e85c8635c6d957a595215c06b840b16ed2a49b102542e9",
+    "scripts/experiments/world_dental_diagnosis.py": "5bdcec7e2f5cc31ec58019536072be09e807d1e24c792b223fba293b445c5d1b",
+    "scripts/render_world_dental_review.py": "4995a05eef666569fa8a5ba4f0f15ff89896a22a0bcfc7dd6ae48d2b5e69ac35",
+    "scripts/experiments/validate_world_dental.py": "8bf95ef68e38cb0dfbf8055cb87c718afd75cd218b379228028854b4ef181ae0"
+  },
+  "checks": {
+    "same_v3": true,
+    "all30_executed": true,
+    "old_sources_verified_from_git": true,
+    "old_artifacts_unchanged": true,
+    "source_and_input_hashes_checked": true,
+    "four_variant_replay": true,
+    "no_lost_truth": true,
+    "no_new_overlap": true,
+    "no_new_false_positive": true,
+    "unchanged_mask_representation_changes_recorded": true,
+    "retained_ids_and_halls_preserved": true,
+    "all_final_ids_unique": true,
+    "all_changed_sources_reviewed": true,
+    "all_57_prior_misses_accounted": true,
+    "all_236_prior_extras_accounted": true,
+    "no_annotation_changes": true,
+    "initial_full30_preserved": true,
+    "initial_and_final_predictions_identical": true,
+    "line_ending_only_source_difference_verified": true
+  }
+}
