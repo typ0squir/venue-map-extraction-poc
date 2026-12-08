@@ -94,7 +94,7 @@ def filter_facility_labels(image,data):
         boundsPixels=[round(float(v),3) for v in boxes[i]],**e) for i,e in sorted(removed.items())]
     diag['facilityRetainedIndices']=kept
     mapping={old:new for new,old in enumerate(kept)}
-    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions']:
+    for key in ['outlinedBoothAdditions','precisionFrameAdditions','orientedFrameAdditions','roundedFrameAdditions','paleFrameReconciliations','cadEdgeReconciliations','cadFrameAdditions','openCadFrameAdditions','captionFrameAdditions','narrowCadFrameAdditions','detailCadFrameAdditions','neighborCadFrameAdditions']:
         for addition in diag.get(key,[]):
             old=addition.get('finalPredictionIndex',addition['candidateIndex'])
             addition['finalPredictionIndex']=mapping.get(old)
