@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-09",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "implementing Codex agent; not independent",
+  "prior_diagnosis": "data/evaluations/development-world-dental-final-clutter-diagnosis-2026-12-09.json",
+  "prior_diagnosis_sha256": "a6e342bf9c5f7ec9cb59aec1f0948303a08deeda12ad675c4d81a43e5332b78e",
+  "input": "data/external/rendered/world-dental-2025-p01.png",
+  "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+  "prior_prediction_sha256": "4833f1876c20d1df175ae2720064f0c35515350b89fc46813d54393dbed0f563",
+  "reference_changed": false,
+  "cases": [
+    {
+      "prediction_index": 193,
+      "booth_id": "booth_269",
+      "bounds_pixels": [
+        1541.99935,
+        1406.0004999999999,
+        20.998949999999923,
+        16.000950000000103
+      ],
+      "prior_source_category": "pale_fill_below_overhanging_label",
+      "source_category": "label_overhang_fill",
+      "source_observation": "The pale fragment is below the final 3 of 103, beyond the right edge of the framed parent at [1464,1352,76,76]. The first two glyphs are inside that same parent and row; the candidate has no independent frame.",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-last-five-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "88a037bb2797c82058032ce0615a0144457302cfdef4cf0b21ccaba2e97d691d",
+      "enlarged_crop": "outputs/world-dental-last-five-work-2026-12-09/case-193.png",
+      "enlarged_crop_sha256": "be01cac140e41f3648c321b97a5d70241c67405b39f9498b9746f522fc279ad1",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 277,
+      "booth_id": "booth_420",
+      "bounds_pixels": [
+        1356.00025,
+        2115.0011,
+        869.9999000000003,
+        73.00019999999995
+      ],
+      "prior_source_category": "registration_counter",
+      "source_category": "registration_counter",
+      "source_observation": "The long cyan framed counter occludes the upper half of REGISTRATION. Ten raw and cleaned/resized source crops produce no high-confidence complete caption. The candidate is retained; no aspect-ratio-only deletion.",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-last-five-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "88a037bb2797c82058032ce0615a0144457302cfdef4cf0b21ccaba2e97d691d",
+      "enlarged_crop": "outputs/world-dental-last-five-work-2026-12-09/case-277.png",
+      "enlarged_crop_sha256": "2180e897d542d47066560c6c5791a93b59b91cb6531e8e91d366bf92e7f7c992",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 278,
+      "booth_id": "booth_423",
+      "bounds_pixels": [
+        52.0,
+        2209.9998499999997,
+        42.99995,
+        22.001000000000204
+      ],
+      "prior_source_category": "architectural_line_fragment",
+      "source_category": "open_architectural_trim",
+      "source_observation": "An open three-sided teal strip with a blank center, using the same ink as repeated long architectural networks. It is not a solid filled booth or a four-sided frame.",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-last-five-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "88a037bb2797c82058032ce0615a0144457302cfdef4cf0b21ccaba2e97d691d",
+      "enlarged_crop": "outputs/world-dental-last-five-work-2026-12-09/case-278.png",
+      "enlarged_crop_sha256": "1ba0ebbb1113058da319d002cf6d06fbf4123d637680bf991850da1a0fe0a464",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 279,
+      "booth_id": "booth_440",
+      "bounds_pixels": [
+        2466.2496,
+        2301.2501,
+        24.5,
+        24.5
+      ],
+      "prior_source_category": "folding_partition_fragment",
+      "source_category": "crossed_structural_terminal",
+      "source_observation": "Part of a sparse red structural component at SKY FOLD. Four triangular white holes and two crossing ink diagonals form its terminal; long horizontal and vertical strokes are connected in the original pixels. Caption text is not used by the classifier.",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-last-five-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "88a037bb2797c82058032ce0615a0144457302cfdef4cf0b21ccaba2e97d691d",
+      "enlarged_crop": "outputs/world-dental-last-five-work-2026-12-09/case-279.png",
+      "enlarged_crop_sha256": "e564705323122b0e2256f687ea68fcc787e8fc18612cb85fcd3191f566c12203",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 280,
+      "booth_id": "booth_442",
+      "bounds_pixels": [
+        52.0,
+        2493.99895,
+        16.000950000000003,
+        19.99935000000005
+      ],
+      "prior_source_category": "door_jamb_fragment",
+      "source_category": "door_hinge_wall_fragment",
+      "source_observation": "The small teal wall-end surrounds yellow wall ink and contains the fitted door hinge at [67,2512]. The yellow component extends downward as a narrow wall segment; mere proximity to an arc is not enough.",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-last-five-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "88a037bb2797c82058032ce0615a0144457302cfdef4cf0b21ccaba2e97d691d",
+      "enlarged_crop": "outputs/world-dental-last-five-work-2026-12-09/case-280.png",
+      "enlarged_crop_sha256": "e684cc87b346c134cc046f0728155a4d45ea96d6743be9b5588b1d5cce69a371",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    }
+  ],
+  "registration_ocr_probes": {
+    "date": "2026-12-09",
+    "scope": "manual diagnostic crops only; not used by the extraction pipeline",
+    "input": "data/external/rendered/world-dental-2025-p01.png",
+    "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+    "ocr": {
+      "status": "enabled",
+      "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+      "runtime": "1.32.0",
+      "provider": "CPUExecutionProvider"
+    },
+    "probes": [
+      {
+        "preprocessing": "unaltered crop",
+        "bounds_pixels": [
+          1608,
+          2189,
+          222,
+          14
+        ],
+        "read": {
+          "text": "TEqTG TTVtTON",
+          "confidence": 0.4365476071834564,
+          "minimum_confidence": 0.13814499974250793
+        }
+      },
+      {
+        "preprocessing": "unaltered crop",
+        "bounds_pixels": [
+          1612,
+          2190,
+          218,
+          13
+        ],
+        "read": {
+          "text": "T+qiG TTYtTOy",
+          "confidence": 0.42043596506118774,
+          "minimum_confidence": 0.13670942187309265
+        }
+      },
+      {
+        "preprocessing": "unaltered crop",
+        "bounds_pixels": [
+          1612,
+          2191,
+          218,
+          12
+        ],
+        "read": {
+          "text": "IvHgig ii+iviy",
+          "confidence": 0.41649937629699707,
+          "minimum_confidence": 0.14079661667346954
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 1,
+        "scale_y": 1,
+        "read": {
+          "text": "も. +sd tlもh++ も-l.",
+          "confidence": 0.4672112464904785,
+          "minimum_confidence": 0.09606512635946274
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 1,
+        "scale_y": 1.5,
+        "read": {
+          "text": ".. o+ tl  +h++ tel?",
+          "confidence": 0.45087718963623047,
+          "minimum_confidence": 0.14017677307128906
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 1,
+        "scale_y": 2,
+        "read": {
+          "text": ".. +d tt  +ow+ toel?",
+          "confidence": 0.4513480067253113,
+          "minimum_confidence": 0.1644083559513092
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 2,
+        "scale_y": 2,
+        "read": {
+          "text": "...yd aもh +I  tsele",
+          "confidence": 0.3727816641330719,
+          "minimum_confidence": 0.09840225428342819
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 2,
+        "scale_y": 3,
+        "read": {
+          "text": "ヨ+h Gを+ も?",
+          "confidence": 0.40887516736984253,
+          "minimum_confidence": 0.08028868585824966
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 2,
+        "scale_y": 4,
+        "read": {
+          "text": "++ ++ もh  + + s",
+          "confidence": 0.3712086081504822,
+          "minimum_confidence": 0.15057365596294403
+        }
+      },
+      {
+        "preprocessing": "neutral dark ink; remove rows over 70 percent ink; trim; cubic scaling",
+        "bounds_pixels": [
+          1608,
+          2184,
+          224,
+          20
+        ],
+        "trimmed_size": [
+          195,
+          9
+        ],
+        "scale_x": 3,
+        "scale_y": 6,
+        "read": {
+          "text": ".+ ++ ts  it+ もs?",
+          "confidence": 0.37648940086364746,
+          "minimum_confidence": 0.10193097591400146
+        }
+      }
+    ],
+    "qualified_complete_registration_reads": 0
+  }
+}

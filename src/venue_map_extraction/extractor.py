@@ -26,6 +26,7 @@ from .colored_drawing_filter import filter_colored_drawing
 from .drawing_context import filter_drawing_context
 from .drawing_symbols import filter_drawing_symbols
 from .drawing_facilities import filter_drawing_facilities
+from .drawing_edges import filter_drawing_edges
 from .frame_reconciliation import reconcile_pale_frames,append_rounded_frames
 from .cad_frames import reconcile_cad_edges,append_cad_frames
 from .open_cad_frames import append_open_cad_frames
@@ -663,6 +664,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     if partition_mode=='auto':data=filter_drawing_context(image,data)
     if partition_mode=='auto':data=filter_drawing_symbols(image,data)
     if partition_mode=='auto':data=filter_drawing_facilities(image,data)
+    if partition_mode=='auto':data=filter_drawing_edges(image,data)
     if not data['booths']:
         raise ExtractionError('No booths remain after drawing clutter filtering.')
     return data
