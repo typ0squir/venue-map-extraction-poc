@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-09",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "implementing Codex agent; not independent",
+  "prior_diagnosis": "data/evaluations/development-world-dental-residual-diagnosis-2026-12-09.json",
+  "prior_diagnosis_sha256": "9c796fb8a564fb9ab08fcce9ab8e2f88aff4aff15feafa6d95acd5be22f714cf",
+  "input": "data/external/rendered/world-dental-2025-p01.png",
+  "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+  "prior_prediction_sha256": "eac601cffbb9bc7ebb24d708a745155bec1881f0883a471391699837319fa240",
+  "reference_changed": false,
+  "cases": [
+    {
+      "prediction_index": 0,
+      "booth_id": "booth_17",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 1,
+      "booth_id": "booth_18",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 2,
+      "booth_id": "booth_19",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 3,
+      "booth_id": "booth_24",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 66,
+      "booth_id": "booth_102",
+      "prior_source_category": "booth_number_counter_fragment",
+      "source_category": "printed_glyph_fragment",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 175,
+      "booth_id": "booth_239",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 199,
+      "booth_id": "booth_269",
+      "prior_source_category": "booth_number_counter_fragment",
+      "source_category": "pale_fill_below_overhanging_label",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 269,
+      "booth_id": "booth_364",
+      "prior_source_category": "prohibition_symbol",
+      "source_category": "prohibition_symbol",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 284,
+      "booth_id": "booth_420",
+      "prior_source_category": "registration_counter",
+      "source_category": "registration_counter",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 285,
+      "booth_id": "booth_423",
+      "prior_source_category": "architectural_line_fragment",
+      "source_category": "architectural_line_fragment",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 286,
+      "booth_id": "booth_427",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 287,
+      "booth_id": "booth_428",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 288,
+      "booth_id": "booth_429",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 289,
+      "booth_id": "booth_437",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 290,
+      "booth_id": "booth_439",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 291,
+      "booth_id": "booth_440",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 292,
+      "booth_id": "booth_441",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 293,
+      "booth_id": "booth_442",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 294,
+      "booth_id": "booth_451",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-symbol-work-2026-12-09/cases.jpg",
+      "contact_sheet_sha256": "d0e6390eee459d26dc776e05af1ac2c30400e695fb5302c6de37ebd2fb0959d2",
+      "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+    }
+  ],
+  "category_refinements": [
+    {
+      "prediction_index": 66,
+      "detail": "Upper concavity of the printed 6; not its enclosed lower counter."
+    },
+    {
+      "prediction_index": 199,
+      "detail": "Pale fill below the overhanging 3 and above the colored B panel; most of the fragment lies outside the glyph box."
+    }
+  ]
+}

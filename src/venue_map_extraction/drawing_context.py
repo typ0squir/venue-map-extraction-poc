@@ -29,7 +29,32 @@ def _printed_core(hsv,box):
     return False
 
 
-def _walls(hsv,boxes,protected,scale):
+def _rimmed_column(hsv,box,scale):
+    """A vivid four-sided rim around a dark or finely hatched column core."""
+    x,y,w,h=map(round,box)
+    if max(w,h)>scale*.65 or min(w,h)<scale*.2:return False
+    crop=hsv[y:y+h,x:x+w];pad=max(2,round(min(w,h)*.22))
+    edges=[crop[:pad,pad:-pad],crop[-pad:,pad:-pad],crop[pad:-pad,:pad],crop[pad:-pad,-pad:]]
+    if any(not e.size for e in edges):return False
+    hues=[]
+    for n,e in enumerate(edges):
+        ink=(e[:,:,1]>180)&(e[:,:,2]>170)
+        if np.any(ink,axis=0 if n<2 else 1).mean()<.85:return False
+        hues.append(float(np.median(e[:,:,0][ink])))
+    if max(min(abs(a-b),180-abs(a-b)) for a in hues for b in hues)>10:return False
+    core=crop[pad:-pad,pad:-pad]
+    if (core[:,:,2]<85).mean()>.8:
+        # Inspect a wider core for labels; tight trimming can cut a glyph at
+        # the crop edge and must not turn a numbered dark stand into a column.
+        return not _printed_core(hsv,box)
+    # Fine disconnected hatch marks, not a large printed booth number.
+    _,_,stats,_=cv2.connectedComponentsWithStats((core[:,:,2]<150).astype(np.uint8),8)
+    dots=[s for s in stats[1:] if 1<=s[4]<=core.size/3*.04 and max(s[2:4])<min(w,h)*.3]
+    return bool((core[:,:,1]<65).mean()>.65 and len(dots)>=8 and
+                sum(s[4] for s in dots)>np.count_nonzero(core[:,:,2]<150)*.75)
+
+
+def _walls(hsv,boxes,protected,scale,*,symbols=False):
     out={};length=max(3,round(scale*3));gap=max(3,round(scale*.18))
     dark=(hsv[:,:,2]<115).astype(np.uint8)
     for hue in range(0,180,15):
@@ -49,7 +74,9 @@ def _walls(hsv,boxes,protected,scale):
             for i,box in enumerate(boxes):
                 if i in protected:continue
                 xx,yy,ww,hh=map(round,box)
-                if min(ww,hh)>scale*.85 or max(ww,hh)>scale*3 or _printed_core(hsv,box) or _closed_frame(dark,box):continue
+                column=symbols and _rimmed_column(hsv,box,scale)
+                if min(ww,hh)>scale*.85 or max(ww,hh)>scale*3:continue
+                if not column and (_printed_core(hsv,box) or _closed_frame(dark,box)):continue
                 pad=max(2,round(scale*.12));left=max(0,xx-pad);top=max(0,yy-pad)
                 near=labels[top:yy+hh+pad,left:xx+ww+pad]==label
                 if near.sum()<min(ww,hh)*3 or max(w,h)<max(ww,hh)*1.4:continue
@@ -59,7 +86,7 @@ def _walls(hsv,boxes,protected,scale):
                 # Same-ink architectural pockets, or a small rimmed column or
                 # door sitting on that wall. Solid coloured stands stay intact.
                 core=crop[max(1,hh//5):hh-max(1,hh//5),max(1,ww//5):ww-max(1,ww//5)]
-                neutral=(core[:,:,1]<65).mean()>.65
+                neutral=((core[:,:,1]<65)|((core[:,:,2]<85)&symbols)).mean()>.65
                 if wall.mean()<.15 and not (max(ww,hh)<scale*.65 and neutral):continue
                 out[i]=dict(reason='connected_architectural_ink',wall_hue=hue,wall_bounds=[int(x),int(y),int(w),int(h)],supporting_networks=len(networks))
     return out
