@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-09",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "comparison_sha256": "9cc6f8df2b58da2a125e712fb9a050fa36af9940697a5ac3fe5c5b8b912be23f",
+  "errors_sha256": "2b8b5af38cc2be568a73c3a2421068b59668545060156cafc2191828c7c4d337",
+  "source_review": "data/evaluations/world-dental-final-clutter-source-review-2026-12-09.json",
+  "source_review_sha256": "05ac56c8892c29555df72d8c4fae798514c336159df758a4e0ef9aed0092a542",
+  "source_only_replay_matches": true,
+  "filter_idempotent": true,
+  "cases": [
+    {
+      "source": {
+        "prediction_index": 0,
+        "booth_id": "booth_17",
+        "bounds_pixels": [
+          2084.2505,
+          522.5011,
+          73.5,
+          49.0
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "wall_pocket",
+        "source_observation": "Nested hollow yellow wall pocket between door arcs; the inner square is not a separate stand.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 0,
+        "boothId": "booth_17",
+        "reason": "door_flanked_wall_pocket",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arcs": [
+          {
+            "bounds": [
+              2058,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "bounds": [
+              2158,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.24
+            ]
+          }
+        ]
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 1,
+        "booth_id": "booth_18",
+        "bounds_pixels": [
+          2769.0009999999997,
+          527.9989,
+          166.99935000000005,
+          41.00075000000004
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "wall_pocket",
+        "source_observation": "Long hollow wall enclosure with a hatched core, flanked by door leaves.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 1,
+        "boothId": "booth_18",
+        "reason": "door_flanked_wall_pocket",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arcs": [
+          {
+            "bounds": [
+              2738,
+              524,
+              32,
+              36
+            ],
+            "hue": 15,
+            "corner": 0,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              0.125,
+              1.0
+            ]
+          },
+          {
+            "bounds": [
+              2935,
+              524,
+              31,
+              36
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 2,
+        "booth_id": "booth_19",
+        "bounds_pixels": [
+          2996.0008500000004,
+          527.9989,
+          74.9993999999997,
+          41.00075000000004
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "wall_pocket",
+        "source_observation": "Hollow wall pocket and small architectural marks, with door arcs on both sides.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 2,
+        "boothId": "booth_19",
+        "reason": "door_flanked_wall_pocket",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arcs": [
+          {
+            "bounds": [
+              2966,
+              524,
+              32,
+              36
+            ],
+            "hue": 15,
+            "corner": 0,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "bounds": [
+              3071,
+              524,
+              31,
+              36
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.0967741935483871
+            ]
+          }
+        ]
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 3,
+        "booth_id": "booth_24",
+        "bounds_pixels": [
+          2114.0008500000004,
+          536.0006,
+          16.000949999999648,
+          17.00055000000009
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "wall_pocket_inner_island",
+        "source_observation": "Solid small island fully inside the first confirmed architectural pocket.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 3,
+        "boothId": "booth_24",
+        "reason": "wall_pocket_inner_island",
+        "parent_bounds": [
+          2084.2505,
+          522.5011,
+          73.5,
+          49.0
+        ],
+        "wall_hue": 30
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 174,
+        "booth_id": "booth_239",
+        "bounds_pixels": [
+          3511.0006499999995,
+          1339.99995,
+          36.00030000000015,
+          24.99980000000005
+        ],
+        "prior_source_category": "annotation_or_direction_text",
+        "source_category": "capacity_caption_fragment",
+        "source_observation": "Complete caption is 520 pax; candidate covers pa, not a separate colored stand.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 174,
+        "boothId": "booth_239",
+        "reason": "capacity_caption_fragment",
+        "label_bounds": [
+          3443,
+          1334,
+          122,
+          32
+        ],
+        "term": "520 pax",
+        "reads": [
+          {
+            "text": "520 pax",
+            "confidence": 0.988978385925293,
+            "minimum_confidence": 0.9368131160736084
+          },
+          {
+            "text": "520 pax",
+            "confidence": 0.9753651022911072,
+            "minimum_confidence": 0.8532466888427734
+          }
+        ]
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 198,
+        "booth_id": "booth_269",
+        "bounds_pixels": [
+          1541.99935,
+          1406.0004999999999,
+          20.998949999999923,
+          16.000950000000103
+        ],
+        "prior_source_category": "pale_fill_below_overhanging_label",
+        "source_category": "pale_fill_below_overhanging_label",
+        "source_observation": "Pale fill below the overhanging 3 of 103 and above zone B; mostly outside the glyph. A glyph-box rule cannot justify deleting it.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": null,
+      "removed": false,
+      "current_prediction_index": 193
+    },
+    {
+      "source": {
+        "prediction_index": 268,
+        "booth_id": "booth_364",
+        "bounds_pixels": [
+          3348.9993000000004,
+          1738.9996,
+          51.99879999999985,
+          42.9999499999999
+        ],
+        "prior_source_category": "prohibition_symbol",
+        "source_category": "circular_facility_symbol",
+        "source_observation": "Source shows a circle with an internal diamond, partly crossed by seating/grid ink. Earlier prohibition wording was too specific; precise facility purpose remains unconfirmed.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 268,
+        "boothId": "booth_364",
+        "reason": "circled_diamond_symbol",
+        "hue": 0,
+        "center": [
+          3375.5,
+          1768.5
+        ],
+        "radius": 21.0,
+        "ring_support": 1.0,
+        "diamond_support": [
+          0.8333333333333334,
+          0.8333333333333334,
+          0.9166666666666666,
+          0.8333333333333334
+        ]
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 283,
+        "booth_id": "booth_420",
+        "bounds_pixels": [
+          1356.00025,
+          2115.0011,
+          869.9999000000003,
+          73.00019999999995
+        ],
+        "prior_source_category": "registration_counter",
+        "source_category": "registration_counter",
+        "source_observation": "Long cyan counter occludes the upper half of REGISTRATION. Correctly extended crops still have low OCR confidence; a complete trusted caption is unavailable.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": null,
+      "removed": false,
+      "current_prediction_index": 277
+    },
+    {
+      "source": {
+        "prediction_index": 284,
+        "booth_id": "booth_423",
+        "bounds_pixels": [
+          52.0,
+          2209.9998499999997,
+          42.99995,
+          22.001000000000204
+        ],
+        "prior_source_category": "architectural_line_fragment",
+        "source_category": "architectural_line_fragment",
+        "source_observation": "Small thin teal boundary segment below a colored stand. It is not a door arc and lacks the repeated same-palette wall-network evidence.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": null,
+      "removed": false,
+      "current_prediction_index": 278
+    },
+    {
+      "source": {
+        "prediction_index": 285,
+        "booth_id": "booth_439",
+        "bounds_pixels": [
+          640.7497,
+          2299.7507,
+          24.5,
+          24.5
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "door_swing_fragment",
+        "source_observation": "Orange quarter-ellipse and two radial edges at a yellow wall junction.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 285,
+        "boothId": "booth_439",
+        "reason": "door_swing_fragment",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arc": {
+          "bounds": [
+            643,
+            2301,
+            20,
+            22
+          ],
+          "hue": 15,
+          "corner": 0,
+          "arc_support": 1.0,
+          "radial_support": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 286,
+        "booth_id": "booth_440",
+        "bounds_pixels": [
+          2466.2496,
+          2301.2501,
+          24.5,
+          24.5
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "folding_partition_fragment",
+        "source_observation": "Small mixed-color structural fragment by SKY FOLD 6.4m. It is not a quarter-circle; no complete folded-partition symbol classifier is implemented.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": null,
+      "removed": false,
+      "current_prediction_index": 279
+    },
+    {
+      "source": {
+        "prediction_index": 287,
+        "booth_id": "booth_441",
+        "bounds_pixels": [
+          2820.2501,
+          2320.74965,
+          24.5,
+          24.5
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "door_swing_fragment",
+        "source_observation": "Orange quarter-ellipse and radial edges between yellow walls by the small room.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 287,
+        "boothId": "booth_441",
+        "reason": "door_swing_fragment",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arc": {
+          "bounds": [
+            2821,
+            2323,
+            23,
+            20
+          ],
+          "hue": 15,
+          "corner": 0,
+          "arc_support": 1.0,
+          "radial_support": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "source": {
+        "prediction_index": 288,
+        "booth_id": "booth_442",
+        "bounds_pixels": [
+          52.0,
+          2493.99895,
+          16.000950000000003,
+          19.99935000000005
+        ],
+        "prior_source_category": "architectural_fixture_or_partition",
+        "source_category": "door_jamb_fragment",
+        "source_observation": "Small colored door-jamb fragment by adjacent door swings. The candidate is not itself contained in a recognized quarter-ellipse.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-final-clutter-work-2026-12-09/cases.jpg",
+        "contact_sheet_sha256": "158ad8df08be3dd59f672744306539fbd51f631243aeb039248d02fe76d6fd6c",
+        "decision": "source_non_booth_or_label_adjacent_fragment; reference unchanged"
+      },
+      "rejection": null,
+      "removed": false,
+      "current_prediction_index": 280
+    }
+  ],
+  "summary": {
+    "reviewed": 13,
+    "removed": 8,
+    "retained": 5,
+    "removed_reasons": {
+      "door_flanked_wall_pocket": 3,
+      "wall_pocket_inner_island": 1,
+      "capacity_caption_fragment": 1,
+      "circled_diamond_symbol": 1,
+      "door_swing_fragment": 2
+    },
+    "remaining_categories": {
+      "pale_fill_below_overhanging_label": 1,
+      "registration_counter": 1,
+      "architectural_line_fragment": 1,
+      "folding_partition_fragment": 1,
+      "door_jamb_fragment": 1
+    }
+  },
+  "remaining_causes": {
+    "folding_partition_fragment": "Mixed-color folded-partition ink is not a recognized quarter-ellipse; no whole partition-symbol recognizer.",
+    "door_jamb_fragment": "The small jamb is adjacent to a door but is not itself contained in its arc; neighbor-only deletion is unsafe.",
+    "pale_fill_below_overhanging_label": "The pale fragment below printed 3 is mostly outside the glyph; treating all neighboring fill as text risks trimming true stands.",
+    "registration_counter": "REGISTRATION is partly occluded; extended crops read at 0.42-0.44 confidence, below the 0.94 rule. No aspect-only deletion.",
+    "architectural_line_fragment": "The thin isolated teal boundary lacks same-palette repeated wall-network and door evidence."
+  }
+}
