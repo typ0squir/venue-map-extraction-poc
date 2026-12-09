@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-10",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "comparison_sha256": "dfad3fa995b9cbf5add658552a088e965ce801d3046900126c7a2d0ce9903d3a",
+  "errors_sha256": "b7c4da29431d0ce00c6fe4747a0a82cd6545fb450f99872f05363ba933cf6439",
+  "source_review": "data/evaluations/world-dental-registration-source-review-2026-12-10.json",
+  "source_review_sha256": "2671d8ab100b2ff04f9228725876133d4d69a6487331b692c12f7718e8527cb3",
+  "source_only_replay_matches": true,
+  "filter_idempotent": true,
+  "cases": [
+    {
+      "source": {
+        "prediction_index": 276,
+        "booth_id": "booth_420",
+        "bounds_pixels": [
+          1356.00025,
+          2115.0011,
+          869.9999000000003,
+          73.00019999999995
+        ],
+        "source_category": "registration_counter",
+        "source_observation": "An empty long cyan counter has a black closed frame. Its lower edge hides the upper part of REGISTRATION. Directly below the visible lower glyphs is a shared desk frame with two horizontal rails and ten rounded seat holes in one regularly spaced row. The original partial caption and all ten seats were visually inspected; no text was reconstructed. The generic partial-glyph match is shape evidence, not a complete OCR reading or probability.",
+        "source_visually_reviewed": true,
+        "contact_sheet": "outputs/world-dental-registration-work-2026-12-10/counter.png",
+        "contact_sheet_sha256": "7a6ba7b5bcac74e921e7b79f95f5554c9182e6f4f455eddcd876b5992fa03895",
+        "enlarged_crop": "outputs/world-dental-registration-work-2026-12-10/desk.png",
+        "enlarged_crop_sha256": "717bf260a546372c17a1834bd335cceebd8abb89d82610cebcc5a2e31df1bc95",
+        "decision": "registration facility; remove only with joint caption, staffed-desk and empty-counter evidence; v3 unchanged"
+      },
+      "rejection": {
+        "candidateIndex": 276,
+        "boothId": "booth_420",
+        "reason": "occluded_registration_counter",
+        "caption": {
+          "bounds": [
+            1614,
+            2191,
+            208,
+            9
+          ],
+          "similarity": 0.8033112287521362,
+          "font": 0,
+          "stroke": 5,
+          "visible_fraction": 0.35
+        },
+        "desk": {
+          "bounds": [
+            1591,
+            2210,
+            257,
+            54
+          ],
+          "seats": 10,
+          "seat_bounds": [
+            [
+              1600,
+              2242,
+              11,
+              12
+            ],
+            [
+              1625,
+              2242,
+              12,
+              12
+            ],
+            [
+              1650,
+              2242,
+              12,
+              12
+            ],
+            [
+              1675,
+              2242,
+              13,
+              12
+            ],
+            [
+              1701,
+              2242,
+              12,
+              12
+            ],
+            [
+              1726,
+              2242,
+              12,
+              12
+            ],
+            [
+              1752,
+              2242,
+              11,
+              12
+            ],
+            [
+              1777,
+              2242,
+              12,
+              12
+            ],
+            [
+              1802,
+              2242,
+              12,
+              12
+            ],
+            [
+              1827,
+              2242,
+              12,
+              12
+            ]
+          ],
+          "pitch": 25.5
+        }
+      },
+      "removed": true,
+      "current_prediction_index": null
+    }
+  ],
+  "summary": {
+    "reviewed": 1,
+    "removed": 1,
+    "retained": 0,
+    "removed_reasons": {
+      "occluded_registration_counter": 1
+    },
+    "remaining_categories": {}
+  },
+  "remaining_causes": {}
+}
