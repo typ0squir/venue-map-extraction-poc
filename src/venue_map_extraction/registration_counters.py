@@ -61,11 +61,11 @@ def _captions(hsv,box,scale):
     return out
 
 
-def _desk(hsv,box,label,scale):
+def _desk_at_threshold(hsv,box,label,scale,threshold=115):
     x,y,w,h=map(round,box);lx,ly,lw,lh=label['bounds'];margin=round(lw*.25)
     left=max(0,lx-margin);right=min(hsv.shape[1],lx+lw+margin)
     top=ly+lh;bottom=min(hsv.shape[0],top+round(h*1.3))
-    ink=(hsv[top:bottom,left:right,2]<115).astype(np.uint8)
+    ink=(hsv[top:bottom,left:right,2]<threshold).astype(np.uint8)
     contours,hierarchy=cv2.findContours(ink,cv2.RETR_TREE,cv2.CHAIN_APPROX_SIMPLE)
     if hierarchy is None:return None
     holes=[]
@@ -84,12 +84,46 @@ def _desk(hsv,box,label,scale):
         rx=row[0]['bounds'][0];rw=row[-1]['bounds'][0]+row[-1]['bounds'][2]-rx
         if not lw*.8<rw<lw*1.5 or abs(left+rx+rw/2-(lx+lw/2))>lw*.15:continue
         dx,dy,dw,dh=cv2.boundingRect(contours[seed['parent']])
+        if dx==0 or dy==0 or dx+dw>=ink.shape[1] or dy+dh>=ink.shape[0]:continue
         if not ch*2<dh<ch*6 or dw<rw or dw>w*.65 or top+dy<ly+lh+lh*.3:continue
         # Long desk rails above the seats, not a freestanding row of glyphs.
         region=ink[dy:b,dx:dx+dw]
         rails=np.flatnonzero(region.sum(1)>=dw*.85)
         if not len(rails) or rails[-1]-rails[0]<ch*.8:continue
         return dict(bounds=[left+dx,top+dy,dw,dh],seats=len(row),seat_bounds=[[left+q['bounds'][0],top+q['bounds'][1],q['bounds'][2],q['bounds'][3]] for q in row],pitch=float(np.median(pitch)))
+    return None
+
+
+def _stable_desks(first,second):
+    """Both thresholds must identify the same frame and individual seats."""
+    if first['seats']!=second['seats']:
+        return False
+    a=np.asarray(first['bounds'],dtype=float);b=np.asarray(second['bounds'],dtype=float)
+    overlap=np.maximum(0,np.minimum(a[:2]+a[2:],b[:2]+b[2:])-np.maximum(a[:2],b[:2]))
+    intersection=float(np.prod(overlap))
+    if intersection/(np.prod(a[2:])+np.prod(b[2:])-intersection)<.9:
+        return False
+    for aa,bb in zip(first['seat_bounds'],second['seat_bounds']):
+        a=np.asarray(aa,dtype=float);b=np.asarray(bb,dtype=float)
+        if np.linalg.norm(a[:2]+a[2:]/2-b[:2]-b[2:]/2)>min(*a[2:],*b[2:])*.2:
+            return False
+        if np.any(np.maximum(a[2:],b[2:])/np.minimum(a[2:],b[2:])>1.25):
+            return False
+    return abs(first['pitch']-second['pitch'])<=min(first['pitch'],second['pitch'])*.1
+
+
+def _desk(hsv,box,label,scale):
+    original=_desk_at_threshold(hsv,box,label,scale)
+    if original:
+        return original
+    # Compression can move a contour extremum by one pixel at a single cutoff.
+    # Do not relax the seat-shape/spacing gates or repair missing frame lines:
+    # require the complete structure on BOTH sides of the original cutoff.
+    darker=_desk_at_threshold(hsv,box,label,scale,100)
+    lighter=_desk_at_threshold(hsv,box,label,scale,130)
+    if darker and lighter and _stable_desks(darker,lighter):
+        return dict(darker,thresholdConsensus=dict(thresholds=[100,130],
+            comparison_bounds=lighter['bounds'],comparison_seat_bounds=lighter['seat_bounds']))
     return None
 
 

@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-10",
+  "split": "development_transformation",
+  "holdout_executed": false,
+  "scope": "JPEG90 only; geometry screening, not independent semantic adjudication. Never included in the original 30-map aggregate.",
+  "experiment": "data/evaluations/world-dental-registration-jpeg90-experiment-2026-12-10.json",
+  "removed_booth_id": "booth_381",
+  "removed_source_bounds": [
+    1356.00025,
+    2115.0011,
+    869.9999000000003,
+    73.00019999999995
+  ],
+  "counter_bbox_iou": 1.0,
+  "rejection": [
+    {
+      "candidateIndex": 277,
+      "boothId": "booth_381",
+      "reason": "occluded_registration_counter",
+      "caption": {
+        "bounds": [
+          1614,
+          2191,
+          208,
+          9
+        ],
+        "similarity": 0.8030277490615845,
+        "font": 0,
+        "stroke": 5,
+        "visible_fraction": 0.35
+      },
+      "desk": {
+        "bounds": [
+          1591,
+          2210,
+          257,
+          54
+        ],
+        "seats": 10,
+        "seat_bounds": [
+          [
+            1599,
+            2241,
+            13,
+            13
+          ],
+          [
+            1624,
+            2241,
+            13,
+            13
+          ],
+          [
+            1650,
+            2241,
+            12,
+            13
+          ],
+          [
+            1675,
+            2241,
+            13,
+            13
+          ],
+          [
+            1701,
+            2241,
+            12,
+            13
+          ],
+          [
+            1726,
+            2241,
+            13,
+            13
+          ],
+          [
+            1751,
+            2241,
+            13,
+            13
+          ],
+          [
+            1776,
+            2241,
+            13,
+            13
+          ],
+          [
+            1802,
+            2241,
+            12,
+            13
+          ],
+          [
+            1827,
+            2241,
+            13,
+            13
+          ]
+        ],
+        "pitch": 25.5,
+        "thresholdConsensus": {
+          "thresholds": [
+            100,
+            130
+          ],
+          "comparison_bounds": [
+            1591,
+            2210,
+            257,
+            54
+          ],
+          "comparison_seat_bounds": [
+            [
+              1600,
+              2242,
+              11,
+              12
+            ],
+            [
+              1625,
+              2242,
+              12,
+              12
+            ],
+            [
+              1650,
+              2242,
+              12,
+              12
+            ],
+            [
+              1675,
+              2242,
+              13,
+              12
+            ],
+            [
+              1701,
+              2242,
+              12,
+              12
+            ],
+            [
+              1726,
+              2242,
+              12,
+              12
+            ],
+            [
+              1752,
+              2242,
+              11,
+              12
+            ],
+            [
+              1777,
+              2242,
+              12,
+              12
+            ],
+            [
+              1802,
+              2242,
+              12,
+              12
+            ],
+            [
+              1827,
+              2242,
+              12,
+              12
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "remaining_false_positives": [
+    {
+      "prediction_index": 0,
+      "booth_id": "booth_16",
+      "bounds_pixels": [
+        2084.2505,
+        522.5011,
+        73.5,
+        49.0
+      ],
+      "best_truth_id": "region-001",
+      "max_iou": 0.0,
+      "spatial_class": "other_extra"
+    },
+    {
+      "prediction_index": 125,
+      "booth_id": "booth_162",
+      "bounds_pixels": [
+        2992.9996,
+        1198.0004000000001,
+        60.0005000000001,
+        169.00099999999998
+      ],
+      "best_truth_id": "4D",
+      "max_iou": 0.6483375959079284,
+      "spatial_class": "boundary_mismatch"
+    },
+    {
+      "prediction_index": 194,
+      "booth_id": "booth_246",
+      "bounds_pixels": [
+        2998.99965,
+        1374.0010499999999,
+        56.99924999999985,
+        44.9991500000001
+      ],
+      "best_truth_id": "4D",
+      "max_iou": 0.09865728900255755,
+      "spatial_class": "other_extra"
+    },
+    {
+      "prediction_index": 278,
+      "booth_id": "booth_388",
+      "bounds_pixels": [
+        52.0,
+        2493.99895,
+        16.000950000000003,
+        18.99974999999995
+      ],
+      "best_truth_id": "region-001",
+      "max_iou": 0.0,
+      "spatial_class": "other_extra"
+    }
+  ],
+  "remaining_false_negatives": [
+    {
+      "truth_id": "4D",
+      "bounds_pixels": [
+        2990.314,
+        1196.055,
+        67.50400000000036,
+        229.71799999999985
+      ],
+      "best_prediction_index": 125,
+      "max_iou": 0.6483375959079284,
+      "spatial_class": "boundary_mismatch"
+    }
+  ],
+  "preview": "outputs/world-dental-registration-jpeg90-work-2026-12-10/jpeg90-remaining.png",
+  "preview_sha256": "9731b25b5cf71714770dbb46e81b16ac9605e5d84b7c359e59583b4ce9f229d4",
+  "filter_idempotent": true,
+  "filter_only_replay_matches": true,
+  "all_surviving_booth_json_identical": true
+}
