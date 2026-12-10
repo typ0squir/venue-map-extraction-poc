@@ -134,6 +134,33 @@ def _concave_enclosures(hsv,dark,polygon,hue,scale):
     return faces,evidence
 
 
+def _caption_neighbor(dark,label,bodies,scale):
+    """A broad aligned body and a shared physical frame can support an inset.
+
+    Thin same-color strips beside an inset may vanish during compression. Only
+    the colored caption may mask the frame; a divider between units still vetoes
+    the association. No missing source boundary is synthesized.
+    """
+    x,y,w,h=label['bounds'];gap=max(3,round(scale*.18));rim=max(2,round(scale*.04))
+    for bx,by,bw,bh in bodies:
+        if not .7<w/bw<1.3 or bh<h*1.5:continue
+        overlap=min(x+w,bx+bw)-max(x,bx)
+        if overlap<min(w,bw)*.85:continue
+        if 0<=y-by-bh<=gap:lo,hi=by+bh,y
+        elif 0<=by-y-h<=gap:lo,hi=y+h,by
+        else:continue
+        left=max(x,bx)+rim;right=min(x+w,bx+bw)-rim
+        separator=dark[max(0,lo-rim):hi+rim,left:right]
+        if not separator.size or np.any(separator.mean(axis=1)>.85):continue
+        xx=min(x,bx);yy=min(y,by);ww=max(x+w,bx+bw)-xx;hh=max(y+h,by+bh)-yy
+        # A number panel can cover the edge of its own enclosing frame. Its
+        # short occlusion cannot stand in for the remaining long physical edges.
+        fit=_edge_fit(dark,(xx,yy,ww,hh),scale*.25,[(x-rim,y-rim,w+2*rim,h+2*rim)])
+        if fit:
+            return dict(adjacent_body=[bx,by,bw,bh],shared_frame=list(fit[0]),edge_support=fit[1])
+    return None
+
+
 def _filled_faces(hsv,dark,data,scale,notes,precision=True):
     colors=np.array([list(bytes.fromhex(b['color'].lstrip('#')))[::-1] for b in data['booths']],np.uint8).reshape(-1,1,3)
     palette=cv2.cvtColor(colors,cv2.COLOR_BGR2HSV)[:,0,:]
@@ -146,7 +173,7 @@ def _filled_faces(hsv,dark,data,scale,notes,precision=True):
     if len(labels)<6:return []
     proposals=[];gap=max(3,round(scale*.18))|1;stroke=max(3,round(scale*.1))|1
     for hue,affinity in masks.items():
-        augmented=affinity.copy();associated=[];company_panels=[]
+        augmented=affinity.copy();associated=[];company_panels=[];bodies=None
         # A printed company panel can occlude a filled face. Fill only a hole
         # enclosed by this hue, with several glyphs and an adjoining broad fill.
         # A dark physical divider between the panel and body keeps it separate.
@@ -171,8 +198,21 @@ def _filled_faces(hsv,dark,data,scale,notes,precision=True):
             x,y,w,h=label['bounds'];pad=max(3,round(scale*.18));lx=max(0,x-pad);ly=max(0,y-pad)
             patch=affinity[ly:y+h+pad,lx:x+w+pad].copy();inner=patch[y-ly:y-ly+h,x-lx:x-lx+w].sum()
             ring_area=patch.size-w*h
-            if ring_area<=0 or (patch.sum()-inner)/ring_area<.15:continue
-            augmented[y:y+h,x:x+w]=1;associated.append(label)
+            if ring_area<=0:continue
+            evidence=None
+            if (patch.sum()-inner)/ring_area<.15:
+                if bodies is None:
+                    opened=cv2.morphologyEx(affinity,cv2.MORPH_OPEN,np.ones((stroke,stroke),np.uint8))
+                    contours,_=cv2.findContours(opened,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
+                    bodies=[]
+                    for contour in contours:
+                        bx,by,bw,bh=cv2.boundingRect(contour)
+                        if min(bw,bh)>=scale*.65 and cv2.contourArea(contour)>bw*bh*.9:
+                            bodies.append((bx,by,bw,bh))
+                evidence=_caption_neighbor(dark,label,bodies,scale)
+                if evidence is None:continue
+            augmented[y:y+h,x:x+w]=1
+            associated.append(dict(label,frame_supported_adjacency=evidence) if evidence else label)
         # Remove thin leaders/letter strokes before bridging fill gaps. Closing
         # first could turn a nearby hollow symbol into a solid attached lobe.
         joined=cv2.morphologyEx(augmented,cv2.MORPH_OPEN,np.ones((stroke,stroke),np.uint8))

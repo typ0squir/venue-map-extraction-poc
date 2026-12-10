@@ -104,12 +104,30 @@ def _structure(hsv,boxes,protected,scale):
             for lab in np.unique(labs[y:y+h,x:x+w]):
                 if not lab:continue
                 a,b,c,d,area=map(int,stats[lab])
-                if max(c,d)<scale*.6 or max(c,d)<min(c,d)*3 or area>c*d*.65:continue
+                if max(c,d)<scale*.6 or area>c*d*.65:continue
                 if max(c,d)<max(w,h)*1.8:continue
+                linear=None
+                if max(c,d)<min(c,d)*3:
+                    # Compression can join parallel wall strokes and widen
+                    # their component. Require a long, narrow SOURCE stroke
+                    # touching the candidate rather than widening the ratio gate.
+                    region=(labs[b:b+d,a:a+c]==lab).astype(np.uint8)
+                    length=max(3,round(scale*.6))
+                    for kernel in [(length,1),(1,length)]:
+                        lines=cv2.morphologyEx(region,cv2.MORPH_OPEN,np.ones(kernel,np.uint8))
+                        _,_,segments,_=cv2.connectedComponentsWithStats(lines,8)
+                        for sx,sy,sw,sh,_ in segments[1:]:
+                            bounds=[int(a+sx),int(b+sy),int(sw),int(sh)]
+                            if max(sw,sh)>=length and max(sw,sh)>=min(sw,sh)*3 and _intersection(box,bounds)>0:
+                                linear=bounds;break
+                        if linear:break
+                    if linear is None:continue
                 for arc in arcs:
                     hinge=_hinge(box,arc)
                     if hinge and max(w,h)<scale*.5:
-                        out[i]=dict(reason='door_hinge_wall_fragment',wall_hue=hue,wall_bounds=[a,b,c,d],hinge=hinge,arc=arc);break
+                        out[i]=dict(reason='door_hinge_wall_fragment',wall_hue=hue,wall_bounds=[a,b,c,d],hinge=hinge,arc=arc)
+                        if linear:out[i]['wall_linear_bounds']=linear
+                        break
                 if i in out:break
             if i in out:continue
             # A crossed terminal alone could be a booth logo. It must be part

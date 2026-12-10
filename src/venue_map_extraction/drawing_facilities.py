@@ -37,7 +37,10 @@ def _door_arcs(hsv,scale):
         ink=((np.minimum(delta,180-delta)<9)&(hsv[:,:,1]>60)&(hsv[:,:,2]>160)).astype(np.uint8)
         _,labels,stats,_=cv2.connectedComponentsWithStats(ink,8)
         for label,(x,y,w,h,area) in enumerate(stats[1:],1):
-            if min(w,h)<scale*.2 or max(w,h)>scale*2.6:continue
+            # Component dimensions are integer pixels; round the source-scale
+            # minimum as well so a fractional cutoff does not reject a 1 px
+            # compression change despite the same supported quarter-ellipse.
+            if min(w,h)<max(3,round(scale*.2)) or max(w,h)>scale*2.6:continue
             local=(labels[y:y+h,x:x+w]==label).astype(np.uint8)
             parts=[(0,local)]
             if 1.7<w/h<2.5:
