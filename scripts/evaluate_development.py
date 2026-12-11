@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import platform
 import subprocess
@@ -117,6 +118,8 @@ def main():
         source_hashes={p.relative_to(ROOT).as_posix():digest(p) for p in sorted((ROOT/'src/venue_map_extraction').glob('*.py'))},
         manifest_sha256=digest(ROOT/'data/external/manifest.json'),
         environment=dict(python=platform.python_version(),numpy=np.__version__,opencv=cv2.__version__),
+        execution=dict(workers=args.workers,opencv_threads=cv2.getNumThreads(),
+                       opencv_thread_environment=os.environ.get('OPENCV_FOR_THREADS_NUM')),
         protocol=dict(input='pinned full image, no crops/rescaling',unit_pixels='automatic',unit_meters=3,
                       partition_mode='auto',
                       time_limit_seconds=args.timeout, thresholds=[.5,.85],

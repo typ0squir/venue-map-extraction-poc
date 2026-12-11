@@ -28,7 +28,44 @@ def scene(rows=3,cols=4,blank=(),labels=True,rounded=True,color=(128,128,128)):
     return image,boxes,truth
 
 
+def dense_codes(size=(35,20),background=255):
+    image,boxes,_=scene(labels=False)
+    image=cv2.resize(image,None,fx=.7,fy=.7,interpolation=cv2.INTER_AREA)
+    boxes=[tuple(round(v*.7) for v in b) for b in boxes]
+    text=np.full((32,95,3),255,np.uint8)
+    cv2.putText(text,'2032',(1,26),0,1.1,(0,0,0),3,cv2.LINE_AA)
+    text=cv2.resize(text,size,interpolation=cv2.INTER_AREA)
+    for x,y,w,h in boxes:
+        if background!=255:image[y+6:y+h-6,x+6:x+w-6]=background
+        left=x+(w-size[0])//2;top=y+(h-size[1])//2
+        image[top:top+size[1],left:left+size[0]]=text
+    return image,boxes
+
+
 class ShadowFramesTests(unittest.TestCase):
+    def test_small_antialiased_codes_preserve_twelve_real_faces(self):
+        image,_=dense_codes();notes=[];found=find_shadow_frames(image,observations=notes)
+        self.assertEqual(len(found),12)
+        self.assertTrue(any(n.get('light_surface',1)<.65 for n in found))
+
+    def test_dense_code_cannot_hide_gray_background(self):
+        image,_=dense_codes(background=200)
+        self.assertEqual(find_shadow_frames(image),[])
+
+    def test_dense_code_still_needs_enough_visible_background(self):
+        image,_=dense_codes(size=(38,23))
+        self.assertEqual(find_shadow_frames(image),[])
+
+    def test_dense_code_with_extra_caption_is_not_complete_print(self):
+        image,boxes=dense_codes();x,y,w,h=boxes[0]
+        cv2.putText(image,'A',(x+5,y+13),0,.35,(0,0,0),1,cv2.LINE_AA)
+        self.assertEqual(len(find_shadow_frames(image)),11)
+
+    def test_thin_colored_guide_does_not_erase_white_background_evidence(self):
+        image,boxes=dense_codes();x,y,w,h=boxes[0]
+        cv2.line(image,(x+8,y+h-10),(x+w-8,y+h-10),(40,40,240),1)
+        self.assertEqual(len(find_shadow_frames(image)),12)
+
     def test_closed_curved_shadow_faces_recover_with_no_occupied_pixels_added(self):
         image,boxes,truth=scene();result=append_shadow_frames(empty_data(image),image)
         score=evaluate(result,truth)

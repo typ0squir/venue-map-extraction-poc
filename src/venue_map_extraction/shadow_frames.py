@@ -66,6 +66,19 @@ def _blank_quad(box,numbered):
     return None
 
 
+def _caption_background(hsv,box,caption,white):
+    """Measure real background outside a complete code and its antialias rim."""
+    x,y,w,h=box;band=max(3,round(min(w,h)*.15))
+    core=hsv[y+band:y+h-band,x+band:x+w-band]
+    keep=np.ones(core.shape[:2],bool)
+    a,b,c,d=caption['bounds'];left=max(0,a-x-band-1);top=max(0,b-y-band-1)
+    right=min(keep.shape[1],a+c-x-band+1);bottom=min(keep.shape[0],b+d-y-band+1)
+    keep[top:bottom,left:right]=False
+    fraction=float(keep.mean())
+    light=float(np.mean((core[:,:,1][keep]<25)&(core[:,:,2][keep]>white*.9))) if keep.any() else 0.
+    return dict(background_fraction=fraction,light_fraction=light)
+
+
 def find_shadow_frames(image, *, observations=None):
     hsv=cv2.cvtColor(image,cv2.COLOR_BGR2HSV);gray=cv2.cvtColor(image,cv2.COLOR_BGR2GRAY)
     white=float(np.percentile(hsv[:,:,2],95));length=max(8,round(min(gray.shape)*.004))
@@ -81,10 +94,18 @@ def find_shadow_frames(image, *, observations=None):
         band=max(3,round(min(w,h)*.15));core=hsv[y+band:y+h-band,x+band:x+w-band]
         if not core.size:continue
         note['light_surface']=float(np.mean((core[:,:,1]<25)&(core[:,:,2]>white*.9)))
-        if note['light_surface']<.65:continue
+        caption=None
+        if note['light_surface']<.65:
+            # Small faces can spend over a third of their core on valid print.
+            # Do not lower the surface threshold: verify the code first, then
+            # require ample, nearly white background outside its complete box.
+            caption=_code(hsv,box,white)
+            if caption is None:continue
+            evidence=_caption_background(hsv,box,caption,white);note['caption_background']=evidence
+            if evidence['background_fraction']<.35 or evidence['light_fraction']<.9:continue
         note['gate']='source_frame';frame=_frame_evidence(hsv,c,box)
         if frame is None:continue
-        note.update(frame=frame,caption=_code(hsv,box,white),gate='layout')
+        note.update(frame=frame,caption=caption or _code(hsv,box,white),gate='layout')
     printed=[v for v in notes if v.get('caption')]
     seeds=[v for v in printed if v['frame']['rounded_gray_seed']]
     result=[]
