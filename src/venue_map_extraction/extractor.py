@@ -55,6 +55,21 @@ class Region:
     framed: bool = False
 
 
+def _color_labels(eligible, colors, seeds):
+    # Ineligible pixels never receive a label. Compute the same float32
+    # distances only for eligible colors, preserving seed and tie order.
+    color_labels = np.zeros(len(colors), np.int32)
+    best = np.full(len(colors), np.inf, np.float32)
+    for index, seed in enumerate(seeds, 1):
+        distance = np.linalg.norm(colors - seed, axis=1)
+        selected = (distance < 20) & (distance < best)
+        color_labels[selected] = index
+        best[selected] = distance[selected]
+    labels = np.zeros(eligible.shape, np.int32)
+    labels[eligible] = color_labels
+    return labels
+
+
 def _regions(image):
     hsv = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)
     white = float(np.percentile(hsv[:, :, 2], 95))
@@ -73,13 +88,7 @@ def _regions(image):
         candidate = np.median(colors[inverse == index], axis=0)
         if all(np.linalg.norm(candidate - seed) >= 18 for seed in seeds):
             seeds.append(candidate)
-    labels = np.zeros(eligible.shape, np.int32)
-    best = np.full(eligible.shape, np.inf, np.float32)
-    for index, seed in enumerate(seeds, 1):
-        distance = np.linalg.norm(lab - seed, axis=2)
-        selected = eligible & (distance < 20) & (distance < best)
-        labels[selected] = index
-        best[selected] = distance[selected]
+    labels = _color_labels(eligible, colors, seeds)
     regions = []
     min_side = max(3, min(image.shape[:2]) * 0.006)
     for index in range(1, len(seeds) + 1):
@@ -126,30 +135,26 @@ def _pitch(regions, override):
     weights = np.asarray([np.count_nonzero(r.mask) for r in regions])[order]
     typical = float(sizes[order[np.searchsorted(np.cumsum(weights),np.sum(weights)/2)]])
     regions = [r for r in regions if min(r.w,r.h) >= typical*0.4]
+    coordinates=np.asarray([[r.x,r.y] for r in regions],dtype=np.float64)
+    sizes=np.asarray([[r.w,r.h] for r in regions],dtype=np.float64)
     candidates = []
-    for i, a in enumerate(regions):
-        for b in regions[i+1:]:
-            for axis in ("x", "y"):
-                size = "w" if axis == "x" else "h"
-                cross, cross_size = ("y", "h") if axis == "x" else ("x", "w")
-                delta = abs(getattr(a, axis) + getattr(a, size)/2 -
-                            getattr(b, axis) - getattr(b, size)/2)
-                aligned = abs(getattr(a, cross) + getattr(a, cross_size)/2 -
-                              getattr(b, cross) - getattr(b, cross_size)/2) < typical * 0.3
-                if aligned and typical * 0.85 < delta < typical * 1.4:
-                    candidates.append(delta)
+    for i in range(len(regions)):
+        # Retain scalar subtraction order and pair/x/y traversal order.
+        delta=np.abs(coordinates[i]+sizes[i]/2-coordinates[i+1:]-sizes[i+1:]/2)
+        aligned=delta[:,::-1]<typical*.3
+        candidates.extend(delta[aligned&(delta>typical*.85)&(delta<typical*1.4)])
     if not candidates:
         # A pair of diagonal cells still carries a pitch in its center differences.
-        for a in regions:
-            for b in regions:
-                dx = abs(a.x + a.w/2 - b.x - b.w/2)
-                dy = abs(a.y + a.h/2 - b.y - b.h/2)
-                if typical * 0.85 < dx < typical * 1.4 and abs(dx-dy) < typical * 0.1:
-                    candidates.extend((dx, dy))
+        for i in range(len(regions)):
+            delta=np.abs(coordinates[i]+sizes[i]/2-coordinates-sizes/2)
+            dx,dy=delta.T
+            selected=(dx>typical*.85)&(dx<typical*1.4)&(np.abs(dx-dy)<typical*.1)
+            candidates.extend(delta[selected].ravel())
     if not candidates:
         raise ExtractionError("Cannot infer a repeated cell pitch. Supply --unit-pixels.")
     values = np.asarray(candidates)
-    support = [np.sum(np.abs(values - v) <= typical * 0.04) for v in values]
+    unique,inverse,counts=np.unique(values,return_inverse=True,return_counts=True)
+    support=np.asarray([counts[np.abs(unique-v)<=typical*.04].sum() for v in unique])[inverse]
     peak = values[int(np.argmax(support))]
     unit = float(np.median(values[np.abs(values-peak) <= typical*0.04]))
     return unit, "region_pitch"
@@ -573,6 +578,18 @@ def _framed_regions(regions, hsv, white, scale, *, recovery_diagnostics=None):
     return [r for i,r in enumerate(regions) if i not in replaced]+accepted,len(accepted),joins
 
 
+def _neighbor_pairs(regions, unit):
+    """Ordered superset of pairs that can pass _adjacent's geometry checks."""
+    coordinates=np.asarray([[r.x,r.y] for r in regions])
+    ends=coordinates+np.asarray([[r.w,r.h] for r in regions])
+    colors=np.asarray([r.color for r in regions])
+    reach=max(2,unit*.13)
+    for i in range(len(regions)):
+        gaps=np.maximum(coordinates[i],coordinates[i+1:])-np.minimum(ends[i],ends[i+1:])
+        selected=(colors[i+1:]==colors[i])&np.all(gaps<=reach,axis=1)
+        for offset in np.flatnonzero(selected):yield i,i+1+int(offset)
+
+
 def _adjacent(a, b, hsv, white, unit):
     if a.color != b.color:
         return False
@@ -716,10 +733,9 @@ def _extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_re
         return i
 
     if mode == 'grid':
-        for i,a in enumerate(regions):
-            for j in range(i+1,len(regions)):
-                if _adjacent(a,regions[j],hsv,white,unit):
-                    parent[find(j)] = find(i)
+        for i,j in _neighbor_pairs(regions,unit):
+            if _adjacent(regions[i],regions[j],hsv,white,unit):
+                parent[find(j)] = find(i)
     groups = {}
     for i,r in enumerate(regions):
         groups.setdefault(find(i),[]).append(r)

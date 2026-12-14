@@ -34,19 +34,25 @@ def _characters(mask, *, words=False):
 
 
 def _lines(chars, *, words=False):
+    # _characters returns x-sorted components. Search only the original
+    # horizontal interval, then test its candidates in the same index order.
+    # Keeping union order also preserves group and diagnostic ordering.
+    xs=np.asarray([c.x for c in chars],dtype=np.int64)
+    ys=np.asarray([c.y for c in chars],dtype=np.int64)
+    heights=np.asarray([c.h for c in chars],dtype=np.int64)
     parent=list(range(len(chars)))
     def find(i):
         while parent[i]!=i:
             parent[i]=parent[parent[i]];i=parent[i]
         return i
     for i,a in enumerate(chars):
-        for j in range(i+1,len(chars)):
-            b=chars[j]
-            if b.x>a.x+a.w+a.h*1.8:break
-            if b.x<a.x+a.w-1:continue
-            height=max(a.h,b.h)
-            if min(a.h,b.h)<height*.5:continue
-            if abs(a.y+a.h/2-b.y-b.h/2)>height*.28:continue
+        start=max(i+1,int(np.searchsorted(xs,a.x+a.w-1,side='left')))
+        stop=int(np.searchsorted(xs,a.x+a.w+a.h*1.8,side='right'))
+        height=np.maximum(a.h,heights[start:stop])
+        compatible=(np.minimum(a.h,heights[start:stop])>=height*.5)&(
+            np.abs(a.y+a.h/2-ys[start:stop]-heights[start:stop]/2)<=height*.28)
+        for offset in np.flatnonzero(compatible):
+            j=start+int(offset)
             parent[find(j)]=find(i)
     groups={}
     for i,c in enumerate(chars):groups.setdefault(find(i),[]).append(c)
