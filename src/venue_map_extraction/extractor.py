@@ -39,6 +39,7 @@ from .cad_occluded_frames import append_occluded_frames
 from .shadow_frames import append_shadow_frames
 from .page_banners import filter_page_banners
 from .open_partitions import find_open_partitions, reconcile_open_partitions
+from .triangular_stands import find_triangular_stands, reconcile_triangular_stands
 
 
 class ExtractionError(ValueError):
@@ -681,20 +682,34 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     # Detail retries may add booths, but cannot redefine the established scale.
     outline_regions=[Region(0,r.x,r.y,r.w,r.h,np.ones((r.h,r.w),np.uint8)) for r in outlines if not r.detail_recovery]
     partitions = None
+    triangles = None
     try:
         data=_extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions)
     except ExtractionError as error:
+        if partition_mode!='auto':raise
+        unit = None
         if outline_regions:
-            unit,method=_pitch(outline_regions,unit_pixels)
-            if unit_pixels is None:
-                method='outline_pitch'
+            try:
+                unit,method=_pitch(outline_regions,unit_pixels)
+            except ExtractionError:
+                # Isolated crossed frames may be spaced many units apart.
+                triangles=find_triangular_stands(image)
+                if not triangles:raise
+            else:
+                if unit_pixels is None:
+                    method='outline_pitch'
         else:
-            # Thin open walls need not enclose any solid color or closed frame.
-            if partition_mode!='auto':raise
             partitions=find_open_partitions(image)
-            if not partitions:raise
-            unit=float(unit_pixels) if unit_pixels is not None else partitions[0]['scale']
-            method='provided' if unit_pixels is not None else 'partition_pitch'
+            if partitions:
+                unit,method=partitions[0]['scale'],'partition_pitch'
+        if unit is None:
+            if triangles is None:
+                triangles=find_triangular_stands(image)
+            if not triangles:raise
+            unit=float(np.median([f['size'] for f in triangles]))
+            method='triangle_frame_pitch'
+        if unit_pixels is not None:
+            unit,method=float(unit_pixels),'provided'
         data=dict(schemaVersion=2,hall=dict(cols=int(np.ceil(image.shape[1]/unit)),
             rows=int(np.ceil(image.shape[0]/unit)),unitSizePixels=unit,unitSizeMeters=float(unit_meters),
             originPixels=[0,0],boundsPixels=[0,0,image.shape[1],image.shape[0]]),booths=[],
@@ -727,6 +742,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     if partition_mode=='auto':data=append_shadow_frames(data,image)
     if partition_mode=='auto':data=filter_page_banners(image,data)
     if partition_mode=='auto':data=reconcile_open_partitions(image,data,partitions)
+    if partition_mode=='auto':data=reconcile_triangular_stands(image,data,triangles)
     if not data['booths']:
         raise ExtractionError('No booths remain after drawing clutter filtering.')
     return data
