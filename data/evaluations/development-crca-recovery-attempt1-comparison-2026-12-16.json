@@ -1,0 +1,3396 @@
+{
+  "date": "2026-12-16",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "before_report": {
+    "path": "data/evaluations/development-runtime-2026-12-14.json",
+    "sha256": "b8bcebbbc715f497a47dffc79946631ec6ba334d896e57189822de24a4dd9eed"
+  },
+  "after_report": {
+    "path": "data/evaluations/development-crca-recovery-attempt1-2026-12-16.json",
+    "sha256": "6ae8297bc8cdd8ae6bf766f8873ed79dd4271734c1ffc7268e1b844bfa740dd0"
+  },
+  "annotation_revision": {
+    "path": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+    "sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+    "src/venue_map_extraction/document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+    "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+    "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+    "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "55eb7cce099925a5277877464fa79c60ba7520c498570d1a27dee6327a6faf05",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/open_partitions.py": "f6e5671b8b6130cd77e5e4ebee2779d813095263bf33de819f461165c3c8aa1c",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+    "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+  },
+  "protocol": {
+    "input": "pinned full image, no crops/rescaling",
+    "unit_pixels": "automatic",
+    "unit_meters": 3,
+    "partition_mode": "auto",
+    "time_limit_seconds": 90.0,
+    "thresholds": [
+      0.5,
+      0.85
+    ],
+    "matching": "maximum-cardinality one-to-one at each threshold",
+    "failure_scoring": "empty predictions for reviewed maps; timeout is a pipeline failure",
+    "map_pass": "all truth matched at IoU>=0.85; no extras; no overlaps",
+    "holdout_executed": false
+  },
+  "before_execution": {
+    "workers": 2,
+    "opencv_threads": 22,
+    "opencv_thread_environment": null
+  },
+  "after_execution": {
+    "workers": 2,
+    "opencv_threads": 22,
+    "opencv_thread_environment": null
+  },
+  "before": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4996,
+      "expected": 5178,
+      "overlap_pixels": 10928,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 5,
+      "thresholds": {
+        "0.5": {
+          "tp": 4692,
+          "fp": 304,
+          "fn": 486,
+          "macro_f1": 0.7279136471012806,
+          "micro_f1": 0.9223510910163161,
+          "precision": 0.9391513210568455,
+          "recall": 0.9061413673232909
+        },
+        "0.85": {
+          "tp": 4658,
+          "fp": 338,
+          "fn": 520,
+          "macro_f1": 0.7103254219516074,
+          "micro_f1": 0.9156673874582268,
+          "precision": 0.932345876701361,
+          "recall": 0.8995751255310931
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4966,
+      "expected": 5148,
+      "overlap_pixels": 10928,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 4,
+      "thresholds": {
+        "0.5": {
+          "tp": 4662,
+          "fp": 304,
+          "fn": 486,
+          "macro_f1": 0.7185313590702903,
+          "micro_f1": 0.9218904488827367,
+          "precision": 0.9387837293596456,
+          "recall": 0.9055944055944056
+        },
+        "0.85": {
+          "tp": 4628,
+          "fp": 338,
+          "fn": 520,
+          "macro_f1": 0.7003366433982146,
+          "micro_f1": 0.9151670951156813,
+          "precision": 0.9319371727748691,
+          "recall": 0.898989898989899
+        }
+      }
+    }
+  },
+  "after": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1,
+        "timeout": 1
+      },
+      "predicted": 4818,
+      "expected": 5178,
+      "overlap_pixels": 10928,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 5,
+      "thresholds": {
+        "0.5": {
+          "tp": 4536,
+          "fp": 282,
+          "fn": 642,
+          "macro_f1": 0.7261358693235028,
+          "micro_f1": 0.907563025210084,
+          "precision": 0.9414694894146949,
+          "recall": 0.8760139049826188
+        },
+        "0.85": {
+          "tp": 4506,
+          "fp": 312,
+          "fn": 672,
+          "macro_f1": 0.7103254219516074,
+          "micro_f1": 0.9015606242496998,
+          "precision": 0.9352428393524284,
+          "recall": 0.8702201622247973
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 27,
+        "extraction_failed": 1,
+        "timeout": 1
+      },
+      "predicted": 4788,
+      "expected": 5148,
+      "overlap_pixels": 10928,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 4,
+      "thresholds": {
+        "0.5": {
+          "tp": 4506,
+          "fp": 282,
+          "fn": 642,
+          "macro_f1": 0.7166922786105201,
+          "micro_f1": 0.9070048309178744,
+          "precision": 0.9411027568922306,
+          "recall": 0.8752913752913752
+        },
+        "0.85": {
+          "tp": 4476,
+          "fp": 312,
+          "fn": 672,
+          "macro_f1": 0.7003366433982146,
+          "micro_f1": 0.9009661835748792,
+          "precision": 0.9348370927318296,
+          "recall": 0.8694638694638694
+        }
+      }
+    }
+  },
+  "summary": {
+    "verified_maps": 30,
+    "other_maps_all_metrics_identical": 28,
+    "other_maps_complete_json_identical": 27,
+    "max_seconds": 90.044,
+    "lost_truth": {
+      "0.5": 276,
+      "0.85": 276
+    },
+    "added_overlap_pixels": 0
+  },
+  "maps": [
+    {
+      "map_id": "afsa-2025",
+      "input": "data/external/rendered/afsa-2025-p01.png",
+      "input_sha256": "3de7130665b6f90fe112f572ecbc7946cd9193685e52813a4d89d8fe72a70127",
+      "annotation_sha256": "af51739f18865d9a01e1be425d3a2db3a45961972daef5e1dc913e8e785d00a4",
+      "before": {
+        "predicted": 14,
+        "expected": 44,
+        "count_error": -30,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 14,
+        "expected": 44,
+        "count_error": -30,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 16.152,
+      "after_seconds": 15.8
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "input": "data/external/rendered/ai-summit-seoul-2025-p01.png",
+      "input_sha256": "7d50355375945729c0a9ea78a2d6deefcd53f1597fdc47403a382af355b511c8",
+      "annotation_sha256": "c048d62988cd003b7589d656b0f1ef15351555e6e0201b05aa7521eacdd55f0c",
+      "before": {
+        "predicted": 74,
+        "expected": 72,
+        "count_error": 2,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 72,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.972972972972973,
+            "recall": 1.0,
+            "f1": 0.9863013698630136,
+            "matched_mean_iou": 0.9967337464442478
+          },
+          "0.85": {
+            "tp": 72,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.972972972972973,
+            "recall": 1.0,
+            "f1": 0.9863013698630136,
+            "matched_mean_iou": 0.9967337464442478
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 74,
+        "expected": 72,
+        "count_error": 2,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 72,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.972972972972973,
+            "recall": 1.0,
+            "f1": 0.9863013698630136,
+            "matched_mean_iou": 0.9967337464442478
+          },
+          "0.85": {
+            "tp": 72,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.972972972972973,
+            "recall": 1.0,
+            "f1": 0.9863013698630136,
+            "matched_mean_iou": 0.9967337464442478
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 22.638,
+      "after_seconds": 21.966
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "input": "data/external/rendered/asset-performance-2025-p16.png",
+      "input_sha256": "1fbeeb512a08f7790b3dbc28a3d6b47c15b9bdd0a4bd970755bae213c8485565",
+      "annotation_sha256": "d8f1d741962b676710dd58125db46a0846e0c3ff200a968a097668a13e2fd361",
+      "before": {
+        "predicted": 36,
+        "expected": 28,
+        "count_error": 8,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 21,
+            "fp": 15,
+            "fn": 7,
+            "precision": 0.5833333333333334,
+            "recall": 0.75,
+            "f1": 0.65625,
+            "matched_mean_iou": 0.8759302802415295
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 22,
+            "fn": 14,
+            "precision": 0.3888888888888889,
+            "recall": 0.5,
+            "f1": 0.4375,
+            "matched_mean_iou": 0.9346419018607637
+          }
+        },
+        "overlap_pixels": 6380,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 36,
+        "expected": 28,
+        "count_error": 8,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 21,
+            "fp": 15,
+            "fn": 7,
+            "precision": 0.5833333333333334,
+            "recall": 0.75,
+            "f1": 0.65625,
+            "matched_mean_iou": 0.8759302802415295
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 22,
+            "fn": 14,
+            "precision": 0.3888888888888889,
+            "recall": 0.5,
+            "f1": 0.4375,
+            "matched_mean_iou": 0.9346419018607637
+          }
+        },
+        "overlap_pixels": 6380,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 13.237,
+      "after_seconds": 13.49
+    },
+    {
+      "map_id": "bath-book-2025",
+      "input": "data/external/rendered/bath-book-2025-p03.png",
+      "input_sha256": "169c2c105b9e0e465316024451a7cbcfc975701d83160a6c70dbfcef8d62dad3",
+      "annotation_sha256": "f52d75a1ddd76e746b5784ae824447a65cefee21a9ad72792b97edf25994bb28",
+      "before": {
+        "predicted": 70,
+        "expected": 90,
+        "count_error": -20,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269
+          },
+          "0.85": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 70,
+        "expected": 90,
+        "count_error": -20,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269
+          },
+          "0.85": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 11.155,
+      "after_seconds": 14.731
+    },
+    {
+      "map_id": "buildex-2024",
+      "input": "data/external/rendered/buildex-2024-p01.png",
+      "input_sha256": "5f5e912598a0fc0eed22a93778c3862e3396a4418c632eed7f2bb1514ba7a1c7",
+      "annotation_sha256": "018a1ddaf51c0270c1645a02a095c94bdf4f20f1458f72fec166fe9f37c06ce2",
+      "before": {
+        "predicted": 298,
+        "expected": 287,
+        "count_error": 11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 285,
+            "fp": 13,
+            "fn": 2,
+            "precision": 0.9563758389261745,
+            "recall": 0.9930313588850174,
+            "f1": 0.9743589743589743,
+            "matched_mean_iou": 0.9305124850986991
+          },
+          "0.85": {
+            "tp": 284,
+            "fp": 14,
+            "fn": 3,
+            "precision": 0.9530201342281879,
+            "recall": 0.9895470383275261,
+            "f1": 0.9709401709401709,
+            "matched_mean_iou": 0.9315927128256279
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 298,
+        "expected": 287,
+        "count_error": 11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 285,
+            "fp": 13,
+            "fn": 2,
+            "precision": 0.9563758389261745,
+            "recall": 0.9930313588850174,
+            "f1": 0.9743589743589743,
+            "matched_mean_iou": 0.9305124850986991
+          },
+          "0.85": {
+            "tp": 284,
+            "fp": 14,
+            "fn": 3,
+            "precision": 0.9530201342281879,
+            "recall": 0.9895470383275261,
+            "f1": 0.9709401709401709,
+            "matched_mean_iou": 0.9315927128256279
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 18.803,
+      "after_seconds": 19.498
+    },
+    {
+      "map_id": "ceatec-2025",
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "before": {
+        "predicted": 434,
+        "expected": 443,
+        "count_error": -9,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 433,
+            "fp": 1,
+            "fn": 10,
+            "precision": 0.9976958525345622,
+            "recall": 0.9774266365688488,
+            "f1": 0.9874572405929305,
+            "matched_mean_iou": 0.9454776707672783
+          },
+          "0.85": {
+            "tp": 433,
+            "fp": 1,
+            "fn": 10,
+            "precision": 0.9976958525345622,
+            "recall": 0.9774266365688488,
+            "f1": 0.9874572405929305,
+            "matched_mean_iou": 0.9454776707672783
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 434,
+        "expected": 443,
+        "count_error": -9,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 433,
+            "fp": 1,
+            "fn": 10,
+            "precision": 0.9976958525345622,
+            "recall": 0.9774266365688488,
+            "f1": 0.9874572405929305,
+            "matched_mean_iou": 0.9454776707672783
+          },
+          "0.85": {
+            "tp": 433,
+            "fp": 1,
+            "fn": 10,
+            "precision": 0.9976958525345622,
+            "recall": 0.9774266365688488,
+            "f1": 0.9874572405929305,
+            "matched_mean_iou": 0.9454776707672783
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 36.915,
+      "after_seconds": 34.498
+    },
+    {
+      "map_id": "ces-unveiled-2025",
+      "input": "data/external/rendered/ces-unveiled-2025-p01.png",
+      "input_sha256": "de8901f8e26f3a8533da8b2572f675465377575b74c6c10b0f73a7439a359fdc",
+      "annotation_sha256": "d602f75a05e57596d4ad9db4ca42cfec53b8de90ab04fcaae5217c5e06bfa51b",
+      "before": {
+        "predicted": 71,
+        "expected": 56,
+        "count_error": 15,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 56,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7887323943661971,
+            "recall": 1.0,
+            "f1": 0.8818897637795275,
+            "matched_mean_iou": 0.9962867050981805
+          },
+          "0.85": {
+            "tp": 56,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7887323943661971,
+            "recall": 1.0,
+            "f1": 0.8818897637795275,
+            "matched_mean_iou": 0.9962867050981805
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 71,
+        "expected": 56,
+        "count_error": 15,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 56,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7887323943661971,
+            "recall": 1.0,
+            "f1": 0.8818897637795275,
+            "matched_mean_iou": 0.9962867050981805
+          },
+          "0.85": {
+            "tp": 56,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7887323943661971,
+            "recall": 1.0,
+            "f1": 0.8818897637795275,
+            "matched_mean_iou": 0.9962867050981805
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 11.19,
+      "after_seconds": 11.701
+    },
+    {
+      "map_id": "cfdna-2025",
+      "input": "data/external/raw/cfdna-2025.jpg",
+      "input_sha256": "a7c262374419edcaa9e44c745dc82e50aef731aacf081a188e409af125c2d2c2",
+      "annotation_sha256": "a627b48ed760fe5a544566c9bb43c19a4044fe1fa0aed5c9af3d068e5f67fd16",
+      "before": {
+        "predicted": 0,
+        "expected": 12,
+        "count_error": -12,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 0,
+        "expected": 12,
+        "count_error": -12,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": null,
+      "hall_identical": null,
+      "before_status": "extraction_failed",
+      "after_status": "extraction_failed",
+      "before_seconds": 0.857,
+      "after_seconds": 0.811
+    },
+    {
+      "map_id": "crca-2024",
+      "input": "data/external/rendered/crca-2024-p01.png",
+      "input_sha256": "96ebe2e727f475707b3c46f1a517b0ddda8f173f1e0e0cdab12a62023e46d478",
+      "annotation_sha256": "fc57bd3d8b5c0b1f91e057f0e58baaa9c09f2f2ecef57468b2f73d6836434806",
+      "before": {
+        "predicted": 26,
+        "expected": 124,
+        "count_error": -98,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 4,
+            "fp": 22,
+            "fn": 120,
+            "precision": 0.15384615384615385,
+            "recall": 0.03225806451612903,
+            "f1": 0.05333333333333334,
+            "matched_mean_iou": 0.6073815600688571
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 26,
+            "fn": 124,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 124,
+        "expected": 124,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 124,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9582540633539021
+          },
+          "0.85": {
+            "tp": 124,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9582540633539021
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [
+            "1",
+            "10",
+            "101-103",
+            "102",
+            "104-106",
+            "105",
+            "107",
+            "108-112",
+            "109",
+            "11-14",
+            "111-113",
+            "114",
+            "15-16",
+            "17-18",
+            "19",
+            "2",
+            "20",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "21-22",
+            "210",
+            "211",
+            "212-214",
+            "213",
+            "23",
+            "24-25",
+            "26",
+            "27",
+            "28-29",
+            "3",
+            "30",
+            "301",
+            "302",
+            "303",
+            "304",
+            "305",
+            "306",
+            "307",
+            "308",
+            "309",
+            "31-32",
+            "310",
+            "311",
+            "312",
+            "313",
+            "33",
+            "34",
+            "35",
+            "36",
+            "38",
+            "39",
+            "4-5",
+            "40-41",
+            "401-403",
+            "402",
+            "404",
+            "405",
+            "406",
+            "407",
+            "408",
+            "409",
+            "410",
+            "412",
+            "414",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "501-503",
+            "505-507",
+            "506",
+            "508",
+            "509",
+            "510",
+            "511",
+            "512",
+            "513",
+            "514",
+            "6-7",
+            "605",
+            "606",
+            "607",
+            "608",
+            "609",
+            "610",
+            "611",
+            "613",
+            "700-701",
+            "702",
+            "703",
+            "704",
+            "705-709",
+            "706",
+            "708",
+            "710",
+            "711-713-612-614",
+            "712",
+            "714",
+            "716-718",
+            "801-802",
+            "803",
+            "804",
+            "805",
+            "806-807",
+            "808",
+            "809",
+            "810",
+            "811",
+            "812",
+            "814-815",
+            "816",
+            "817",
+            "818"
+          ],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [
+            "1",
+            "10",
+            "101-103",
+            "102",
+            "104-106",
+            "105",
+            "107",
+            "108-112",
+            "109",
+            "11-14",
+            "111-113",
+            "114",
+            "15-16",
+            "17-18",
+            "19",
+            "2",
+            "20",
+            "201",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "21-22",
+            "210",
+            "211",
+            "212-214",
+            "213",
+            "23",
+            "24-25",
+            "26",
+            "27",
+            "28-29",
+            "3",
+            "30",
+            "301",
+            "302",
+            "303",
+            "304",
+            "305",
+            "306",
+            "307",
+            "308",
+            "309",
+            "31-32",
+            "310",
+            "311",
+            "312",
+            "313",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "4-5",
+            "40-41",
+            "401-403",
+            "402",
+            "404",
+            "405",
+            "406",
+            "407",
+            "408",
+            "409",
+            "410",
+            "411",
+            "412",
+            "414",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "501-503",
+            "505-507",
+            "506",
+            "508",
+            "509",
+            "510",
+            "511",
+            "512",
+            "513",
+            "514",
+            "6-7",
+            "605",
+            "606",
+            "607",
+            "608",
+            "609",
+            "610",
+            "611",
+            "613",
+            "700-701",
+            "702",
+            "703",
+            "704",
+            "705-709",
+            "706",
+            "708",
+            "710",
+            "711-713-612-614",
+            "712",
+            "714",
+            "716-718",
+            "8-9",
+            "801-802",
+            "803",
+            "804",
+            "805",
+            "806-807",
+            "808",
+            "809",
+            "810",
+            "811",
+            "812",
+            "814-815",
+            "816",
+            "817",
+            "818"
+          ],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": false,
+      "complete_json_identical": false,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 13.09,
+      "after_seconds": 13.026
+    },
+    {
+      "map_id": "ebme-2025",
+      "input": "data/external/rendered/ebme-2025-p01.png",
+      "input_sha256": "5cb318fd68c029b9950112798b6f0e96098e905436bb172cb57196070a350655",
+      "annotation_sha256": "9c1cfb4731b64fe3b8c5bbaa677959543caba571ea21096700e15ae1380396ed",
+      "before": {
+        "predicted": 178,
+        "expected": 156,
+        "count_error": 22,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 151,
+            "fp": 27,
+            "fn": 5,
+            "precision": 0.848314606741573,
+            "recall": 0.967948717948718,
+            "f1": 0.9041916167664671,
+            "matched_mean_iou": 0.9784371264518602
+          },
+          "0.85": {
+            "tp": 151,
+            "fp": 27,
+            "fn": 5,
+            "precision": 0.848314606741573,
+            "recall": 0.967948717948718,
+            "f1": 0.9041916167664671,
+            "matched_mean_iou": 0.9784371264518602
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 178,
+        "expected": 156,
+        "count_error": 22,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 151,
+            "fp": 27,
+            "fn": 5,
+            "precision": 0.848314606741573,
+            "recall": 0.967948717948718,
+            "f1": 0.9041916167664671,
+            "matched_mean_iou": 0.9784371264518602
+          },
+          "0.85": {
+            "tp": 151,
+            "fp": 27,
+            "fn": 5,
+            "precision": 0.848314606741573,
+            "recall": 0.967948717948718,
+            "f1": 0.9041916167664671,
+            "matched_mean_iou": 0.9784371264518602
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 26.556,
+      "after_seconds": 36.244
+    },
+    {
+      "map_id": "education-korea-2025",
+      "input": "data/external/raw/education-korea-2025.jpg",
+      "input_sha256": "7e3b44e1850e3d8c9bceb0bf9c610cf9f096ada132b5212bc007f2c2906b0ec3",
+      "annotation_sha256": "7dcf6b7e6a3bcc4e77d6aedb02e69dfa0120a2dff42f8cc095bbb39ae0bcce63",
+      "before": {
+        "predicted": 249,
+        "expected": 238,
+        "count_error": 11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 229,
+            "fp": 20,
+            "fn": 9,
+            "precision": 0.9196787148594378,
+            "recall": 0.9621848739495799,
+            "f1": 0.9404517453798767,
+            "matched_mean_iou": 0.9426347827619348
+          },
+          "0.85": {
+            "tp": 229,
+            "fp": 20,
+            "fn": 9,
+            "precision": 0.9196787148594378,
+            "recall": 0.9621848739495799,
+            "f1": 0.9404517453798767,
+            "matched_mean_iou": 0.9426347827619348
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 249,
+        "expected": 238,
+        "count_error": 11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 229,
+            "fp": 20,
+            "fn": 9,
+            "precision": 0.9196787148594378,
+            "recall": 0.9621848739495799,
+            "f1": 0.9404517453798767,
+            "matched_mean_iou": 0.9426347827619348
+          },
+          "0.85": {
+            "tp": 229,
+            "fp": 20,
+            "fn": 9,
+            "precision": 0.9196787148594378,
+            "recall": 0.9621848739495799,
+            "f1": 0.9404517453798767,
+            "matched_mean_iou": 0.9426347827619348
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 7.933,
+      "after_seconds": 12.882
+    },
+    {
+      "map_id": "efttex-2025",
+      "input": "data/external/rendered/efttex-2025-p01.png",
+      "input_sha256": "7bc464b9592dafad70f7d7442c8f008a02ebaf1eca1cb8c89bc99cf3435e6e1b",
+      "annotation_sha256": "5ca54b4b297b9f937063b002b4689934ee342a3308216fe69cb20e80162e8d1b",
+      "before": {
+        "predicted": 113,
+        "expected": 121,
+        "count_error": -8,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 99,
+            "fp": 14,
+            "fn": 22,
+            "precision": 0.8761061946902655,
+            "recall": 0.8181818181818182,
+            "f1": 0.8461538461538461,
+            "matched_mean_iou": 0.9703386470621779
+          },
+          "0.85": {
+            "tp": 99,
+            "fp": 14,
+            "fn": 22,
+            "precision": 0.8761061946902655,
+            "recall": 0.8181818181818182,
+            "f1": 0.8461538461538461,
+            "matched_mean_iou": 0.9703386470621779
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 113,
+        "expected": 121,
+        "count_error": -8,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 99,
+            "fp": 14,
+            "fn": 22,
+            "precision": 0.8761061946902655,
+            "recall": 0.8181818181818182,
+            "f1": 0.8461538461538461,
+            "matched_mean_iou": 0.9703386470621779
+          },
+          "0.85": {
+            "tp": 99,
+            "fp": 14,
+            "fn": 22,
+            "precision": 0.8761061946902655,
+            "recall": 0.8181818181818182,
+            "f1": 0.8461538461538461,
+            "matched_mean_iou": 0.9703386470621779
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 8.5,
+      "after_seconds": 12.028
+    },
+    {
+      "map_id": "fhca-2025",
+      "input": "data/external/rendered/fhca-2025-p01.png",
+      "input_sha256": "586bb0346aa7ed7396b2a121d4061dd2651d4d0ec9fe6ab305029f1729a67482",
+      "annotation_sha256": "b50fcfa4efa16308905eb71df2b111ecb252dd3b4b71a162cf770afa03c8ee6b",
+      "before": {
+        "predicted": 277,
+        "expected": 284,
+        "count_error": -7,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 276,
+            "fp": 1,
+            "fn": 8,
+            "precision": 0.9963898916967509,
+            "recall": 0.971830985915493,
+            "f1": 0.983957219251337,
+            "matched_mean_iou": 0.9656497695196269
+          },
+          "0.85": {
+            "tp": 276,
+            "fp": 1,
+            "fn": 8,
+            "precision": 0.9963898916967509,
+            "recall": 0.971830985915493,
+            "f1": 0.983957219251337,
+            "matched_mean_iou": 0.9656497695196269
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 277,
+        "expected": 284,
+        "count_error": -7,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 276,
+            "fp": 1,
+            "fn": 8,
+            "precision": 0.9963898916967509,
+            "recall": 0.971830985915493,
+            "f1": 0.983957219251337,
+            "matched_mean_iou": 0.9656497695196269
+          },
+          "0.85": {
+            "tp": 276,
+            "fp": 1,
+            "fn": 8,
+            "precision": 0.9963898916967509,
+            "recall": 0.971830985915493,
+            "f1": 0.983957219251337,
+            "matched_mean_iou": 0.9656497695196269
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 21.905,
+      "after_seconds": 23.375
+    },
+    {
+      "map_id": "foodweek-2025",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "before": {
+        "predicted": 690,
+        "expected": 652,
+        "count_error": 38,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 649,
+            "fp": 41,
+            "fn": 3,
+            "precision": 0.9405797101449276,
+            "recall": 0.995398773006135,
+            "f1": 0.9672131147540983,
+            "matched_mean_iou": 0.9365998584711408
+          },
+          "0.85": {
+            "tp": 649,
+            "fp": 41,
+            "fn": 3,
+            "precision": 0.9405797101449276,
+            "recall": 0.995398773006135,
+            "f1": 0.9672131147540983,
+            "matched_mean_iou": 0.9365998584711408
+          }
+        },
+        "overlap_pixels": 360,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 690,
+        "expected": 652,
+        "count_error": 38,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 649,
+            "fp": 41,
+            "fn": 3,
+            "precision": 0.9405797101449276,
+            "recall": 0.995398773006135,
+            "f1": 0.9672131147540983,
+            "matched_mean_iou": 0.9365998584711408
+          },
+          "0.85": {
+            "tp": 649,
+            "fp": 41,
+            "fn": 3,
+            "precision": 0.9405797101449276,
+            "recall": 0.995398773006135,
+            "f1": 0.9672131147540983,
+            "matched_mean_iou": 0.9365998584711408
+          }
+        },
+        "overlap_pixels": 360,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 35.296,
+      "after_seconds": 33.74
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "annotation_sha256": "6259e58b2a308eb33c17e75669e05f66b0cb8ee5a852c04c12ebc82107ffa0ac",
+      "before": {
+        "predicted": 116,
+        "expected": 147,
+        "count_error": -31,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 104,
+            "fp": 12,
+            "fn": 43,
+            "precision": 0.896551724137931,
+            "recall": 0.7074829931972789,
+            "f1": 0.7908745247148289,
+            "matched_mean_iou": 0.9761203260434954
+          },
+          "0.85": {
+            "tp": 104,
+            "fp": 12,
+            "fn": 43,
+            "precision": 0.896551724137931,
+            "recall": 0.7074829931972789,
+            "f1": 0.7908745247148289,
+            "matched_mean_iou": 0.9761203260434954
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 116,
+        "expected": 147,
+        "count_error": -31,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 104,
+            "fp": 12,
+            "fn": 43,
+            "precision": 0.896551724137931,
+            "recall": 0.7074829931972789,
+            "f1": 0.7908745247148289,
+            "matched_mean_iou": 0.9761203260434954
+          },
+          "0.85": {
+            "tp": 104,
+            "fp": 12,
+            "fn": 43,
+            "precision": 0.896551724137931,
+            "recall": 0.7074829931972789,
+            "f1": 0.7908745247148289,
+            "matched_mean_iou": 0.9761203260434954
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 27.228,
+      "after_seconds": 29.438
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "annotation_sha256": "e723081c31ad3e35d6541e9b28564c0dab2e64c2761ed05b23ce62feb6bf2934",
+      "before": {
+        "predicted": 153,
+        "expected": 153,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.8814463504704207
+          },
+          "0.85": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.8814463504704207
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "after": {
+        "predicted": 153,
+        "expected": 153,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.8814463504704207
+          },
+          "0.85": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.8814463504704207
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 17.551,
+      "after_seconds": 16.955
+    },
+    {
+      "map_id": "klibf-2025",
+      "input": "data/external/rendered/klibf-2025-p21.png",
+      "input_sha256": "516965daea3736409f65854cdfcf52bcc1fc0e73cae292797560f616ed31d104",
+      "annotation_sha256": "d473499c6a7e9eca053ea407a0b6ac32a75d6da136eda5c25aa0423ecf1bc50e",
+      "before": {
+        "predicted": 42,
+        "expected": 26,
+        "count_error": 16,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 25,
+            "fp": 17,
+            "fn": 1,
+            "precision": 0.5952380952380952,
+            "recall": 0.9615384615384616,
+            "f1": 0.7352941176470589,
+            "matched_mean_iou": 0.8794452406737568
+          },
+          "0.85": {
+            "tp": 18,
+            "fp": 24,
+            "fn": 8,
+            "precision": 0.42857142857142855,
+            "recall": 0.6923076923076923,
+            "f1": 0.5294117647058824,
+            "matched_mean_iou": 0.90615716867007
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 42,
+        "expected": 26,
+        "count_error": 16,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 25,
+            "fp": 17,
+            "fn": 1,
+            "precision": 0.5952380952380952,
+            "recall": 0.9615384615384616,
+            "f1": 0.7352941176470589,
+            "matched_mean_iou": 0.8794452406737568
+          },
+          "0.85": {
+            "tp": 18,
+            "fp": 24,
+            "fn": 8,
+            "precision": 0.42857142857142855,
+            "recall": 0.6923076923076923,
+            "f1": 0.5294117647058824,
+            "matched_mean_iou": 0.90615716867007
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 11.41,
+      "after_seconds": 12.018
+    },
+    {
+      "map_id": "korea-expo-2025",
+      "input": "data/external/raw/korea-expo-2025.jpg",
+      "input_sha256": "f26ff7a571f0e583b05a312e266212be5c5b7d5ec508efc3ca4f5cb944f6c76d",
+      "annotation_sha256": "9944e12ec7a9a28c252c17d6e1e5e273152b5acb01265bd5f35cff5faffceb00",
+      "before": {
+        "predicted": 164,
+        "expected": 145,
+        "count_error": 19,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 145,
+            "fp": 19,
+            "fn": 0,
+            "precision": 0.8841463414634146,
+            "recall": 1.0,
+            "f1": 0.9385113268608414,
+            "matched_mean_iou": 1.0
+          },
+          "0.85": {
+            "tp": 145,
+            "fp": 19,
+            "fn": 0,
+            "precision": 0.8841463414634146,
+            "recall": 1.0,
+            "f1": 0.9385113268608414,
+            "matched_mean_iou": 1.0
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 164,
+        "expected": 145,
+        "count_error": 19,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 145,
+            "fp": 19,
+            "fn": 0,
+            "precision": 0.8841463414634146,
+            "recall": 1.0,
+            "f1": 0.9385113268608414,
+            "matched_mean_iou": 1.0
+          },
+          "0.85": {
+            "tp": 145,
+            "fp": 19,
+            "fn": 0,
+            "precision": 0.8841463414634146,
+            "recall": 1.0,
+            "f1": 0.9385113268608414,
+            "matched_mean_iou": 1.0
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 6.858,
+      "after_seconds": 6.452
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "input": "data/external/raw/kpet-setec-2025.jpg",
+      "input_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "annotation_sha256": "99d62f75a3e91e2aeb3b75a6871c9fb6062d674cd240f1c755e7fc23f172c4dc",
+      "before": {
+        "predicted": 190,
+        "expected": 191,
+        "count_error": -1,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 184,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.968421052631579,
+            "recall": 0.9633507853403142,
+            "f1": 0.9658792650918635,
+            "matched_mean_iou": 0.9406937386665442
+          },
+          "0.85": {
+            "tp": 178,
+            "fp": 12,
+            "fn": 13,
+            "precision": 0.9368421052631579,
+            "recall": 0.9319371727748691,
+            "f1": 0.9343832020997376,
+            "matched_mean_iou": 0.9479075436491324
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 190,
+        "expected": 191,
+        "count_error": -1,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 184,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.968421052631579,
+            "recall": 0.9633507853403142,
+            "f1": 0.9658792650918635,
+            "matched_mean_iou": 0.9406937386665442
+          },
+          "0.85": {
+            "tp": 178,
+            "fp": 12,
+            "fn": 13,
+            "precision": 0.9368421052631579,
+            "recall": 0.9319371727748691,
+            "f1": 0.9343832020997376,
+            "matched_mean_iou": 0.9479075436491324
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 10.342,
+      "after_seconds": 9.345
+    },
+    {
+      "map_id": "leadingage-2025",
+      "input": "data/external/rendered/leadingage-2025-p01.png",
+      "input_sha256": "8d38a54b81f156a4d2f93940a36fc8d5258cdab72f188d65b5bf331129472ca2",
+      "annotation_sha256": "eaf2da02e4fc71540e3fa9260e02e48c3065f28c7a1ad278fc146f0861553847",
+      "before": {
+        "predicted": 5,
+        "expected": 54,
+        "count_error": -49,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 54,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 54,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 5,
+        "expected": 54,
+        "count_error": -49,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 54,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 54,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 10.513,
+      "after_seconds": 11.028
+    },
+    {
+      "map_id": "megazoo-2025",
+      "input": "data/external/rendered/megazoo-2025-p01.png",
+      "input_sha256": "c85aefd5b0f8df6c74dc1372d709ed2d8dbd8432b3620ac2b97afd32c63f726a",
+      "annotation_sha256": "dc366a4d94a2828ab73bd27eb60e882029dcb7fa7e1be7458431b25050c350a0",
+      "before": {
+        "predicted": 622,
+        "expected": 597,
+        "count_error": 25,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 588,
+            "fp": 34,
+            "fn": 9,
+            "precision": 0.9453376205787781,
+            "recall": 0.9849246231155779,
+            "f1": 0.9647251845775225,
+            "matched_mean_iou": 0.9238025882851577
+          },
+          "0.85": {
+            "tp": 579,
+            "fp": 43,
+            "fn": 18,
+            "precision": 0.9308681672025724,
+            "recall": 0.9698492462311558,
+            "f1": 0.9499589827727646,
+            "matched_mean_iou": 0.9281710964468177
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 622,
+        "expected": 597,
+        "count_error": 25,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 588,
+            "fp": 34,
+            "fn": 9,
+            "precision": 0.9453376205787781,
+            "recall": 0.9849246231155779,
+            "f1": 0.9647251845775225,
+            "matched_mean_iou": 0.9238025882851577
+          },
+          "0.85": {
+            "tp": 579,
+            "fp": 43,
+            "fn": 18,
+            "precision": 0.9308681672025724,
+            "recall": 0.9698492462311558,
+            "f1": 0.9499589827727646,
+            "matched_mean_iou": 0.9281710964468177
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 38.442,
+      "after_seconds": 71.784
+    },
+    {
+      "map_id": "mwe-2025",
+      "input": "data/external/rendered/mwe-2025-p01.png",
+      "input_sha256": "bb21fe7a16e1e6061a6e96bd910633c69b1727fa6521bbe10908b78aa7d0a019",
+      "annotation_sha256": "6535c4dc9fa87448bfe55905bfaa19f0ded493f8cc94582154875cca825c682b",
+      "before": {
+        "predicted": 112,
+        "expected": 158,
+        "count_error": -46,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 112,
+            "fp": 0,
+            "fn": 46,
+            "precision": 1.0,
+            "recall": 0.7088607594936709,
+            "f1": 0.8296296296296296,
+            "matched_mean_iou": 0.9697717012579817
+          },
+          "0.85": {
+            "tp": 112,
+            "fp": 0,
+            "fn": 46,
+            "precision": 1.0,
+            "recall": 0.7088607594936709,
+            "f1": 0.8296296296296296,
+            "matched_mean_iou": 0.9697717012579817
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 112,
+        "expected": 158,
+        "count_error": -46,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 112,
+            "fp": 0,
+            "fn": 46,
+            "precision": 1.0,
+            "recall": 0.7088607594936709,
+            "f1": 0.8296296296296296,
+            "matched_mean_iou": 0.9697717012579817
+          },
+          "0.85": {
+            "tp": 112,
+            "fp": 0,
+            "fn": 46,
+            "precision": 1.0,
+            "recall": 0.7088607594936709,
+            "f1": 0.8296296296296296,
+            "matched_mean_iou": 0.9697717012579817
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 17.147,
+      "after_seconds": 31.743
+    },
+    {
+      "map_id": "nanotexnology-2025",
+      "input": "data/external/raw/nanotexnology-2025.jpg",
+      "input_sha256": "c64a0741ac763baa1235ac4068818574bb0299141aaa219107c0ffd8e9c40fff",
+      "annotation_sha256": "36b725837043e8e88d2615c28680d7687a8f01fde05848f8e686160442552bc6",
+      "before": {
+        "predicted": 28,
+        "expected": 22,
+        "count_error": 6,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 7,
+            "fp": 21,
+            "fn": 15,
+            "precision": 0.25,
+            "recall": 0.3181818181818182,
+            "f1": 0.28,
+            "matched_mean_iou": 0.9487551072258171
+          },
+          "0.85": {
+            "tp": 7,
+            "fp": 21,
+            "fn": 15,
+            "precision": 0.25,
+            "recall": 0.3181818181818182,
+            "f1": 0.28,
+            "matched_mean_iou": 0.9487551072258171
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 28,
+        "expected": 22,
+        "count_error": 6,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 7,
+            "fp": 21,
+            "fn": 15,
+            "precision": 0.25,
+            "recall": 0.3181818181818182,
+            "f1": 0.28,
+            "matched_mean_iou": 0.9487551072258171
+          },
+          "0.85": {
+            "tp": 7,
+            "fp": 21,
+            "fn": 15,
+            "precision": 0.25,
+            "recall": 0.3181818181818182,
+            "f1": 0.28,
+            "matched_mean_iou": 0.9487551072258171
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 2.434,
+      "after_seconds": 4.152
+    },
+    {
+      "map_id": "original-sample",
+      "input": "data/samples/map.png",
+      "input_sha256": "b0e8b77489c66001e0b0eccd92187f5068dadf45ca7de9be071bddf4ceb08aed",
+      "annotation_sha256": "c284860d98013e970ba8966b9c0bf6bf057acaf72161ccf1cc39ae7fbc420a7f",
+      "before": {
+        "predicted": 30,
+        "expected": 30,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461
+          },
+          "0.85": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "after": {
+        "predicted": 30,
+        "expected": 30,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461
+          },
+          "0.85": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 2.651,
+      "after_seconds": 2.746
+    },
+    {
+      "map_id": "ors-2025",
+      "input": "data/external/rendered/ors-2025-p01.png",
+      "input_sha256": "becf2041b8d0de97c4a6f500a591fc901f12992f2bf14d76f537721f7c6128d9",
+      "annotation_sha256": "4c66ebaa364b1cf3c342c6a9229d6a3caa72360ec9f74bb4e299f8db13285d49",
+      "before": {
+        "predicted": 21,
+        "expected": 32,
+        "count_error": -11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 12,
+            "precision": 0.9523809523809523,
+            "recall": 0.625,
+            "f1": 0.7547169811320755,
+            "matched_mean_iou": 0.9411168479727575
+          },
+          "0.85": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 12,
+            "precision": 0.9523809523809523,
+            "recall": 0.625,
+            "f1": 0.7547169811320755,
+            "matched_mean_iou": 0.9411168479727575
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 21,
+        "expected": 32,
+        "count_error": -11,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 12,
+            "precision": 0.9523809523809523,
+            "recall": 0.625,
+            "f1": 0.7547169811320755,
+            "matched_mean_iou": 0.9411168479727575
+          },
+          "0.85": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 12,
+            "precision": 0.9523809523809523,
+            "recall": 0.625,
+            "f1": 0.7547169811320755,
+            "matched_mean_iou": 0.9411168479727575
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 11.031,
+      "after_seconds": 19.013
+    },
+    {
+      "map_id": "pifa-2025",
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "annotation_sha256": "76e6fc6ccaa08120723a4203d042d63f9c8947341c0829366fbf5b0ad08ac5f7",
+      "before": {
+        "predicted": 176,
+        "expected": 176,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 176,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9790541911953063
+          },
+          "0.85": {
+            "tp": 176,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9790541911953063
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "after": {
+        "predicted": 176,
+        "expected": 176,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 176,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9790541911953063
+          },
+          "0.85": {
+            "tp": 176,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9790541911953063
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 15.996,
+      "after_seconds": 29.48
+    },
+    {
+      "map_id": "soracom-2025",
+      "input": "data/external/rendered/soracom-2025-p01.png",
+      "input_sha256": "068c466a5ee8c4ddbfb55699509984dfa6b70318e62a5486e65c444f0a366900",
+      "annotation_sha256": "7c4b0aac2d0044f076fc4fe0088f3ebc38aaee54a7b5d155b0c633f12fd790ec",
+      "before": {
+        "predicted": 17,
+        "expected": 35,
+        "count_error": -18,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 1,
+            "fp": 16,
+            "fn": 34,
+            "precision": 0.058823529411764705,
+            "recall": 0.02857142857142857,
+            "f1": 0.038461538461538464,
+            "matched_mean_iou": 0.9604483909754221
+          },
+          "0.85": {
+            "tp": 1,
+            "fp": 16,
+            "fn": 34,
+            "precision": 0.058823529411764705,
+            "recall": 0.02857142857142857,
+            "f1": 0.038461538461538464,
+            "matched_mean_iou": 0.9604483909754221
+          }
+        },
+        "overlap_pixels": 4188,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 17,
+        "expected": 35,
+        "count_error": -18,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 1,
+            "fp": 16,
+            "fn": 34,
+            "precision": 0.058823529411764705,
+            "recall": 0.02857142857142857,
+            "f1": 0.038461538461538464,
+            "matched_mean_iou": 0.9604483909754221
+          },
+          "0.85": {
+            "tp": 1,
+            "fp": 16,
+            "fn": 34,
+            "precision": 0.058823529411764705,
+            "recall": 0.02857142857142857,
+            "f1": 0.038461538461538464,
+            "matched_mean_iou": 0.9604483909754221
+          }
+        },
+        "overlap_pixels": 4188,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 14.837,
+      "after_seconds": 24.729
+    },
+    {
+      "map_id": "spe-well-2025",
+      "input": "data/external/rendered/spe-well-2025-p07.png",
+      "input_sha256": "5eb1bbd520734560a724a1209e81482c90bef7b8fdda1628f74f87284202acc3",
+      "annotation_sha256": "883d61b1e4b5da45b12ef544dbdc776e907b074a12ccb083aa852a2ebc72d08e",
+      "before": {
+        "predicted": 2,
+        "expected": 17,
+        "count_error": -15,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "after": {
+        "predicted": 2,
+        "expected": 17,
+        "count_error": -15,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 8.237,
+      "after_seconds": 12.005
+    },
+    {
+      "map_id": "tceq-etfc-2025",
+      "input": "data/external/rendered/tceq-etfc-2025-p01.png",
+      "input_sha256": "b15ac65f01f7cf282149945e306da4d743ca9068024b1ee3086a51c2a5649b4d",
+      "annotation_sha256": "d2dc5e7ec6278cfa1bd0b9ceff5971f65cf7c9a6a10a5f1541362d8e8217eefc",
+      "before": {
+        "predicted": 512,
+        "expected": 512,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 512,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9645253994147668
+          },
+          "0.85": {
+            "tp": 512,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9645253994147668
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "after": {
+        "predicted": 512,
+        "expected": 512,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 512,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9645253994147668
+          },
+          "0.85": {
+            "tp": 512,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9645253994147668
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": []
+        },
+        "0.85": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "all_metrics_identical": true,
+      "complete_json_identical": true,
+      "hall_identical": true,
+      "before_status": "succeeded",
+      "after_status": "succeeded",
+      "before_seconds": 19.873,
+      "after_seconds": 36.824
+    },
+    {
+      "map_id": "world-dental-2025",
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "annotation_sha256": "6533d9f1390b68ca95842232cac86e4c1760befe79ce5de6755445116927f6ca",
+      "before": {
+        "predicted": 276,
+        "expected": 276,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 276,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9724019233392466
+          },
+          "0.85": {
+            "tp": 276,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9724019233392466
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "after": {
+        "predicted": 0,
+        "expected": 276,
+        "count_error": -276,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 276,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          },
+          "0.85": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 276,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "matched_mean_iou": null
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "truth_changes": {
+        "0.5": {
+          "gained": [],
+          "lost": [
+            "11A-12A",
+            "13A",
+            "14A",
+            "15A",
+            "16A",
+            "17A",
+            "18A",
+            "19A",
+            "1A",
+            "1D",
+            "20A",
+            "21A",
+            "22A",
+            "2A",
+            "2D",
+            "3A",
+            "3D",
+            "4A",
+            "4D",
+            "5A",
+            "6A",
+            "7A",
+            "8A-9A-10A",
+            "region-001",
+            "region-002",
+            "region-003",
+            "region-004",
+            "region-005",
+            "region-006",
+            "region-007",
+            "region-008",
+            "region-009",
+            "region-010",
+            "region-011",
+            "region-012",
+            "region-013",
+            "region-014",
+            "region-015",
+            "region-016",
+            "region-017",
+            "region-018",
+            "region-019",
+            "region-020",
+            "region-021",
+            "region-022",
+            "region-023",
+            "region-024",
+            "region-025",
+            "region-026",
+            "region-027",
+            "region-028",
+            "region-029",
+            "region-030",
+            "region-031",
+            "region-032",
+            "region-033",
+            "region-034",
+            "region-035",
+            "region-036",
+            "region-037",
+            "region-038",
+            "region-039",
+            "region-040",
+            "region-041",
+            "region-042",
+            "region-043",
+            "region-044",
+            "region-045",
+            "region-046",
+            "region-047",
+            "region-048",
+            "region-049",
+            "region-050",
+            "region-051",
+            "region-052",
+            "region-053",
+            "region-054",
+            "region-055",
+            "region-056",
+            "region-057",
+            "region-058",
+            "region-059",
+            "region-060",
+            "region-061",
+            "region-062",
+            "region-063",
+            "region-064",
+            "region-065",
+            "region-066",
+            "region-067",
+            "region-068",
+            "region-069",
+            "region-070",
+            "region-071",
+            "region-072",
+            "region-073",
+            "region-074",
+            "region-075",
+            "region-076",
+            "region-077",
+            "region-078",
+            "region-079",
+            "region-080",
+            "region-081",
+            "region-082",
+            "region-083",
+            "region-084",
+            "region-085",
+            "region-086",
+            "region-087",
+            "region-088",
+            "region-089",
+            "region-090",
+            "region-091",
+            "region-092",
+            "region-093",
+            "region-094",
+            "region-095",
+            "region-096",
+            "region-097",
+            "region-098",
+            "region-099",
+            "region-100",
+            "region-101",
+            "region-102",
+            "region-103",
+            "region-104",
+            "region-105",
+            "region-106",
+            "region-107",
+            "region-108",
+            "region-109",
+            "region-110",
+            "region-111",
+            "region-112",
+            "region-113",
+            "region-114",
+            "region-115",
+            "region-116",
+            "region-117",
+            "region-118",
+            "region-119",
+            "region-120",
+            "region-121",
+            "region-122",
+            "region-123",
+            "region-124",
+            "region-125",
+            "region-126",
+            "region-127",
+            "region-128",
+            "region-129",
+            "region-130",
+            "region-131",
+            "region-132",
+            "region-133",
+            "region-134",
+            "region-135",
+            "region-136",
+            "region-137",
+            "region-138",
+            "region-139",
+            "region-140",
+            "region-141",
+            "region-142",
+            "region-143",
+            "region-144",
+            "region-145",
+            "region-146",
+            "region-147",
+            "region-148",
+            "region-149",
+            "region-150",
+            "region-151",
+            "region-152",
+            "region-153",
+            "region-154",
+            "region-155",
+            "region-156",
+            "region-157",
+            "region-158",
+            "region-159",
+            "region-160",
+            "region-161",
+            "region-162",
+            "region-163",
+            "region-164",
+            "region-165",
+            "region-166",
+            "region-167",
+            "region-168",
+            "region-169",
+            "region-170",
+            "region-171",
+            "region-172",
+            "region-173",
+            "region-174",
+            "region-175",
+            "region-176",
+            "region-177",
+            "region-178",
+            "region-179",
+            "region-180",
+            "region-181",
+            "region-182",
+            "region-183",
+            "region-184",
+            "region-185",
+            "region-186",
+            "region-187",
+            "region-188",
+            "region-189",
+            "region-190",
+            "region-191",
+            "region-192",
+            "region-193",
+            "region-194",
+            "region-195",
+            "region-196",
+            "region-197",
+            "region-198",
+            "region-199",
+            "region-200",
+            "region-201",
+            "region-202",
+            "region-203",
+            "region-204",
+            "region-205",
+            "region-206",
+            "region-207",
+            "region-208",
+            "region-209",
+            "region-210",
+            "region-211",
+            "region-212",
+            "region-213",
+            "region-214",
+            "region-215",
+            "region-216",
+            "region-217",
+            "region-218",
+            "region-219",
+            "region-220",
+            "region-221",
+            "region-222",
+            "region-223",
+            "region-224",
+            "region-225",
+            "region-226",
+            "region-227",
+            "region-228",
+            "region-229",
+            "region-230",
+            "region-231",
+            "region-232",
+            "region-233",
+            "region-234",
+            "region-235",
+            "region-236",
+            "region-237",
+            "region-238",
+            "region-239",
+            "region-240",
+            "region-241",
+            "region-242",
+            "region-243",
+            "region-244",
+            "region-245",
+            "region-246",
+            "region-247",
+            "region-248",
+            "region-249",
+            "region-250",
+            "region-251",
+            "region-252",
+            "unlabelled-south-red"
+          ]
+        },
+        "0.85": {
+          "gained": [],
+          "lost": [
+            "11A-12A",
+            "13A",
+            "14A",
+            "15A",
+            "16A",
+            "17A",
+            "18A",
+            "19A",
+            "1A",
+            "1D",
+            "20A",
+            "21A",
+            "22A",
+            "2A",
+            "2D",
+            "3A",
+            "3D",
+            "4A",
+            "4D",
+            "5A",
+            "6A",
+            "7A",
+            "8A-9A-10A",
+            "region-001",
+            "region-002",
+            "region-003",
+            "region-004",
+            "region-005",
+            "region-006",
+            "region-007",
+            "region-008",
+            "region-009",
+            "region-010",
+            "region-011",
+            "region-012",
+            "region-013",
+            "region-014",
+            "region-015",
+            "region-016",
+            "region-017",
+            "region-018",
+            "region-019",
+            "region-020",
+            "region-021",
+            "region-022",
+            "region-023",
+            "region-024",
+            "region-025",
+            "region-026",
+            "region-027",
+            "region-028",
+            "region-029",
+            "region-030",
+            "region-031",
+            "region-032",
+            "region-033",
+            "region-034",
+            "region-035",
+            "region-036",
+            "region-037",
+            "region-038",
+            "region-039",
+            "region-040",
+            "region-041",
+            "region-042",
+            "region-043",
+            "region-044",
+            "region-045",
+            "region-046",
+            "region-047",
+            "region-048",
+            "region-049",
+            "region-050",
+            "region-051",
+            "region-052",
+            "region-053",
+            "region-054",
+            "region-055",
+            "region-056",
+            "region-057",
+            "region-058",
+            "region-059",
+            "region-060",
+            "region-061",
+            "region-062",
+            "region-063",
+            "region-064",
+            "region-065",
+            "region-066",
+            "region-067",
+            "region-068",
+            "region-069",
+            "region-070",
+            "region-071",
+            "region-072",
+            "region-073",
+            "region-074",
+            "region-075",
+            "region-076",
+            "region-077",
+            "region-078",
+            "region-079",
+            "region-080",
+            "region-081",
+            "region-082",
+            "region-083",
+            "region-084",
+            "region-085",
+            "region-086",
+            "region-087",
+            "region-088",
+            "region-089",
+            "region-090",
+            "region-091",
+            "region-092",
+            "region-093",
+            "region-094",
+            "region-095",
+            "region-096",
+            "region-097",
+            "region-098",
+            "region-099",
+            "region-100",
+            "region-101",
+            "region-102",
+            "region-103",
+            "region-104",
+            "region-105",
+            "region-106",
+            "region-107",
+            "region-108",
+            "region-109",
+            "region-110",
+            "region-111",
+            "region-112",
+            "region-113",
+            "region-114",
+            "region-115",
+            "region-116",
+            "region-117",
+            "region-118",
+            "region-119",
+            "region-120",
+            "region-121",
+            "region-122",
+            "region-123",
+            "region-124",
+            "region-125",
+            "region-126",
+            "region-127",
+            "region-128",
+            "region-129",
+            "region-130",
+            "region-131",
+            "region-132",
+            "region-133",
+            "region-134",
+            "region-135",
+            "region-136",
+            "region-137",
+            "region-138",
+            "region-139",
+            "region-140",
+            "region-141",
+            "region-142",
+            "region-143",
+            "region-144",
+            "region-145",
+            "region-146",
+            "region-147",
+            "region-148",
+            "region-149",
+            "region-150",
+            "region-151",
+            "region-152",
+            "region-153",
+            "region-154",
+            "region-155",
+            "region-156",
+            "region-157",
+            "region-158",
+            "region-159",
+            "region-160",
+            "region-161",
+            "region-162",
+            "region-163",
+            "region-164",
+            "region-165",
+            "region-166",
+            "region-167",
+            "region-168",
+            "region-169",
+            "region-170",
+            "region-171",
+            "region-172",
+            "region-173",
+            "region-174",
+            "region-175",
+            "region-176",
+            "region-177",
+            "region-178",
+            "region-179",
+            "region-180",
+            "region-181",
+            "region-182",
+            "region-183",
+            "region-184",
+            "region-185",
+            "region-186",
+            "region-187",
+            "region-188",
+            "region-189",
+            "region-190",
+            "region-191",
+            "region-192",
+            "region-193",
+            "region-194",
+            "region-195",
+            "region-196",
+            "region-197",
+            "region-198",
+            "region-199",
+            "region-200",
+            "region-201",
+            "region-202",
+            "region-203",
+            "region-204",
+            "region-205",
+            "region-206",
+            "region-207",
+            "region-208",
+            "region-209",
+            "region-210",
+            "region-211",
+            "region-212",
+            "region-213",
+            "region-214",
+            "region-215",
+            "region-216",
+            "region-217",
+            "region-218",
+            "region-219",
+            "region-220",
+            "region-221",
+            "region-222",
+            "region-223",
+            "region-224",
+            "region-225",
+            "region-226",
+            "region-227",
+            "region-228",
+            "region-229",
+            "region-230",
+            "region-231",
+            "region-232",
+            "region-233",
+            "region-234",
+            "region-235",
+            "region-236",
+            "region-237",
+            "region-238",
+            "region-239",
+            "region-240",
+            "region-241",
+            "region-242",
+            "region-243",
+            "region-244",
+            "region-245",
+            "region-246",
+            "region-247",
+            "region-248",
+            "region-249",
+            "region-250",
+            "region-251",
+            "region-252",
+            "unlabelled-south-red"
+          ]
+        }
+      },
+      "all_metrics_identical": false,
+      "complete_json_identical": null,
+      "hall_identical": null,
+      "before_status": "succeeded",
+      "after_status": "timeout",
+      "before_seconds": 57.005,
+      "after_seconds": 90.044
+    }
+  ]
+}

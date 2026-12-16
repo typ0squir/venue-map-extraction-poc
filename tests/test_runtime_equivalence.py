@@ -6,6 +6,8 @@ import numpy as np
 import support
 from venue_map_extraction.document_regions import Character, _lines
 from venue_map_extraction.extractor import _color_labels, _pitch, _neighbor_pairs, _adjacent, Region, ExtractionError
+from venue_map_extraction.extractor import _color_bins, _without_enclosed_fragments
+from venue_map_extraction.drawing_clutter import _ink_by_hue
 
 
 def reference_lines(chars, words=False):
@@ -75,6 +77,53 @@ def region(x,y,w,h,color=1):
 
 
 class RuntimeEquivalenceTests(unittest.TestCase):
+    def test_hue_masks_include_wraparound_and_preserve_thresholds(self):
+        hsv = np.stack(np.meshgrid(np.arange(180),[0,40,41,255],[0,112,113,127,128,255]),
+                       axis=-1).astype(np.uint8).reshape(-1,180,3)
+        for white in (224.,225.5,255.):
+            masks = list(_ink_by_hue(hsv,white))
+            self.assertEqual([h for h,_ in masks],list(range(0,180,15)))
+            for hue,mask in masks:
+                delta = np.abs(hsv[:,:,0].astype(float)-hue)
+                expected = (np.minimum(delta,180-delta)<=10)&(hsv[:,:,1]>40)&(hsv[:,:,2]>white*.5)
+                np.testing.assert_array_equal(mask,expected.astype(np.uint8))
+
+    def test_color_bins_preserve_all_coordinates_and_ties(self):
+        rng = np.random.default_rng(324)
+        all_bins = np.indices((32,32,32)).reshape(3,-1).T*8
+        rng.shuffle(all_bins)
+        for sample in (all_bins, all_bins[:230], np.array([[255,255,255],[0,0,0]])):
+            colors = np.concatenate([sample, np.minimum(sample[:135]+7,255), sample[::4]]).astype(np.float32)
+            _, inverse, counts = np.unique((colors/8).astype(np.int16),axis=0,
+                                            return_inverse=True,return_counts=True)
+            actual, totals = _color_bins(colors)
+            np.testing.assert_array_equal(actual,inverse.reshape(-1))
+            np.testing.assert_array_equal(totals,counts)
+            np.testing.assert_array_equal(np.argsort(totals),np.argsort(counts))
+
+    def test_enclosure_preserves_holes_equal_sizes_order_and_color(self):
+        outer = region(2,2,20,20)
+        outer.mask[5:12,6:14] = 0
+        cutout = region(7,6,9,8)
+        cutout.mask[1:,1:] = 0
+        cases = [region(9,8,3,3),region(2,2,2,2),outer,region(2,2,2,2,color=3),
+                 cutout,region(22,22,1,1),region(22,22,1,1)]
+        self.assertEqual(_without_enclosed_fragments([]),[])
+        self.assertEqual([id(r) for r in _without_enclosed_fragments(cases)],
+                         [id(cases[i]) for i in (0,2,3,5,6)])
+
+    def test_vector_enclosure_matches_pairwise_masks(self):
+        rng = np.random.default_rng(122)
+        regions = [region(*map(int,row)) for row in rng.integers(1,[80,80,20,20,5],size=(400,5))]
+        for r in regions[::4]:
+            r.mask[::2,::2] = 0
+        expected = [a for a in regions if not any(
+            b.color == a.color and b.w*b.h > a.w*a.h and
+            b.x <= a.x and b.y <= a.y and b.x+b.w >= a.x+a.w and b.y+b.h >= a.y+a.h and
+            np.all(b.mask[a.y-b.y:a.y-b.y+a.h,a.x-b.x:a.x-b.x+a.w][a.mask>0])
+            for b in regions)]
+        self.assertEqual(list(map(id,_without_enclosed_fragments(regions))),list(map(id,expected)))
+
     def assert_lines_equal(self,chars):
         chars=sorted(chars,key=lambda c:c.x)
         for words in (False,True):

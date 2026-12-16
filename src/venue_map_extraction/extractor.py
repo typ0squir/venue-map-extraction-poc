@@ -38,6 +38,7 @@ from .cad_neighbor_frames import append_neighbor_frames
 from .cad_occluded_frames import append_occluded_frames
 from .shadow_frames import append_shadow_frames
 from .page_banners import filter_page_banners
+from .open_partitions import find_open_partitions, reconcile_open_partitions
 
 
 class ExtractionError(ValueError):
@@ -60,14 +61,29 @@ def _color_labels(eligible, colors, seeds):
     # distances only for eligible colors, preserving seed and tie order.
     color_labels = np.zeros(len(colors), np.int32)
     best = np.full(len(colors), np.inf, np.float32)
+    channels = np.ascontiguousarray(colors.T)
     for index, seed in enumerate(seeds, 1):
-        distance = np.linalg.norm(colors - seed, axis=1)
+        distance = np.square(channels[0] - seed[0])
+        for i in (1,2):
+            distance += np.square(channels[i] - seed[i])
+        np.sqrt(distance,out=distance)
         selected = (distance < 20) & (distance < best)
         color_labels[selected] = index
         best[selected] = distance[selected]
     labels = np.zeros(eligible.shape, np.int32)
     labels[eligible] = color_labels
     return labels
+
+
+def _color_bins(colors):
+    """Dense indices and counts for the occupied 8-level bins of 8-bit Lab."""
+    # Three 5-bit coordinates in lexicographic order, just like unique(axis=0).
+    # Remove empty bins before sorting counts so ties still pick the same seed.
+    luma, a, b = (colors.astype(np.uint16) >> 3).T
+    keys = (luma << 10) | (a << 5) | b
+    counts = np.bincount(keys)
+    occupied = counts > 0
+    return (occupied.cumsum()-1)[keys], counts[occupied]
 
 
 def _regions(image):
@@ -79,8 +95,7 @@ def _regions(image):
     if len(colors) < 16:
         raise ExtractionError("No colored booth regions found; grayscale maps are not supported.")
     # Weighted color modes preserve small booths without fixing a palette size.
-    _, inverse, counts = np.unique((colors / 8).astype(np.int16), axis=0,
-                                    return_inverse=True, return_counts=True)
+    inverse, counts = _color_bins(colors)
     seeds = []
     for index in np.argsort(counts)[::-1]:
         if counts[index] < max(8, len(colors) * 0.001):
@@ -118,11 +133,24 @@ def _regions(image):
 
 
 def _without_enclosed_fragments(regions):
-    return [a for a in regions if not any(
-        b is not a and b.color == a.color and b.w*b.h > a.w*a.h and
-        b.x <= a.x and b.y <= a.y and b.x+b.w >= a.x+a.w and b.y+b.h >= a.y+a.h and
-        np.all(b.mask[a.y-b.y:a.y-b.y+a.h,a.x-b.x:a.x-b.x+a.w][a.mask>0])
-        for b in regions)]
+    if not regions:
+        return []
+    # Filter bounding boxes one row at a time, then check the actual mask.
+    color,left,top,right,bottom,area = np.asarray([
+        (r.color,r.x,r.y,r.x+r.w,r.y+r.h,r.w*r.h) for r in regions
+    ],dtype=np.int64).T
+    kept = []
+    for a in regions:
+        enclosing = ((color == a.color) & (area > a.w*a.h) & (left <= a.x) & (top <= a.y) &
+                     (right >= a.x+a.w) & (bottom >= a.y+a.h))
+        for i in np.flatnonzero(enclosing):
+            b = regions[i]
+            x,y = a.x-b.x,a.y-b.y
+            if np.all(b.mask[y:y+a.h,x:x+a.w][a.mask>0]):
+                break
+        else:
+            kept.append(a)
+    return kept
 
 
 def _pitch(regions, override):
@@ -652,15 +680,25 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     outlines=find_outlined_booths(image) if partition_mode=='auto' else []
     # Detail retries may add booths, but cannot redefine the established scale.
     outline_regions=[Region(0,r.x,r.y,r.w,r.h,np.ones((r.h,r.w),np.uint8)) for r in outlines if not r.detail_recovery]
+    partitions = None
     try:
         data=_extract_colored_map(image,unit_pixels,unit_meters,partition_mode,outline_regions)
     except ExtractionError as error:
-        if not outline_regions:raise
-        unit,method=_pitch(outline_regions,unit_pixels)
+        if outline_regions:
+            unit,method=_pitch(outline_regions,unit_pixels)
+            if unit_pixels is None:
+                method='outline_pitch'
+        else:
+            # Thin open walls need not enclose any solid color or closed frame.
+            if partition_mode!='auto':raise
+            partitions=find_open_partitions(image)
+            if not partitions:raise
+            unit=float(unit_pixels) if unit_pixels is not None else partitions[0]['scale']
+            method='provided' if unit_pixels is not None else 'partition_pitch'
         data=dict(schemaVersion=2,hall=dict(cols=int(np.ceil(image.shape[1]/unit)),
             rows=int(np.ceil(image.shape[0]/unit)),unitSizePixels=unit,unitSizeMeters=float(unit_meters),
             originPixels=[0,0],boundsPixels=[0,0,image.shape[1],image.shape[0]]),booths=[],
-            diagnostics=dict(pitchMethod='outline_pitch' if unit_pixels is None else method,
+            diagnostics=dict(pitchMethod=method,
                 partitionMode='boundaries',partitionModeRequested=partition_mode,regions=0,
                 candidateScalePixels=unit,warnings=[str(error)],colorExtractionFailure=str(error)))
     if outlines:data=append_outlined_booths(data,outlines,image)
@@ -688,6 +726,7 @@ def extract_map(source, *, unit_pixels=None, unit_meters=3.0, partition_mode='au
     if partition_mode=='auto':data=filter_registration_counters(image,data)
     if partition_mode=='auto':data=append_shadow_frames(data,image)
     if partition_mode=='auto':data=filter_page_banners(image,data)
+    if partition_mode=='auto':data=reconcile_open_partitions(image,data,partitions)
     if not data['booths']:
         raise ExtractionError('No booths remain after drawing clutter filtering.')
     return data

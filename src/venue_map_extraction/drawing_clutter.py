@@ -21,15 +21,24 @@ def source_boxes(data):
         low=pts.min(axis=0);high=pts.max(axis=0);boxes.append([*low,*(high-low)])
     return boxes
 
+def _ink_by_hue(hsv,white):
+    # Threshold saturation and brightness once. Hue is an 8-bit plane, so
+    # compute the circular distance for the lookup table rather than per pixel.
+    plane = cv2.extractChannel(hsv,0)
+    eligible = ((hsv[:,:,1]>40)&(hsv[:,:,2]>white*.5)).astype(np.uint8)
+    for hue in range(0,180,15):
+        delta = np.abs(np.arange(256)-hue)
+        lut = (np.minimum(delta,180-delta)<=10).astype(np.uint8)
+        yield hue, cv2.LUT(plane,lut) & eligible
+
+
 def _chromatic_text(hsv,white,boxes,booths):
     out={}
     blank=(hsv[:,:,1]<=22)&(hsv[:,:,2]>=white*.85)
     protected={i for i,box in enumerate(boxes) if _internal_label(hsv,white,box)}
     # Separate ink hues so a dimension glyph touching a different-color line
     # is not absorbed into the floorplan component. Connected glyphs are allowed.
-    for hue in range(0,180,15):
-        delta=np.abs(hsv[:,:,0].astype(float)-hue)
-        mask=((np.minimum(delta,180-delta)<=10)&(hsv[:,:,1]>40)&(hsv[:,:,2]>white*.5)).astype(np.uint8)
+    for hue,mask in _ink_by_hue(hsv,white):
         for line in _lines(_characters(mask,words=True),words=True):
             chars=line['chars'];font=line['font']
             if len(chars)<2 or line['letters']<3 or sum(c.w for c in chars if c.irregular)<sum(c.w for c in chars)*.6:continue
