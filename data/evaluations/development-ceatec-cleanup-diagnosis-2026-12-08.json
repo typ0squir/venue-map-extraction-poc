@@ -1,0 +1,3412 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "90a2936",
+  "input": "data/external/rendered/ceatec-2025-p01.png",
+  "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+  "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "4a3cc676a1baeb40d801895201f2b382858c0fd44b5e73f64efce36c2224972e",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "source_pdf_url": "https://www.ceatec.com/2025/download/ja/CEATEC_2025_floormap_venue.pdf",
+  "observations_do_not_change_rejections": true,
+  "protocol": "Prior FP semantic categories are author source review. Algorithm evidence replayed on captured pre-drawing input; no GT, event name or PDF text is passed to production. Row anchors and adjustedBoothIndex are pre-filter indices; final indices are explicit.",
+  "summary": {
+    "prior_v3_fp": 26,
+    "removed_nonbooths": 25,
+    "retained_real_pavilion": 1,
+    "new_fp": 0,
+    "source_categories": {
+      "furniture_or_stage": 14,
+      "title_strip": 6,
+      "crossed_facility": 4,
+      "legend_icon": 1,
+      "real_pavilion_missing_in_v3": 1
+    },
+    "rejection_reasons": {
+      "cad_furniture_symbols": 14,
+      "cad_title_strip": 6,
+      "cad_crossed_facility": 4,
+      "cad_ruled_legend": 1
+    },
+    "actual_missing_before": 1,
+    "actual_missing_after": 0,
+    "remaining_v3_reference_misses": 10
+  },
+  "actual_missing": {
+    "truth_id": "region-317",
+    "printed_number": "5H324",
+    "prior_trace": {
+      "truth_id": "region-317",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        816.322,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          817,
+          1325,
+          20,
+          18
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          834.9995,
+          1324.999,
+          18.99974999999995,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          1.0,
+          0.85,
+          0.9444444444444444,
+          1.0
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.8431437429222958,
+      "current_candidate_stage": "source_corners",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-317",
+        "truth_index": 307,
+        "bounds_pixels": [
+          816,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.05405405405405406,
+        "union_prediction_coverage": 0.10526315789473684,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 451,
+            "iou": 0.05405405405405406,
+            "truth_fraction": 0.10526315789473684,
+            "prediction_fraction": 0.1,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    "root_cause": "Company print occludes lower-left corner and shared boundary; prior 5H321 top intrudes by two pixels.",
+    "stage_addition": {
+      "candidateIndex": 460,
+      "boundsPixels": [
+        816,
+        1325,
+        19,
+        19
+      ],
+      "adjustedBoothIndex": 453,
+      "adjustedBoothId": "booth_453",
+      "beforeBooth": {
+        "id": "booth_453",
+        "x": 28.7909,
+        "y": 48.2818,
+        "width": 0.6909,
+        "height": 0.7273,
+        "polygons": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0.6909,
+              0
+            ],
+            [
+              0.6909,
+              0.7273
+            ],
+            [
+              0,
+              0.7273
+            ]
+          ]
+        ],
+        "areaUnits": 0.5025,
+        "color": "#ffffff",
+        "name": "",
+        "description": ""
+      },
+      "afterBooth": {
+        "id": "booth_453",
+        "x": 28.790909,
+        "y": 48.354545,
+        "width": 0.690909,
+        "height": 0.654545,
+        "polygons": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0.690909,
+              0
+            ],
+            [
+              0.690909,
+              0.654545
+            ],
+            [
+              0,
+              0.654545
+            ]
+          ]
+        ],
+        "areaUnits": 0.452231,
+        "color": "#ffffff",
+        "name": "",
+        "description": ""
+      },
+      "row_anchors": [
+        296,
+        450
+      ],
+      "source_edge_support": [
+        1.0,
+        0.1,
+        0.9,
+        1.0
+      ],
+      "caption_height": 5.0,
+      "finalPredictionIndex": 433,
+      "adjustedBoothFinalIndex": 426
+    },
+    "final_match": {
+      "prediction": 433,
+      "truth_id": "region-317",
+      "iou": 1.0
+    },
+    "adjusted_neighbor": {
+      "truth_id": "region-318",
+      "printed_number": "5H321",
+      "before": {
+        "prediction": 451,
+        "truth_id": "region-318",
+        "iou": 0.8571428571428571
+      },
+      "after": {
+        "prediction": 426,
+        "truth_id": "region-318",
+        "iou": 0.9473684210526315
+      }
+    }
+  },
+  "false_positive_cases": [
+    {
+      "prior_prediction_index": 0,
+      "booth_id": "booth_0",
+      "stage_index": 0,
+      "bounds_pixels": [
+        309,
+        540,
+        22,
+        56
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated desk/chair symbols at the wall",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          309,
+          540,
+          22,
+          56
+        ],
+        "kind": "repeated_furniture_row",
+        "markers": [
+          [
+            17,
+            22,
+            3,
+            3,
+            9
+          ],
+          [
+            17,
+            28,
+            3,
+            4,
+            11
+          ],
+          [
+            17,
+            35,
+            3,
+            4,
+            11
+          ],
+          [
+            17,
+            42,
+            3,
+            3,
+            9
+          ],
+          [
+            17,
+            49,
+            3,
+            3,
+            9
+          ],
+          [
+            17,
+            55,
+            3,
+            4,
+            10
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 0,
+        "bounds": [
+          309,
+          540,
+          21,
+          56
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          309,
+          540,
+          22,
+          56
+        ],
+        "parent_fill": 0.922077922077922,
+        "crossed": false,
+        "markers": [
+          [
+            28,
+            10,
+            4,
+            6,
+            24
+          ],
+          [
+            17,
+            22,
+            3,
+            3,
+            9
+          ],
+          [
+            23,
+            23,
+            4,
+            3,
+            10
+          ],
+          [
+            17,
+            28,
+            3,
+            4,
+            11
+          ],
+          [
+            24,
+            33,
+            3,
+            4,
+            9
+          ],
+          [
+            17,
+            35,
+            3,
+            4,
+            11
+          ],
+          [
+            17,
+            42,
+            3,
+            3,
+            9
+          ],
+          [
+            24,
+            43,
+            3,
+            4,
+            9
+          ],
+          [
+            17,
+            49,
+            3,
+            3,
+            9
+          ],
+          [
+            17,
+            55,
+            3,
+            4,
+            10
+          ],
+          [
+            23,
+            54,
+            4,
+            3,
+            10
+          ]
+        ],
+        "concave": false
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 1,
+      "booth_id": "booth_1",
+      "stage_index": 1,
+      "bounds_pixels": [
+        890,
+        679,
+        123,
+        18
+      ],
+      "source_category": "title_strip",
+      "source_observation": "General Exhibits title",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 5,
+        "font_height": 12.0
+      },
+      "stage_observation": {
+        "candidateIndex": 1,
+        "bounds": [
+          890,
+          679,
+          122,
+          18
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 5,
+        "font_height": 12.0
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 2,
+      "booth_id": "booth_2",
+      "stage_index": 2,
+      "bounds_pixels": [
+        275,
+        833,
+        21,
+        35
+      ],
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "rejection": {
+        "reason": "cad_crossed_facility",
+        "parent_bounds": [
+          274,
+          833,
+          23,
+          74
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 2,
+        "bounds": [
+          275,
+          833,
+          20,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          274,
+          833,
+          23,
+          74
+        ],
+        "parent_fill": 0.9629847238542891,
+        "crossed": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 3,
+      "booth_id": "booth_3",
+      "stage_index": 3,
+      "bounds_pixels": [
+        370,
+        845,
+        46,
+        21
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          325,
+          845,
+          91,
+          54
+        ],
+        "kind": "furniture_grid",
+        "markers": [
+          [
+            65,
+            27,
+            3,
+            3,
+            7
+          ],
+          [
+            81,
+            27,
+            2,
+            3,
+            5
+          ],
+          [
+            96,
+            27,
+            3,
+            3,
+            6
+          ],
+          [
+            42,
+            11,
+            4,
+            3,
+            12
+          ],
+          [
+            65,
+            13,
+            3,
+            2,
+            6
+          ],
+          [
+            81,
+            13,
+            2,
+            2,
+            4
+          ],
+          [
+            96,
+            13,
+            3,
+            2,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 3,
+        "bounds": [
+          370,
+          845,
+          45,
+          20
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          325,
+          845,
+          91,
+          54
+        ],
+        "parent_fill": 0.8833943833943834,
+        "crossed": false,
+        "markers": [
+          [
+            42,
+            11,
+            4,
+            3,
+            12
+          ],
+          [
+            3,
+            18,
+            5,
+            5,
+            25
+          ],
+          [
+            3,
+            24,
+            5,
+            4,
+            20
+          ],
+          [
+            96,
+            48,
+            4,
+            8,
+            32
+          ],
+          [
+            8,
+            53,
+            4,
+            9,
+            32
+          ],
+          [
+            36,
+            53,
+            4,
+            9,
+            28
+          ],
+          [
+            65,
+            53,
+            4,
+            9,
+            32
+          ],
+          [
+            96,
+            57,
+            4,
+            8,
+            32
+          ],
+          [
+            32,
+            33,
+            2,
+            3,
+            4
+          ],
+          [
+            32,
+            37,
+            3,
+            4,
+            8
+          ],
+          [
+            8,
+            38,
+            3,
+            3,
+            8
+          ],
+          [
+            65,
+            13,
+            3,
+            2,
+            6
+          ],
+          [
+            81,
+            13,
+            2,
+            2,
+            4
+          ],
+          [
+            96,
+            13,
+            3,
+            2,
+            6
+          ],
+          [
+            89,
+            20,
+            2,
+            3,
+            5
+          ],
+          [
+            65,
+            27,
+            3,
+            3,
+            7
+          ],
+          [
+            81,
+            27,
+            2,
+            3,
+            5
+          ],
+          [
+            96,
+            27,
+            3,
+            3,
+            6
+          ],
+          [
+            92,
+            56,
+            2,
+            2,
+            4
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 4,
+      "booth_id": "booth_4",
+      "stage_index": 4,
+      "bounds_pixels": [
+        275,
+        876,
+        21,
+        35
+      ],
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "rejection": {
+        "reason": "cad_crossed_facility",
+        "parent_bounds": [
+          274,
+          836,
+          23,
+          75
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 4,
+        "bounds": [
+          275,
+          876,
+          20,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          274,
+          836,
+          23,
+          75
+        ],
+        "parent_fill": 0.9686956521739131,
+        "crossed": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 5,
+      "booth_id": "booth_5",
+      "stage_index": 5,
+      "bounds_pixels": [
+        1436,
+        878,
+        56,
+        37
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          1435,
+          878,
+          57,
+          84
+        ],
+        "kind": "repeated_half_desks",
+        "pairs": [
+          [
+            [
+              33,
+              29,
+              4,
+              8,
+              32
+            ],
+            [
+              30,
+              32,
+              2,
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              40,
+              29,
+              4,
+              8,
+              32
+            ],
+            [
+              46,
+              32,
+              2,
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              33,
+              67,
+              4,
+              7,
+              28
+            ],
+            [
+              30,
+              69,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              40,
+              67,
+              4,
+              7,
+              28
+            ],
+            [
+              46,
+              69,
+              2,
+              3,
+              6
+            ]
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 5,
+        "bounds": [
+          1436,
+          878,
+          56,
+          37
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          1435,
+          878,
+          57,
+          84
+        ],
+        "parent_fill": 0.3916040100250627,
+        "crossed": false,
+        "markers": [
+          [
+            63,
+            11,
+            3,
+            3,
+            6
+          ],
+          [
+            33,
+            29,
+            4,
+            8,
+            32
+          ],
+          [
+            40,
+            29,
+            4,
+            8,
+            32
+          ],
+          [
+            30,
+            32,
+            2,
+            2,
+            4
+          ],
+          [
+            46,
+            32,
+            2,
+            2,
+            4
+          ],
+          [
+            33,
+            67,
+            4,
+            7,
+            28
+          ],
+          [
+            40,
+            67,
+            4,
+            7,
+            28
+          ],
+          [
+            30,
+            69,
+            2,
+            3,
+            5
+          ],
+          [
+            46,
+            69,
+            2,
+            3,
+            6
+          ],
+          [
+            12,
+            91,
+            2,
+            2,
+            3
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 6,
+      "booth_id": "booth_6",
+      "stage_index": 6,
+      "bounds_pixels": [
+        1436,
+        924,
+        56,
+        38
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          1435,
+          878,
+          57,
+          84
+        ],
+        "kind": "repeated_half_desks",
+        "pairs": [
+          [
+            [
+              33,
+              29,
+              4,
+              8,
+              32
+            ],
+            [
+              30,
+              32,
+              2,
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              40,
+              29,
+              4,
+              8,
+              32
+            ],
+            [
+              46,
+              32,
+              2,
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              33,
+              67,
+              4,
+              7,
+              28
+            ],
+            [
+              30,
+              69,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              40,
+              67,
+              4,
+              7,
+              28
+            ],
+            [
+              46,
+              69,
+              2,
+              3,
+              6
+            ]
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 6,
+        "bounds": [
+          1436,
+          924,
+          56,
+          37
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          1435,
+          878,
+          57,
+          84
+        ],
+        "parent_fill": 0.3916040100250627,
+        "crossed": false,
+        "markers": [
+          [
+            63,
+            11,
+            3,
+            3,
+            6
+          ],
+          [
+            33,
+            29,
+            4,
+            8,
+            32
+          ],
+          [
+            40,
+            29,
+            4,
+            8,
+            32
+          ],
+          [
+            30,
+            32,
+            2,
+            2,
+            4
+          ],
+          [
+            46,
+            32,
+            2,
+            2,
+            4
+          ],
+          [
+            33,
+            67,
+            4,
+            7,
+            28
+          ],
+          [
+            40,
+            67,
+            4,
+            7,
+            28
+          ],
+          [
+            30,
+            69,
+            2,
+            3,
+            5
+          ],
+          [
+            46,
+            69,
+            2,
+            3,
+            6
+          ],
+          [
+            12,
+            91,
+            2,
+            2,
+            3
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 7,
+      "booth_id": "booth_7",
+      "stage_index": 7,
+      "bounds_pixels": [
+        1603,
+        976,
+        121,
+        17
+      ],
+      "source_category": "title_strip",
+      "source_observation": "Partners & Global Park title fragment",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 6,
+        "font_height": 13.5
+      },
+      "stage_observation": {
+        "candidateIndex": 7,
+        "bounds": [
+          1603,
+          976,
+          120,
+          16
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 6,
+        "font_height": 13.5
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 8,
+      "booth_id": "booth_8",
+      "stage_index": 8,
+      "bounds_pixels": [
+        1718,
+        976,
+        131,
+        17
+      ],
+      "source_category": "title_strip",
+      "source_observation": "Partners & Global Park title fragment",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 9,
+        "font_height": 11.0
+      },
+      "stage_observation": {
+        "candidateIndex": 8,
+        "bounds": [
+          1718,
+          976,
+          130,
+          16
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 9,
+        "font_height": 11.0
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 9,
+      "booth_id": "booth_9",
+      "stage_index": 9,
+      "bounds_pixels": [
+        2864,
+        1022,
+        123,
+        18
+      ],
+      "source_category": "title_strip",
+      "source_observation": "General Exhibits title",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 5,
+        "font_height": 12.0
+      },
+      "stage_observation": {
+        "candidateIndex": 9,
+        "bounds": [
+          2864,
+          1022,
+          122,
+          18
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 5,
+        "font_height": 12.0
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 10,
+      "booth_id": "booth_10",
+      "stage_index": 10,
+      "bounds_pixels": [
+        2643,
+        1059,
+        36,
+        141
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Rest-area furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          2643,
+          1059,
+          36,
+          141
+        ],
+        "kind": "repeated_furniture_row",
+        "markers": [
+          [
+            31,
+            25,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            47,
+            3,
+            3,
+            6
+          ],
+          [
+            31,
+            69,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            94,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            115,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            139,
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 10,
+        "bounds": [
+          2643,
+          1059,
+          35,
+          141
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          2643,
+          1059,
+          36,
+          141
+        ],
+        "parent_fill": 0.4631599684791174,
+        "crossed": false,
+        "markers": [
+          [
+            43,
+            11,
+            3,
+            3,
+            6
+          ],
+          [
+            11,
+            148,
+            2,
+            2,
+            3
+          ],
+          [
+            18,
+            79,
+            2,
+            2,
+            3
+          ],
+          [
+            31,
+            25,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            47,
+            3,
+            3,
+            6
+          ],
+          [
+            31,
+            69,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            94,
+            3,
+            2,
+            5
+          ],
+          [
+            31,
+            115,
+            3,
+            2,
+            5
+          ],
+          [
+            22,
+            132,
+            3,
+            3,
+            6
+          ],
+          [
+            31,
+            139,
+            2,
+            2,
+            4
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 11,
+      "booth_id": "booth_11",
+      "stage_index": 11,
+      "bounds_pixels": [
+        1437,
+        1063,
+        21,
+        56
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated desk/chair symbols at the wall",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          1437,
+          1063,
+          48,
+          56
+        ],
+        "kind": "repeated_furniture_row",
+        "markers": [
+          [
+            20,
+            17,
+            3,
+            4,
+            11
+          ],
+          [
+            20,
+            24,
+            3,
+            4,
+            11
+          ],
+          [
+            20,
+            31,
+            3,
+            3,
+            9
+          ],
+          [
+            20,
+            38,
+            3,
+            3,
+            9
+          ],
+          [
+            20,
+            44,
+            3,
+            4,
+            10
+          ],
+          [
+            20,
+            51,
+            3,
+            3,
+            9
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 11,
+        "bounds": [
+          1437,
+          1063,
+          20,
+          56
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          1437,
+          1063,
+          48,
+          56
+        ],
+        "parent_fill": 0.7507440476190477,
+        "crossed": false,
+        "markers": [
+          [
+            20,
+            17,
+            3,
+            4,
+            11
+          ],
+          [
+            47,
+            16,
+            3,
+            6,
+            18
+          ],
+          [
+            13,
+            19,
+            4,
+            3,
+            9
+          ],
+          [
+            20,
+            24,
+            3,
+            4,
+            11
+          ],
+          [
+            13,
+            30,
+            4,
+            3,
+            9
+          ],
+          [
+            20,
+            31,
+            3,
+            3,
+            9
+          ],
+          [
+            59,
+            36,
+            3,
+            5,
+            15
+          ],
+          [
+            20,
+            38,
+            3,
+            3,
+            9
+          ],
+          [
+            13,
+            40,
+            4,
+            3,
+            9
+          ],
+          [
+            20,
+            44,
+            3,
+            4,
+            10
+          ],
+          [
+            13,
+            50,
+            4,
+            3,
+            9
+          ],
+          [
+            20,
+            51,
+            3,
+            3,
+            9
+          ],
+          [
+            10,
+            60,
+            3,
+            6,
+            18
+          ]
+        ],
+        "concave": false
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 12,
+      "booth_id": "booth_12",
+      "stage_index": 12,
+      "bounds_pixels": [
+        1044,
+        1150,
+        73,
+        18
+      ],
+      "source_category": "title_strip",
+      "source_observation": "AX Park title",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 4,
+        "font_height": 11.0
+      },
+      "stage_observation": {
+        "candidateIndex": 12,
+        "bounds": [
+          1044,
+          1150,
+          73,
+          18
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 4,
+        "font_height": 11.0
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 13,
+      "booth_id": "booth_13",
+      "stage_index": 13,
+      "bounds_pixels": [
+        3426,
+        1166,
+        25,
+        34
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3426,
+          1166,
+          25,
+          34
+        ],
+        "kind": "half_desk_with_aligned_furniture",
+        "desk": [
+          [
+            8,
+            21,
+            5,
+            8,
+            36
+          ],
+          [
+            14,
+            24,
+            2,
+            2,
+            4
+          ]
+        ],
+        "markers": [
+          [
+            8,
+            2,
+            5,
+            8,
+            33
+          ],
+          [
+            8,
+            36,
+            3,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 13,
+        "bounds": [
+          3426,
+          1166,
+          24,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3426,
+          1166,
+          25,
+          34
+        ],
+        "parent_fill": 0.4470588235294118,
+        "crossed": false,
+        "markers": [
+          [
+            8,
+            2,
+            5,
+            8,
+            33
+          ],
+          [
+            8,
+            21,
+            5,
+            8,
+            36
+          ],
+          [
+            14,
+            24,
+            2,
+            2,
+            4
+          ],
+          [
+            8,
+            36,
+            3,
+            3,
+            6
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 14,
+      "booth_id": "booth_14",
+      "stage_index": 14,
+      "bounds_pixels": [
+        3500,
+        1166,
+        24,
+        34
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3500,
+          1166,
+          24,
+          34
+        ],
+        "kind": "half_desk_with_aligned_furniture",
+        "desk": [
+          [
+            32,
+            21,
+            4,
+            8,
+            32
+          ],
+          [
+            28,
+            23,
+            3,
+            3,
+            7
+          ]
+        ],
+        "markers": [
+          [
+            32,
+            2,
+            4,
+            8,
+            32
+          ],
+          [
+            33,
+            36,
+            3,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 14,
+        "bounds": [
+          3500,
+          1166,
+          23,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3500,
+          1166,
+          24,
+          34
+        ],
+        "parent_fill": 0.45588235294117646,
+        "crossed": false,
+        "markers": [
+          [
+            32,
+            2,
+            4,
+            8,
+            32
+          ],
+          [
+            32,
+            21,
+            4,
+            8,
+            32
+          ],
+          [
+            33,
+            36,
+            3,
+            3,
+            6
+          ],
+          [
+            28,
+            23,
+            3,
+            3,
+            7
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 15,
+      "booth_id": "booth_15",
+      "stage_index": 15,
+      "bounds_pixels": [
+        583,
+        1213,
+        233,
+        17
+      ],
+      "source_category": "title_strip",
+      "source_observation": "Next Generation Park title",
+      "rejection": {
+        "reason": "cad_title_strip",
+        "glyphs": 9,
+        "font_height": 13.0
+      },
+      "stage_observation": {
+        "candidateIndex": 15,
+        "bounds": [
+          583,
+          1213,
+          232,
+          16
+        ],
+        "font": 5.0,
+        "reason": "cad_title_strip",
+        "glyphs": 9,
+        "font_height": 13.0
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 16,
+      "booth_id": "booth_16",
+      "stage_index": 16,
+      "bounds_pixels": [
+        3107,
+        1249,
+        25,
+        37
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3107,
+          1249,
+          25,
+          37
+        ],
+        "kind": "half_desk_with_aligned_furniture",
+        "desk": [
+          [
+            9,
+            26,
+            4,
+            7,
+            24
+          ],
+          [
+            14,
+            28,
+            2,
+            3,
+            6
+          ]
+        ],
+        "markers": [
+          [
+            9,
+            16,
+            2,
+            2,
+            3
+          ],
+          [
+            9,
+            44,
+            4,
+            3,
+            11
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 16,
+        "bounds": [
+          3107,
+          1249,
+          24,
+          37
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3107,
+          1249,
+          25,
+          37
+        ],
+        "parent_fill": 0.43675675675675674,
+        "crossed": false,
+        "markers": [
+          [
+            9,
+            16,
+            2,
+            2,
+            3
+          ],
+          [
+            9,
+            26,
+            4,
+            7,
+            24
+          ],
+          [
+            14,
+            28,
+            2,
+            3,
+            6
+          ],
+          [
+            9,
+            44,
+            4,
+            3,
+            11
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 17,
+      "booth_id": "booth_17",
+      "stage_index": 17,
+      "bounds_pixels": [
+        294,
+        1337,
+        21,
+        67
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated furniture symbols in the Next Generation area; exact facility purpose not asserted",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          294,
+          1337,
+          21,
+          67
+        ],
+        "kind": "repeated_furniture_row",
+        "markers": [
+          [
+            18,
+            25,
+            2,
+            4,
+            8
+          ],
+          [
+            18,
+            32,
+            2,
+            3,
+            6
+          ],
+          [
+            18,
+            45,
+            2,
+            4,
+            8
+          ],
+          [
+            18,
+            52,
+            2,
+            3,
+            6
+          ],
+          [
+            18,
+            59,
+            2,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 17,
+        "bounds": [
+          294,
+          1337,
+          20,
+          67
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          294,
+          1337,
+          21,
+          67
+        ],
+        "parent_fill": 0.9580668088130775,
+        "crossed": false,
+        "markers": [
+          [
+            28,
+            10,
+            3,
+            6,
+            18
+          ],
+          [
+            18,
+            25,
+            2,
+            4,
+            8
+          ],
+          [
+            24,
+            26,
+            3,
+            4,
+            9
+          ],
+          [
+            18,
+            32,
+            2,
+            3,
+            6
+          ],
+          [
+            18,
+            45,
+            2,
+            4,
+            8
+          ],
+          [
+            24,
+            47,
+            4,
+            3,
+            10
+          ],
+          [
+            18,
+            52,
+            2,
+            3,
+            6
+          ],
+          [
+            24,
+            57,
+            3,
+            4,
+            9
+          ],
+          [
+            18,
+            59,
+            2,
+            3,
+            6
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 18,
+      "booth_id": "booth_18",
+      "stage_index": 18,
+      "bounds_pixels": [
+        1044,
+        1408,
+        46,
+        22
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "AX Park Stage furniture within reviewed nonexhibition region-231",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          1045,
+          1408,
+          44,
+          22
+        ],
+        "kind": "repeated_furniture_row",
+        "markers": [
+          [
+            14,
+            13,
+            4,
+            3,
+            10
+          ],
+          [
+            25,
+            13,
+            3,
+            3,
+            9
+          ],
+          [
+            35,
+            13,
+            3,
+            3,
+            9
+          ],
+          [
+            45,
+            13,
+            4,
+            3,
+            9
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 18,
+        "bounds": [
+          1044,
+          1408,
+          45,
+          21
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          1045,
+          1408,
+          44,
+          22
+        ],
+        "parent_fill": 0.9607438016528925,
+        "crossed": false,
+        "markers": [
+          [
+            14,
+            13,
+            4,
+            3,
+            10
+          ],
+          [
+            25,
+            13,
+            3,
+            3,
+            9
+          ],
+          [
+            35,
+            13,
+            3,
+            3,
+            9
+          ],
+          [
+            45,
+            13,
+            4,
+            3,
+            9
+          ],
+          [
+            13,
+            20,
+            4,
+            2,
+            8
+          ],
+          [
+            20,
+            20,
+            3,
+            2,
+            6
+          ],
+          [
+            27,
+            20,
+            3,
+            2,
+            6
+          ],
+          [
+            33,
+            20,
+            4,
+            2,
+            8
+          ],
+          [
+            40,
+            20,
+            4,
+            2,
+            8
+          ],
+          [
+            47,
+            20,
+            3,
+            2,
+            6
+          ],
+          [
+            26,
+            34,
+            10,
+            5,
+            43
+          ]
+        ],
+        "concave": false
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 19,
+      "booth_id": "booth_19",
+      "stage_index": 19,
+      "bounds_pixels": [
+        3710,
+        1430,
+        21,
+        35
+      ],
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "rejection": {
+        "reason": "cad_crossed_facility",
+        "parent_bounds": [
+          3709,
+          1430,
+          23,
+          74
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 19,
+        "bounds": [
+          3710,
+          1430,
+          20,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3709,
+          1430,
+          23,
+          74
+        ],
+        "parent_fill": 0.9712103407755581,
+        "crossed": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 20,
+      "booth_id": "booth_20",
+      "stage_index": 20,
+      "bounds_pixels": [
+        3623,
+        1431,
+        85,
+        63
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3623,
+          1431,
+          85,
+          83
+        ],
+        "kind": "multiple_furniture_rows",
+        "rows": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            13,
+            14,
+            15
+          ]
+        ],
+        "markers": [
+          [
+            23,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            26,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            33,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            39,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            56,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            61,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            63,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            65,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            52,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            64,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            76,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            90,
+            3,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 20,
+        "bounds": [
+          3623,
+          1431,
+          84,
+          62
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3623,
+          1431,
+          85,
+          83
+        ],
+        "parent_fill": 0.9557760453579022,
+        "crossed": false,
+        "markers": [
+          [
+            23,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            26,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            33,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            39,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            56,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            61,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            63,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            65,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            52,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            64,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            76,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            90,
+            3,
+            3,
+            6
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 21,
+      "booth_id": "booth_21",
+      "stage_index": 21,
+      "bounds_pixels": [
+        3710,
+        1473,
+        21,
+        35
+      ],
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "rejection": {
+        "reason": "cad_crossed_facility",
+        "parent_bounds": [
+          3709,
+          1433,
+          23,
+          75
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 21,
+        "bounds": [
+          3710,
+          1473,
+          20,
+          34
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3709,
+          1433,
+          23,
+          75
+        ],
+        "parent_fill": 0.9640579710144928,
+        "crossed": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 22,
+      "booth_id": "booth_22",
+      "stage_index": 22,
+      "bounds_pixels": [
+        3651,
+        1476,
+        33,
+        20
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3623,
+          1436,
+          85,
+          78
+        ],
+        "kind": "multiple_furniture_rows",
+        "rows": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            13,
+            14,
+            15
+          ]
+        ],
+        "markers": [
+          [
+            23,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            21,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            28,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            34,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            51,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            56,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            58,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            60,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            47,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            59,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            71,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            85,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            85,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            85,
+            3,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 22,
+        "bounds": [
+          3651,
+          1476,
+          32,
+          20
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3623,
+          1436,
+          85,
+          78
+        ],
+        "parent_fill": 0.9536953242835596,
+        "crossed": false,
+        "markers": [
+          [
+            23,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            6,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            21,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            28,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            34,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            51,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            56,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            58,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            60,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            47,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            59,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            71,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            85,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            85,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            85,
+            3,
+            3,
+            6
+          ]
+        ],
+        "concave": true
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 23,
+      "booth_id": "booth_23",
+      "stage_index": 23,
+      "bounds_pixels": [
+        3622,
+        1496,
+        84,
+        20
+      ],
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "rejection": {
+        "reason": "cad_furniture_symbols",
+        "parent_bounds": [
+          3623,
+          1431,
+          85,
+          83
+        ],
+        "kind": "multiple_furniture_rows",
+        "rows": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            13,
+            14,
+            15
+          ]
+        ],
+        "markers": [
+          [
+            23,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            26,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            33,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            39,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            56,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            61,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            63,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            65,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            52,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            64,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            76,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            90,
+            3,
+            3,
+            6
+          ]
+        ]
+      },
+      "stage_observation": {
+        "candidateIndex": 23,
+        "bounds": [
+          3622,
+          1496,
+          84,
+          20
+        ],
+        "font": 5.0,
+        "parent_bounds": [
+          3623,
+          1431,
+          85,
+          83
+        ],
+        "parent_fill": 0.9557760453579022,
+        "crossed": false,
+        "markers": [
+          [
+            23,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            51,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            80,
+            11,
+            4,
+            8,
+            30
+          ],
+          [
+            89,
+            26,
+            6,
+            6,
+            28
+          ],
+          [
+            38,
+            33,
+            5,
+            5,
+            25
+          ],
+          [
+            38,
+            39,
+            5,
+            4,
+            20
+          ],
+          [
+            24,
+            56,
+            4,
+            8,
+            32
+          ],
+          [
+            48,
+            61,
+            4,
+            9,
+            28
+          ],
+          [
+            92,
+            63,
+            3,
+            4,
+            12
+          ],
+          [
+            24,
+            65,
+            4,
+            8,
+            31
+          ],
+          [
+            21,
+            52,
+            3,
+            3,
+            8
+          ],
+          [
+            30,
+            64,
+            2,
+            2,
+            4
+          ],
+          [
+            18,
+            76,
+            3,
+            2,
+            6
+          ],
+          [
+            18,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            37,
+            90,
+            3,
+            3,
+            7
+          ],
+          [
+            56,
+            90,
+            3,
+            3,
+            6
+          ]
+        ],
+        "concave": false
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 24,
+      "booth_id": "booth_24",
+      "stage_index": 24,
+      "bounds_pixels": [
+        683,
+        2669,
+        32,
+        27
+      ],
+      "source_category": "legend_icon",
+      "source_observation": "Emergency exit icon in a ruled bilingual legend",
+      "rejection": {
+        "reason": "cad_ruled_legend",
+        "icon_cell": [
+          621,
+          2646,
+          153,
+          72
+        ],
+        "aligned_cells": 3,
+        "bilingual_text_cells": 3
+      },
+      "stage_observation": {
+        "candidateIndex": 24,
+        "bounds": [
+          683,
+          2669,
+          31,
+          26
+        ],
+        "font": 5.0,
+        "reason": "cad_ruled_legend",
+        "icon_cell": [
+          621,
+          2646,
+          153,
+          72
+        ],
+        "aligned_cells": 3,
+        "bilingual_text_cells": 3
+      },
+      "removed": true,
+      "current_prediction_index": null
+    },
+    {
+      "prior_prediction_index": 318,
+      "booth_id": "booth_320",
+      "stage_index": 320,
+      "bounds_pixels": [
+        1700,
+        1415,
+        172,
+        105
+      ],
+      "source_category": "real_pavilion_missing_in_v3",
+      "source_observation": "Numbered 4H001 pavilion; added in v6 and preserved in v7",
+      "rejection": null,
+      "stage_observation": null,
+      "removed": false,
+      "current_prediction_index": 293
+    }
+  ],
+  "remaining_v3_reference_misses": [
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-008",
+      "truth_index": 5,
+      "bounds_pixels": [
+        3360,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-011",
+      "truth_index": 7,
+      "bounds_pixels": [
+        2651,
+        943,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-012",
+      "truth_index": 8,
+      "bounds_pixels": [
+        2170,
+        1315,
+        20,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-044",
+      "truth_index": 37,
+      "bounds_pixels": [
+        2170,
+        1181,
+        30,
+        68
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-231",
+      "truth_index": 221,
+      "bounds_pixels": [
+        944,
+        1293,
+        245,
+        163
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-376",
+      "truth_index": 366,
+      "bounds_pixels": [
+        2651,
+        858,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-377",
+      "truth_index": 367,
+      "bounds_pixels": [
+        2651,
+        1248,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-378",
+      "truth_index": 368,
+      "bounds_pixels": [
+        2651,
+        1334,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-379",
+      "truth_index": 369,
+      "bounds_pixels": [
+        2104,
+        1191,
+        10,
+        172
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-416",
+      "truth_index": 401,
+      "bounds_pixels": [
+        3165,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+    }
+  ],
+  "prior_errors": "data/evaluations/development-ceatec-final-errors-2026-12-08.json",
+  "prior_errors_sha256": "5960aa4950573a0915668027a8c209200143d244bde6013d2a4c748d94c91812",
+  "prior_trace": "data/evaluations/development-ceatec-final-trace-2026-12-08.json",
+  "prior_trace_sha256": "a2189f84ff3d838671250de67c96b754d285d077bf7ba9faf502051411126d39",
+  "reference_review": "data/evaluations/ceatec-nonbooth-review-2026-12-08.json",
+  "reference_review_sha256": "f717477c83ddccae16d51462b431cab88d55eccf1b4e288fcb0be0a0fa1023c8",
+  "comparison": "data/evaluations/development-ceatec-cleanup-comparison-2026-12-08.json",
+  "comparison_sha256": "c8d65be6fec5a458a34d23d224e915136031eb4a0ecc3f54d8733f52d287d6c2",
+  "errors": "data/evaluations/development-ceatec-cleanup-errors-2026-12-08.json",
+  "errors_sha256": "a9056af87b60f656603c8397adb900dabde6ae5c37046f56f2cad67525dfcbe1",
+  "drawing_stage_input": "outputs/ceatec-cleanup-ablation-2026-12-08/ceatec-2025/drawing-input.json",
+  "drawing_stage_input_sha256": "b16b9081483e40dd1e19013abb3b84c60ad76918a54ac7cdfea852123bc5fcc1",
+  "occluded_stage_input": "outputs/ceatec-cleanup-ablation-2026-12-08/ceatec-2025/occluded-input.json",
+  "occluded_stage_input_sha256": "206f7c2b28cf6fe0553dbe38337a3c24ccc9d871753bfdc7aa2592814d2c4c46",
+  "source_pdf": "data/external/raw/ceatec-2025.pdf",
+  "source_pdf_sha256": "f7bde55bdffde1086d04123c6abacc11ab7b14c484c0b173dbdfc458e1fc0902"
+}

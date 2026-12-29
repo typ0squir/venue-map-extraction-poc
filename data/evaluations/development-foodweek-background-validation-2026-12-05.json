@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "work_start_commit": "f0b6270ee67884b753f765a379ce38b20aefb5ff",
+  "evaluated_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "044674ec8b50bffdcf60dc51e54fcb1c55a977064da309ee746a1f991a5697ff",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "changed_production_files": [
+    "src/venue_map_extraction/outlined_booths.py"
+  ],
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "scorer_unchanged": true,
+  "prior_sources_verified_against_git_commit": "f0b6270",
+  "prior_tracked_artifacts_verified": {
+    "data/evaluations/development-foodweek-recovery-2026-12-04.json": "f2cbc5bf9cd5f28ee7ae4bb7abbf9e50e6289eb6bb7cc293954c586e22836574",
+    "data/evaluations/development-foodweek-recovery-comparison-2026-12-04.json": "d0b0f7985cff14fce045d216c672784aa1ae46cb0b04e4cc31392864bf64c919",
+    "data/evaluations/development-foodweek-recovery-errors-2026-12-04.json": "6202f7c480ca57233743f3da2e1bab27754ba84e46418c5d7e8ee740105f5113",
+    "data/evaluations/development-foodweek-recovery-visual-review-2026-12-04.json": "c6474a843d349fc225e28fd1d2edc5d4da09b31729c29640b0c4772b5fe6eb55",
+    "data/evaluations/development-foodweek-trace-2026-12-04.json": "9bdcf1d0a425ba093a331178492ee44e7181aaaa13e20268313249fc90d26093",
+    "data/evaluations/development-foodweek-residual-trace-2026-12-04.json": "522841d6407c3bf59947d3378dccb9a14a5e50214339d4431a99f8daae96b2a7",
+    "scripts/experiments/foodweek_outline_trace.py": "45fe8d77e0cf8a7be63cee4b77d9a72e3badbd88aacaec8e2d52152459532ad7",
+    "scripts/experiments/foodweek_recovery_ablation.py": "a4cc65ade47716878ea8cda48239507d5e61306c214dcfb6450c19337a324118",
+    "scripts/render_foodweek_recovery_review.py": "955bc371a8589286ff2418daec4e1d01c8570118cd8347be70d7259937fcf45f",
+    "scripts/analyze_remaining_errors.py": "e7e27bec16c2c0149cc0185987abb37008d77f9d220cb092c5262d618d8c68cb",
+    "tests/test_outline_evidence.py": "cc9e576741ec4f7ffbc28d9dda6219d86d99661e9c0ffd7e62657cc095386b91"
+  },
+  "artifacts": {
+    "data/evaluations/development-foodweek-background-2026-12-05.json": "36a4ab270af3d6eb2d5471c6c1e6ff0f93e5da1b7925882a1e39644cf3842d0e",
+    "data/evaluations/development-foodweek-background-comparison-2026-12-05.json": "2898e1e051716bfb1ae716154d4c8cb29fbd3a85c26d875402caf978881dd6ee",
+    "data/evaluations/development-foodweek-background-trace-2026-12-05.json": "517f6116b1cb4037f2ca847290e3b9367dda89c9f9080fcdd961e0df2cb713e2",
+    "data/evaluations/development-foodweek-background-visual-review-2026-12-05.json": "d8a7befa53e5144062bc49d885c654c4133d8806c177028bec86a33732cb843b",
+    "outputs/foodweek-residual-2026-12-05/tests-accepted.txt": "053af771ea442d7523c18f28cabcb8cf129734634c2b2cf04c56ad73d88c3375",
+    "outputs/foodweek-residual-2026-12-05/node-final.txt": "946422c71f2f3d3292b20e571aed226c960f14f06a7da268f84e188f442ed693",
+    "tests/test_outline_background.py": "361e323728ea07e804c772423150cb25305bb95e769a23e3ed4f26c53d55f5a4",
+    "scripts/experiments/foodweek_background_ablation.py": "1a5c028e98cc356c84c992012366363839c1fe4b089074b6128db65ba32becf9",
+    "scripts/experiments/foodweek_background_trace.py": "e73490f567d743d71c6db16262aed50850628b44faedf44adb3ea271d3550707",
+    "scripts/experiments/validate_foodweek_background.py": "d9081b9e6c8e4ad64a67663b5df64903a6025299c2d531c03a94f27d9044c906",
+    "scripts/render_foodweek_background_review.py": "0debe86fb87707a0b3f24c77fc109e0ff56ca28c768d91c95bb05779a84f6636",
+    "data/evaluations/development-foodweek-background-errors-2026-12-05.json": "3aa83d826bcbdcff43e8bf7f934e0588ebde770510aeffe35e28362d3706978a",
+    "data/evaluations/development-foodweek-background-rejected-2026-12-05.json": "854406bdc9e3615b7aa0e023b80a89989d618caf28b5f451e965fe9fac6cbb42",
+    "data/evaluations/development-foodweek-background-rejected-boundary-2026-12-05.json": "19c3689cb5ebb6c10f63066bd8334017a75b526614b9bf5c39b815b2efdd4197",
+    "data/evaluations/development-foodweek-background-rejected-diagonals-2026-12-05.json": "83c332de6cd3f8b0295a00f72e5292345b35542b3467e862e5e51b45da4429f3"
+  },
+  "python_tests_passed": 137,
+  "node_tests_passed": 6,
+  "test_commands": [
+    "python -X utf8 -m unittest discover -s tests -v",
+    "node --test tests/test_editor.cjs"
+  ],
+  "full_development_rerun_maps": 30,
+  "full_development_execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "full_development_max_elapsed_seconds": 48.578,
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4496,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 3957,
+          "fp": 539,
+          "fn": 1221,
+          "macro_f1": 0.6303287512481847,
+          "micro_f1": 0.8180690510647095,
+          "precision": 0.8801156583629893,
+          "recall": 0.7641946697566628
+        },
+        "0.85": {
+          "tp": 3882,
+          "fp": 614,
+          "fn": 1296,
+          "macro_f1": 0.609036296491842,
+          "micro_f1": 0.80256357246227,
+          "precision": 0.8634341637010676,
+          "recall": 0.7497103128621089
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4466,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3927,
+          "fp": 539,
+          "fn": 1221,
+          "macro_f1": 0.6175814668084669,
+          "micro_f1": 0.816933638443936,
+          "precision": 0.8793103448275862,
+          "recall": 0.7628205128205128
+        },
+        "0.85": {
+          "tp": 3852,
+          "fp": 614,
+          "fn": 1296,
+          "macro_f1": 0.5955547894743193,
+          "micro_f1": 0.8013313917204078,
+          "precision": 0.8625167935512763,
+          "recall": 0.7482517482517482
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4646,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 4107,
+          "fp": 539,
+          "fn": 1071,
+          "macro_f1": 0.6584240443392371,
+          "micro_f1": 0.8361156351791531,
+          "precision": 0.8839862247094274,
+          "recall": 0.7931633835457705
+        },
+        "0.85": {
+          "tp": 4029,
+          "fp": 617,
+          "fn": 1149,
+          "macro_f1": 0.6367919591576758,
+          "micro_f1": 0.8202361563517915,
+          "precision": 0.8671975893241498,
+          "recall": 0.7780996523754345
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4616,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 4077,
+          "fp": 539,
+          "fn": 1071,
+          "macro_f1": 0.6466455631095557,
+          "micro_f1": 0.8351085620647276,
+          "precision": 0.8832322357019065,
+          "recall": 0.791958041958042
+        },
+        "0.85": {
+          "tp": 3999,
+          "fp": 617,
+          "fn": 1149,
+          "macro_f1": 0.6242675439562163,
+          "micro_f1": 0.8191315034821794,
+          "precision": 0.8663344887348353,
+          "recall": 0.7768065268065268
+        }
+      }
+    }
+  },
+  "geometry": {
+    "verified_maps": 30,
+    "replay_maps": 6,
+    "unchanged_all_metrics_maps": 24,
+    "f1_improved_maps": 6,
+    "f1_lower_maps": 0,
+    "preserved_native_masks": 4496,
+    "changed_native_masks": 0,
+    "lost_prediction_count": 0,
+    "added_predictions": 150,
+    "new_false_positives": 3,
+    "resolved_prior_false_positives": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 150,
+      "0.85": 147
+    }
+  },
+  "existing_booth_json_preserved_count": 4496,
+  "existing_hall_metadata_unchanged": true,
+  "foodweek_pending": {
+    "candidate_index": 59,
+    "booth_id": "booth_60",
+    "complete_json_unchanged": true,
+    "adjudication": "still_unresolved"
+  },
+  "existing_match_iou_changes": [],
+  "existing_match_iou_lower_count": 0,
+  "foodweek_omissions": {
+    "before_missing": 159,
+    "recovered": 91,
+    "after_missing": 68,
+    "new_missing_ids": [],
+    "residual_reasons": {
+      "selected_outline_blocked_or_mismatched": 8,
+      "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))": 6,
+      "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85": 1,
+      "repetition_or_size_gate": 43,
+      "not 0.015 <= float(core.mean()) <= 0.35": 3,
+      "no_matching_closed_contour": 5,
+      "selected_outline_boundary": 1,
+      "local_background and (not _shared_light_background(image, (x, y, w, h)))": 1
+    },
+    "residual_spatial": {
+      "no_predicted_overlap": 60,
+      "partial_coverage": 6,
+      "split_candidates": 1,
+      "boundary_mismatch": 1
+    }
+  },
+  "visual_review_summary": {
+    "new_predictions_reviewed": 150,
+    "actual_booths": 150,
+    "matched_at_085": 147,
+    "boundary_mismatches": 3,
+    "nonbooth_additions": 0,
+    "contact_sheets": 22,
+    "new_predictions_by_map": {
+      "ceatec-2025": 36,
+      "ebme-2025": 4,
+      "fhca-2025": 1,
+      "foodweek-2025": 91,
+      "mwe-2025": 3,
+      "ors-2025": 15
+    },
+    "foodweek_residuals_reviewed": 68,
+    "foodweek_residual_contact_sheets": 9
+  },
+  "limitations": [
+    "Development-only tuning; independent annotations/holdout validation remain pending.",
+    "The raw execution report scores v1; this comparison and validation rescore both stages against v3.",
+    "Rejected trials are retained; no map is excluded and the timeout remains 90 seconds.",
+    "New residual boundary false positives and unresolved Food Week cases are explicitly listed in the report."
+  ]
+}

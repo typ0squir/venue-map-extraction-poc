@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "comparison": "data/evaluations/development-deferred-fill-comparison-2026-12-03.json",
+  "comparison_sha256": "e220d130f87eedfa7cec851d786e398749f0580c0e5edd829a19fb2112e4a5a2",
+  "scope": "Both changed final candidates, B-13 and D-08, inspected against original source and before/after overlays. All other predictions inherited via exact native-mask correspondence.",
+  "cases": [
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-088",
+      "printed_code": "B-13",
+      "prediction_index": 87,
+      "before_iou": 0.5514950166112956,
+      "after_iou": 0.9534883720930233,
+      "source_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "prior_prediction_sha256": "05fa163dbd3c36855a638210064df18c453e4bd2e55ba8a05c4e7c64e9f55fdc",
+      "prediction_sha256": "31690dd3301a515d54eaa0dddad1b584455250ca616b5ad7bfb5572605b335d1",
+      "contact_sheet": "outputs/deferred-fill-review-2026-12-03/kpet-before-after.jpg",
+      "contact_sheet_sha256": "69b495845590d76e9c30c97d57e18a7bd1bfdb27eed19c1d2274004390a16478",
+      "reviewed": true,
+      "visual_class": "restored_actual_booth_fill",
+      "note": "Source pale fill and printed code confirmed. Label-shaped missing area restored within unchanged bounds; neighboring aisles and booths remain separate. Previously blocking tiny raw fragment had already been removed by the unchanged boundary size filter."
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "truth_id": "region-151",
+      "printed_code": "D-08",
+      "prediction_index": 146,
+      "before_iou": 0.4336734693877551,
+      "after_iou": 0.9297052154195011,
+      "source_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "prior_prediction_sha256": "05fa163dbd3c36855a638210064df18c453e4bd2e55ba8a05c4e7c64e9f55fdc",
+      "prediction_sha256": "31690dd3301a515d54eaa0dddad1b584455250ca616b5ad7bfb5572605b335d1",
+      "contact_sheet": "outputs/deferred-fill-review-2026-12-03/kpet-before-after.jpg",
+      "contact_sheet_sha256": "69b495845590d76e9c30c97d57e18a7bd1bfdb27eed19c1d2274004390a16478",
+      "reviewed": true,
+      "visual_class": "restored_actual_booth_fill",
+      "note": "Source pale fill and printed code confirmed. Label-shaped missing area restored within unchanged bounds; neighboring aisles and booths remain separate. Previously blocking tiny raw fragment had already been removed by the unchanged boundary size filter."
+    }
+  ]
+}

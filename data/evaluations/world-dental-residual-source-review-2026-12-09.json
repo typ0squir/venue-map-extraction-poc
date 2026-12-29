@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-09",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "implementing Codex agent; not independent",
+  "prior_diagnosis": "data/evaluations/development-world-dental-cleanup-diagnosis-2026-12-08.json",
+  "prior_diagnosis_sha256": "ff0134928227d4c4ebe215cf8fc5f6fbeb25ca05f87f64c292bb95115f0edd24",
+  "input": "data/external/rendered/world-dental-2025-p01.png",
+  "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+  "prior_prediction_sha256": "8e47886ea0791baf234cf8292e5f94a4fb64808c1d1a27e96af947b41986f2e9",
+  "reference_changed": false,
+  "category_revisions": [
+    {
+      "prediction_index": 75,
+      "reason": "Source re-review shows the colored interior of a printed booth-number glyph; not an architectural fixture or external spill."
+    },
+    {
+      "prediction_index": 211,
+      "reason": "Source re-review shows the colored interior of a printed booth-number glyph; not an architectural fixture or external spill."
+    }
+  ],
+  "cases": [
+    {
+      "prediction_index": 0,
+      "booth_id": "booth_17",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 1,
+      "booth_id": "booth_18",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 2,
+      "booth_id": "booth_19",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 3,
+      "booth_id": "booth_20",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 4,
+      "booth_id": "booth_21",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 5,
+      "booth_id": "booth_22",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 6,
+      "booth_id": "booth_23",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 7,
+      "booth_id": "booth_24",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 8,
+      "booth_id": "booth_25",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 9,
+      "booth_id": "booth_27",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 10,
+      "booth_id": "booth_28",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 11,
+      "booth_id": "booth_29",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 54,
+      "booth_id": "booth_81",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 75,
+      "booth_id": "booth_102",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "booth_number_counter_fragment",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 98,
+      "booth_id": "booth_131",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 99,
+      "booth_id": "booth_132",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 140,
+      "booth_id": "booth_180",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 187,
+      "booth_id": "booth_239",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 211,
+      "booth_id": "booth_269",
+      "prior_source_category": "pale_background_spill",
+      "source_category": "booth_number_counter_fragment",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 212,
+      "booth_id": "booth_270",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-1.jpg",
+      "contact_sheet_sha256": "cef4b41da5db9cecdbe1ebced245448d942116eaaaffe240407680400483c564",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 282,
+      "booth_id": "booth_364",
+      "prior_source_category": "prohibition_symbol",
+      "source_category": "prohibition_symbol",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 294,
+      "booth_id": "booth_413",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 298,
+      "booth_id": "booth_420",
+      "prior_source_category": "registration_counter",
+      "source_category": "registration_counter",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 299,
+      "booth_id": "booth_423",
+      "prior_source_category": "architectural_line_fragment",
+      "source_category": "architectural_line_fragment",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 300,
+      "booth_id": "booth_426",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 301,
+      "booth_id": "booth_427",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 302,
+      "booth_id": "booth_428",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 303,
+      "booth_id": "booth_429",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 304,
+      "booth_id": "booth_437",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 305,
+      "booth_id": "booth_439",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 306,
+      "booth_id": "booth_440",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 307,
+      "booth_id": "booth_441",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 308,
+      "booth_id": "booth_442",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 309,
+      "booth_id": "booth_443",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 310,
+      "booth_id": "booth_444",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 311,
+      "booth_id": "booth_445",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 312,
+      "booth_id": "booth_446",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 313,
+      "booth_id": "booth_447",
+      "prior_source_category": "annotation_or_direction_text",
+      "source_category": "annotation_or_direction_text",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    },
+    {
+      "prediction_index": 314,
+      "booth_id": "booth_451",
+      "prior_source_category": "architectural_fixture_or_partition",
+      "source_category": "architectural_fixture_or_partition",
+      "source_visually_reviewed": true,
+      "contact_sheet": "outputs/world-dental-residual-work-2026-12-09/cases-2.jpg",
+      "contact_sheet_sha256": "6cbd16037c71023424d38a468be8b0297bd396b504ce704947cf2ec3c7d31878",
+      "decision": "source_non_booth_or_internal_glyph_fragment; reference unchanged"
+    }
+  ]
+}

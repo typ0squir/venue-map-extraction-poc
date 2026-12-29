@@ -1,0 +1,6098 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "map_id": "k-edu-wave-2025",
+  "report": "data/evaluations/development-drawing-clutter-2026-12-04.json",
+  "report_sha256": "2d8f5f383d9a3016af7505e1385891722b6ffde5fab39bbbd192f49d18f54198",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "86ee66c6c4396a3a01b8da212c35bf46d0daaf32969fce324b35f5163b093698",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+  "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+  "annotation": "data/annotations/development/k-edu-wave-2025.json",
+  "annotation_sha256": "e723081c31ad3e35d6541e9b28564c0dab2e64c2761ed05b23ce62feb6bf2934",
+  "annotation_revision": "v3; this map unchanged from v1",
+  "prior_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+  "instrumented_outlines_equal_control": true,
+  "complete_extraction_equals_frozen_json": true,
+  "summary": {
+    "missing": 61,
+    "reasons": {
+      "dense_connected_label_rejected": 60,
+      "insufficient_surviving_peers": 1
+    },
+    "selected_outlines": 95
+  },
+  "cases": [
+    {
+      "truth_id": "H12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        600.0,
+        735.782,
+        117.33299999999997,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        603,
+        738,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232122331408118,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 313,
+          "fill_fraction": 0.8694444444444445
+        },
+        {
+          "bounds": [
+            50,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 162,
+          "fill_fraction": 0.6923076923076923
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            19,
+            18
+          ],
+          "ink_pixels": 259,
+          "fill_fraction": 0.7573099415204678
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "H11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        600.0,
+        807.761,
+        117.33299999999997,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        603,
+        810,
+        113,
+        68
+      ],
+      "contour_bbox_iou": 0.9098449861266952,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            67,
+            25,
+            12,
+            17
+          ],
+          "ink_pixels": 128,
+          "fill_fraction": 0.6274509803921569
+        },
+        {
+          "bounds": [
+            29,
+            26,
+            20,
+            16
+          ],
+          "ink_pixels": 299,
+          "fill_fraction": 0.934375
+        },
+        {
+          "bounds": [
+            50,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 153,
+          "fill_fraction": 0.7355769230769231
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "H10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        600.0,
+        879.739,
+        117.33299999999997,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        603,
+        881,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232122331408118,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            65,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 306,
+          "fill_fraction": 0.8476454293628809
+        },
+        {
+          "bounds": [
+            29,
+            26,
+            20,
+            18
+          ],
+          "ink_pixels": 319,
+          "fill_fraction": 0.8861111111111111
+        },
+        {
+          "bounds": [
+            51,
+            27,
+            12,
+            17
+          ],
+          "ink_pixels": 162,
+          "fill_fraction": 0.7941176470588235
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "H09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        951.718,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        603,
+        954,
+        113,
+        68
+      ],
+      "contour_bbox_iou": 0.9098323457039871,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            24,
+            55,
+            19
+          ],
+          "ink_pixels": 906,
+          "fill_fraction": 0.8669856459330143
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1087.678,
+        117.33299999999997,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1088,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232250594520905,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 865,
+          "fill_fraction": 0.8277511961722488
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        600.0,
+        1159.656,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1160,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232122331408104,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 819,
+          "fill_fraction": 0.783732057416268
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "H06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1231.635,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1233,
+        113,
+        68
+      ],
+      "contour_bbox_iou": 0.9098323457039871,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            24,
+            55,
+            19
+          ],
+          "ink_pixels": 885,
+          "fill_fraction": 0.84688995215311
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1303.614,
+        117.33299999999997,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1305,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232250594520878,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 871,
+          "fill_fraction": 0.8334928229665072
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H04",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1375.592,
+        117.33299999999997,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1377,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232122331408134,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            18
+          ],
+          "ink_pixels": 798,
+          "fill_fraction": 0.806060606060606
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1530.213,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1531,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9232122331408104,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 875,
+          "fill_fraction": 0.8373205741626795
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        600.0,
+        1602.192,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1603,
+        113,
+        68
+      ],
+      "contour_bbox_iou": 0.9098323457039871,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            18
+          ],
+          "ink_pixels": 826,
+          "fill_fraction": 0.8343434343434344
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "H01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        600.0,
+        1674.171,
+        117.33299999999997,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        603,
+        1674,
+        113,
+        69
+      ],
+      "contour_bbox_iou": 0.9188347797930357,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            38,
+            19
+          ],
+          "ink_pixels": 605,
+          "fill_fraction": 0.8379501385041551
+        },
+        {
+          "bounds": [
+            68,
+            27,
+            11,
+            17
+          ],
+          "ink_pixels": 132,
+          "fill_fraction": 0.7058823529411765
+        }
+      ],
+      "surviving_peer_count": 4,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        735.782,
+        117.33299999999997,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        838,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161956,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            19
+          ],
+          "ink_pixels": 441,
+          "fill_fraction": 0.7487266553480475
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            18,
+            18
+          ],
+          "ink_pixels": 252,
+          "fill_fraction": 0.7777777777777778
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        807.761,
+        117.33299999999997,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        838,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937415350448068,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            18
+          ],
+          "ink_pixels": 421,
+          "fill_fraction": 0.7544802867383512
+        },
+        {
+          "bounds": [
+            66,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 155,
+          "fill_fraction": 0.7451923076923077
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        879.739,
+        117.33299999999997,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        838,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161956,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            19
+          ],
+          "ink_pixels": 441,
+          "fill_fraction": 0.7487266553480475
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 289,
+          "fill_fraction": 0.8450292397660819
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        951.718,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        838,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463943,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            24,
+            53,
+            19
+          ],
+          "ink_pixels": 872,
+          "fill_fraction": 0.8659384309831182
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        1095.675,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161942,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 853,
+          "fill_fraction": 0.8470705064548163
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        1167.654,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161942,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 767,
+          "fill_fraction": 0.7616683217477657
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        1239.633,
+        117.33299999999997,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131127,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 865,
+          "fill_fraction": 0.858987090367428
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        1311.611,
+        117.33299999999997,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161972,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 875,
+          "fill_fraction": 0.8689175769612711
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G04",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        1455.569,
+        117.33299999999997,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131127,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 794,
+          "fill_fraction": 0.788480635551142
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "G03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        1527.547,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161942,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 865,
+          "fill_fraction": 0.858987090367428
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        834.667,
+        1599.526,
+        117.33299999999997,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463943,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 848,
+          "fill_fraction": 0.8421052631578947
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "G01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        834.667,
+        1671.505,
+        117.33299999999997,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        838,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744943146709756,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            35,
+            19
+          ],
+          "ink_pixels": 579,
+          "fill_fraction": 0.8706766917293233
+        },
+        {
+          "bounds": [
+            66,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 159,
+          "fill_fraction": 0.6794871794871795
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F24",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        738,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675875,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            50,
+            18
+          ],
+          "ink_pixels": 705,
+          "fill_fraction": 0.7833333333333333
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F22",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        810,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017855748914043,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            17
+          ],
+          "ink_pixels": 663,
+          "fill_fraction": 0.7959183673469388
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F20",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1069.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        881,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675875,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 758,
+          "fill_fraction": 0.8141783029001074
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F18",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        954,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017730464376211,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            27,
+            18
+          ],
+          "ink_pixels": 335,
+          "fill_fraction": 0.6893004115226338
+        },
+        {
+          "bounds": [
+            60,
+            24,
+            17,
+            19
+          ],
+          "ink_pixels": 292,
+          "fill_fraction": 0.9040247678018576
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F23",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        738,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785029,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 731,
+          "fill_fraction": 0.7851772287862513
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F21",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        810,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.90179326058575,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            18
+          ],
+          "ink_pixels": 412,
+          "fill_fraction": 0.7383512544802867
+        },
+        {
+          "bounds": [
+            62,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 155,
+          "fill_fraction": 0.7451923076923077
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F19",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        881,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785029,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            60,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 301,
+          "fill_fraction": 0.8337950138504155
+        },
+        {
+          "bounds": [
+            30,
+            26,
+            27,
+            18
+          ],
+          "ink_pixels": 350,
+          "fill_fraction": 0.720164609053498
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F17",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        951.718,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        954,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017807320251899,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            27,
+            18
+          ],
+          "ink_pixels": 353,
+          "fill_fraction": 0.7263374485596708
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            17,
+            18
+          ],
+          "ink_pixels": 191,
+          "fill_fraction": 0.6241830065359477
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F16",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1095.675,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1098,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675861,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            27,
+            18
+          ],
+          "ink_pixels": 313,
+          "fill_fraction": 0.6440329218106996
+        },
+        {
+          "bounds": [
+            60,
+            25,
+            17,
+            18
+          ],
+          "ink_pixels": 278,
+          "fill_fraction": 0.9084967320261438
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1167.654,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1169,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675861,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            26,
+            27,
+            18
+          ],
+          "ink_pixels": 326,
+          "fill_fraction": 0.6707818930041153
+        },
+        {
+          "bounds": [
+            59,
+            26,
+            18,
+            18
+          ],
+          "ink_pixels": 244,
+          "fill_fraction": 0.7530864197530864
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1239.633,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1241,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150471274633368,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            60,
+            25,
+            17,
+            19
+          ],
+          "ink_pixels": 255,
+          "fill_fraction": 0.7894736842105263
+        },
+        {
+          "bounds": [
+            28,
+            26,
+            27,
+            18
+          ],
+          "ink_pixels": 334,
+          "fill_fraction": 0.6872427983539094
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1311.611,
+        117.33399999999983,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1314,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675888,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            27,
+            18
+          ],
+          "ink_pixels": 335,
+          "fill_fraction": 0.6893004115226338
+        },
+        {
+          "bounds": [
+            60,
+            25,
+            17,
+            19
+          ],
+          "ink_pixels": 299,
+          "fill_fraction": 0.9256965944272446
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F15",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        1095.675,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1098,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785016,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            27,
+            17
+          ],
+          "ink_pixels": 327,
+          "fill_fraction": 0.7124183006535948
+        },
+        {
+          "bounds": [
+            60,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 285,
+          "fill_fraction": 0.7894736842105263
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        1167.654,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1169,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785016,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            60,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 295,
+          "fill_fraction": 0.817174515235457
+        },
+        {
+          "bounds": [
+            30,
+            26,
+            27,
+            18
+          ],
+          "ink_pixels": 343,
+          "fill_fraction": 0.7057613168724279
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        1239.633,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1241,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150549261825993,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            26,
+            27,
+            18
+          ],
+          "ink_pixels": 353,
+          "fill_fraction": 0.7263374485596708
+        },
+        {
+          "bounds": [
+            63,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 165,
+          "fill_fraction": 0.7638888888888888
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1186.667,
+        1311.611,
+        117.33300000000008,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1314,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785042,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 785,
+          "fill_fraction": 0.8431793770139635
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F08",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1455.569,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1457,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150471274633368,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 744,
+          "fill_fraction": 0.799140708915145
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1069.333,
+        1527.547,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1529,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150344147675861,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 783,
+          "fill_fraction": 0.841031149301826
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F04",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1069.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1602,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017730464376211,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 752,
+          "fill_fraction": 0.807733619763695
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F02",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1069.333,
+        1671.505,
+        117.33399999999983,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        1073,
+        1674,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.8823651216515233,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 744,
+          "fill_fraction": 0.799140708915145
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        1455.569,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1457,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150549261825993,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 638,
+          "fill_fraction": 0.6852846401718582
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "F05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1186.667,
+        1527.547,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1529,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.9150422133785016,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 777,
+          "fill_fraction": 0.8345864661654135
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1186.667,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1602,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017807320251899,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 780,
+          "fill_fraction": 0.8378088077336198
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "F01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1186.667,
+        1671.505,
+        117.33300000000008,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        1189,
+        1674,
+        112,
+        69
+      ],
+      "contour_bbox_iou": 0.8823726418301724,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            19
+          ],
+          "ink_pixels": 480,
+          "fill_fraction": 0.8149405772495756
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 160,
+          "fill_fraction": 0.6837606837606838
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E24",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            18
+          ],
+          "ink_pixels": 737,
+          "fill_fraction": 0.8028322440087146
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E22",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.893733917972731,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            17
+          ],
+          "ink_pixels": 699,
+          "fill_fraction": 0.8062283737024222
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E20",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            19
+          ],
+          "ink_pixels": 809,
+          "fill_fraction": 0.8348813209494325
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E18",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1421.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            16,
+            18
+          ],
+          "ink_pixels": 246,
+          "fill_fraction": 0.8541666666666666
+        },
+        {
+          "bounds": [
+            45,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 165,
+          "fill_fraction": 0.7638888888888888
+        },
+        {
+          "bounds": [
+            59,
+            24,
+            20,
+            19
+          ],
+          "ink_pixels": 310,
+          "fill_fraction": 0.8157894736842105
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E23",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1538.667,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 770,
+          "fill_fraction": 0.8105263157894737
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E21",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937415350448058,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            45,
+            17
+          ],
+          "ink_pixels": 594,
+          "fill_fraction": 0.7764705882352941
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E19",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            59,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 295,
+          "fill_fraction": 0.8625730994152047
+        },
+        {
+          "bounds": [
+            27,
+            26,
+            16,
+            18
+          ],
+          "ink_pixels": 239,
+          "fill_fraction": 0.8298611111111112
+        },
+        {
+          "bounds": [
+            44,
+            27,
+            11,
+            17
+          ],
+          "ink_pixels": 133,
+          "fill_fraction": 0.7112299465240641
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E17",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        951.718,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            16,
+            18
+          ],
+          "ink_pixels": 248,
+          "fill_fraction": 0.8611111111111112
+        },
+        {
+          "bounds": [
+            44,
+            25,
+            11,
+            18
+          ],
+          "ink_pixels": 136,
+          "fill_fraction": 0.6868686868686869
+        },
+        {
+          "bounds": [
+            59,
+            25,
+            17,
+            18
+          ],
+          "ink_pixels": 196,
+          "fill_fraction": 0.6405228758169934
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E16",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1421.333,
+        1095.675,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            16,
+            18
+          ],
+          "ink_pixels": 227,
+          "fill_fraction": 0.7881944444444444
+        },
+        {
+          "bounds": [
+            59,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 296,
+          "fill_fraction": 0.8199445983379502
+        },
+        {
+          "bounds": [
+            44,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 153,
+          "fill_fraction": 0.7355769230769231
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1421.333,
+        1167.654,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            26,
+            16,
+            18
+          ],
+          "ink_pixels": 239,
+          "fill_fraction": 0.8298611111111112
+        },
+        {
+          "bounds": [
+            45,
+            27,
+            12,
+            17
+          ],
+          "ink_pixels": 160,
+          "fill_fraction": 0.7843137254901961
+        },
+        {
+          "bounds": [
+            59,
+            26,
+            19,
+            18
+          ],
+          "ink_pixels": 244,
+          "fill_fraction": 0.7134502923976608
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1421.333,
+        1239.633,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            59,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 261,
+          "fill_fraction": 0.7229916897506925
+        },
+        {
+          "bounds": [
+            27,
+            26,
+            16,
+            18
+          ],
+          "ink_pixels": 246,
+          "fill_fraction": 0.8541666666666666
+        },
+        {
+          "bounds": [
+            45,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 163,
+          "fill_fraction": 0.7546296296296297
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1421.333,
+        1311.611,
+        117.33399999999983,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357353,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            16,
+            19
+          ],
+          "ink_pixels": 248,
+          "fill_fraction": 0.8157894736842105
+        },
+        {
+          "bounds": [
+            45,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 163,
+          "fill_fraction": 0.7546296296296297
+        },
+        {
+          "bounds": [
+            59,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 312,
+          "fill_fraction": 0.8642659279778393
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E15",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        1095.675,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            28,
+            18
+          ],
+          "ink_pixels": 354,
+          "fill_fraction": 0.7023809523809523
+        },
+        {
+          "bounds": [
+            59,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 266,
+          "fill_fraction": 0.7777777777777778
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        1167.654,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            59,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 282,
+          "fill_fraction": 0.8245614035087719
+        },
+        {
+          "bounds": [
+            27,
+            26,
+            16,
+            18
+          ],
+          "ink_pixels": 231,
+          "fill_fraction": 0.8020833333333334
+        },
+        {
+          "bounds": [
+            44,
+            27,
+            11,
+            17
+          ],
+          "ink_pixels": 133,
+          "fill_fraction": 0.7112299465240641
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        1239.633,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131119,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            26,
+            16,
+            18
+          ],
+          "ink_pixels": 247,
+          "fill_fraction": 0.8576388888888888
+        },
+        {
+          "bounds": [
+            44,
+            26,
+            11,
+            18
+          ],
+          "ink_pixels": 136,
+          "fill_fraction": 0.6868686868686869
+        },
+        {
+          "bounds": [
+            61,
+            26,
+            11,
+            18
+          ],
+          "ink_pixels": 147,
+          "fill_fraction": 0.7424242424242424
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1538.667,
+        1311.611,
+        117.33300000000008,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161962,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 838,
+          "fill_fraction": 0.8821052631578947
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        1455.569,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            52,
+            19
+          ],
+          "ink_pixels": 808,
+          "fill_fraction": 0.8178137651821862
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        1527.547,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            19
+          ],
+          "ink_pixels": 828,
+          "fill_fraction": 0.8544891640866873
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E04",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            19
+          ],
+          "ink_pixels": 798,
+          "fill_fraction": 0.8235294117647058
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1421.333,
+        1671.505,
+        117.33399999999983,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        1425,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744868616367776,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            19
+          ],
+          "ink_pixels": 803,
+          "fill_fraction": 0.8286893704850361
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        1455.569,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131119,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            49,
+            19
+          ],
+          "ink_pixels": 685,
+          "fill_fraction": 0.7357679914070892
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "E05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1538.667,
+        1527.547,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 811,
+          "fill_fraction": 0.8536842105263158
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1538.667,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 829,
+          "fill_fraction": 0.8726315789473684
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "E01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1538.667,
+        1671.505,
+        117.33300000000008,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        1543,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744943146709745,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            45,
+            19
+          ],
+          "ink_pixels": 676,
+          "fill_fraction": 0.7906432748538011
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C24",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        738,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538867,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 757,
+          "fill_fraction": 0.7378167641325536
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C22",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        810,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856898095038617,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            18
+          ],
+          "ink_pixels": 728,
+          "fill_fraction": 0.7631027253668763
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C20",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        881,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538867,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 803,
+          "fill_fraction": 0.7974180734856008
+        }
+      ],
+      "surviving_peer_count": 14,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C18",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        951.718,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        954,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856775046675972,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            24,
+            32,
+            19
+          ],
+          "ink_pixels": 414,
+          "fill_fraction": 0.680921052631579
+        },
+        {
+          "bounds": [
+            65,
+            24,
+            17,
+            19
+          ],
+          "ink_pixels": 287,
+          "fill_fraction": 0.8885448916408669
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C23",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 824,
+          "fill_fraction": 0.7885167464114833
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C21",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.893733917972731,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            38,
+            18
+          ],
+          "ink_pixels": 496,
+          "fill_fraction": 0.7251461988304093
+        },
+        {
+          "bounds": [
+            66,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 165,
+          "fill_fraction": 0.7932692307692307
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C19",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 277,
+          "fill_fraction": 0.7289473684210527
+        },
+        {
+          "bounds": [
+            63,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 306,
+          "fill_fraction": 0.8476454293628809
+        },
+        {
+          "bounds": [
+            48,
+            26,
+            13,
+            18
+          ],
+          "ink_pixels": 162,
+          "fill_fraction": 0.6923076923076923
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C17",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            24,
+            20,
+            19
+          ],
+          "ink_pixels": 273,
+          "fill_fraction": 0.718421052631579
+        },
+        {
+          "bounds": [
+            49,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 164,
+          "fill_fraction": 0.7592592592592593
+        },
+        {
+          "bounds": [
+            64,
+            25,
+            18,
+            18
+          ],
+          "ink_pixels": 193,
+          "fill_fraction": 0.595679012345679
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C16",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        1095.675,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1098,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            19
+          ],
+          "ink_pixels": 404,
+          "fill_fraction": 0.6644736842105263
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            17,
+            18
+          ],
+          "ink_pixels": 279,
+          "fill_fraction": 0.9117647058823529
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        1167.654,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1169,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            19
+          ],
+          "ink_pixels": 406,
+          "fill_fraction": 0.6677631578947368
+        },
+        {
+          "bounds": [
+            64,
+            26,
+            18,
+            18
+          ],
+          "ink_pixels": 242,
+          "fill_fraction": 0.7469135802469136
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        1239.633,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1241,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436243,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            19
+          ],
+          "ink_pixels": 414,
+          "fill_fraction": 0.680921052631579
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            17,
+            19
+          ],
+          "ink_pixels": 251,
+          "fill_fraction": 0.7770897832817337
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        1311.611,
+        117.33300000000008,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1314,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538882,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            19
+          ],
+          "ink_pixels": 415,
+          "fill_fraction": 0.6825657894736842
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            17,
+            19
+          ],
+          "ink_pixels": 288,
+          "fill_fraction": 0.891640866873065
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C15",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        1095.675,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 266,
+          "fill_fraction": 0.7
+        },
+        {
+          "bounds": [
+            48,
+            25,
+            13,
+            17
+          ],
+          "ink_pixels": 155,
+          "fill_fraction": 0.7013574660633484
+        },
+        {
+          "bounds": [
+            63,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 288,
+          "fill_fraction": 0.7977839335180056
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        1167.654,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 273,
+          "fill_fraction": 0.718421052631579
+        },
+        {
+          "bounds": [
+            63,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 295,
+          "fill_fraction": 0.817174515235457
+        },
+        {
+          "bounds": [
+            48,
+            27,
+            13,
+            17
+          ],
+          "ink_pixels": 161,
+          "fill_fraction": 0.7285067873303167
+        }
+      ],
+      "surviving_peer_count": 11,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        1239.633,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 275,
+          "fill_fraction": 0.7236842105263158
+        },
+        {
+          "bounds": [
+            49,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 164,
+          "fill_fraction": 0.7592592592592593
+        },
+        {
+          "bounds": [
+            66,
+            26,
+            13,
+            18
+          ],
+          "ink_pixels": 175,
+          "fill_fraction": 0.7478632478632479
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2477.333,
+        1311.611,
+        117.33399999999983,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357353,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 874,
+          "fill_fraction": 0.8363636363636363
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2360.0,
+        1455.569,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1457,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436243,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 821,
+          "fill_fraction": 0.8152929493545183
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2360.0,
+        1527.547,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1529,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 833,
+          "fill_fraction": 0.8272095332671301
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C04",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2360.0,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1602,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856775046675972,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 805,
+          "fill_fraction": 0.7846003898635477
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2360.0,
+        1671.505,
+        117.33300000000008,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        2363,
+        1674,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8666159875117765,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 817,
+          "fill_fraction": 0.8113207547169812
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        1455.569,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 742,
+          "fill_fraction": 0.7100478468899522
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "C05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2477.333,
+        1527.547,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 857,
+          "fill_fraction": 0.8200956937799043
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2477.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 859,
+          "fill_fraction": 0.8220095693779904
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "C01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2477.333,
+        1671.505,
+        117.33399999999983,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        2481,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744868616367776,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            38,
+            19
+          ],
+          "ink_pixels": 575,
+          "fill_fraction": 0.796398891966759
+        },
+        {
+          "bounds": [
+            66,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 169,
+          "fill_fraction": 0.7222222222222222
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B24",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            56,
+            18
+          ],
+          "ink_pixels": 838,
+          "fill_fraction": 0.8313492063492064
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B22",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937415350448058,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            56,
+            17
+          ],
+          "ink_pixels": 797,
+          "fill_fraction": 0.8371848739495799
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B20",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 891,
+          "fill_fraction": 0.8526315789473684
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B18",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2712.0,
+        951.718,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            21,
+            18
+          ],
+          "ink_pixels": 339,
+          "fill_fraction": 0.8968253968253969
+        },
+        {
+          "bounds": [
+            51,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 163,
+          "fill_fraction": 0.7546296296296297
+        },
+        {
+          "bounds": [
+            65,
+            24,
+            20,
+            19
+          ],
+          "ink_pixels": 307,
+          "fill_fraction": 0.8078947368421052
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B23",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 851,
+          "fill_fraction": 0.8294346978557505
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B21",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.893733917972731,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            50,
+            17
+          ],
+          "ink_pixels": 697,
+          "fill_fraction": 0.82
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B19",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            65,
+            25,
+            17,
+            19
+          ],
+          "ink_pixels": 288,
+          "fill_fraction": 0.891640866873065
+        },
+        {
+          "bounds": [
+            29,
+            26,
+            32,
+            18
+          ],
+          "ink_pixels": 456,
+          "fill_fraction": 0.7916666666666666
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B17",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            18
+          ],
+          "ink_pixels": 465,
+          "fill_fraction": 0.8072916666666666
+        },
+        {
+          "bounds": [
+            66,
+            25,
+            16,
+            18
+          ],
+          "ink_pixels": 190,
+          "fill_fraction": 0.6597222222222222
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B16",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2712.0,
+        1095.675,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            21,
+            18
+          ],
+          "ink_pixels": 332,
+          "fill_fraction": 0.8783068783068783
+        },
+        {
+          "bounds": [
+            51,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 152,
+          "fill_fraction": 0.7037037037037037
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 292,
+          "fill_fraction": 0.7684210526315789
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2712.0,
+        1167.654,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            26,
+            21,
+            18
+          ],
+          "ink_pixels": 338,
+          "fill_fraction": 0.8941798941798942
+        },
+        {
+          "bounds": [
+            51,
+            27,
+            12,
+            17
+          ],
+          "ink_pixels": 158,
+          "fill_fraction": 0.7745098039215687
+        },
+        {
+          "bounds": [
+            65,
+            26,
+            19,
+            18
+          ],
+          "ink_pixels": 248,
+          "fill_fraction": 0.7251461988304093
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2712.0,
+        1239.633,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131119,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            65,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 260,
+          "fill_fraction": 0.6842105263157895
+        },
+        {
+          "bounds": [
+            29,
+            26,
+            21,
+            18
+          ],
+          "ink_pixels": 340,
+          "fill_fraction": 0.8994708994708994
+        },
+        {
+          "bounds": [
+            51,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 161,
+          "fill_fraction": 0.7453703703703703
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2712.0,
+        1311.611,
+        117.33300000000008,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161962,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            21,
+            19
+          ],
+          "ink_pixels": 344,
+          "fill_fraction": 0.8621553884711779
+        },
+        {
+          "bounds": [
+            51,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 158,
+          "fill_fraction": 0.7314814814814815
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 303,
+          "fill_fraction": 0.8393351800554016
+        }
+      ],
+      "surviving_peer_count": 5,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B15",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        1095.675,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1098,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            32,
+            18
+          ],
+          "ink_pixels": 448,
+          "fill_fraction": 0.7777777777777778
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            17,
+            18
+          ],
+          "ink_pixels": 262,
+          "fill_fraction": 0.8562091503267973
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        1167.654,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1169,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            65,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 275,
+          "fill_fraction": 0.804093567251462
+        },
+        {
+          "bounds": [
+            29,
+            26,
+            32,
+            18
+          ],
+          "ink_pixels": 450,
+          "fill_fraction": 0.78125
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        1239.633,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1241,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            26,
+            21,
+            18
+          ],
+          "ink_pixels": 328,
+          "fill_fraction": 0.8677248677248677
+        },
+        {
+          "bounds": [
+            51,
+            26,
+            10,
+            18
+          ],
+          "ink_pixels": 135,
+          "fill_fraction": 0.75
+        },
+        {
+          "bounds": [
+            67,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 158,
+          "fill_fraction": 0.7314814814814815
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        1311.611,
+        117.33399999999983,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1314,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357353,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 904,
+          "fill_fraction": 0.8977159880834161
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        1455.569,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131119,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            56,
+            19
+          ],
+          "ink_pixels": 897,
+          "fill_fraction": 0.8430451127819549
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        1527.547,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161934,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            56,
+            19
+          ],
+          "ink_pixels": 908,
+          "fill_fraction": 0.8533834586466166
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B04",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            56,
+            19
+          ],
+          "ink_pixels": 886,
+          "fill_fraction": 0.8327067669172933
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2712.0,
+        1671.505,
+        117.33300000000008,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        2714,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744943146709745,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 894,
+          "fill_fraction": 0.8555023923444977
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2829.333,
+        1455.569,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1457,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252712,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 770,
+          "fill_fraction": 0.7646474677259185
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "B05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        1527.547,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1529,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068644646357327,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 876,
+          "fill_fraction": 0.8699106256206555
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 899,
+          "fill_fraction": 0.8762183235867447
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "B01",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2829.333,
+        1671.505,
+        117.33399999999983,
+        74.64399999999978
+      ],
+      "contour_bounds_pixels": [
+        2832,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.8744868616367776,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 769,
+          "fill_fraction": 0.8094736842105263
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "A14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        738,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538867,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 259,
+          "fill_fraction": 0.7194444444444444
+        },
+        {
+          "bounds": [
+            47,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 158,
+          "fill_fraction": 0.6752136752136753
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            19,
+            18
+          ],
+          "ink_pixels": 246,
+          "fill_fraction": 0.7192982456140351
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        810,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856898095038617,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            21,
+            17
+          ],
+          "ink_pixels": 252,
+          "fill_fraction": 0.7058823529411765
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            19,
+            18
+          ],
+          "ink_pixels": 282,
+          "fill_fraction": 0.8245614035087719
+        },
+        {
+          "bounds": [
+            47,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 152,
+          "fill_fraction": 0.7307692307692307
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        881,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538867,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            62,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 259,
+          "fill_fraction": 0.7174515235457064
+        },
+        {
+          "bounds": [
+            26,
+            26,
+            20,
+            18
+          ],
+          "ink_pixels": 260,
+          "fill_fraction": 0.7222222222222222
+        },
+        {
+          "bounds": [
+            48,
+            27,
+            12,
+            17
+          ],
+          "ink_pixels": 159,
+          "fill_fraction": 0.7794117647058824
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        951.718,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        954,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856775046675972,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 262,
+          "fill_fraction": 0.7277777777777777
+        },
+        {
+          "bounds": [
+            48,
+            25,
+            12,
+            18
+          ],
+          "ink_pixels": 160,
+          "fill_fraction": 0.7407407407407407
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            11,
+            18
+          ],
+          "ink_pixels": 136,
+          "fill_fraction": 0.6868686868686869
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1023.697,
+        117.33300000000008,
+        71.97799999999995
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1026,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436257,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 262,
+          "fill_fraction": 0.7277777777777777
+        },
+        {
+          "bounds": [
+            47,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 160,
+          "fill_fraction": 0.6837606837606838
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 298,
+          "fill_fraction": 0.8254847645429363
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A09",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1095.675,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1098,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 835,
+          "fill_fraction": 0.7990430622009569
+        }
+      ],
+      "surviving_peer_count": 12,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        3064.0,
+        1167.654,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1169,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 840,
+          "fill_fraction": 0.8038277511961722
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "A07",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1239.633,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1241,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436243,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 772,
+          "fill_fraction": 0.738755980861244
+        }
+      ],
+      "surviving_peer_count": 13,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        3064.0,
+        1311.611,
+        117.33300000000008,
+        71.97899999999981
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1314,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856775046675999,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 851,
+          "fill_fraction": 0.8143540669856459
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "A05",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1383.59,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1386,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 823,
+          "fill_fraction": 0.7875598086124402
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A04",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1455.569,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1457,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436243,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 782,
+          "fill_fraction": 0.7483253588516746
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "A03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        3064.0,
+        1527.547,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1529,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987021738538854,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 854,
+          "fill_fraction": 0.8323586744639376
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "A02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        3064.0,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1602,
+        110,
+        68
+      ],
+      "contour_bbox_iou": 0.8856775046675972,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 837,
+          "fill_fraction": 0.8009569377990431
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "A01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        3064.0,
+        1671.505,
+        117.33300000000008,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        3068,
+        1674,
+        110,
+        69
+      ],
+      "contour_bbox_iou": 0.8987146596436272,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            26,
+            25,
+            50,
+            19
+          ],
+          "ink_pixels": 701,
+          "fill_fraction": 0.7378947368421053
+        }
+      ],
+      "surviving_peer_count": 4,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D19",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1773.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            18
+          ],
+          "ink_pixels": 439,
+          "fill_fraction": 0.7867383512544803
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            18,
+            19
+          ],
+          "ink_pixels": 293,
+          "fill_fraction": 0.8567251461988304
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D18",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1773.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.893733917972731,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            17
+          ],
+          "ink_pixels": 420,
+          "fill_fraction": 0.7969639468690702
+        },
+        {
+          "bounds": [
+            65,
+            25,
+            18,
+            18
+          ],
+          "ink_pixels": 277,
+          "fill_fraction": 0.8549382716049383
+        }
+      ],
+      "surviving_peer_count": 10,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D17",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1773.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            26,
+            31,
+            18
+          ],
+          "ink_pixels": 444,
+          "fill_fraction": 0.7956989247311828
+        },
+        {
+          "bounds": [
+            66,
+            26,
+            17,
+            18
+          ],
+          "ink_pixels": 191,
+          "fill_fraction": 0.6241830065359477
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D16",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        1773.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        954,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            31,
+            18
+          ],
+          "ink_pixels": 447,
+          "fill_fraction": 0.8010752688172043
+        },
+        {
+          "bounds": [
+            65,
+            24,
+            18,
+            19
+          ],
+          "ink_pixels": 288,
+          "fill_fraction": 0.8421052631578947
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D15",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2008.0,
+        735.782,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2012,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 322,
+          "fill_fraction": 0.8944444444444445
+        },
+        {
+          "bounds": [
+            48,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 161,
+          "fill_fraction": 0.688034188034188
+        },
+        {
+          "bounds": [
+            63,
+            25,
+            19,
+            19
+          ],
+          "ink_pixels": 298,
+          "fill_fraction": 0.8254847645429363
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D13",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2008.0,
+        807.761,
+        117.33300000000008,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2012,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937415350448058,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            17
+          ],
+          "ink_pixels": 307,
+          "fill_fraction": 0.9029411764705882
+        },
+        {
+          "bounds": [
+            63,
+            25,
+            19,
+            18
+          ],
+          "ink_pixels": 292,
+          "fill_fraction": 0.8538011695906432
+        },
+        {
+          "bounds": [
+            48,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 155,
+          "fill_fraction": 0.7451923076923077
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D11",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2008.0,
+        879.739,
+        117.33300000000008,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2012,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068721936161949,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            26,
+            20,
+            18
+          ],
+          "ink_pixels": 325,
+          "fill_fraction": 0.9027777777777778
+        },
+        {
+          "bounds": [
+            49,
+            26,
+            12,
+            18
+          ],
+          "ink_pixels": 163,
+          "fill_fraction": 0.7546296296296297
+        },
+        {
+          "bounds": [
+            66,
+            27,
+            13,
+            17
+          ],
+          "ink_pixels": 171,
+          "fill_fraction": 0.7737556561085973
+        }
+      ],
+      "surviving_peer_count": 9,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D14",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2125.333,
+        735.782,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2130,
+        738,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 322,
+          "fill_fraction": 0.8944444444444445
+        },
+        {
+          "bounds": [
+            48,
+            25,
+            13,
+            18
+          ],
+          "ink_pixels": 163,
+          "fill_fraction": 0.6965811965811965
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            20,
+            18
+          ],
+          "ink_pixels": 244,
+          "fill_fraction": 0.6777777777777778
+        }
+      ],
+      "surviving_peer_count": 6,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D12",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2125.333,
+        807.761,
+        117.33399999999983,
+        71.97800000000007
+      ],
+      "contour_bounds_pixels": [
+        2130,
+        810,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.893733917972731,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            20,
+            17
+          ],
+          "ink_pixels": 308,
+          "fill_fraction": 0.9058823529411765
+        },
+        {
+          "bounds": [
+            62,
+            25,
+            20,
+            17
+          ],
+          "ink_pixels": 247,
+          "fill_fraction": 0.7264705882352941
+        },
+        {
+          "bounds": [
+            48,
+            26,
+            13,
+            16
+          ],
+          "ink_pixels": 156,
+          "fill_fraction": 0.75
+        }
+      ],
+      "surviving_peer_count": 7,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D10",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2125.333,
+        879.739,
+        117.33399999999983,
+        71.97899999999993
+      ],
+      "contour_bounds_pixels": [
+        2130,
+        881,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.906864464635734,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            62,
+            25,
+            20,
+            19
+          ],
+          "ink_pixels": 316,
+          "fill_fraction": 0.8315789473684211
+        },
+        {
+          "bounds": [
+            27,
+            26,
+            20,
+            18
+          ],
+          "ink_pixels": 324,
+          "fill_fraction": 0.9
+        },
+        {
+          "bounds": [
+            48,
+            27,
+            13,
+            17
+          ],
+          "ink_pixels": 162,
+          "fill_fraction": 0.7330316742081447
+        }
+      ],
+      "surviving_peer_count": 8,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D09",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2125.333,
+        951.718,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2129,
+        954,
+        112,
+        68
+      ],
+      "contour_bbox_iou": 0.9017730464376211,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            28,
+            24,
+            55,
+            19
+          ],
+          "ink_pixels": 915,
+          "fill_fraction": 0.8755980861244019
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D08",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1773.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 889,
+          "fill_fraction": 0.8828202581926514
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D07",
+      "missing": true,
+      "reason": "insufficient_surviving_peers",
+      "truth_bounds_pixels": [
+        1890.667,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        1894,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            53,
+            19
+          ],
+          "ink_pixels": 790,
+          "fill_fraction": 0.7845084409136047
+        }
+      ],
+      "surviving_peer_count": 1,
+      "surviving_component_size": 93
+    },
+    {
+      "truth_id": "D06",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2008.0,
+        1599.526,
+        117.33300000000008,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2012,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937291183463936,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 915,
+          "fill_fraction": 0.8755980861244019
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D05",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2125.333,
+        1599.526,
+        117.33399999999983,
+        71.97900000000004
+      ],
+      "contour_bounds_pixels": [
+        2130,
+        1602,
+        111,
+        68
+      ],
+      "contour_bbox_iou": 0.8937215013801423,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 906,
+          "fill_fraction": 0.8669856459330143
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D04",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1773.333,
+        1671.505,
+        117.33399999999983,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        1776,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252742,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            30,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 838,
+          "fill_fraction": 0.8167641325536062
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D03",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        1890.667,
+        1671.505,
+        117.33300000000008,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        1894,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131147,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            29,
+            25,
+            54,
+            19
+          ],
+          "ink_pixels": 863,
+          "fill_fraction": 0.8411306042884991
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D02",
+      "missing": true,
+      "reason": "dense_connected_label_rejected",
+      "truth_bounds_pixels": [
+        2008.0,
+        1671.505,
+        117.33300000000008,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        2012,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068847929131147,
+      "failed_expression": "len(glyphs) < 2 and (not connected_label)",
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            55,
+            19
+          ],
+          "ink_pixels": 868,
+          "fill_fraction": 0.830622009569378
+        }
+      ],
+      "surviving_peer_count": null,
+      "surviving_component_size": null
+    },
+    {
+      "truth_id": "D01",
+      "missing": false,
+      "reason": "not_missing",
+      "truth_bounds_pixels": [
+        2125.333,
+        1671.505,
+        117.33399999999983,
+        71.97799999999984
+      ],
+      "contour_bounds_pixels": [
+        2130,
+        1674,
+        111,
+        69
+      ],
+      "contour_bbox_iou": 0.9068770638252742,
+      "failed_expression": null,
+      "complete_ink_components": [
+        {
+          "bounds": [
+            27,
+            25,
+            51,
+            19
+          ],
+          "ink_pixels": 770,
+          "fill_fraction": 0.7946336429308566
+        }
+      ],
+      "surviving_peer_count": 2,
+      "surviving_component_size": 93
+    }
+  ]
+}

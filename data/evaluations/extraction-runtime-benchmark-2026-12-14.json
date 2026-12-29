@@ -1,0 +1,2796 @@
+{
+  "date": "2026-12-14",
+  "baseline_commit": "e30a26b",
+  "protocol": "Sequential fresh processes; no simultaneous tests or full-map evaluation. Profiled times are diagnostic; wall pairs are unprofiled. This diagnostic run has no 90-second limit. Every complete JSON must match the preserved baseline.",
+  "source_hashes": {
+    "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+    "document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+    "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+    "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+    "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+    "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+    "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "extractor.py": "14efa1360e5cc51566c63c87b8d014fed6d521fedeaff8b39a0874c0afe6076c",
+    "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+    "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+    "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+    "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+  },
+  "records": [
+    {
+      "date": "2026-12-14",
+      "map_id": "foodweek-2025",
+      "label": "before-profile",
+      "profile_enabled": true,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prediction": "outputs/runtime-work-2026-12-14/before/foodweek-2025/booths.json",
+      "prediction_sha256": "fca91210ee84d1de10ea89aac7055b0b9314d3de2c6844024ba6fafe729d1142",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 117.15540580000379,
+      "complete_json_identical": true,
+      "stages": [
+        {
+          "stage": "find_outlined_booths",
+          "seconds": 15.246896399999969
+        },
+        {
+          "stage": "_extract_colored_map",
+          "seconds": 62.98170040000696
+        },
+        {
+          "stage": "append_outlined_booths",
+          "seconds": 0.32736039999872446
+        },
+        {
+          "stage": "append_precise_frames",
+          "seconds": 4.82614679998369
+        },
+        {
+          "stage": "append_oriented_frames",
+          "seconds": 1.6998778999841306
+        },
+        {
+          "stage": "reconcile_pale_frames",
+          "seconds": 6.890974300011294
+        },
+        {
+          "stage": "append_rounded_frames",
+          "seconds": 2.5286977000068873
+        },
+        {
+          "stage": "reconcile_cad_edges",
+          "seconds": 0.2794753999914974
+        },
+        {
+          "stage": "append_cad_frames",
+          "seconds": 0.3559295999875758
+        },
+        {
+          "stage": "append_open_cad_frames",
+          "seconds": 0.345347499998752
+        },
+        {
+          "stage": "append_caption_frames",
+          "seconds": 0.33804980001877993
+        },
+        {
+          "stage": "append_narrow_cad_frames",
+          "seconds": 0.3250365999992937
+        },
+        {
+          "stage": "append_detail_frames",
+          "seconds": 0.3505476999853272
+        },
+        {
+          "stage": "append_neighbor_frames",
+          "seconds": 0.3824719999975059
+        },
+        {
+          "stage": "append_occluded_frames",
+          "seconds": 0.34401179998531006
+        },
+        {
+          "stage": "filter_drawing_clutter",
+          "seconds": 6.900240799994208
+        },
+        {
+          "stage": "filter_facility_labels",
+          "seconds": 9.971595999988494
+        },
+        {
+          "stage": "reconcile_colored_frames",
+          "seconds": 0.15552860000752844
+        },
+        {
+          "stage": "filter_colored_drawing",
+          "seconds": 0.14604930000496097
+        },
+        {
+          "stage": "filter_drawing_context",
+          "seconds": 0.15637160002370365
+        },
+        {
+          "stage": "filter_drawing_symbols",
+          "seconds": 0.14898520000861026
+        },
+        {
+          "stage": "filter_drawing_facilities",
+          "seconds": 0.15158099998370744
+        },
+        {
+          "stage": "filter_drawing_edges",
+          "seconds": 0.15505099997972138
+        },
+        {
+          "stage": "filter_registration_counters",
+          "seconds": 0.14449969999259338
+        },
+        {
+          "stage": "append_shadow_frames",
+          "seconds": 1.3566074999980628
+        },
+        {
+          "stage": "filter_page_banners",
+          "seconds": 0.2619808000163175
+        }
+      ],
+      "functions": [
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 634,
+          "function": "__init__",
+          "calls": 1,
+          "own_seconds": 0.0026057000000000003,
+          "cumulative_seconds": 105.70745980000001
+        },
+        {
+          "file": "scripts/experiments/profile_extraction_runtime.py",
+          "line": 37,
+          "function": "run",
+          "calls": 25,
+          "own_seconds": 0.0395864,
+          "cumulative_seconds": 104.12305830000001
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 679,
+          "function": "_extract_colored_map",
+          "calls": 1,
+          "own_seconds": 0.19100530000000002,
+          "cumulative_seconds": 62.974217
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 69,
+          "function": "document_rejections",
+          "calls": 1,
+          "own_seconds": 3.286643,
+          "cumulative_seconds": 33.108740600000004
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 58,
+          "function": "_regions",
+          "calls": 1,
+          "own_seconds": 8.2547083,
+          "cumulative_seconds": 22.255901700000003
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 36,
+          "function": "_lines",
+          "calls": 14,
+          "own_seconds": 15.516208,
+          "cumulative_seconds": 21.9151394
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 391,
+          "function": "find_outlined_booths",
+          "calls": 1,
+          "own_seconds": 0.0701127,
+          "cumulative_seconds": 15.2465896
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 285,
+          "function": "_find_outlined_booths",
+          "calls": 4,
+          "own_seconds": 2.1109082000000003,
+          "cumulative_seconds": 12.8570867
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 327666,
+          "own_seconds": 9.0681489,
+          "cumulative_seconds": 9.0681489
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/linalg/_linalg.py",
+          "line": 2575,
+          "function": "norm",
+          "calls": 11516,
+          "own_seconds": 2.4604789,
+          "cumulative_seconds": 8.7943564
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 21,
+          "function": "_characters",
+          "calls": 14,
+          "own_seconds": 2.4098777,
+          "cumulative_seconds": 7.0960725
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 168,
+          "function": "filter_drawing_clutter",
+          "calls": 1,
+          "own_seconds": 0.0056332000000000005,
+          "cumulative_seconds": 6.9001128000000005
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 10,
+          "function": "reconcile_pale_frames",
+          "calls": 1,
+          "own_seconds": 2.0967573,
+          "cumulative_seconds": 6.887112200000001
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 156,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.0162463,
+          "cumulative_seconds": 6.6957922000000005
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 24,
+          "function": "_chromatic_text",
+          "calls": 1,
+          "own_seconds": 4.1155667000000005,
+          "cumulative_seconds": 6.293766300000001
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 127,
+          "function": "append_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.0151023,
+          "cumulative_seconds": 4.8261168
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 249942,
+          "own_seconds": 0.9621500000000001,
+          "cumulative_seconds": 4.4910367
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3834,
+          "function": "_ureduce",
+          "calls": 28707,
+          "own_seconds": 0.23358340000000002,
+          "cumulative_seconds": 4.350429800000001
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/_methods.py",
+          "line": 118,
+          "function": "_mean",
+          "calls": 144951,
+          "own_seconds": 1.3899935,
+          "cumulative_seconds": 4.329002200000001
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 85,
+          "function": "find_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.35164130000000005,
+          "cumulative_seconds": 4.2942329
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<findContours>",
+          "calls": 48301,
+          "own_seconds": 3.9649618,
+          "cumulative_seconds": 3.9649618
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 3735,
+          "function": "mean",
+          "calls": 115199,
+          "own_seconds": 0.4084026,
+          "cumulative_seconds": 3.8831868000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.min>",
+          "calls": 11298172,
+          "own_seconds": 3.2447410000000003,
+          "cumulative_seconds": 3.8739902
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 539,
+          "function": "_framed_regions",
+          "calls": 1,
+          "own_seconds": 0.08950970000000001,
+          "cumulative_seconds": 3.6958459
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 312,
+          "own_seconds": 0.0082777,
+          "cumulative_seconds": 3.6186622
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 312,
+          "own_seconds": 0.12920310000000002,
+          "cumulative_seconds": 3.6090067
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "calls": 12268638,
+          "own_seconds": 3.5251253,
+          "cumulative_seconds": 3.5555466
+        },
+        {
+          "file": "src/venue_map_extraction/frames.py",
+          "line": 142,
+          "function": "colored_frames",
+          "calls": 1,
+          "own_seconds": 0.0249329,
+          "cumulative_seconds": 3.5510536000000004
+        },
+        {
+          "file": "src/venue_map_extraction/frames.py",
+          "line": 70,
+          "function": "_colored_frames",
+          "calls": 2,
+          "own_seconds": 1.1780616000000002,
+          "cumulative_seconds": 3.5149212000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'argsort' of 'numpy.ndarray' objects>",
+          "calls": 3,
+          "own_seconds": 3.4392422000000002,
+          "cumulative_seconds": 3.4392422000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_index_tricks_impl.py",
+          "line": 346,
+          "function": "__getitem__",
+          "calls": 99938,
+          "own_seconds": 2.3455613,
+          "cumulative_seconds": 3.1679842000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3916,
+          "function": "median",
+          "calls": 28396,
+          "own_seconds": 0.08117830000000001,
+          "cumulative_seconds": 2.8813601
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.abs>",
+          "calls": 10970551,
+          "own_seconds": 2.7089109000000002,
+          "cumulative_seconds": 2.7089109000000002
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 105,
+          "function": "_modular_support",
+          "calls": 347,
+          "own_seconds": 0.7775107,
+          "cumulative_seconds": 2.5408025000000003
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 126,
+          "function": "append_rounded_frames",
+          "calls": 1,
+          "own_seconds": 0.090021,
+          "cumulative_seconds": 2.527968
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4005,
+          "function": "_median",
+          "calls": 28396,
+          "own_seconds": 0.4349925,
+          "cumulative_seconds": 2.4333509
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "calls": 88095,
+          "own_seconds": 2.3239601000000003,
+          "cumulative_seconds": 2.3239601000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<connectedComponentsWithStats>",
+          "calls": 11971,
+          "own_seconds": 2.1828054000000003,
+          "cumulative_seconds": 2.1828054000000003
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 94,
+          "function": "find_rounded_frames",
+          "calls": 1,
+          "own_seconds": 0.19249300000000003,
+          "cumulative_seconds": 1.9690185000000002
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 403,
+          "function": "duplicate",
+          "calls": 388373,
+          "own_seconds": 1.1981620000000002,
+          "cumulative_seconds": 1.9235669000000002
+        },
+        {
+          "file": "src/venue_map_extraction/oriented_booths.py",
+          "line": 68,
+          "function": "append_oriented_frames",
+          "calls": 1,
+          "own_seconds": 0.43136220000000003,
+          "cumulative_seconds": 1.6971412000000001
+        },
+        {
+          "file": "src/venue_map_extraction/cad_frames.py",
+          "line": 15,
+          "function": "_source",
+          "calls": 8,
+          "own_seconds": 0.4407338,
+          "cumulative_seconds": 1.670819
+        },
+        {
+          "file": "src/venue_map_extraction/render.py",
+          "line": 16,
+          "function": "booth_mask",
+          "calls": 2523,
+          "own_seconds": 1.0317454000000001,
+          "cumulative_seconds": 1.6259536
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4541,
+          "function": "_quantile_unchecked",
+          "calls": 311,
+          "own_seconds": 0.0020946000000000003,
+          "cumulative_seconds": 1.5523426
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 2477,
+          "function": "any",
+          "calls": 121951,
+          "own_seconds": 0.2255252,
+          "cumulative_seconds": 1.5509246
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4067,
+          "function": "percentile",
+          "calls": 260,
+          "own_seconds": 0.005564400000000001,
+          "cumulative_seconds": 1.550415
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 66,
+          "function": "_mixed_support",
+          "calls": 526,
+          "own_seconds": 0.6995707,
+          "cumulative_seconds": 1.5391383
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4697,
+          "function": "_quantile_ureduce_func",
+          "calls": 311,
+          "own_seconds": 0.0026373,
+          "cumulative_seconds": 1.5124964
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'partition' of 'numpy.ndarray' objects>",
+          "calls": 28707,
+          "own_seconds": 1.397594,
+          "cumulative_seconds": 1.397594
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 471,
+          "function": "_boundary_regions",
+          "calls": 1,
+          "own_seconds": 0.2294275,
+          "cumulative_seconds": 1.3669542000000001
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 132,
+          "function": "append_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.024073900000000002,
+          "cumulative_seconds": 1.3565624
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 188,
+          "function": "_shared_light_background",
+          "calls": 1947,
+          "own_seconds": 0.13608230000000002,
+          "cumulative_seconds": 1.3436493
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 89,
+          "function": "_wrapreduction_any_all",
+          "calls": 122934,
+          "own_seconds": 0.43702830000000004,
+          "cumulative_seconds": 1.3422945000000002
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 82,
+          "function": "find_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.12604590000000002,
+          "cumulative_seconds": 1.3324885000000002
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 227,
+          "function": "_diagonal_divider",
+          "calls": 2277,
+          "own_seconds": 0.4464768,
+          "cumulative_seconds": 1.287055
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 416,
+          "function": "<genexpr>",
+          "calls": 230889,
+          "own_seconds": 0.158551,
+          "cumulative_seconds": 1.2832446000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 711,
+          "function": "_create_inference_session",
+          "calls": 1,
+          "own_seconds": 2.64e-05,
+          "cumulative_seconds": 1.2109054000000001
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 768,
+          "function": "_bind_session",
+          "calls": 1,
+          "own_seconds": 1.2107172000000002,
+          "cumulative_seconds": 1.2108781000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<morphologyEx>",
+          "calls": 562,
+          "own_seconds": 1.1984025,
+          "cumulative_seconds": 1.1984025
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 34174,
+          "own_seconds": 0.32383890000000004,
+          "cumulative_seconds": 1.183751
+        }
+      ],
+      "reused_measurement": "outputs/runtime-work-2026-12-14/before/foodweek-2025/measurement.json"
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "foodweek-2025",
+      "label": "after-profile",
+      "profile_enabled": true,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prediction": "outputs/runtime-work-2026-12-14/after-profile/foodweek-2025/booths.json",
+      "prediction_sha256": "fca91210ee84d1de10ea89aac7055b0b9314d3de2c6844024ba6fafe729d1142",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "14efa1360e5cc51566c63c87b8d014fed6d521fedeaff8b39a0874c0afe6076c",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 85.03030660000513,
+      "complete_json_identical": true,
+      "stages": [
+        {
+          "stage": "find_outlined_booths",
+          "seconds": 14.680362200015225
+        },
+        {
+          "stage": "_extract_colored_map",
+          "seconds": 32.96093030000338
+        },
+        {
+          "stage": "append_outlined_booths",
+          "seconds": 0.33574619999853894
+        },
+        {
+          "stage": "append_precise_frames",
+          "seconds": 4.535073999984888
+        },
+        {
+          "stage": "append_oriented_frames",
+          "seconds": 1.7825618999777362
+        },
+        {
+          "stage": "reconcile_pale_frames",
+          "seconds": 6.773215599998366
+        },
+        {
+          "stage": "append_rounded_frames",
+          "seconds": 2.330743300000904
+        },
+        {
+          "stage": "reconcile_cad_edges",
+          "seconds": 0.2659724999975879
+        },
+        {
+          "stage": "append_cad_frames",
+          "seconds": 0.3191097999806516
+        },
+        {
+          "stage": "append_open_cad_frames",
+          "seconds": 0.32148899999447167
+        },
+        {
+          "stage": "append_caption_frames",
+          "seconds": 0.31003079999936745
+        },
+        {
+          "stage": "append_narrow_cad_frames",
+          "seconds": 0.313154300005408
+        },
+        {
+          "stage": "append_detail_frames",
+          "seconds": 0.35456170001998544
+        },
+        {
+          "stage": "append_neighbor_frames",
+          "seconds": 0.34031290002167225
+        },
+        {
+          "stage": "append_occluded_frames",
+          "seconds": 0.3124853999761399
+        },
+        {
+          "stage": "filter_drawing_clutter",
+          "seconds": 6.99389089999022
+        },
+        {
+          "stage": "filter_facility_labels",
+          "seconds": 9.12798049999401
+        },
+        {
+          "stage": "reconcile_colored_frames",
+          "seconds": 0.15705530002014711
+        },
+        {
+          "stage": "filter_colored_drawing",
+          "seconds": 0.14821020001545548
+        },
+        {
+          "stage": "filter_drawing_context",
+          "seconds": 0.1504465000180062
+        },
+        {
+          "stage": "filter_drawing_symbols",
+          "seconds": 0.14913069998146966
+        },
+        {
+          "stage": "filter_drawing_facilities",
+          "seconds": 0.14263860002392903
+        },
+        {
+          "stage": "filter_drawing_edges",
+          "seconds": 0.15416549998917617
+        },
+        {
+          "stage": "filter_registration_counters",
+          "seconds": 0.15451279998524114
+        },
+        {
+          "stage": "append_shadow_frames",
+          "seconds": 1.2910587999795098
+        },
+        {
+          "stage": "filter_page_banners",
+          "seconds": 0.2695251000113785
+        }
+      ],
+      "functions": [
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 634,
+          "function": "__init__",
+          "calls": 1,
+          "own_seconds": 0.0024437,
+          "cumulative_seconds": 74.0284184
+        },
+        {
+          "file": "scripts/experiments/profile_extraction_runtime.py",
+          "line": 38,
+          "function": "run",
+          "calls": 25,
+          "own_seconds": 0.035455600000000004,
+          "cumulative_seconds": 72.9298656
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 696,
+          "function": "_extract_colored_map",
+          "calls": 1,
+          "own_seconds": 0.1731269,
+          "cumulative_seconds": 32.9562661
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 75,
+          "function": "document_rejections",
+          "calls": 1,
+          "own_seconds": 3.3343106000000002,
+          "cumulative_seconds": 17.053469500000002
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 391,
+          "function": "find_outlined_booths",
+          "calls": 1,
+          "own_seconds": 0.061176400000000006,
+          "cumulative_seconds": 14.679265000000001
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 285,
+          "function": "_find_outlined_booths",
+          "calls": 4,
+          "own_seconds": 2.0339548,
+          "cumulative_seconds": 12.4932165
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 73,
+          "function": "_regions",
+          "calls": 1,
+          "own_seconds": 1.7528926,
+          "cumulative_seconds": 8.929277800000001
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 168,
+          "function": "filter_drawing_clutter",
+          "calls": 1,
+          "own_seconds": 0.0050721,
+          "cumulative_seconds": 6.9937548000000005
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 156,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.0144594,
+          "cumulative_seconds": 6.8026811
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 10,
+          "function": "reconcile_pale_frames",
+          "calls": 1,
+          "own_seconds": 2.0431744000000003,
+          "cumulative_seconds": 6.7692057000000005
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 21,
+          "function": "_characters",
+          "calls": 14,
+          "own_seconds": 2.265628,
+          "cumulative_seconds": 6.7299161000000005
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 24,
+          "function": "_chromatic_text",
+          "calls": 1,
+          "own_seconds": 4.0773343,
+          "cumulative_seconds": 6.4217053
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 36,
+          "function": "_lines",
+          "calls": 14,
+          "own_seconds": 2.9750044,
+          "cumulative_seconds": 6.3070855
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 127,
+          "function": "append_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.015122300000000002,
+          "cumulative_seconds": 4.5350436
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3834,
+          "function": "_ureduce",
+          "calls": 28707,
+          "own_seconds": 0.2218397,
+          "cumulative_seconds": 4.2290656
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/_methods.py",
+          "line": 118,
+          "function": "_mean",
+          "calls": 144951,
+          "own_seconds": 1.3465604,
+          "cumulative_seconds": 4.183856700000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 249942,
+          "own_seconds": 0.8897331,
+          "cumulative_seconds": 4.0944176
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 85,
+          "function": "find_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.28888440000000004,
+          "cumulative_seconds": 3.9928747
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<findContours>",
+          "calls": 48301,
+          "own_seconds": 3.8002151000000004,
+          "cumulative_seconds": 3.8002151000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 3735,
+          "function": "mean",
+          "calls": 115199,
+          "own_seconds": 0.39297760000000004,
+          "cumulative_seconds": 3.7393726000000003
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 544,
+          "function": "_framed_regions",
+          "calls": 1,
+          "own_seconds": 0.09221850000000001,
+          "cumulative_seconds": 3.5680444000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 327502,
+          "own_seconds": 3.4521050000000004,
+          "cumulative_seconds": 3.4521050000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 313,
+          "own_seconds": 0.0082141,
+          "cumulative_seconds": 3.4380034000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 313,
+          "own_seconds": 0.1286557,
+          "cumulative_seconds": 3.4285241
+        },
+        {
+          "file": "src/venue_map_extraction/frames.py",
+          "line": 142,
+          "function": "colored_frames",
+          "calls": 1,
+          "own_seconds": 0.0172296,
+          "cumulative_seconds": 3.418817
+        },
+        {
+          "file": "src/venue_map_extraction/frames.py",
+          "line": 70,
+          "function": "_colored_frames",
+          "calls": 2,
+          "own_seconds": 1.1499998,
+          "cumulative_seconds": 3.3909813000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'argsort' of 'numpy.ndarray' objects>",
+          "calls": 4,
+          "own_seconds": 3.2573146000000004,
+          "cumulative_seconds": 3.2573146000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_index_tricks_impl.py",
+          "line": 346,
+          "function": "__getitem__",
+          "calls": 99938,
+          "own_seconds": 2.3302455,
+          "cumulative_seconds": 3.1492281
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3916,
+          "function": "median",
+          "calls": 28396,
+          "own_seconds": 0.0802427,
+          "cumulative_seconds": 2.7911686
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<connectedComponentsWithStats>",
+          "calls": 11971,
+          "own_seconds": 2.383067,
+          "cumulative_seconds": 2.383067
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4005,
+          "function": "_median",
+          "calls": 28396,
+          "own_seconds": 0.4152718,
+          "cumulative_seconds": 2.3549808000000003
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 126,
+          "function": "append_rounded_frames",
+          "calls": 1,
+          "own_seconds": 0.08444650000000001,
+          "cumulative_seconds": 2.3300005
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 105,
+          "function": "_modular_support",
+          "calls": 347,
+          "own_seconds": 0.7419272,
+          "cumulative_seconds": 2.3180561
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "calls": 88095,
+          "own_seconds": 2.295099,
+          "cumulative_seconds": 2.295099
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 51,
+          "function": "_wrapfunc",
+          "calls": 150190,
+          "own_seconds": 0.20104860000000002,
+          "cumulative_seconds": 1.9854982
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.min>",
+          "calls": 4154979,
+          "own_seconds": 1.2949865,
+          "cumulative_seconds": 1.8985420000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 1447,
+          "function": "searchsorted",
+          "calls": 93975,
+          "own_seconds": 0.12369060000000001,
+          "cumulative_seconds": 1.8718318
+        },
+        {
+          "file": "src/venue_map_extraction/frame_reconciliation.py",
+          "line": 94,
+          "function": "find_rounded_frames",
+          "calls": 1,
+          "own_seconds": 0.1431445,
+          "cumulative_seconds": 1.7909970000000002
+        },
+        {
+          "file": "src/venue_map_extraction/oriented_booths.py",
+          "line": 68,
+          "function": "append_oriented_frames",
+          "calls": 1,
+          "own_seconds": 0.4663102,
+          "cumulative_seconds": 1.7798040000000002
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 403,
+          "function": "duplicate",
+          "calls": 388373,
+          "own_seconds": 1.0973152000000002,
+          "cumulative_seconds": 1.7651115000000002
+        },
+        {
+          "file": "src/venue_map_extraction/render.py",
+          "line": 16,
+          "function": "booth_mask",
+          "calls": 2523,
+          "own_seconds": 1.0545442,
+          "cumulative_seconds": 1.6718632
+        },
+        {
+          "file": "src/venue_map_extraction/cad_frames.py",
+          "line": 15,
+          "function": "_source",
+          "calls": 8,
+          "own_seconds": 0.4061388,
+          "cumulative_seconds": 1.5991164
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'searchsorted' of 'numpy.ndarray' objects>",
+          "calls": 93975,
+          "own_seconds": 1.5848211,
+          "cumulative_seconds": 1.5848211
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 58,
+          "function": "_color_labels",
+          "calls": 1,
+          "own_seconds": 0.6982024,
+          "cumulative_seconds": 1.5686667
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4541,
+          "function": "_quantile_unchecked",
+          "calls": 311,
+          "own_seconds": 0.0018707,
+          "cumulative_seconds": 1.5200104
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4067,
+          "function": "percentile",
+          "calls": 260,
+          "own_seconds": 0.005478500000000001,
+          "cumulative_seconds": 1.5161623000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 2477,
+          "function": "any",
+          "calls": 121951,
+          "own_seconds": 0.2208361,
+          "cumulative_seconds": 1.5099441
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 66,
+          "function": "_mixed_support",
+          "calls": 526,
+          "own_seconds": 0.6800820000000001,
+          "cumulative_seconds": 1.4976984
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "calls": 5172432,
+          "own_seconds": 1.4583468000000002,
+          "cumulative_seconds": 1.4905409
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 4697,
+          "function": "_quantile_ureduce_func",
+          "calls": 311,
+          "own_seconds": 0.0021217000000000002,
+          "cumulative_seconds": 1.4873741
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 188,
+          "function": "_shared_light_background",
+          "calls": 1947,
+          "own_seconds": 0.14290450000000002,
+          "cumulative_seconds": 1.4011988000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'partition' of 'numpy.ndarray' objects>",
+          "calls": 28707,
+          "own_seconds": 1.3997061000000002,
+          "cumulative_seconds": 1.3997061000000002
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 476,
+          "function": "_boundary_regions",
+          "calls": 1,
+          "own_seconds": 0.22358080000000002,
+          "cumulative_seconds": 1.3171587
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 89,
+          "function": "_wrapreduction_any_all",
+          "calls": 122934,
+          "own_seconds": 0.4194801,
+          "cumulative_seconds": 1.3044315000000002
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 132,
+          "function": "append_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.0278755,
+          "cumulative_seconds": 1.2910209000000001
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 82,
+          "function": "find_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.1138851,
+          "cumulative_seconds": 1.2631454
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "calls": 34174,
+          "own_seconds": 0.33460680000000004,
+          "cumulative_seconds": 1.2466807
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/linalg/_linalg.py",
+          "line": 2575,
+          "function": "norm",
+          "calls": 11516,
+          "own_seconds": 0.4376339,
+          "cumulative_seconds": 1.2395336000000001
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 227,
+          "function": "_diagonal_divider",
+          "calls": 2277,
+          "own_seconds": 0.4181629,
+          "cumulative_seconds": 1.222345
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 416,
+          "function": "<genexpr>",
+          "calls": 230889,
+          "own_seconds": 0.1469404,
+          "cumulative_seconds": 1.1882071
+        }
+      ],
+      "reused_measurement": "outputs/runtime-work-2026-12-14/after-profile/foodweek-2025/measurement.json"
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "foodweek-2025",
+      "label": "before-wall",
+      "profile_enabled": false,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prediction": "outputs/runtime-benchmark-2026-12-14/before-wall/foodweek-2025/booths.json",
+      "prediction_sha256": "fca91210ee84d1de10ea89aac7055b0b9314d3de2c6844024ba6fafe729d1142",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 72.76998700000695,
+      "complete_json_identical": true,
+      "stages": [],
+      "functions": []
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "foodweek-2025",
+      "label": "after-wall",
+      "profile_enabled": false,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prediction": "outputs/runtime-benchmark-2026-12-14/after-wall/foodweek-2025/booths.json",
+      "prediction_sha256": "fca91210ee84d1de10ea89aac7055b0b9314d3de2c6844024ba6fafe729d1142",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "14efa1360e5cc51566c63c87b8d014fed6d521fedeaff8b39a0874c0afe6076c",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 66.7133822000178,
+      "complete_json_identical": true,
+      "stages": [],
+      "functions": []
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "world-dental-2025",
+      "label": "before-profile",
+      "profile_enabled": true,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction": "outputs/runtime-benchmark-2026-12-14/before-profile/world-dental-2025/booths.json",
+      "prediction_sha256": "4ba90ba4280f34b78d5394fa9b492400466d472c7bd6733b8ebb733de89155a9",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 13434.619576500001,
+      "complete_json_identical": true,
+      "stages": [
+        {
+          "stage": "find_outlined_booths",
+          "seconds": 7.5699835999985225
+        },
+        {
+          "stage": "_extract_colored_map",
+          "seconds": 13389.106446300022
+        },
+        {
+          "stage": "append_outlined_booths",
+          "seconds": 0.4382076000038069
+        },
+        {
+          "stage": "append_precise_frames",
+          "seconds": 2.5963618000096176
+        },
+        {
+          "stage": "append_oriented_frames",
+          "seconds": 0.3013054000039119
+        },
+        {
+          "stage": "reconcile_pale_frames",
+          "seconds": 0.46914509998168796
+        },
+        {
+          "stage": "append_rounded_frames",
+          "seconds": 0.22166579999611713
+        },
+        {
+          "stage": "reconcile_cad_edges",
+          "seconds": 0.11023690001456998
+        },
+        {
+          "stage": "append_cad_frames",
+          "seconds": 0.18018900000606664
+        },
+        {
+          "stage": "append_open_cad_frames",
+          "seconds": 0.17286459999741055
+        },
+        {
+          "stage": "append_caption_frames",
+          "seconds": 0.18543510002200492
+        },
+        {
+          "stage": "append_narrow_cad_frames",
+          "seconds": 0.15409210001234896
+        },
+        {
+          "stage": "append_detail_frames",
+          "seconds": 0.16898100002435967
+        },
+        {
+          "stage": "append_neighbor_frames",
+          "seconds": 0.16757950000464916
+        },
+        {
+          "stage": "append_occluded_frames",
+          "seconds": 0.17379499998060055
+        },
+        {
+          "stage": "filter_drawing_clutter",
+          "seconds": 3.898803299991414
+        },
+        {
+          "stage": "filter_facility_labels",
+          "seconds": 0.7687922000186518
+        },
+        {
+          "stage": "reconcile_colored_frames",
+          "seconds": 4.020779699989362
+        },
+        {
+          "stage": "filter_colored_drawing",
+          "seconds": 2.718594600009965
+        },
+        {
+          "stage": "filter_drawing_context",
+          "seconds": 4.189390099985758
+        },
+        {
+          "stage": "filter_drawing_symbols",
+          "seconds": 3.3138524999958463
+        },
+        {
+          "stage": "filter_drawing_facilities",
+          "seconds": 6.3422508999938145
+        },
+        {
+          "stage": "filter_drawing_edges",
+          "seconds": 4.824210699996911
+        },
+        {
+          "stage": "filter_registration_counters",
+          "seconds": 0.42594329998246394
+        },
+        {
+          "stage": "append_shadow_frames",
+          "seconds": 1.6720273999962956
+        },
+        {
+          "stage": "filter_page_banners",
+          "seconds": 0.12320010000257753
+        }
+      ],
+      "functions": [
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 634,
+          "function": "__init__",
+          "calls": 1,
+          "own_seconds": 0.000755,
+          "cumulative_seconds": 13406.787701000001
+        },
+        {
+          "file": "scripts/experiments/profile_extraction_runtime.py",
+          "line": 38,
+          "function": "run",
+          "calls": 23,
+          "own_seconds": 0.029728800000000003,
+          "cumulative_seconds": 13405.9152649
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 679,
+          "function": "_extract_colored_map",
+          "calls": 1,
+          "own_seconds": 1.4409984,
+          "cumulative_seconds": 13389.1018268
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 58,
+          "function": "_regions",
+          "calls": 1,
+          "own_seconds": 10.4543672,
+          "cumulative_seconds": 13341.049649100001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 12379,
+          "own_seconds": 2.2590067,
+          "cumulative_seconds": 10739.6279168
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 111,
+          "function": "_without_enclosed_fragments",
+          "calls": 1,
+          "own_seconds": 0.0167582,
+          "cumulative_seconds": 10739.486059300001
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 112,
+          "function": "<genexpr>",
+          "calls": 6520362,
+          "own_seconds": 10737.2419025,
+          "cumulative_seconds": 10737.2419025
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<connectedComponentsWithStats>",
+          "calls": 12105,
+          "own_seconds": 2573.7657957,
+          "cumulative_seconds": 2573.7657957
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 119,
+          "function": "_pitch",
+          "calls": 1,
+          "own_seconds": 15.259312800000002,
+          "cumulative_seconds": 24.9105077
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 576,
+          "function": "_adjacent",
+          "calls": 3257628,
+          "own_seconds": 7.9597397,
+          "cumulative_seconds": 16.0814639
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.getattr>",
+          "calls": 79281635,
+          "own_seconds": 11.3636104,
+          "cumulative_seconds": 11.3636885
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 611778,
+          "own_seconds": 10.5636507,
+          "cumulative_seconds": 10.5636507
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/linalg/_linalg.py",
+          "line": 2575,
+          "function": "norm",
+          "calls": 2882,
+          "own_seconds": 2.8162961,
+          "cumulative_seconds": 10.4860453
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 665,
+          "own_seconds": 0.0114712,
+          "cumulative_seconds": 10.038429800000001
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 665,
+          "own_seconds": 0.2988931,
+          "cumulative_seconds": 10.0249746
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'argsort' of 'numpy.ndarray' objects>",
+          "calls": 3,
+          "own_seconds": 9.6199934,
+          "cumulative_seconds": 9.6199934
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/outlined_booths.py",
+          "line": 391,
+          "function": "find_outlined_booths",
+          "calls": 1,
+          "own_seconds": 0.0495355,
+          "cumulative_seconds": 7.5699408
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/outlined_booths.py",
+          "line": 285,
+          "function": "_find_outlined_booths",
+          "calls": 4,
+          "own_seconds": 1.5386273000000001,
+          "cumulative_seconds": 7.504475500000001
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_facilities.py",
+          "line": 143,
+          "function": "_capacity_read",
+          "calls": 1,
+          "own_seconds": 8.76e-05,
+          "cumulative_seconds": 5.5631284
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_edges.py",
+          "line": 184,
+          "function": "filter_drawing_edges",
+          "calls": 1,
+          "own_seconds": 0.0024339,
+          "cumulative_seconds": 4.8241877
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_edges.py",
+          "line": 173,
+          "function": "edge_rejections",
+          "calls": 1,
+          "own_seconds": 0.0241968,
+          "cumulative_seconds": 4.7040031
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_context.py",
+          "line": 57,
+          "function": "_walls",
+          "calls": 2,
+          "own_seconds": 2.3601023000000003,
+          "cumulative_seconds": 4.2638805
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_facilities.py",
+          "line": 33,
+          "function": "_door_arcs",
+          "calls": 2,
+          "own_seconds": 2.0688039000000003,
+          "cumulative_seconds": 4.2427225
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_facilities.py",
+          "line": 71,
+          "function": "_architectural",
+          "calls": 1,
+          "own_seconds": 0.0232106,
+          "cumulative_seconds": 4.178957700000001
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_edges.py",
+          "line": 82,
+          "function": "_structure",
+          "calls": 1,
+          "own_seconds": 0.1114499,
+          "cumulative_seconds": 4.1223980000000005
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 292,
+          "function": "reconcile_colored_frames",
+          "calls": 1,
+          "own_seconds": 0.1354513,
+          "cumulative_seconds": 4.0133767
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/_methods.py",
+          "line": 118,
+          "function": "_mean",
+          "calls": 222277,
+          "own_seconds": 1.2759881000000002,
+          "cumulative_seconds": 3.9044053
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_clutter.py",
+          "line": 168,
+          "function": "filter_drawing_clutter",
+          "calls": 1,
+          "own_seconds": 0.0044468,
+          "cumulative_seconds": 3.8987639
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_clutter.py",
+          "line": 156,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.008150600000000001,
+          "cumulative_seconds": 3.7893109000000003
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/boundary_refinement.py",
+          "line": 58,
+          "function": "refine_boundaries",
+          "calls": 1,
+          "own_seconds": 0.7226561,
+          "cumulative_seconds": 3.6800227000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "calls": 60168,
+          "own_seconds": 3.6459945,
+          "cumulative_seconds": 3.6459945
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_clutter.py",
+          "line": 24,
+          "function": "_chromatic_text",
+          "calls": 1,
+          "own_seconds": 2.4626308000000003,
+          "cumulative_seconds": 3.5839185000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sorted>",
+          "calls": 2463068,
+          "own_seconds": 1.686336,
+          "cumulative_seconds": 3.4790609000000003
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_symbols.py",
+          "line": 43,
+          "function": "filter_drawing_symbols",
+          "calls": 1,
+          "own_seconds": 0.0017978,
+          "cumulative_seconds": 3.3138364
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_symbols.py",
+          "line": 32,
+          "function": "symbol_rejections",
+          "calls": 1,
+          "own_seconds": 0.021314200000000002,
+          "cumulative_seconds": 3.2235880000000003
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/facility_labels.py",
+          "line": 38,
+          "function": "_read_line",
+          "calls": 4,
+          "own_seconds": 0.6938678,
+          "cumulative_seconds": 2.8908088000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'mean' of 'numpy.ndarray' objects>",
+          "calls": 148299,
+          "own_seconds": 0.16927650000000002,
+          "cumulative_seconds": 2.8055068000000003
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 383,
+          "function": "run",
+          "calls": 5,
+          "own_seconds": 0.14,
+          "cumulative_seconds": 2.7510527000000002
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 174,
+          "function": "filter_colored_drawing",
+          "calls": 1,
+          "own_seconds": 0.0052566,
+          "cumulative_seconds": 2.7185505
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_context.py",
+          "line": 95,
+          "function": "_read_pair",
+          "calls": 1,
+          "own_seconds": 6.42e-05,
+          "cumulative_seconds": 2.7046961
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/precise_frames.py",
+          "line": 127,
+          "function": "append_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.009968600000000001,
+          "cumulative_seconds": 2.5963484
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 153,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.0192228,
+          "cumulative_seconds": 2.5649987000000003
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3834,
+          "function": "_ureduce",
+          "calls": 27575,
+          "own_seconds": 0.1218259,
+          "cumulative_seconds": 2.5589409
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/precise_frames.py",
+          "line": 85,
+          "function": "find_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.36122570000000004,
+          "cumulative_seconds": 2.1313174
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.min>",
+          "calls": 4491150,
+          "own_seconds": 0.9399461,
+          "cumulative_seconds": 2.12858
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/render.py",
+          "line": 16,
+          "function": "booth_mask",
+          "calls": 2570,
+          "own_seconds": 1.2684177,
+          "cumulative_seconds": 2.1009469000000003
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/drawing_facilities.py",
+          "line": 55,
+          "function": "_wall_palettes",
+          "calls": 2,
+          "own_seconds": 1.1963804,
+          "cumulative_seconds": 2.0263961
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.abs>",
+          "calls": 13752819,
+          "own_seconds": 1.9217002,
+          "cumulative_seconds": 1.9217002
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/document_regions.py",
+          "line": 21,
+          "function": "_characters",
+          "calls": 41,
+          "own_seconds": 0.45555900000000005,
+          "cumulative_seconds": 1.8754549
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 83,
+          "function": "_architectural_columns",
+          "calls": 1,
+          "own_seconds": 1.1566036000000002,
+          "cumulative_seconds": 1.8536641
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 164,
+          "function": "_filled_faces",
+          "calls": 1,
+          "own_seconds": 1.0448261,
+          "cumulative_seconds": 1.8493243000000001
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 2477,
+          "function": "any",
+          "calls": 241156,
+          "own_seconds": 0.2633632,
+          "cumulative_seconds": 1.8372087000000001
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/extractor.py",
+          "line": 592,
+          "function": "<lambda>",
+          "calls": 4925970,
+          "own_seconds": 1.1833955,
+          "cumulative_seconds": 1.7905233
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/shadow_frames.py",
+          "line": 132,
+          "function": "append_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.0098413,
+          "cumulative_seconds": 1.6720050000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<findContours>",
+          "calls": 19314,
+          "own_seconds": 1.6686033,
+          "cumulative_seconds": 1.6686033
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 15,
+          "function": "_edge_fit",
+          "calls": 2096,
+          "own_seconds": 0.3642921,
+          "cumulative_seconds": 1.6638899
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/shadow_frames.py",
+          "line": 82,
+          "function": "find_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.1277204,
+          "cumulative_seconds": 1.6621637
+        },
+        {
+          "file": "outputs/runtime-benchmark-2026-12-14/baseline-src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 40,
+          "function": "_anchors",
+          "calls": 7,
+          "own_seconds": 0.1597104,
+          "cumulative_seconds": 1.5831205000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_index_tricks_impl.py",
+          "line": 346,
+          "function": "__getitem__",
+          "calls": 113555,
+          "own_seconds": 1.1577536000000002,
+          "cumulative_seconds": 1.5821284
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 89,
+          "function": "_wrapreduction_any_all",
+          "calls": 241421,
+          "own_seconds": 0.49454750000000003,
+          "cumulative_seconds": 1.5757086
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "world-dental-2025",
+      "label": "after-profile",
+      "profile_enabled": true,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction": "outputs/runtime-work-2026-12-14/after-profile/world-dental-2025/booths.json",
+      "prediction_sha256": "4ba90ba4280f34b78d5394fa9b492400466d472c7bd6733b8ebb733de89155a9",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "14efa1360e5cc51566c63c87b8d014fed6d521fedeaff8b39a0874c0afe6076c",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 111.03314600000158,
+      "complete_json_identical": true,
+      "stages": [
+        {
+          "stage": "find_outlined_booths",
+          "seconds": 7.645178399980068
+        },
+        {
+          "stage": "_extract_colored_map",
+          "seconds": 37.48727489999146
+        },
+        {
+          "stage": "append_outlined_booths",
+          "seconds": 0.9318055000039749
+        },
+        {
+          "stage": "append_precise_frames",
+          "seconds": 4.851349400007166
+        },
+        {
+          "stage": "append_oriented_frames",
+          "seconds": 0.4217112000042107
+        },
+        {
+          "stage": "reconcile_pale_frames",
+          "seconds": 0.9056790000176989
+        },
+        {
+          "stage": "append_rounded_frames",
+          "seconds": 0.3702398000168614
+        },
+        {
+          "stage": "reconcile_cad_edges",
+          "seconds": 0.21284549997653812
+        },
+        {
+          "stage": "append_cad_frames",
+          "seconds": 0.273415700008627
+        },
+        {
+          "stage": "append_open_cad_frames",
+          "seconds": 0.26020960000460036
+        },
+        {
+          "stage": "append_caption_frames",
+          "seconds": 0.26536229997873306
+        },
+        {
+          "stage": "append_narrow_cad_frames",
+          "seconds": 0.25575800001388416
+        },
+        {
+          "stage": "append_detail_frames",
+          "seconds": 0.294519399991259
+        },
+        {
+          "stage": "append_neighbor_frames",
+          "seconds": 0.3024437999993097
+        },
+        {
+          "stage": "append_occluded_frames",
+          "seconds": 0.25136249998467974
+        },
+        {
+          "stage": "filter_drawing_clutter",
+          "seconds": 6.485934399999678
+        },
+        {
+          "stage": "filter_facility_labels",
+          "seconds": 1.1140071999980137
+        },
+        {
+          "stage": "reconcile_colored_frames",
+          "seconds": 6.11654190000263
+        },
+        {
+          "stage": "filter_colored_drawing",
+          "seconds": 4.231119599979138
+        },
+        {
+          "stage": "filter_drawing_context",
+          "seconds": 7.557508900004905
+        },
+        {
+          "stage": "filter_drawing_symbols",
+          "seconds": 6.228529400017578
+        },
+        {
+          "stage": "filter_drawing_facilities",
+          "seconds": 11.67929109997931
+        },
+        {
+          "stage": "filter_drawing_edges",
+          "seconds": 8.576533799991012
+        },
+        {
+          "stage": "filter_registration_counters",
+          "seconds": 0.8047923999838531
+        },
+        {
+          "stage": "append_shadow_frames",
+          "seconds": 2.907327399996575
+        },
+        {
+          "stage": "filter_page_banners",
+          "seconds": 0.2855136999860406
+        }
+      ],
+      "functions": [
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 634,
+          "function": "__init__",
+          "calls": 1,
+          "own_seconds": 0.0016398,
+          "cumulative_seconds": 62.249771800000005
+        },
+        {
+          "file": "scripts/experiments/profile_extraction_runtime.py",
+          "line": 38,
+          "function": "run",
+          "calls": 23,
+          "own_seconds": 0.038529900000000006,
+          "cumulative_seconds": 61.21536510000001
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 696,
+          "function": "_extract_colored_map",
+          "calls": 1,
+          "own_seconds": 0.4135862,
+          "cumulative_seconds": 37.4794305
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 73,
+          "function": "_regions",
+          "calls": 1,
+          "own_seconds": 2.1686509000000003,
+          "cumulative_seconds": 23.2348041
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_facilities.py",
+          "line": 143,
+          "function": "_capacity_read",
+          "calls": 1,
+          "own_seconds": 0.00010520000000000001,
+          "cumulative_seconds": 10.3104086
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 145,
+          "function": "unique",
+          "calls": 666,
+          "own_seconds": 0.012145300000000001,
+          "cumulative_seconds": 9.346722100000001
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_arraysetops_impl.py",
+          "line": 339,
+          "function": "_unique1d",
+          "calls": 666,
+          "own_seconds": 0.30846250000000003,
+          "cumulative_seconds": 9.3325587
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<connectedComponentsWithStats>",
+          "calls": 12105,
+          "own_seconds": 9.030739,
+          "cumulative_seconds": 9.030739
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'argsort' of 'numpy.ndarray' objects>",
+          "calls": 4,
+          "own_seconds": 8.9407572,
+          "cumulative_seconds": 8.9407572
+        },
+        {
+          "file": "src/venue_map_extraction/boundary_refinement.py",
+          "line": 58,
+          "function": "refine_boundaries",
+          "calls": 1,
+          "own_seconds": 1.8520763,
+          "cumulative_seconds": 8.849923500000001
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_edges.py",
+          "line": 184,
+          "function": "filter_drawing_edges",
+          "calls": 1,
+          "own_seconds": 0.0075298000000000006,
+          "cumulative_seconds": 8.5764916
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_edges.py",
+          "line": 173,
+          "function": "edge_rejections",
+          "calls": 1,
+          "own_seconds": 0.0321757,
+          "cumulative_seconds": 8.3521477
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_facilities.py",
+          "line": 33,
+          "function": "_door_arcs",
+          "calls": 2,
+          "own_seconds": 3.6296777000000002,
+          "cumulative_seconds": 8.1676648
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 391,
+          "function": "find_outlined_booths",
+          "calls": 1,
+          "own_seconds": 0.046644500000000005,
+          "cumulative_seconds": 7.6451345
+        },
+        {
+          "file": "src/venue_map_extraction/outlined_booths.py",
+          "line": 285,
+          "function": "_find_outlined_booths",
+          "calls": 4,
+          "own_seconds": 1.6016668,
+          "cumulative_seconds": 7.5832939
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_facilities.py",
+          "line": 71,
+          "function": "_architectural",
+          "calls": 1,
+          "own_seconds": 0.0352859,
+          "cumulative_seconds": 7.4592821
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_edges.py",
+          "line": 82,
+          "function": "_structure",
+          "calls": 1,
+          "own_seconds": 0.1904704,
+          "cumulative_seconds": 7.216406500000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 610675,
+          "own_seconds": 7.038674100000001,
+          "cumulative_seconds": 7.038674100000001
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_context.py",
+          "line": 57,
+          "function": "_walls",
+          "calls": 2,
+          "own_seconds": 3.5695150000000004,
+          "cumulative_seconds": 6.9852832000000005
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 168,
+          "function": "filter_drawing_clutter",
+          "calls": 1,
+          "own_seconds": 0.0049119,
+          "cumulative_seconds": 6.4858209
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 156,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.013484800000000002,
+          "cumulative_seconds": 6.237318200000001
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_symbols.py",
+          "line": 43,
+          "function": "filter_drawing_symbols",
+          "calls": 1,
+          "own_seconds": 0.007139400000000001,
+          "cumulative_seconds": 6.228494
+        },
+        {
+          "file": "src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 292,
+          "function": "reconcile_colored_frames",
+          "calls": 1,
+          "own_seconds": 0.2242104,
+          "cumulative_seconds": 6.1083686
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_symbols.py",
+          "line": 32,
+          "function": "symbol_rejections",
+          "calls": 1,
+          "own_seconds": 0.037830300000000004,
+          "cumulative_seconds": 5.9998567000000005
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/_methods.py",
+          "line": 118,
+          "function": "_mean",
+          "calls": 222277,
+          "own_seconds": 1.8834344,
+          "cumulative_seconds": 5.924729
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_clutter.py",
+          "line": 24,
+          "function": "_chromatic_text",
+          "calls": 1,
+          "own_seconds": 3.7851236000000004,
+          "cumulative_seconds": 5.9005220000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "calls": 60168,
+          "own_seconds": 5.4825284000000005,
+          "cumulative_seconds": 5.4825284000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.any>",
+          "calls": 12379,
+          "own_seconds": 2.0333254000000003,
+          "cumulative_seconds": 5.0358432
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 127,
+          "function": "append_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.014313600000000001,
+          "cumulative_seconds": 4.8513254
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 120,
+          "function": "_without_enclosed_fragments",
+          "calls": 1,
+          "own_seconds": 0.008004800000000001,
+          "cumulative_seconds": 4.8118221000000005
+        },
+        {
+          "file": "src/venue_map_extraction/facility_labels.py",
+          "line": 38,
+          "function": "_read_line",
+          "calls": 4,
+          "own_seconds": 1.2050247,
+          "cumulative_seconds": 4.7906753
+        },
+        {
+          "file": "src/venue_map_extraction/render.py",
+          "line": 16,
+          "function": "booth_mask",
+          "calls": 2570,
+          "own_seconds": 2.9264606,
+          "cumulative_seconds": 4.7201638
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 58,
+          "function": "_color_labels",
+          "calls": 1,
+          "own_seconds": 1.9532784,
+          "cumulative_seconds": 4.6422723
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+          "line": 383,
+          "function": "run",
+          "calls": 5,
+          "own_seconds": 0.22618220000000003,
+          "cumulative_seconds": 4.5179032
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_context.py",
+          "line": 95,
+          "function": "_read_pair",
+          "calls": 1,
+          "own_seconds": 8.37e-05,
+          "cumulative_seconds": 4.467012100000001
+        },
+        {
+          "file": "src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 174,
+          "function": "filter_colored_drawing",
+          "calls": 1,
+          "own_seconds": 0.008560100000000001,
+          "cumulative_seconds": 4.2310717
+        },
+        {
+          "file": "src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 153,
+          "function": "drawing_rejections",
+          "calls": 1,
+          "own_seconds": 0.0311436,
+          "cumulative_seconds": 3.9477344000000003
+        },
+        {
+          "file": "src/venue_map_extraction/precise_frames.py",
+          "line": 85,
+          "function": "find_precise_frames",
+          "calls": 1,
+          "own_seconds": 0.6393164,
+          "cumulative_seconds": 3.9348113000000002
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3834,
+          "function": "_ureduce",
+          "calls": 27575,
+          "own_seconds": 0.191943,
+          "cumulative_seconds": 3.9288585
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'mean' of 'numpy.ndarray' objects>",
+          "calls": 148299,
+          "own_seconds": 0.23467030000000003,
+          "cumulative_seconds": 3.9218739
+        },
+        {
+          "file": "src/venue_map_extraction/document_regions.py",
+          "line": 21,
+          "function": "_characters",
+          "calls": 41,
+          "own_seconds": 0.9144966000000001,
+          "cumulative_seconds": 3.8387680000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_index_tricks_impl.py",
+          "line": 346,
+          "function": "__getitem__",
+          "calls": 113555,
+          "own_seconds": 2.5694652000000002,
+          "cumulative_seconds": 3.4663818
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_facilities.py",
+          "line": 55,
+          "function": "_wall_palettes",
+          "calls": 2,
+          "own_seconds": 1.7898636,
+          "cumulative_seconds": 3.3182279
+        },
+        {
+          "file": "src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 40,
+          "function": "_anchors",
+          "calls": 7,
+          "own_seconds": 0.32701410000000003,
+          "cumulative_seconds": 3.175282
+        },
+        {
+          "file": "src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 15,
+          "function": "_edge_fit",
+          "calls": 2096,
+          "own_seconds": 0.6691445,
+          "cumulative_seconds": 3.0833932
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 2477,
+          "function": "any",
+          "calls": 241156,
+          "own_seconds": 0.4163547,
+          "cumulative_seconds": 3.0257907000000004
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 132,
+          "function": "append_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.0160836,
+          "cumulative_seconds": 2.9072845000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.min>",
+          "calls": 702400,
+          "own_seconds": 0.6678859,
+          "cumulative_seconds": 2.9011432000000004
+        },
+        {
+          "file": "src/venue_map_extraction/colored_drawing_filter.py",
+          "line": 83,
+          "function": "_architectural_columns",
+          "calls": 1,
+          "own_seconds": 1.7257183,
+          "cumulative_seconds": 2.8965915
+        },
+        {
+          "file": "src/venue_map_extraction/shadow_frames.py",
+          "line": 82,
+          "function": "find_shadow_frames",
+          "calls": 1,
+          "own_seconds": 0.2222908,
+          "cumulative_seconds": 2.8912009000000003
+        },
+        {
+          "file": "src/venue_map_extraction/extractor.py",
+          "line": 121,
+          "function": "<genexpr>",
+          "calls": 6520362,
+          "own_seconds": 2.8303721000000004,
+          "cumulative_seconds": 2.8303721000000004
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/linalg/_linalg.py",
+          "line": 2575,
+          "function": "norm",
+          "calls": 2882,
+          "own_seconds": 0.7980805000000001,
+          "cumulative_seconds": 2.8140490000000002
+        },
+        {
+          "file": "src/venue_map_extraction/colored_frame_reconciliation.py",
+          "line": 164,
+          "function": "_filled_faces",
+          "calls": 1,
+          "own_seconds": 1.3950364000000002,
+          "cumulative_seconds": 2.7265643
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 89,
+          "function": "_wrapreduction_any_all",
+          "calls": 243974,
+          "own_seconds": 0.8152236,
+          "cumulative_seconds": 2.7201863000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<morphologyEx>",
+          "calls": 480,
+          "own_seconds": 2.7086642000000003,
+          "cumulative_seconds": 2.7086642000000003
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/_core/fromnumeric.py",
+          "line": 3735,
+          "function": "mean",
+          "calls": 73978,
+          "own_seconds": 0.2708282,
+          "cumulative_seconds": 2.5083536
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<findContours>",
+          "calls": 19314,
+          "own_seconds": 2.479346,
+          "cumulative_seconds": 2.479346
+        },
+        {
+          "file": "outputs/final-runtime/Lib/site-packages/numpy/lib/_function_base_impl.py",
+          "line": 3916,
+          "function": "median",
+          "calls": 26916,
+          "own_seconds": 0.0728843,
+          "cumulative_seconds": 2.4173309
+        },
+        {
+          "file": "src/venue_map_extraction/drawing_facilities.py",
+          "line": 15,
+          "function": "_arc_fit",
+          "calls": 2082,
+          "own_seconds": 0.48941120000000005,
+          "cumulative_seconds": 2.1684377
+        },
+        {
+          "file": "copy.py",
+          "line": 119,
+          "function": "deepcopy",
+          "calls": 394563,
+          "own_seconds": 0.9358941000000001,
+          "cumulative_seconds": 2.1338335
+        }
+      ],
+      "reused_measurement": "outputs/runtime-work-2026-12-14/after-profile/world-dental-2025/measurement.json"
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "world-dental-2025",
+      "label": "before-wall",
+      "profile_enabled": false,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction": "outputs/runtime-benchmark-2026-12-14/before-wall/world-dental-2025/booths.json",
+      "prediction_sha256": "4ba90ba4280f34b78d5394fa9b492400466d472c7bd6733b8ebb733de89155a9",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 67.05147529998794,
+      "complete_json_identical": true,
+      "stages": [],
+      "functions": []
+    },
+    {
+      "date": "2026-12-14",
+      "map_id": "world-dental-2025",
+      "label": "after-wall",
+      "profile_enabled": false,
+      "protocol": "One complete original image, automatic scale/partition, pinned OCR model. Single process; profiled runs include instrumentation overhead. No ground truth used by extraction.",
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction": "outputs/runtime-benchmark-2026-12-14/after-wall/world-dental-2025/booths.json",
+      "prediction_sha256": "4ba90ba4280f34b78d5394fa9b492400466d472c7bd6733b8ebb733de89155a9",
+      "source_hashes": {
+        "__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "extractor.py": "14efa1360e5cc51566c63c87b8d014fed6d521fedeaff8b39a0874c0afe6076c",
+        "facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "opencv_threads": 22,
+      "elapsed_seconds": 55.00337359998957,
+      "complete_json_identical": true,
+      "stages": [],
+      "functions": []
+    }
+  ],
+  "timing_exclusions": [
+    {
+      "map_id": "world-dental-2025",
+      "label": "before-profile",
+      "elapsed_seconds": 13434.619576500001,
+      "reason": "Long wall-clock gap; preserve output verification but exclude duration from performance comparison."
+    }
+  ]
+}

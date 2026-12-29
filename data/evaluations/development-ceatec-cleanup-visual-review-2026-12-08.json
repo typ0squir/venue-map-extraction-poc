@@ -1,0 +1,842 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "implementation author; directly inspected source/before/after for both changed boundaries, all 26 prior FPs, all ten remaining v3 FNs and full legend context",
+  "comparison": "data/evaluations/development-ceatec-cleanup-comparison-2026-12-08.json",
+  "comparison_sha256": "c8d65be6fec5a458a34d23d224e915136031eb4a0ecc3f54d8733f52d287d6c2",
+  "diagnosis": "data/evaluations/development-ceatec-cleanup-diagnosis-2026-12-08.json",
+  "diagnosis_sha256": "bdcf27d633c52c19043c8a846ebd86b5f32dfb2e7c65a365f084c95680fc2f62",
+  "cases": [
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 426,
+      "truth_id": "region-318",
+      "truth_index": 308,
+      "max_iou": 0.9473684210526315,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        815,
+        1343,
+        20,
+        19
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "7876a97366b0da2b56a50e6455aa8b12f37f8aef420a3726da7c7679cbf3f3cd",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 433,
+      "truth_id": "region-317",
+      "truth_index": 307,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        815,
+        1324,
+        20,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "7876a97366b0da2b56a50e6455aa8b12f37f8aef420a3726da7c7679cbf3f3cd",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    }
+  ],
+  "prior_fp_cases": [
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 0,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        309,
+        540,
+        22,
+        56
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated desk/chair symbols at the wall",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 1,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        890,
+        679,
+        123,
+        18
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "General Exhibits title",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 2,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        275,
+        833,
+        21,
+        35
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 3,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        370,
+        845,
+        46,
+        21
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 4,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        275,
+        876,
+        21,
+        35
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 5,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1436,
+        878,
+        56,
+        37
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-1.jpg",
+      "contact_sheet_sha256": "c5e009cbc2fdd78756a08e31597352e78cc2c3081bfdcf75a43b9cfeb66ebdd0",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 6,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1436,
+        924,
+        56,
+        38
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 7,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1603,
+        976,
+        121,
+        17
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "Partners & Global Park title fragment",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 8,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1718,
+        976,
+        131,
+        17
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "Partners & Global Park title fragment",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 9,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        2864,
+        1022,
+        123,
+        18
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "General Exhibits title",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 10,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        2643,
+        1059,
+        36,
+        141
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Rest-area furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 11,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1437,
+        1063,
+        21,
+        56
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-2.jpg",
+      "contact_sheet_sha256": "93d9915c9c970c0611fd1efaf571bb0d91379eb281a3e4a73abf9df7d5c81501",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated desk/chair symbols at the wall",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 12,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1044,
+        1150,
+        73,
+        18
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "AX Park title",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 13,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3426,
+        1166,
+        25,
+        34
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 14,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3500,
+        1166,
+        24,
+        34
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 15,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        583,
+        1213,
+        233,
+        17
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "title_strip",
+      "source_observation": "Next Generation Park title",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 16,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3107,
+        1249,
+        25,
+        37
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Working lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 17,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        294,
+        1337,
+        21,
+        67
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-3.jpg",
+      "contact_sheet_sha256": "ac06181d01801f69a2812d9e0476eb990d1053430a29293646c9ee4e63af5712",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Repeated furniture symbols in the Next Generation area; exact facility purpose not asserted",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 18,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        1044,
+        1408,
+        46,
+        22
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "AX Park Stage furniture within reviewed nonexhibition region-231",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 19,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3710,
+        1430,
+        21,
+        35
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 20,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3623,
+        1431,
+        85,
+        63
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 21,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3710,
+        1473,
+        21,
+        35
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "crossed_facility",
+      "source_observation": "Upper/lower triangular fragment of a crossed green facility box",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 22,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3651,
+        1476,
+        33,
+        20
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 23,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        3622,
+        1496,
+        84,
+        20
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-4.jpg",
+      "contact_sheet_sha256": "dd364f48a70eed2d7fa37edb7144bda0d627e55b9269766a3af802f2b685be4e",
+      "source_visually_reviewed": true,
+      "source_category": "furniture_or_stage",
+      "source_observation": "Special invitation lounge furniture",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 24,
+      "current_prediction_index": null,
+      "bounds_pixels": [
+        683,
+        2669,
+        32,
+        27
+      ],
+      "removed": true,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-5.jpg",
+      "contact_sheet_sha256": "9dae7084af1212f2837a24d8b27e152bdc2a5185137d1b6240da3abb1473b65f",
+      "source_visually_reviewed": true,
+      "source_category": "legend_icon",
+      "source_observation": "Emergency exit icon in a ruled bilingual legend",
+      "decision": "nonbooth_removed"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prior_prediction_index": 318,
+      "current_prediction_index": 293,
+      "bounds_pixels": [
+        1700,
+        1415,
+        172,
+        105
+      ],
+      "removed": false,
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "prediction_sha256": "95e26f04919cb97d8ce2d6567e10b73be1a811821509715df9a3fe4936af5236",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/prior-fp-5.jpg",
+      "contact_sheet_sha256": "9dae7084af1212f2837a24d8b27e152bdc2a5185137d1b6240da3abb1473b65f",
+      "source_visually_reviewed": true,
+      "source_category": "real_pavilion_missing_in_v3",
+      "source_observation": "Numbered 4H001 pavilion; added in v6 and preserved in v7",
+      "decision": "real_pavilion_preserved"
+    }
+  ],
+  "remaining_cases": [
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-008",
+      "truth_index": 5,
+      "bounds_pixels": [
+        3360,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-011",
+      "truth_index": 7,
+      "bounds_pixels": [
+        2651,
+        943,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-012",
+      "truth_index": 8,
+      "bounds_pixels": [
+        2170,
+        1315,
+        20,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-044",
+      "truth_index": 37,
+      "bounds_pixels": [
+        2170,
+        1181,
+        30,
+        68
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-231",
+      "truth_index": 221,
+      "bounds_pixels": [
+        944,
+        1293,
+        245,
+        163
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-376",
+      "truth_index": 366,
+      "bounds_pixels": [
+        2651,
+        858,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-377",
+      "truth_index": 367,
+      "bounds_pixels": [
+        2651,
+        1248,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-378",
+      "truth_index": 368,
+      "bounds_pixels": [
+        2651,
+        1334,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "contact_sheet_sha256": "6d754cc9abc383ba8f948e5bf3deba8261d27d50ad3c2e0579fbecf3c4eca1d2",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-379",
+      "truth_index": 369,
+      "bounds_pixels": [
+        2104,
+        1191,
+        10,
+        172
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "51ee52b01f702f323809188971b80a29b134421adc8e62e8399b72095844ac55",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-416",
+      "truth_index": 401,
+      "bounds_pixels": [
+        3165,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-cleanup-errors-2026-12-08/ceatec-2025-fn-2.jpg",
+      "contact_sheet_sha256": "51ee52b01f702f323809188971b80a29b134421adc8e62e8399b72095844ac55",
+      "source_visually_reviewed": true,
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    }
+  ],
+  "source_contexts": [
+    {
+      "map_id": "ceatec-2025",
+      "source_crop": [
+        376,
+        2482,
+        794,
+        2738
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "contact_sheet": "outputs/ceatec-cleanup-review-2026-12-08/legend-context-1.jpg",
+      "contact_sheet_sha256": "c70aa3dfa1b9945e9ff1d735265705d685c246f728dda47970c329cdcc1901e9",
+      "source_visually_reviewed": true,
+      "decision": "emergency_exit_icon_in_three_row_bilingual_legend"
+    }
+  ]
+}

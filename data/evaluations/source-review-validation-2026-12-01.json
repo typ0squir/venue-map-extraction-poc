@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-01",
+  "split": "development",
+  "holdout_executed": false,
+  "external_evaluation_regression_tests": {
+    "command": "python -m unittest discover -s tests -p test_external_evaluation.py -v",
+    "passed": 8
+  },
+  "canonical_manifest_and_annotations_preserved": true,
+  "production_source_hashes_unchanged": true,
+  "five_stage_rescore_reproducible": true,
+  "validated_saved_reports": [
+    "data/evaluations/development-baseline-2026-11-30-full.json",
+    "data/evaluations/development-boundary-improvement-2026-11-30.json",
+    "data/evaluations/development-candidate-filter-2026-12-01.json",
+    "data/evaluations/development-recall-recovery-2026-12-01.json",
+    "data/evaluations/development-local-frames-2026-12-01.json"
+  ],
+  "negative_checks_rejected": [
+    "missing_review",
+    "duplicate_review",
+    "unknown_prediction_index",
+    "wrong_revision_parent"
+  ],
+  "case_coverage_and_totals_valid": true,
+  "viewer_cards_and_existing_images": 985,
+  "summary": {
+    "total_false_positives": 985,
+    "manually_reviewed": 539,
+    "confirmed_non_booth": 512,
+    "semantic_counts": {
+      "ambiguous_needs_review": 6,
+      "architecture_furniture_or_background": 140,
+      "booth_interior_artifact": 3,
+      "boundary_or_segmentation_artifact": 18,
+      "common_service_zone": 116,
+      "map_key_or_directory": 81,
+      "text_logo_or_symbol": 175
+    },
+    "automatic_only_counts": {
+      "boundary_mismatch": 267,
+      "contained_fragment": 179
+    },
+    "automatically_screened_only": 446,
+    "unresolved": 6
+  },
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "4174c9c60ccd84630564732ed995c68897069d737e2ac7766986492ff74a8c1c",
+    "src/venue_map_extraction/frames.py": "9add117222d5aca0fb4e59846c81a90b39bfb0df37b8968f368973b0a8a5c1ef",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "artifacts": {
+    "data/evaluations/development-local-frames-2026-12-01.json": "ff1c5d223aa682f25b20736fc62ec3ed83643e99cf6659ce6ccebec7920e740e",
+    "data/annotations/revisions/2026-12-01-source-review/index.json": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "data/evaluations/false-positive-review-decisions-2026-12-01.json": "184f5a3d0451b26b2d8da6f7c6e7898e2a718012b030173b32324f59cbb1a41a",
+    "data/evaluations/development-source-review-rescore-2026-12-01.json": "101d173f357173362684cabe1ecad920795bc51c55379fe7544f45324dc3b93e",
+    "data/evaluations/development-false-positive-review-2026-12-01.json": "decc10be404620c769c7955004e7f27f227923467ee4bc62bf7353cb0f98ab20",
+    "scripts/review_false_positives.py": "40e46be9de146717db3efd9615fc60e2a04ac51649667e82265469d970faa819",
+    "scripts/rescore_annotation_revision.py": "f19c1ab778fc3c2a1390947d5d0436a5f4421f9168199cb2c7e9ad03d228fbfb",
+    "scripts/finalize_false_positive_review.py": "25bdad7fefc19ae8bec0d27780b669987807cd3a2151d20932b997aad694342f"
+  }
+}

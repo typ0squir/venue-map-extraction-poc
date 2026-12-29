@@ -1,0 +1,4979 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "map_id": "foodweek-2025",
+  "report": "data/evaluations/development-foodweek-recovery-2026-12-04.json",
+  "report_sha256": "f2cbc5bf9cd5f28ee7ae4bb7abbf9e50e6289eb6bb7cc293954c586e22836574",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "e3e750ab1896d96e5ab31b81a41bd09546db3c5e79dd5b9b86fa1a854c196f66",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "input": "data/external/rendered/foodweek-2025-p02.png",
+  "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+  "annotation": "data/annotations/development/foodweek-2025.json",
+  "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+  "annotation_revision": "v3; Food Week unchanged from v1",
+  "prior_prediction_sha256": "7c21c04a126aa2a44c95a9f6ab46314c1c3d29d39626a46fef426ac0dc995f77",
+  "instrumented_outlines_equal_control": true,
+  "complete_extraction_equals_frozen_json": true,
+  "scope": "All omissions in the referenced report, earliest failed outline gate for nearest contour with bbox IoU >= 0.5; absent faces and final geometry are separate. Diagnostic geometry only, not semantic adjudication.",
+  "summary": {
+    "missing": 159,
+    "selected_outlines": 309,
+    "reasons": {
+      "repetition_or_size_gate": 77,
+      "selected_outline_blocked_or_mismatched": 7,
+      "no_matching_closed_contour": 35,
+      "not 0.015 <= float(core.mean()) <= 0.35": 15,
+      "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85": 4,
+      "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))": 21
+    },
+    "spatial_counts": {
+      "no_predicted_overlap": 146,
+      "partial_coverage": 11,
+      "split_candidates": 1,
+      "boundary_mismatch": 1
+    }
+  },
+  "cases": [
+    {
+      "truth_id": "region-040",
+      "bounds_pixels": [
+        825.931,
+        543.574,
+        91.668,
+        45.839000000000055
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          826,
+          543,
+          92,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9703370699848263,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-049",
+      "bounds_pixels": [
+        1120.283,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1120,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9119852083333354,
+      "selected_outline_bounds": [
+        1120,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.9363188611016732,
+      "peer_count": 11,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-053",
+      "bounds_pixels": [
+        825.931,
+        681.012,
+        91.668,
+        45.839000000000055
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          826,
+          681,
+          92,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9914156005481515,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-056",
+      "bounds_pixels": [
+        1051.415,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1051,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9119852083333354,
+      "selected_outline_bounds": [
+        1051,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.925841131582009,
+      "peer_count": 13,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-058",
+      "bounds_pixels": [
+        871.65,
+        442.651,
+        45.841999999999985,
+        68.75999999999999
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          871,
+          442,
+          47,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9580838662613979,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-064",
+      "bounds_pixels": [
+        848.743,
+        612.239,
+        68.74899999999991,
+        45.83899999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          848,
+          612,
+          70,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9754013897914742,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-073",
+      "bounds_pixels": [
+        1165.827,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1165,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9119852083333354,
+      "selected_outline_bounds": [
+        1165,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.8938551015831371,
+      "peer_count": 12,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-077",
+      "bounds_pixels": [
+        1188.639,
+        465.558,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1188,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9119852083333354,
+      "selected_outline_bounds": [
+        1188,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.9083178633032777,
+      "peer_count": 11,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-086",
+      "bounds_pixels": [
+        790.586,
+        843.512,
+        22.908000000000015,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-087",
+      "bounds_pixels": [
+        1063.284,
+        843.149,
+        22.9079999999999,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-088",
+      "bounds_pixels": [
+        1063.284,
+        866.068,
+        22.9079999999999,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-089",
+      "bounds_pixels": [
+        790.586,
+        866.432,
+        22.908000000000015,
+        22.904999999999973
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-090",
+      "bounds_pixels": [
+        790.586,
+        889.419,
+        22.908000000000015,
+        22.90700000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-095",
+      "bounds_pixels": [
+        1097.268,
+        465.558,
+        22.9079999999999,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1097,
+          465,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9369839755624624,
+      "selected_outline_bounds": [
+        1097,
+        465,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.8976487599065878,
+      "peer_count": 11,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-097",
+      "bounds_pixels": [
+        1028.48,
+        465.558,
+        22.922000000000025,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          1028,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9120647881944449,
+      "selected_outline_bounds": [
+        1028,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.9206463187894437,
+      "peer_count": 11,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-110",
+      "bounds_pixels": [
+        959.599,
+        465.571,
+        22.91999999999996,
+        45.839
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          959,
+          465,
+          24,
+          47
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9314094680851047,
+      "selected_outline_bounds": [
+        982,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.007423935563271732,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-112",
+      "bounds_pixels": [
+        790.587,
+        912.312,
+        22.92100000000005,
+        22.91999999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-113",
+      "bounds_pixels": [
+        1063.272,
+        889.001,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-115",
+      "bounds_pixels": [
+        790.573,
+        935.258,
+        22.908000000000015,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-116",
+      "bounds_pixels": [
+        1063.272,
+        911.894,
+        22.920000000000073,
+        22.92100000000005
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-135",
+      "bounds_pixels": [
+        884.087,
+        151.484,
+        22.91999999999996,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85",
+      "nearest_contour": {
+        "bounds": [
+          884,
+          151,
+          23,
+          24
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.9505718618705106,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-136",
+      "bounds_pixels": [
+        906.993,
+        151.484,
+        22.96199999999999,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          907,
+          151,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9523142796332911,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-137",
+      "bounds_pixels": [
+        998.715,
+        151.484,
+        22.91999999999996,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          998,
+          151,
+          24,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9115077083333311,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-138",
+      "bounds_pixels": [
+        952.875,
+        151.484,
+        45.84000000000003,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          953,
+          151,
+          46,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9460910250102004,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-139",
+      "bounds_pixels": [
+        929.955,
+        151.484,
+        22.91999999999996,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          930,
+          151,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9475016776415985,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-140",
+      "bounds_pixels": [
+        1021.649,
+        151.484,
+        206.255,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85",
+      "nearest_contour": {
+        "bounds": [
+          1021,
+          151,
+          207,
+          24
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.9510232055152974,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-160",
+      "bounds_pixels": [
+        249.165,
+        1063.843,
+        22.839000000000027,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          249,
+          1064,
+          23,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9758133438425203,
+      "selected_outline_bounds": [
+        272,
+        1064,
+        22,
+        22
+      ],
+      "selected_outline_bbox_iou": 8.735515473081617e-05,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-161",
+      "bounds_pixels": [
+        157.626,
+        1443.037,
+        22.918999999999983,
+        22.986999999999853
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          157,
+          1443,
+          24,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9524729773984523,
+      "selected_outline_bounds": [
+        157,
+        1466,
+        23,
+        45
+      ],
+      "selected_outline_bbox_iou": 0.00034392831977093246,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-169",
+      "bounds_pixels": [
+        409.782,
+        1293.216,
+        45.84100000000001,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          409,
+          1293,
+          47,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9606404718755933,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-170",
+      "bounds_pixels": [
+        294.993,
+        1063.843,
+        22.95999999999998,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          295,
+          1064,
+          23,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9806951655472103,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-172",
+      "bounds_pixels": [
+        409.863,
+        1178.576,
+        22.920000000000016,
+        45.85400000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          410,
+          1178,
+          23,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9608286386803597,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-173",
+      "bounds_pixels": [
+        432.742,
+        1178.589,
+        22.91999999999996,
+        45.8420000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          432,
+          1178,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.931470425531915,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-176",
+      "bounds_pixels": [
+        478.381,
+        1109.762,
+        22.920000000000016,
+        22.922000000000025
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          478,
+          1109,
+          24,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9121045833333348,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-184",
+      "bounds_pixels": [
+        501.302,
+        1109.762,
+        22.91999999999996,
+        45.8420000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          501,
+          1109,
+          24,
+          47
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.931470425531915,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-189",
+      "bounds_pixels": [
+        684.839,
+        1201.51,
+        22.91999999999996,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          685,
+          1201,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9387179314975099,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 7
+    },
+    {
+      "truth_id": "region-190",
+      "bounds_pixels": [
+        638.958,
+        1109.762,
+        22.920000000000073,
+        22.922000000000025
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.014267185473411154,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          639,
+          1109,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9483632318043932,
+      "selected_outline_bounds": [
+        616,
+        1132,
+        45,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.00975653386871372,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-192",
+      "bounds_pixels": [
+        710.278,
+        1338.638,
+        45.84100000000001,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          710,
+          1338,
+          46,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9468891474529954,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-193",
+      "bounds_pixels": [
+        684.839,
+        1109.762,
+        68.75999999999999,
+        45.8420000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          684,
+          1109,
+          70,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9580838662614001,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-194",
+      "bounds_pixels": [
+        684.839,
+        1224.43,
+        68.75999999999999,
+        22.94699999999989
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          684,
+          1224,
+          70,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.939187928571424,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-195",
+      "bounds_pixels": [
+        710.278,
+        1384.41,
+        137.50799999999992,
+        91.66599999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          710,
+          1384,
+          138,
+          92
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9911782690966864,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-199",
+      "bounds_pixels": [
+        756.092,
+        1338.638,
+        45.84000000000003,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          756,
+          1338,
+          46,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9516782608695687,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-200",
+      "bounds_pixels": [
+        825.229,
+        1292.812,
+        45.827999999999975,
+        68.74700000000007
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          825,
+          1292,
+          46,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.976023078714358,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-201",
+      "bounds_pixels": [
+        848.001,
+        1178.617,
+        137.49599999999998,
+        68.75900000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          848,
+          1178,
+          138,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9786840024844721,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-202",
+      "bounds_pixels": [
+        916.695,
+        1109.574,
+        22.920999999999935,
+        45.84199999999987
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          916,
+          1109,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9315110656028317,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-206",
+      "bounds_pixels": [
+        870.88,
+        1384.41,
+        114.59000000000003,
+        91.66599999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          871,
+          1384,
+          115,
+          92
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9891136217139065,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-210",
+      "bounds_pixels": [
+        272.341,
+        1384.869,
+        22.920000000000016,
+        22.986000000000104
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          272,
+          1385,
+          24,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9438454441612244,
+      "selected_outline_bounds": [
+        295,
+        1385,
+        23,
+        22
+      ],
+      "selected_outline_bbox_iou": 0.005590513193144304,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-214",
+      "bounds_pixels": [
+        409.782,
+        1430.237,
+        114.58800000000002,
+        45.83899999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          409,
+          1430,
+          116,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9811368495674295,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-224",
+      "bounds_pixels": [
+        363.834,
+        1109.762,
+        22.920000000000016,
+        22.922000000000025
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02171767028627838,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          364,
+          1109,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9383995091861831,
+      "selected_outline_bounds": [
+        364,
+        1132,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.014806298430901633,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-225",
+      "bounds_pixels": [
+        364.036,
+        1178.589,
+        22.906999999999982,
+        45.8420000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          364,
+          1178,
+          23,
+          47
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9714178482886231,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-226",
+      "bounds_pixels": [
+        570.385,
+        1293.19,
+        114.58799999999997,
+        68.75699999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          570,
+          1293,
+          115,
+          69
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9929082691871428,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-227",
+      "bounds_pixels": [
+        570.385,
+        1384.41,
+        114.58799999999997,
+        91.66599999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          570,
+          1384,
+          115,
+          92
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9911609837650851,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-229",
+      "bounds_pixels": [
+        341.102,
+        1361.948,
+        22.920000000000016,
+        22.921999999999798
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1362,
+          23,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9867763588040734,
+      "selected_outline_bounds": [
+        364,
+        1362,
+        22,
+        22
+      ],
+      "selected_outline_bbox_iou": 0.00047973599137186087,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-232",
+      "bounds_pixels": [
+        340.913,
+        1109.762,
+        22.920000000000016,
+        22.922000000000025
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02171767028627838,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1109,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9447355455593285,
+      "selected_outline_bounds": [
+        341,
+        1132,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.014806298430901633,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-233",
+      "bounds_pixels": [
+        341.102,
+        1201.51,
+        22.920000000000016,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1201,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9498970722831054,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-234",
+      "bounds_pixels": [
+        341.102,
+        1178.576,
+        22.920000000000016,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1178,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9498970722831054,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-235",
+      "bounds_pixels": [
+        341.102,
+        1224.456,
+        45.84000000000003,
+        22.922000000000025
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1224,
+          46,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9517613043478276,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-236",
+      "bounds_pixels": [
+        409.862,
+        1224.456,
+        45.84099999999995,
+        22.922000000000025
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          410,
+          1224,
+          46,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9462057011437842,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-241",
+      "bounds_pixels": [
+        203.621,
+        1293.216,
+        45.84,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          203,
+          1293,
+          47,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9606196361144828,
+      "selected_outline_bounds": [
+        203,
+        1316,
+        46,
+        22
+      ],
+      "selected_outline_bbox_iou": 0.0030010212745641956,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-259",
+      "bounds_pixels": [
+        317.979,
+        1109.762,
+        22.908000000000015,
+        22.922000000000025
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02171767028627838,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          318,
+          1109,
+          23,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9495629175631816,
+      "selected_outline_bounds": [
+        318,
+        1132,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.014810306779875087,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-260",
+      "bounds_pixels": [
+        500.964,
+        1063.87,
+        22.920000000000016,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85",
+      "nearest_contour": {
+        "bounds": [
+          501,
+          1064,
+          23,
+          23
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.9787978079669791,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-261",
+      "bounds_pixels": [
+        523.884,
+        1063.87,
+        22.920999999999935,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          524,
+          1064,
+          23,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9720922932394491,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-262",
+      "bounds_pixels": [
+        478.044,
+        1063.87,
+        22.920999999999992,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          478,
+          1064,
+          23,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9818920525411694,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-273",
+      "bounds_pixels": [
+        934.738,
+        1063.87,
+        45.827999999999975,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          934,
+          1064,
+          47,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9608233601449218,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-274",
+      "bounds_pixels": [
+        829.608,
+        1063.87,
+        91.68200000000002,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          829,
+          1064,
+          93,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9713715059778179,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-275",
+      "bounds_pixels": [
+        893.841,
+        1338.651,
+        45.83000000000004,
+        22.904999999999973
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          893,
+          1338,
+          47,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9306171542553189,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-276",
+      "bounds_pixels": [
+        939.616,
+        1338.651,
+        45.84000000000003,
+        22.904999999999973
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          939,
+          1338,
+          47,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9308202127659567,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-278",
+      "bounds_pixels": [
+        659.196,
+        1525.905,
+        45.827999999999975,
+        45.83899999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          659,
+          1526,
+          46,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9876531045831325,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-279",
+      "bounds_pixels": [
+        552.302,
+        1525.823,
+        91.668,
+        45.840999999999894
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          552,
+          1525,
+          92,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9718207187789062,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-280",
+      "bounds_pixels": [
+        720.263,
+        1525.905,
+        114.58799999999997,
+        45.83899999999994
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          720,
+          1526,
+          115,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9888372642681249,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-282",
+      "bounds_pixels": [
+        240.459,
+        1525.851,
+        45.827999999999975,
+        22.91899999999987
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          240,
+          1526,
+          47,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9592538555337506,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 16
+    },
+    {
+      "truth_id": "region-287",
+      "bounds_pixels": [
+        1214.51,
+        1155.469,
+        22.920000000000073,
+        45.82600000000002
+      ],
+      "spatial_class": "split_candidates",
+      "max_prediction_iou": 0.4676524953789279,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          1221,
+          1043,
+          46,
+          572
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.028295297004386172,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-288",
+      "bounds_pixels": [
+        1214.51,
+        1132.548,
+        22.920000000000073,
+        22.92100000000005
+      ],
+      "spatial_class": "boundary_mismatch",
+      "max_prediction_iou": 0.8402777777777778,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          1221,
+          1043,
+          46,
+          572
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.01423209569827101,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-304",
+      "bounds_pixels": [
+        616.05,
+        1201.537,
+        45.84100000000001,
+        45.840999999999894
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          616,
+          1201,
+          46,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9719691401480088,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-305",
+      "bounds_pixels": [
+        799.614,
+        1201.51,
+        22.908000000000015,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          799,
+          1201,
+          24,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9110304791666641,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-307",
+      "bounds_pixels": [
+        799.614,
+        1132.696,
+        22.908000000000015,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          799,
+          1132,
+          24,
+          24
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9115475000000034,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-308",
+      "bounds_pixels": [
+        641.639,
+        713.62,
+        22.91999999999996,
+        45.827
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          641,
+          713,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9311656382978707,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-309",
+      "bounds_pixels": [
+        1063.272,
+        934.815,
+        22.920000000000073,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-313",
+      "bounds_pixels": [
+        547.33,
+        1132.683,
+        68.74799999999993,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          547,
+          1132,
+          69,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9494076612074906,
+      "selected_outline_bounds": [
+        616,
+        1132,
+        45,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0006672098111128336,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-315",
+      "bounds_pixels": [
+        871.583,
+        311.869,
+        45.84000000000003,
+        22.91999999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          871,
+          312,
+          47,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9610330417603226,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-325",
+      "bounds_pixels": [
+        745.244,
+        768.972,
+        45.827999999999975,
+        45.84000000000003
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          745,
+          769,
+          46,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9884900560075007,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-326",
+      "bounds_pixels": [
+        699.405,
+        768.972,
+        45.827,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          699,
+          769,
+          47,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9693135093012581,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-331",
+      "bounds_pixels": [
+        959.638,
+        373.878,
+        45.841999999999985,
+        22.920000000000016
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02148997134670487,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          959,
+          374,
+          47,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9618193578111968,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-334",
+      "bounds_pixels": [
+        341.116,
+        1453.143,
+        45.84000000000003,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          1453,
+          46,
+          23
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9881852169025152,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-357",
+      "bounds_pixels": [
+        854.052,
+        879.461,
+        22.91999999999996,
+        22.91999999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-358",
+      "bounds_pixels": [
+        854.025,
+        902.395,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-359",
+      "bounds_pixels": [
+        876.972,
+        879.461,
+        22.92100000000005,
+        22.91999999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-360",
+      "bounds_pixels": [
+        977.008,
+        879.179,
+        22.91999999999996,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-361",
+      "bounds_pixels": [
+        976.993,
+        902.112,
+        45.82899999999995,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-362",
+      "bounds_pixels": [
+        999.928,
+        879.179,
+        22.91999999999996,
+        22.918999999999983
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-375",
+      "bounds_pixels": [
+        756.348,
+        379.187,
+        22.920000000000073,
+        17.610000000000014
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.025,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          756,
+          396,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.019001575652739414,
+      "selected_outline_bounds": [
+        756,
+        396,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.019740087959123485,
+      "peer_count": 3,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-376",
+      "bounds_pixels": [
+        733.428,
+        379.187,
+        22.932999999999993,
+        17.610000000000014
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.016129032258064516,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          711,
+          396,
+          46,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.012270366594549748,
+      "selected_outline_bounds": [
+        711,
+        396,
+        45,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.012661262112614965,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-377",
+      "bounds_pixels": [
+        710.898,
+        379.2,
+        22.528999999999996,
+        17.569999999999993
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.015613910574875798,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          711,
+          396,
+          46,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.01164790844283209,
+      "selected_outline_bounds": [
+        711,
+        396,
+        45,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.01221647462961263,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-378",
+      "bounds_pixels": [
+        687.979,
+        379.2,
+        22.91999999999996,
+        17.569999999999993
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.024498886414253896,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          688,
+          396,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.01881629885561492,
+      "selected_outline_bounds": [
+        688,
+        396,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.018996048732153478,
+      "peer_count": 6,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-379",
+      "bounds_pixels": [
+        642.151,
+        332.242,
+        17.571000000000026,
+        22.91999999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-380",
+      "bounds_pixels": [
+        642.151,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-381",
+      "bounds_pixels": [
+        642.151,
+        286.254,
+        17.571000000000026,
+        23.000999999999976
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-382",
+      "bounds_pixels": [
+        761.697,
+        309.255,
+        17.571000000000026,
+        22.987000000000023
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.02109181141439206,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-384",
+      "bounds_pixels": [
+        642.151,
+        263.213,
+        17.571000000000026,
+        23.040999999999997
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-385",
+      "bounds_pixels": [
+        642.151,
+        240.213,
+        17.571000000000026,
+        22.919999999999987
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-396",
+      "bounds_pixels": [
+        676.471,
+        768.972,
+        22.91999999999996,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          676,
+          769,
+          24,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9494118576924041,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-399",
+      "bounds_pixels": [
+        501.395,
+        1384.895,
+        22.908000000000015,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          501,
+          1385,
+          24,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9427146210388256,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-404",
+      "bounds_pixels": [
+        432.715,
+        1316.163,
+        22.920000000000016,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          432,
+          1316,
+          24,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9449752840915827,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-405",
+      "bounds_pixels": [
+        790.586,
+        820.619,
+        22.91999999999996,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-406",
+      "bounds_pixels": [
+        1063.246,
+        820.228,
+        22.919999999999845,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-407",
+      "bounds_pixels": [
+        876.959,
+        902.395,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-417",
+      "bounds_pixels": [
+        982.532,
+        465.571,
+        22.906999999999925,
+        22.906999999999982
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "selected_outline_blocked_or_mismatched",
+      "nearest_contour": {
+        "bounds": [
+          982,
+          465,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.910990710069441,
+      "selected_outline_bounds": [
+        982,
+        465,
+        23,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.9165852147705341,
+      "peer_count": 10,
+      "component_size": 137
+    },
+    {
+      "truth_id": "region-439",
+      "bounds_pixels": [
+        1401.35,
+        281.508,
+        22.922000000000025,
+        68.75900000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1401,
+          286,
+          24,
+          65
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.8858440323358128,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-481",
+      "bounds_pixels": [
+        1854.522,
+        1393.635,
+        22.853000000000065,
+        22.919000000000096
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          1854,
+          1393,
+          24,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9093192829861176,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-514",
+      "bounds_pixels": [
+        2496.518,
+        1210.754,
+        22.922000000000025,
+        45.830000000000155
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2496,
+          1210,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9313078546099333,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-518",
+      "bounds_pixels": [
+        2496.518,
+        1508.58,
+        22.922000000000025,
+        45.830000000000155
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2496,
+          1508,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9313078546099333,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-536",
+      "bounds_pixels": [
+        2152.526,
+        1286.742,
+        45.86799999999994,
+        45.85200000000009
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2152,
+          1286,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9520776532367594,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-539",
+      "bounds_pixels": [
+        2221.382,
+        1393.635,
+        45.86799999999994,
+        45.85200000000009
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2221,
+          1393,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9520776532367594,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-540",
+      "bounds_pixels": [
+        2221.382,
+        1370.714,
+        45.86799999999994,
+        22.92100000000005
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2221,
+          1370,
+          47,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9320393865248234,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-542",
+      "bounds_pixels": [
+        2309.129,
+        1393.635,
+        91.71300000000019,
+        45.85200000000009
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1393,
+          92,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9725310999074968,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-543",
+      "bounds_pixels": [
+        2309.127,
+        1370.714,
+        91.71500000000015,
+        22.92100000000005
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1370,
+          92,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9520831136775401,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-544",
+      "bounds_pixels": [
+        2309.129,
+        1485.772,
+        91.71300000000019,
+        68.75700000000006
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1485,
+          92,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9791786864906863,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-545",
+      "bounds_pixels": [
+        2309.128,
+        1462.851,
+        68.79399999999987,
+        22.921999999999798
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1463,
+          69,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9808392310929369,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-546",
+      "bounds_pixels": [
+        2377.922,
+        1462.851,
+        22.920000000000073,
+        22.921999999999798
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2378,
+          1463,
+          23,
+          23
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.973772493001737,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 8
+    },
+    {
+      "truth_id": "region-547",
+      "bounds_pixels": [
+        2152.526,
+        1462.851,
+        114.72400000000016,
+        91.67799999999988
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2152,
+          1463,
+          116,
+          92
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9823632496648517,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-548",
+      "bounds_pixels": [
+        2221.382,
+        1171.671,
+        45.866999999999734,
+        68.77399999999989
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2221,
+          1171,
+          47,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9588015373860113,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 4
+    },
+    {
+      "truth_id": "region-549",
+      "bounds_pixels": [
+        2309.128,
+        1194.591,
+        68.78800000000001,
+        45.85400000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1194,
+          69,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.972619473327167,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-550",
+      "bounds_pixels": [
+        2309.128,
+        1171.671,
+        68.78800000000001,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1171,
+          69,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9520657971014431,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-551",
+      "bounds_pixels": [
+        2404.865,
+        1194.591,
+        45.86700000000019,
+        45.85400000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2404,
+          1194,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9520984237211457,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-552",
+      "bounds_pixels": [
+        2450.732,
+        1217.538,
+        22.920000000000073,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2450,
+          1217,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.911507708333333,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-553",
+      "bounds_pixels": [
+        2450.732,
+        1194.591,
+        22.920000000000073,
+        22.947000000000116
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2450,
+          1194,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9130993750000075,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-554",
+      "bounds_pixels": [
+        2404.864,
+        1171.671,
+        68.78800000000001,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2404,
+          1171,
+          70,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.938464857142851,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-555",
+      "bounds_pixels": [
+        2309.128,
+        1263.823,
+        68.78800000000001,
+        68.77299999999991
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2309,
+          1263,
+          69,
+          70
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9794528207039326,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-557",
+      "bounds_pixels": [
+        2404.864,
+        1286.742,
+        68.78800000000001,
+        45.85200000000009
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2404,
+          1286,
+          70,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9586830930091207,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-558",
+      "bounds_pixels": [
+        2450.732,
+        1263.823,
+        22.920000000000073,
+        22.91899999999987
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2450,
+          1263,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9119852083333311,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-559",
+      "bounds_pixels": [
+        2152.526,
+        1194.591,
+        22.947000000000116,
+        45.85400000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2152,
+          1194,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9328118244680907,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-560",
+      "bounds_pixels": [
+        2175.473,
+        1194.591,
+        22.920000000000073,
+        45.85400000000004
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2175,
+          1194,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9317142553191526,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-561",
+      "bounds_pixels": [
+        2152.526,
+        1171.671,
+        45.86700000000019,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2152,
+          1171,
+          47,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9319784042553166,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 7
+    },
+    {
+      "truth_id": "region-562",
+      "bounds_pixels": [
+        2083.401,
+        1217.538,
+        45.86799999999994,
+        22.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2083,
+          1217,
+          47,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.931470102836875,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 7
+    },
+    {
+      "truth_id": "region-563",
+      "bounds_pixels": [
+        2083.402,
+        1171.671,
+        22.947000000000116,
+        45.86699999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2083,
+          1171,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9330762845744721,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-564",
+      "bounds_pixels": [
+        2106.349,
+        1171.671,
+        22.919999999999618,
+        45.86699999999996
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2106,
+          1171,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9319784042553025,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-575",
+      "bounds_pixels": [
+        2083.402,
+        1439.81,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2083,
+          1439,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9120250000000057,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-576",
+      "bounds_pixels": [
+        2106.403,
+        1439.81,
+        22.920000000000073,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2106,
+          1439,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9120250000000057,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-578",
+      "bounds_pixels": [
+        2014.748,
+        1508.57,
+        114.57499999999982,
+        45.840000000000146
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2014,
+          1508,
+          116,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9633378576669126,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-585",
+      "bounds_pixels": [
+        1945.987,
+        1531.49,
+        22.92099999999982,
+        22.920000000000073
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85",
+      "nearest_contour": {
+        "bounds": [
+          1946,
+          1531,
+          23,
+          24
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.9506668465695602,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-589",
+      "bounds_pixels": [
+        1831.615,
+        1370.835,
+        68.68100000000004,
+        22.799999999999955
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))",
+      "nearest_contour": {
+        "bounds": [
+          1831,
+          1371,
+          70,
+          23
+        ],
+        "failed": "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))"
+      },
+      "contour_bbox_iou": 0.9588376008271462,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-592",
+      "bounds_pixels": [
+        2496.518,
+        1164.934,
+        22.922000000000025,
+        45.819999999999936
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2496,
+          1165,
+          24,
+          46
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9486757083851596,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-597",
+      "bounds_pixels": [
+        1694.041,
+        1370.714,
+        91.80200000000013,
+        45.65100000000007
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1694,
+          1370,
+          92,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.969207470397783,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-598",
+      "bounds_pixels": [
+        1785.843,
+        1370.714,
+        22.852999999999838,
+        45.65100000000007
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1785,
+          1370,
+          24,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9248779281914841,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-599",
+      "bounds_pixels": [
+        1739.976,
+        1508.57,
+        22.94699999999989,
+        22.90800000000013
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1740,
+          1508,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9503579434882955,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 14
+    },
+    {
+      "truth_id": "region-603",
+      "bounds_pixels": [
+        1739.975,
+        1531.462,
+        68.721,
+        22.759000000000015
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1740,
+          1531,
+          69,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9437894151072082,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-604",
+      "bounds_pixels": [
+        1762.923,
+        1508.57,
+        45.77299999999991,
+        22.90800000000013
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1763,
+          1508,
+          46,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.946679442920078,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-616",
+      "bounds_pixels": [
+        2014.748,
+        1370.714,
+        114.57400000000007,
+        45.65100000000007
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2014,
+          1370,
+          116,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9593576071166565,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 2
+    },
+    {
+      "truth_id": "region-619",
+      "bounds_pixels": [
+        2174.921,
+        1056.709,
+        23.188000000000102,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2175,
+          1056,
+          23,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9476029291349077,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 1,
+      "component_size": 6
+    },
+    {
+      "truth_id": "region-620",
+      "bounds_pixels": [
+        2083.24,
+        1056.709,
+        68.76000000000022,
+        22.919999999999845
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2083,
+          1056,
+          69,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9516782608695618,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 0,
+      "component_size": 1
+    },
+    {
+      "truth_id": "region-626",
+      "bounds_pixels": [
+        2083.468,
+        1125.522,
+        45.82900000000018,
+        22.86500000000001
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          2083,
+          1125,
+          47,
+          24
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.9289717065602879,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "region-628",
+      "bounds_pixels": [
+        2427.784,
+        1370.714,
+        45.76299999999992,
+        45.78500000000008
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2427,
+          1370,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9485101652331372,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-631",
+      "bounds_pixels": [
+        2427.784,
+        1439.81,
+        45.76299999999992,
+        45.78600000000006
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2427,
+          1439,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.948530881846989,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-632",
+      "bounds_pixels": [
+        2427.784,
+        1508.624,
+        45.76299999999992,
+        45.78399999999988
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          2427,
+          1508,
+          47,
+          47
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9484894486192806,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": 2,
+      "component_size": 3
+    },
+    {
+      "truth_id": "region-645",
+      "bounds_pixels": [
+        1808.715,
+        1263.823,
+        22.947000000000116,
+        22.91899999999987
+      ],
+      "spatial_class": "partial_coverage",
+      "max_prediction_iou": 0.004901960784313725,
+      "outline_stage_reason": "repetition_or_size_gate",
+      "nearest_contour": {
+        "bounds": [
+          1808,
+          1263,
+          24,
+          24
+        ],
+        "failed": null
+      },
+      "contour_bbox_iou": 0.9130595364583327,
+      "selected_outline_bounds": [
+        1763,
+        1286,
+        91,
+        46
+      ],
+      "selected_outline_bbox_iou": 0.0036266352613023257,
+      "peer_count": 1,
+      "component_size": 14
+    },
+    {
+      "truth_id": "L009",
+      "bounds_pixels": [
+        1487.736,
+        712.215,
+        44.89799999999991,
+        50.743999999999915
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "L008",
+      "bounds_pixels": [
+        1474.693,
+        693.297,
+        31.90800000000013,
+        31.906999999999925
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "L007",
+      "bounds_pixels": [
+        1461.514,
+        674.285,
+        31.896000000000186,
+        31.89300000000003
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "L006",
+      "bounds_pixels": [
+        1448.403,
+        655.434,
+        31.895999999999958,
+        31.89300000000003
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "no_matching_closed_contour",
+      "nearest_contour": {
+        "bounds": [
+          341,
+          3891,
+          3,
+          4
+        ],
+        "failed": "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85"
+      },
+      "contour_bbox_iou": 0.0,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    },
+    {
+      "truth_id": "B4001-House-of-Sauce",
+      "bounds_pixels": [
+        959.637,
+        681.011,
+        114.59000000000015,
+        45.839000000000055
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_prediction_iou": 0.0,
+      "outline_stage_reason": "not 0.015 <= float(core.mean()) <= 0.35",
+      "nearest_contour": {
+        "bounds": [
+          960,
+          682,
+          113,
+          44
+        ],
+        "failed": "not 0.015 <= float(core.mean()) <= 0.35"
+      },
+      "contour_bbox_iou": 0.946562436384391,
+      "selected_outline_bounds": [
+        803,
+        151,
+        22,
+        23
+      ],
+      "selected_outline_bbox_iou": 0.0,
+      "peer_count": null,
+      "component_size": 0
+    }
+  ]
+}

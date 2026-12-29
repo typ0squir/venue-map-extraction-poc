@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "0b69781dc21ff3514f542d9fb99dce88f836a94d749216d75fe800d5467e3cf2",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "artifacts": {
+    "data/annotations/revisions/2026-12-03-pending-review/index.json": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+    "data/evaluations/pending-source-review-2026-12-03.json": "de8eb1090e93da0dfc1b1cd30d1acaf21767020753e5eb7bdf7ad0efadd265b8",
+    "data/evaluations/development-source-review-rescore-2026-12-03.json": "7aadd8bcd8aecc1dd30f037fc8e23a782bf4cd846f21277fae50a0dbf61b089c",
+    "data/evaluations/development-remaining-errors-2026-12-03.json": "a0202be4ad137d58c64a216ed800fbfed067f9012973bd8d485123dfe20c31ac",
+    "data/evaluations/development-remaining-stage-trace-2026-12-03.json": "dd67fbb20e8fa8c3e1bdd69a5e67d7f9b35c18577c9a99a75da7d4ce69b620c2",
+    "data/evaluations/development-remaining-visual-review-2026-12-03.json": "7902cd11e383c5a86136e6452a0a13a19e9c11e9f3b142760e20a0dbcd2806f5",
+    "scripts/analyze_remaining_errors.py": "088c6c486287b4eac8d5b8f337ba78d3ac13ee655daadea7a2ba1d5a6bcb336c",
+    "scripts/experiments/remaining_error_trace.py": "ee910ff661cf8cb54d1e8d3731cd98e572c85a7c7208df617908652d56003aa2",
+    "outputs/source-review-2026-12-03/evaluation-tests.txt": "3464fcf865ff017ecc668c91e33403645ff49ef2e8b3365acd80032d3ea601a6",
+    "outputs/source-review-2026-12-03/korea-directory.png": "09bdbc4bff458aa4e14098ac01d933bcd159d50d3afa00f73ab4ea7102ebd6f0",
+    "outputs/source-review-2026-12-03/foodweek-paths.json": "e3b84f0f02b30d6be87a83cacec4692b2743c63f7e535c04e6df9c6eea6e2cff",
+    "outputs/source-review-2026-12-03/kpet-paths.json": "5a8fe6dc2c624796337fb4e5810497912b9f248857dd0371caaea11157707936",
+    "outputs/source-review-2026-12-03/megazoo-paths.json": "5c697ef865ea97c736485ccbaadb9d83ad98d8447a7e63b3b325d7e56421a2c6",
+    "outputs/source-review-2026-12-03/kpet-pdf-B08.png": "b667853373dce6aa696e9aacdd5b25117cbff42b6d32c9cc6f0ea39ea9e7d500",
+    "outputs/source-review-2026-12-03/kpet-setec-2025-revision.png": "1bb4e4ad00030cedb2391df768a5474b0f82df163208fb812fcfad52cce2d08d",
+    "outputs/source-review-2026-12-03/megazoo-2025-revision.png": "2f88dce1ae25cdc69f869db2bca39f88122c5428a625d746926176ee9b6b949d"
+  },
+  "prior_validation_sha256": "9fa5735e13dbaef043015956fb7e35a2834bb31005ad55b7d57dd69720b55a44",
+  "prior_artifacts_and_source_hashes_unchanged": true,
+  "adjudication": {
+    "reviewed": 6,
+    "resolved": 5,
+    "unresolved": 1,
+    "confirmed_non_booth": 3,
+    "booth_fragment_with_corrected_reference": 1,
+    "restored_missing_reference": 1
+  },
+  "remaining_fp_groups": {
+    "non_booth": 429,
+    "geometry": 238,
+    "unresolved": 1
+  },
+  "geometry_tests_passed": 8,
+  "rescored_saved_stages": 9,
+  "trace_maps": 2,
+  "trace_final_predictions_equal_frozen": true,
+  "before_v2": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3282,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2688,
+          "fp": 594,
+          "fn": 2489,
+          "macro_f1": 0.4613331978244375,
+          "micro_f1": 0.6355361153800686,
+          "precision": 0.8190127970749543,
+          "recall": 0.5192196252655978
+        },
+        "0.85": {
+          "tp": 2613,
+          "fp": 669,
+          "fn": 2564,
+          "macro_f1": 0.4400389524339954,
+          "micro_f1": 0.6178035228750444,
+          "precision": 0.7961608775137111,
+          "recall": 0.5047324705427854
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3252,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2658,
+          "fp": 594,
+          "fn": 2489,
+          "macro_f1": 0.4427584805080388,
+          "micro_f1": 0.632932491963329,
+          "precision": 0.8173431734317343,
+          "recall": 0.5164173304837769
+        },
+        "0.85": {
+          "tp": 2583,
+          "fp": 669,
+          "fn": 2564,
+          "macro_f1": 0.42072995079378833,
+          "micro_f1": 0.6150732230027384,
+          "precision": 0.794280442804428,
+          "recall": 0.5018457353798329
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3282,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2689,
+          "fp": 593,
+          "fn": 2489,
+          "macro_f1": 0.46136152719702916,
+          "micro_f1": 0.6356973995271867,
+          "precision": 0.8193174893357709,
+          "recall": 0.5193124758594052
+        },
+        "0.85": {
+          "tp": 2614,
+          "fp": 668,
+          "fn": 2564,
+          "macro_f1": 0.4400676845938751,
+          "micro_f1": 0.6179669030732861,
+          "precision": 0.7964655697745278,
+          "recall": 0.5048281189648512
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3252,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2659,
+          "fp": 593,
+          "fn": 2489,
+          "macro_f1": 0.4427877867555474,
+          "micro_f1": 0.633095238095238,
+          "precision": 0.817650676506765,
+          "recall": 0.5165112665112666
+        },
+        "0.85": {
+          "tp": 2584,
+          "fp": 668,
+          "fn": 2564,
+          "macro_f1": 0.4207596737178018,
+          "micro_f1": 0.6152380952380953,
+          "precision": 0.7945879458794588,
+          "recall": 0.5019425019425019
+        }
+      }
+    }
+  },
+  "revised_annotation_validation": {
+    "ai-summit-seoul-2025": {
+      "booths": 72,
+      "overlap_pixels": 0,
+      "bounds_ids_and_image_hash_valid": true
+    },
+    "kpet-setec-2025": {
+      "booths": 191,
+      "overlap_pixels": 0,
+      "bounds_ids_and_image_hash_valid": true
+    },
+    "megazoo-2025": {
+      "booths": 597,
+      "overlap_pixels": 0,
+      "bounds_ids_and_image_hash_valid": true
+    }
+  },
+  "fn_spatial_counts": {
+    "extraction_failed": 969,
+    "boundary_mismatch": 62,
+    "no_predicted_overlap": 1449,
+    "split_candidates": 41,
+    "partial_coverage": 43
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 446,
+    "boundary_mismatch": 75,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "visual_review_counts": {
+    "klibf-2025": {
+      "boundary_or_text_notch": 6,
+      "boundary_and_secondary_fragment": 1,
+      "internal_unit_divider_split": 1
+    },
+    "kpet-setec-2025": {
+      "boundary_or_text_notch": 6,
+      "candidate_removed_after_text_filter": 5,
+      "candidate_removed_as_text": 11,
+      "text_fragment_partial_booth": 2
+    }
+  },
+  "notes": "No production/evaluator changes. Full30 saved predictions rescored in nine stages; current FP/FN census balances exactly. Two read-only extraction traces reproduce saved JSON exactly. The new TP is a reference correction. Food Week one case remains unresolved and in FP; scores remain provisional pending independent source review."
+}

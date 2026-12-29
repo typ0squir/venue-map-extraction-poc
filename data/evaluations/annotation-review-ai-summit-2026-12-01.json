@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "status": "source_re_review_completed_independent_adjudication_pending",
+  "split": "development",
+  "map_id": "ai-summit-seoul-2025",
+  "input": "data/external/rendered/ai-summit-seoul-2025-p01.png",
+  "input_sha256": "7d50355375945729c0a9ea78a2d6deefcd53f1597fdc47403a382af355b511c8",
+  "annotation_path": "data/annotations/development/ai-summit-seoul-2025.json",
+  "annotation_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6",
+  "truth_ids": [
+    "C200",
+    "D200"
+  ],
+  "crop_pixels": [
+    1069,
+    3115,
+    1375,
+    3293
+  ],
+  "observations": [
+    "The rendered input shows one dark-blue outer frame spanning the two reference polygons, with a thin white internal divider and D200 / 베슬에이아이 lettering across the area.",
+    "The frozen reference stores two separate polygons with labels C200 and D200.",
+    "The new local-frame rule combines both polygons into one prediction. Both are counted as missed at IoU 0.85 in the fixed-protocol report."
+  ],
+  "question": "Should this reference count the rental cells separately or the shared labeled footprint as one booth? Check the source and apply a consistent unit definition.",
+  "decision": "Versioned source revision: join source paths 36/37 as one D200; restore actual B202 from excluded path 21; correct seven lower-row IDs; keep 72 booths. See source evidence and equal-reference rescoring.",
+  "annotation_modified": false,
+  "scoring_exemption": false,
+  "required_followup": [
+    "Independent adjudication of the source-grounded v2 correction and other ambiguous annotation cases. Original reference/reports are preserved; all five saved stages have been rescored with the same v2."
+  ],
+  "related_report": "data/evaluations/development-local-frames-2026-12-01.json",
+  "canonical_annotation_modified": false,
+  "versioned_revision_created": true,
+  "revision_index": "data/annotations/revisions/2026-12-01-source-review/index.json",
+  "source_review": "data/evaluations/ai-summit-source-review-2026-12-01.json",
+  "rescore_report": "data/evaluations/development-source-review-rescore-2026-12-01.json",
+  "independent_review_completed": false,
+  "source_review_note": "The thin seam previously described as an internal divider is not a stroked booth boundary: both PDF fill paths have open strokes on the common edge."
+}

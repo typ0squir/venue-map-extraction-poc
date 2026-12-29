@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-01",
+  "map_id": "ai-summit-seoul-2025",
+  "source_path": "data/external/raw/ai-summit-seoul-2025.pdf",
+  "source_sha256": "dba61ad06bcb47534d6fbc49b96fc1c162dac238e8f34994c1db418a7d63d424",
+  "page": 1,
+  "page_size": [
+    0.0,
+    0.0,
+    6838.9599609375,
+    7887.2099609375
+  ],
+  "render_matches_pinned": true,
+  "pdf_text_words": 0,
+  "pdf_text_note": "Text is outlined vector artwork; labels were read visually, not inferred from empty text extraction.",
+  "source_paths": [
+    {
+      "index": 21,
+      "rect": [
+        3465.077880859375,
+        5938.7919921875,
+        3717.39794921875,
+        6191.10986328125
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            3465.077880859375,
+            5938.7919921875,
+            3717.39794921875,
+            6191.10986328125
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 28,
+      "rect": [
+        3717.546875,
+        6191.1123046875,
+        3969.864990234375,
+        6443.43212890625
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            3717.546875,
+            6191.1123046875,
+            3969.864990234375,
+            6443.43212890625
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 29,
+      "rect": [
+        3717.101806640625,
+        5938.7919921875,
+        3969.4208984375,
+        6191.10986328125
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            3717.101806640625,
+            5938.7919921875,
+            3969.4208984375,
+            6191.10986328125
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 30,
+      "rect": [
+        3465.077880859375,
+        6191.1123046875,
+        3717.39794921875,
+        6443.43212890625
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            3465.077880859375,
+            6191.1123046875,
+            3717.39794921875,
+            6443.43212890625
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 31,
+      "rect": [
+        2915.34521484375,
+        6191.1123046875,
+        3167.51611328125,
+        6443.43212890625
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            2915.34521484375,
+            6191.1123046875,
+            3167.51611328125,
+            6443.43212890625
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 34,
+      "rect": [
+        2662.72900390625,
+        5938.7919921875,
+        2915.048095703125,
+        6191.10986328125
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            2662.72900390625,
+            5938.7919921875,
+            2915.048095703125,
+            6191.10986328125
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 35,
+      "rect": [
+        2410.260986328125,
+        5938.64404296875,
+        2662.5810546875,
+        6190.9638671875
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            2410.260986328125,
+            5938.64404296875,
+            2662.5810546875,
+            6190.9638671875
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 36,
+      "rect": [
+        2410.70556640625,
+        6191.1103515625,
+        2663.025634765625,
+        6443.2822265625
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "l",
+          [
+            2410.70556640625,
+            6443.2822265625
+          ],
+          [
+            2663.025634765625,
+            6443.2822265625
+          ]
+        ],
+        [
+          "l",
+          [
+            2663.025634765625,
+            6443.2822265625
+          ],
+          [
+            2663.025634765625,
+            6191.1103515625
+          ]
+        ],
+        [
+          "l",
+          [
+            2663.025634765625,
+            6191.1103515625
+          ],
+          [
+            2410.70556640625,
+            6191.1103515625
+          ]
+        ]
+      ]
+    },
+    {
+      "index": 37,
+      "rect": [
+        2158.23876953125,
+        6191.1103515625,
+        2410.40966796875,
+        6443.283203125
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "l",
+          [
+            2410.40966796875,
+            6191.1103515625
+          ],
+          [
+            2158.23876953125,
+            6191.1103515625
+          ]
+        ],
+        [
+          "l",
+          [
+            2158.23876953125,
+            6191.1103515625
+          ],
+          [
+            2158.23876953125,
+            6443.283203125
+          ]
+        ],
+        [
+          "l",
+          [
+            2158.23876953125,
+            6443.283203125
+          ],
+          [
+            2410.40966796875,
+            6443.283203125
+          ]
+        ]
+      ]
+    },
+    {
+      "index": 38,
+      "rect": [
+        2158.238037109375,
+        5938.64404296875,
+        2410.55810546875,
+        6190.9638671875
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            2158.238037109375,
+            5938.64404296875,
+            2410.55810546875,
+            6190.9638671875
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "index": 96,
+      "rect": [
+        2157.64453125,
+        3163.572509765625,
+        2663.025634765625,
+        3416.337646484375
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "l",
+          [
+            2410.70556640625,
+            3415.892578125
+          ],
+          [
+            2663.025634765625,
+            3415.892578125
+          ]
+        ],
+        [
+          "l",
+          [
+            2663.025634765625,
+            3415.892578125
+          ],
+          [
+            2663.025634765625,
+            3163.572509765625
+          ]
+        ],
+        [
+          "l",
+          [
+            2663.025634765625,
+            3163.572509765625
+          ],
+          [
+            2157.64453125,
+            3164.0185546875
+          ]
+        ],
+        [
+          "l",
+          [
+            2157.64453125,
+            3164.0185546875
+          ],
+          [
+            2157.64453125,
+            3416.337646484375
+          ]
+        ],
+        [
+          "l",
+          [
+            2157.64453125,
+            3416.337646484375
+          ],
+          [
+            2409.815673828125,
+            3416.337646484375
+          ]
+        ]
+      ]
+    },
+    {
+      "index": 99,
+      "rect": [
+        2663.174072265625,
+        3163.72119140625,
+        3167.51611328125,
+        3416.041015625
+      ],
+      "type": "fs",
+      "closePath": false,
+      "stroke_width": 8.899999618530273,
+      "items": [
+        [
+          "re",
+          [
+            2663.174072265625,
+            3163.72119140625,
+            3167.51611328125,
+            3416.041015625
+          ],
+          1
+        ]
+      ]
+    }
+  ],
+  "decision": "D200 is one displayed booth; C200 is the separate footprint at path 31; B202 at path 21 is an exhibitor booth, not event-zone D600.",
+  "changes": [
+    {
+      "kind": "correct_label",
+      "source_path_index": 28,
+      "old_id": "B203",
+      "new_id": "B200",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 29,
+      "old_id": "B202",
+      "new_id": "B201",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 30,
+      "old_id": "B201",
+      "new_id": "B203",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 31,
+      "old_id": "B200",
+      "new_id": "C200",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 34,
+      "old_id": "D202",
+      "new_id": "C202",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 35,
+      "old_id": "C202",
+      "new_id": "D201",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "correct_label",
+      "source_path_index": 38,
+      "old_id": "D201",
+      "new_id": "D202",
+      "reason": "Visible booth number and exhibitor list checked against the full source render."
+    },
+    {
+      "kind": "join_source_paths",
+      "old_ids": [
+        "D200",
+        "C200"
+      ],
+      "new_id": "D200",
+      "source_path_indices": [
+        36,
+        37
+      ],
+      "reason": "The two fill paths have open strokes on their common edge; only the outer boundary is drawn. One D200 / 베슬에이아이 label spans the footprint. The thin seam is a fill-path/raster seam, not a drawn booth boundary."
+    },
+    {
+      "kind": "restore_excluded_booth",
+      "old_id": "D600",
+      "new_id": "B202",
+      "source_path_index": 21,
+      "reason": "The source visibly labels this footprint B202 / (주)데이터메이커. D600 is the separate event zone at source path 96."
+    },
+    {
+      "kind": "shared_edge_subpixel_reconciliation",
+      "truth_ids": [
+        "B202",
+        "B201"
+      ],
+      "before": [
+        1885.616,
+        1885.466
+      ],
+      "after": 1885.541,
+      "reason": "Same less-than-0.6-pixel shared-midpoint policy as the frozen reference; no prediction used."
+    }
+  ],
+  "annotation_before": {
+    "path": "data/annotations/development/ai-summit-seoul-2025.json",
+    "sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6",
+    "booths": 72
+  },
+  "annotation_after": {
+    "path": "data/annotations/revisions/2026-12-01-source-review/ai-summit-seoul-2025.json",
+    "sha256": "c048d62988cd003b7589d656b0f1ef15351555e6e0201b05aa7521eacdd55f0c",
+    "booths": 72
+  },
+  "independent_review_completed": false
+}

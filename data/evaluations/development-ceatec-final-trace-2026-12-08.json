@@ -1,0 +1,2114 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "0d84ac7",
+  "prior_trace": "data/evaluations/development-ceatec-residual-trace-2026-12-08.json",
+  "prior_trace_sha256": "01b919b9d141f6f328ef64307e40d052ecd4e51889d825b3780eac21aaf16f27",
+  "reference_review": "data/evaluations/ceatec-nonbooth-review-2026-12-08.json",
+  "reference_review_sha256": "f717477c83ddccae16d51462b431cab88d55eccf1b4e288fcb0be0a0fa1023c8",
+  "comparison": "data/evaluations/development-ceatec-final-comparison-2026-12-08.json",
+  "comparison_sha256": "b21e364108013bab18e1f0aee594ce49dfb90e1240e451a09960f849b472f421",
+  "errors": "data/evaluations/development-ceatec-final-errors-2026-12-08.json",
+  "errors_sha256": "5960aa4950573a0915668027a8c209200143d244bde6013d2a4c748d94c91812",
+  "input": "data/external/rendered/ceatec-2025-p01.png",
+  "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+  "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+  "neighbor_stage_input": "outputs/ceatec-final-ablation-2026-12-08/ceatec-2025/neighbor-input.json",
+  "neighbor_stage_input_sha256": "ac59850d62c5bc4ef9e6222dcc5b3f9be9f54a41ab0442d074adc84e75ef8270",
+  "observed_algorithm": "src/venue_map_extraction/cad_neighbor_frames.py",
+  "observed_algorithm_sha256": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+  "observations_do_not_change_candidates": true,
+  "protocol": "Captured actual stage input; source-only proposals. Reference IDs/geometry used only for posthoc error attribution. Ten reviewed nonbooths remain in primary v3 scoring.",
+  "summary": {
+    "before_missing": 28,
+    "actual_booths": 18,
+    "reviewed_nonbooths": 10,
+    "recovered": 17,
+    "after_missing": 11,
+    "groups": {
+      "caption_row": {
+        "before": 1,
+        "recovered": 1,
+        "remaining": 0
+      },
+      "interior_partition": {
+        "before": 3,
+        "recovered": 3,
+        "remaining": 0
+      },
+      "no_matching_proposal": {
+        "before": 9,
+        "recovered": 8,
+        "remaining": 1
+      },
+      "occupancy_after_edge_expansion": {
+        "before": 1,
+        "recovered": 1,
+        "remaining": 0
+      },
+      "reviewed_nonexhibition_reference": {
+        "before": 10,
+        "recovered": 0,
+        "remaining": 10
+      },
+      "source_edges": {
+        "before": 1,
+        "recovered": 1,
+        "remaining": 0
+      },
+      "trapezoid": {
+        "before": 3,
+        "recovered": 3,
+        "remaining": 0
+      }
+    },
+    "remaining_spatial_classes": {
+      "no_predicted_overlap": 9,
+      "partial_coverage": 2
+    },
+    "proposal_count": 436,
+    "trapezoid_count": 3,
+    "proposal_reasons": {
+      "source_edges": 168,
+      "accepted": 436,
+      "caption_row": 62,
+      "interior_partition": 7,
+      "source_corners": 46,
+      "diagonal_partition": 1
+    },
+    "clipped_source_edges": 1
+  },
+  "cases": [
+    {
+      "truth_id": "region-005",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        663.999,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 442,
+        "truth_id": "region-005",
+        "iou": 1.0
+      },
+      "stage_addition": {
+        "candidateIndex": 444,
+        "boundsPixels": [
+          664,
+          1344,
+          19,
+          19
+        ],
+        "peerCount": 74,
+        "sourceEvidence": {
+          "bounds": [
+            664,
+            1344,
+            20,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            644.9992500000001,
+            1343.0004999999999,
+            17.998749999999973,
+            18.99974999999995
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.95,
+            0.85
+          ],
+          "output_bounds": [
+            664,
+            1344,
+            19,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 442
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          664,
+          1344,
+          20,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          644.9992500000001,
+          1343.0004999999999,
+          17.998749999999973,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.95,
+          0.85
+        ],
+        "output_bounds": [
+          664,
+          1344,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8762557771911316,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-008",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        3360.92,
+        734.343,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          3362,
+          735,
+          29,
+          29
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          3361.99925,
+          763.00075,
+          26.999500000000353,
+          28.000499999999988
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.861732330998076,
+      "current_candidate_stage": "caption_row",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-008",
+        "truth_index": 5,
+        "bounds_pixels": [
+          3360,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-011",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        943.797,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-011",
+        "truth_index": 7,
+        "bounds_pixels": [
+          2651,
+          943,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-012",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1315.102,
+        19.041000000000167,
+        28.561999999999898
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-012",
+        "truth_index": 8,
+        "bounds_pixels": [
+          2170,
+          1315,
+          20,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-044",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2170.892,
+        1181.813,
+        28.56100000000015,
+        66.644
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-044",
+        "truth_index": 37,
+        "bounds_pixels": [
+          2170,
+          1181,
+          30,
+          68
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-161",
+      "category": "interior_partition",
+      "baseline_gate": "interior_partition",
+      "reference_bounds": [
+        2727.826,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 454,
+        "truth_id": "region-161",
+        "iou": 1.0
+      },
+      "stage_addition": {
+        "candidateIndex": 456,
+        "boundsPixels": [
+          2728,
+          1306,
+          28,
+          28
+        ],
+        "peerCount": 59,
+        "boundaryEvidence": "occupied_source_edge_interior",
+        "originalBoundsPixels": [
+          2728,
+          1306,
+          29,
+          28
+        ],
+        "sourceEvidence": {
+          "bounds": [
+            2728,
+            1306,
+            30,
+            29
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            2756.0009999999997,
+            1305.001,
+            28.000500000000102,
+            28.000500000000102
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.7931034482758621,
+            1.0
+          ],
+          "output_bounds": [
+            2728,
+            1306,
+            29,
+            28
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 454
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          2728,
+          1306,
+          30,
+          29
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          2756.0009999999997,
+          1305.001,
+          28.000500000000102,
+          28.000500000000102
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0
+        ],
+        "output_bounds": [
+          2728,
+          1306,
+          29,
+          28
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9007780545516653,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-178",
+      "category": "interior_partition",
+      "baseline_gate": "interior_partition",
+      "reference_bounds": [
+        3075.314,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 453,
+        "truth_id": "region-178",
+        "iou": 0.8688915375446961
+      },
+      "stage_addition": {
+        "candidateIndex": 455,
+        "boundsPixels": [
+          3075,
+          1305,
+          27,
+          28
+        ],
+        "peerCount": 61,
+        "sourceEvidence": {
+          "bounds": [
+            3075,
+            1305,
+            28,
+            29
+          ],
+          "proposal": "small_source_contour",
+          "seed": null,
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.9655172413793104,
+            1.0
+          ],
+          "output_bounds": [
+            3075,
+            1305,
+            27,
+            28
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 453
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          3075,
+          1305,
+          28,
+          29
+        ],
+        "proposal": "small_source_contour",
+        "seed": null,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "output_bounds": [
+          3075,
+          1305,
+          27,
+          28
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9356494019710299,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-206",
+      "category": "occupancy_after_edge_expansion",
+      "baseline_gate": "accepted",
+      "reference_bounds": [
+        2727.826,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 452,
+        "truth_id": "region-206",
+        "iou": 0.9655172413793104
+      },
+      "stage_addition": {
+        "candidateIndex": 454,
+        "boundsPixels": [
+          2728,
+          858,
+          28,
+          28
+        ],
+        "peerCount": 52,
+        "sourceEvidence": {
+          "bounds": [
+            2728,
+            858,
+            29,
+            29
+          ],
+          "proposal": "small_source_contour",
+          "seed": null,
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.7586206896551724,
+            1.0
+          ],
+          "output_bounds": [
+            2728,
+            858,
+            28,
+            28
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 452
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          2728,
+          858,
+          29,
+          29
+        ],
+        "proposal": "small_source_contour",
+        "seed": null,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7586206896551724,
+          1.0
+        ],
+        "output_bounds": [
+          2728,
+          858,
+          28,
+          28
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9583804806041137,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-225",
+      "category": "interior_partition",
+      "baseline_gate": "interior_partition",
+      "reference_bounds": [
+        3289.519,
+        972.359,
+        28.5600000000004,
+        28.562000000000012
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 450,
+        "truth_id": "region-225",
+        "iou": 0.9655172413793104
+      },
+      "stage_addition": {
+        "candidateIndex": 452,
+        "boundsPixels": [
+          3290,
+          973,
+          28,
+          28
+        ],
+        "peerCount": 55,
+        "sourceEvidence": {
+          "bounds": [
+            3290,
+            973,
+            29,
+            29
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            3317.99925,
+            970.9997500000001,
+            28.000500000000102,
+            28.000500000000102
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.9310344827586207,
+            1.0
+          ],
+          "output_bounds": [
+            3290,
+            973,
+            28,
+            28
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 450
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          3288,
+          972,
+          30,
+          29
+        ],
+        "proposal": "small_source_contour",
+        "seed": null,
+        "source_edge_support": [
+          0.9666666666666667,
+          0.9666666666666667,
+          1.0,
+          1.0
+        ],
+        "output_bounds": [
+          3288,
+          972,
+          29,
+          28
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9326091776055987,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-231",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "detail_size",
+      "reference_bounds": [
+        944.876,
+        1293.204,
+        244.00299999999993,
+        161.8510000000001
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          912,
+          1420,
+          39,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          911.9994999999999,
+          1439.00025,
+          37.99950000000001,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          0.9743589743589743,
+          0.9743589743589743,
+          1.0,
+          0.8
+        ],
+        "output_bounds": [
+          912,
+          1420,
+          38,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.003050587025381612,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-231",
+        "truth_index": 221,
+        "bounds_pixels": [
+          944,
+          1293,
+          245,
+          163
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.04144823066841415,
+        "union_prediction_coverage": 0.04144823066841415,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 18,
+            "iou": 0.04144823066841415,
+            "truth_fraction": 0.04144823066841415,
+            "prediction_fraction": 1.0,
+            "substantial_truth_count": 0
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-289",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        492.635,
+        1343.664,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 441,
+        "truth_id": "region-289",
+        "iou": 1.0
+      },
+      "stage_addition": {
+        "candidateIndex": 443,
+        "boundsPixels": [
+          493,
+          1344,
+          38,
+          19
+        ],
+        "peerCount": 67,
+        "sourceEvidence": {
+          "bounds": [
+            493,
+            1344,
+            39,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            493.00125,
+            1324.999,
+            37.00125000000003,
+            17.998749999999973
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.95,
+            0.95
+          ],
+          "output_bounds": [
+            493,
+            1344,
+            38,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 441
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          493,
+          1344,
+          39,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          493.00125,
+          1324.999,
+          37.00125000000003,
+          17.998749999999973
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.95,
+          0.95
+        ],
+        "output_bounds": [
+          493,
+          1344,
+          38,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8822634978720502,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-291",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        549.756,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 443,
+        "truth_id": "region-291",
+        "iou": 1.0
+      },
+      "stage_addition": {
+        "candidateIndex": 445,
+        "boundsPixels": [
+          550,
+          1344,
+          19,
+          19
+        ],
+        "peerCount": 67,
+        "sourceEvidence": {
+          "bounds": [
+            550,
+            1344,
+            20,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            531.0000075,
+            1343.9999875,
+            18.99999749999995,
+            18.999997499999836
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.95,
+            0.95
+          ],
+          "output_bounds": [
+            550,
+            1344,
+            19,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 443
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          550,
+          1344,
+          20,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          531.0000075,
+          1343.9999875,
+          18.99999749999995,
+          18.999997499999836
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.95,
+          0.95
+        ],
+        "output_bounds": [
+          550,
+          1344,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8555488330598944,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-300",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        721.12,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 446,
+        "truth_id": "region-300",
+        "iou": 0.95
+      },
+      "stage_addition": {
+        "candidateIndex": 448,
+        "boundsPixels": [
+          721,
+          1268,
+          19,
+          19
+        ],
+        "peerCount": 95,
+        "sourceEvidence": {
+          "bounds": [
+            721,
+            1268,
+            20,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            740.00075,
+            1266.99875,
+            18.99974999999995,
+            18.99974999999995
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.9,
+            0.95
+          ],
+          "output_bounds": [
+            721,
+            1268,
+            19,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 446
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          721,
+          1268,
+          20,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          740.00075,
+          1266.99875,
+          18.99974999999995,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9,
+          0.95
+        ],
+        "output_bounds": [
+          721,
+          1268,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8619485946931923,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-304",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        721.12,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 444,
+        "truth_id": "region-304",
+        "iou": 1.0
+      },
+      "stage_addition": {
+        "candidateIndex": 446,
+        "boundsPixels": [
+          721,
+          1344,
+          19,
+          19
+        ],
+        "peerCount": 77,
+        "sourceEvidence": {
+          "bounds": [
+            721,
+            1344,
+            20,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            740.0000075,
+            1343.9999875,
+            18.999997500000063,
+            18.999997499999836
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.75,
+            0.95
+          ],
+          "output_bounds": [
+            721,
+            1344,
+            19,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 444
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          721,
+          1344,
+          20,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          740.0000075,
+          1343.9999875,
+          18.999997500000063,
+          18.999997499999836
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.75,
+          0.95
+        ],
+        "output_bounds": [
+          721,
+          1344,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8763421344386366,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-311",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        759.201,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 447,
+        "truth_id": "region-311",
+        "iou": 0.9047619047619048
+      },
+      "stage_addition": {
+        "candidateIndex": 449,
+        "boundsPixels": [
+          759,
+          1268,
+          20,
+          19
+        ],
+        "peerCount": 98,
+        "sourceEvidence": {
+          "bounds": [
+            759,
+            1268,
+            21,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            740.00075,
+            1266.99875,
+            18.99974999999995,
+            18.99974999999995
+          ],
+          "source_edge_support": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.95,
+            0.8
+          ],
+          "output_bounds": [
+            759,
+            1268,
+            20,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 447
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          759,
+          1268,
+          21,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          740.00075,
+          1266.99875,
+          18.99974999999995,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          0.9523809523809523,
+          0.9523809523809523,
+          0.95,
+          0.8
+        ],
+        "output_bounds": [
+          759,
+          1268,
+          20,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8218149391030884,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-313",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        759.201,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 445,
+        "truth_id": "region-313",
+        "iou": 0.95
+      },
+      "stage_addition": {
+        "candidateIndex": 447,
+        "boundsPixels": [
+          759,
+          1344,
+          20,
+          19
+        ],
+        "peerCount": 80,
+        "sourceEvidence": {
+          "bounds": [
+            759,
+            1344,
+            21,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            740.0000075,
+            1343.9999875,
+            18.999997500000063,
+            18.999997499999836
+          ],
+          "source_edge_support": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.95,
+            0.75
+          ],
+          "output_bounds": [
+            759,
+            1344,
+            20,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 445
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          759,
+          1344,
+          21,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          740.0000075,
+          1343.9999875,
+          18.999997500000063,
+          18.999997499999836
+        ],
+        "source_edge_support": [
+          0.9523809523809523,
+          0.9523809523809523,
+          0.95,
+          0.75
+        ],
+        "output_bounds": [
+          759,
+          1344,
+          20,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8352376599634317,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-317",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        816.322,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          817,
+          1325,
+          20,
+          18
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          834.9995,
+          1324.999,
+          18.99974999999995,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          1.0,
+          0.85,
+          0.9444444444444444,
+          1.0
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.8431437429222958,
+      "current_candidate_stage": "source_corners",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-317",
+        "truth_index": 307,
+        "bounds_pixels": [
+          816,
+          1324,
+          20,
+          20
+        ],
+        "spatial_class": "partial_coverage",
+        "max_iou": 0.05405405405405406,
+        "union_prediction_coverage": 0.10526315789473684,
+        "overlapping_predictions": [
+          {
+            "prediction_index": 451,
+            "iou": 0.05405405405405406,
+            "truth_fraction": 0.10526315789473684,
+            "prediction_fraction": 0.1,
+            "substantial_truth_count": 1
+          }
+        ],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-318",
+      "category": "source_edges",
+      "baseline_gate": "source_edges",
+      "reference_bounds": [
+        816.322,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 451,
+        "truth_id": "region-318",
+        "iou": 0.8571428571428571
+      },
+      "stage_addition": {
+        "candidateIndex": 453,
+        "boundsPixels": [
+          816,
+          1342,
+          19,
+          20
+        ],
+        "peerCount": 65,
+        "sourceEvidence": {
+          "bounds": [
+            816,
+            1342,
+            20,
+            21
+          ],
+          "proposal": "small_source_contour",
+          "seed": null,
+          "source_edge_support": [
+            0.85,
+            1.0,
+            0.9523809523809523,
+            1.0
+          ],
+          "output_bounds": [
+            816,
+            1342,
+            19,
+            20
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 451
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          816,
+          1342,
+          20,
+          21
+        ],
+        "proposal": "small_source_contour",
+        "seed": null,
+        "source_edge_support": [
+          0.85,
+          1.0,
+          0.9523809523809523,
+          1.0
+        ],
+        "output_bounds": [
+          816,
+          1342,
+          19,
+          20
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8632373357142854,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-322",
+      "category": "no_matching_proposal",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        835.363,
+        1343.664,
+        38.080999999999904,
+        19.04099999999994
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 448,
+        "truth_id": "region-322",
+        "iou": 0.9487179487179487
+      },
+      "stage_addition": {
+        "candidateIndex": 450,
+        "boundsPixels": [
+          836,
+          1344,
+          38,
+          19
+        ],
+        "peerCount": 67,
+        "sourceEvidence": {
+          "bounds": [
+            836,
+            1344,
+            39,
+            20
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            834.9995,
+            1324.999,
+            39.00049999999999,
+            18.99974999999995
+          ],
+          "source_edge_support": [
+            0.9743589743589743,
+            0.9743589743589743,
+            0.95,
+            0.85
+          ],
+          "output_bounds": [
+            836,
+            1344,
+            38,
+            19
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 448
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          836,
+          1344,
+          39,
+          20
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          834.9995,
+          1324.999,
+          39.00049999999999,
+          18.99974999999995
+        ],
+        "source_edge_support": [
+          0.9743589743589743,
+          0.9743589743589743,
+          0.95,
+          0.85
+        ],
+        "output_bounds": [
+          836,
+          1344,
+          38,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.8703629357417623,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-376",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        858.111,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-376",
+        "truth_index": 366,
+        "bounds_pixels": [
+          2651,
+          858,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-377",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        1248.457,
+        19.039999999999964,
+        57.123999999999796
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-377",
+        "truth_index": 367,
+        "bounds_pixels": [
+          2651,
+          1248,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg"
+      }
+    },
+    {
+      "truth_id": "region-378",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2651.664,
+        1334.143,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-378",
+        "truth_index": 368,
+        "bounds_pixels": [
+          2651,
+          1334,
+          20,
+          58
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-379",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        2104.251,
+        1191.334,
+        9.519999999999982,
+        171.37099999999987
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "no_matching_proposal",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-379",
+        "truth_index": 369,
+        "bounds_pixels": [
+          2104,
+          1191,
+          10,
+          172
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-386",
+      "category": "trapezoid",
+      "baseline_gate": "detail_size",
+      "reference_bounds": [
+        1154.286,
+        1400.788,
+        163.711,
+        85.68499999999995
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 456,
+        "truth_id": "region-386",
+        "iou": 0.9568899805200305
+      },
+      "stage_addition": {
+        "candidateIndex": 458,
+        "polygonPixels": [
+          [
+            1156.5,
+            1483.5
+          ],
+          [
+            1204.5,
+            1401.5
+          ],
+          [
+            1317.5,
+            1402.5
+          ],
+          [
+            1316.5,
+            1485.5
+          ]
+        ],
+        "sourceEvidence": "convex_source_trapezoid_with_caption",
+        "finalPredictionIndex": 456
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-387",
+      "category": "trapezoid",
+      "baseline_gate": "source_edges",
+      "reference_bounds": [
+        1220.244,
+        1315.102,
+        119.67800000000011,
+        57.124000000000024
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 455,
+        "truth_id": "region-387",
+        "iou": 0.9464376806665533
+      },
+      "stage_addition": {
+        "candidateIndex": 457,
+        "polygonPixels": [
+          [
+            1221.5,
+            1370.5
+          ],
+          [
+            1254.5,
+            1315.5
+          ],
+          [
+            1339.5,
+            1316.5
+          ],
+          [
+            1338.5,
+            1371.5
+          ]
+        ],
+        "sourceEvidence": "convex_source_trapezoid_with_caption",
+        "finalPredictionIndex": 455
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          1309,
+          1343,
+          32,
+          31
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          1340.00125,
+          1343.99875,
+          28.998749999999973,
+          28.998749999999973
+        ],
+        "source_edge_support": [
+          0.15625,
+          1.0,
+          0.16129032258064516,
+          0.967741935483871
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.13050653180066357,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-388",
+      "category": "trapezoid",
+      "baseline_gate": "detail_size",
+      "reference_bounds": [
+        1269.712,
+        1210.375,
+        189.22399999999993,
+        76.16499999999996
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 457,
+        "truth_id": "region-388",
+        "iou": 0.9493169823036324
+      },
+      "stage_addition": {
+        "candidateIndex": 459,
+        "polygonPixels": [
+          [
+            1271.5,
+            1284.5
+          ],
+          [
+            1314.5,
+            1210.5
+          ],
+          [
+            1458.5,
+            1211.5
+          ],
+          [
+            1457.5,
+            1285.5
+          ]
+        ],
+        "sourceEvidence": "convex_source_trapezoid_with_caption",
+        "finalPredictionIndex": 457
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          297,
+          834,
+          21,
+          35
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          275.25075000000004,
+          833.2495,
+          20.49849999999998,
+          34.49874999999997
+        ],
+        "source_edge_support": [
+          0.14285714285714285,
+          0.047619047619047616,
+          1.0,
+          0.42857142857142855
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    },
+    {
+      "truth_id": "region-416",
+      "category": "reviewed_nonexhibition_reference",
+      "baseline_gate": "no_matching_proposal",
+      "reference_bounds": [
+        3165.755,
+        734.343,
+        28.560999999999694,
+        28.562000000000012
+      ],
+      "source_decision": "reviewed_nonexhibition_reference",
+      "recovered": false,
+      "matched_prediction": null,
+      "stage_addition": null,
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          3166,
+          734,
+          29,
+          29
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          3165.00025,
+          705.0005000000001,
+          28.000500000000102,
+          28.000499999999988
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9537308904697579,
+      "current_candidate_stage": "caption_row",
+      "remaining_error": {
+        "map_id": "ceatec-2025",
+        "truth_id": "region-416",
+        "truth_index": 401,
+        "bounds_pixels": [
+          3165,
+          734,
+          30,
+          29
+        ],
+        "spatial_class": "no_predicted_overlap",
+        "max_iou": 0.0,
+        "union_prediction_coverage": 0.0,
+        "overlapping_predictions": [],
+        "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg"
+      }
+    },
+    {
+      "truth_id": "region-425",
+      "category": "caption_row",
+      "baseline_gate": "caption_row",
+      "reference_bounds": [
+        1104.235,
+        1221.8,
+        28.560000000000173,
+        23.80100000000016
+      ],
+      "source_decision": "numbered_exhibition_booth",
+      "recovered": true,
+      "matched_prediction": {
+        "prediction": 449,
+        "truth_id": "region-425",
+        "iou": 0.8956884561891516
+      },
+      "stage_addition": {
+        "candidateIndex": 451,
+        "boundsPixels": [
+          1105,
+          1223,
+          29,
+          23
+        ],
+        "peerCount": 27,
+        "sourceEvidence": {
+          "bounds": [
+            1105,
+            1223,
+            30,
+            24
+          ],
+          "proposal": "neighbor",
+          "seed": [
+            1105.0,
+            1198.9995000000001,
+            28.998749999999745,
+            23.999249999999847
+          ],
+          "source_edge_support": [
+            1.0,
+            1.0,
+            0.9583333333333334,
+            0.9583333333333334
+          ],
+          "output_bounds": [
+            1105,
+            1223,
+            29,
+            23
+          ],
+          "reason": "accepted"
+        },
+        "finalPredictionIndex": 449
+      },
+      "nearest_rectangular_proposal": {
+        "bounds": [
+          1105,
+          1223,
+          30,
+          24
+        ],
+        "proposal": "neighbor",
+        "seed": [
+          1105.0,
+          1198.9995000000001,
+          28.998749999999745,
+          23.999249999999847
+        ],
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9583333333333334,
+          0.9583333333333334
+        ],
+        "output_bounds": [
+          1105,
+          1223,
+          29,
+          23
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.814186010111584,
+      "current_candidate_stage": "added",
+      "remaining_error": null
+    }
+  ]
+}

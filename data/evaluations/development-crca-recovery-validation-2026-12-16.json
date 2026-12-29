@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-16",
+  "split": "development",
+  "holdout_executed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+    "src/venue_map_extraction/document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+    "src/venue_map_extraction/drawing_clutter.py": "7f5a2406f709ba3599f77d0170087b97dd7c5e3c198af564a663e9bc8e083838",
+    "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+    "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+    "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+    "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "0a2720f2ce71db97feca83c802633aea32d35c9665f3085d10b924190c771bed",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/open_partitions.py": "2ec63e14579f502b0eaadb5c6a028cc816f812f76cd93fd323260399bddd791c",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+    "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+  },
+  "python_tests": 397,
+  "node_tests": 6,
+  "runs": [
+    {
+      "raw": "development-crca-recovery-attempt1-2026-12-16.json",
+      "preserved_booths": 4694,
+      "verified_maps": 30,
+      "other_maps_all_metrics_identical": 28,
+      "other_maps_complete_json_identical": 27,
+      "max_seconds": 90.044,
+      "lost_truth": {
+        "0.5": 276,
+        "0.85": 276
+      },
+      "added_overlap_pixels": 0,
+      "status": {
+        "succeeded": 28,
+        "extraction_failed": 1,
+        "timeout": 1
+      }
+    },
+    {
+      "raw": "development-crca-recovery-attempt2-2026-12-16.json",
+      "preserved_booths": 4694,
+      "verified_maps": 30,
+      "other_maps_all_metrics_identical": 28,
+      "other_maps_complete_json_identical": 27,
+      "max_seconds": 90.043,
+      "lost_truth": {
+        "0.5": 276,
+        "0.85": 276
+      },
+      "added_overlap_pixels": 0,
+      "status": {
+        "succeeded": 28,
+        "extraction_failed": 1,
+        "timeout": 1
+      }
+    },
+    {
+      "raw": "development-crca-recovery-2026-12-16.json",
+      "preserved_booths": 4970,
+      "verified_maps": 30,
+      "other_maps_all_metrics_identical": 29,
+      "other_maps_complete_json_identical": 28,
+      "max_seconds": 77.811,
+      "lost_truth": {
+        "0.5": 0,
+        "0.85": 0
+      },
+      "added_overlap_pixels": 0,
+      "status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      }
+    }
+  ],
+  "variants_checked": 2,
+  "prior_fn_reviewed": 124,
+  "separate_world_dental_probes": [
+    {
+      "report": {
+        "path": "outputs/crca-work-2026-12-16/world-dental-threads4/report.json",
+        "sha256": "1c11a6e29a2e0a1b71ea956214fec537ea3402c4c1d18c1c04bc1e5cabe471d2"
+      },
+      "source_hashes": {
+        "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "src/venue_map_extraction/document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "src/venue_map_extraction/extractor.py": "55eb7cce099925a5277877464fa79c60ba7520c498570d1a27dee6327a6faf05",
+        "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "src/venue_map_extraction/open_partitions.py": "2ec63e14579f502b0eaadb5c6a028cc816f812f76cd93fd323260399bddd791c",
+        "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "execution": {
+        "workers": 1,
+        "opencv_threads": 22,
+        "opencv_thread_environment": "4"
+      },
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction_sha256": null,
+      "elapsed_seconds": 90.042,
+      "status": "timeout",
+      "complete_json_identical": null
+    },
+    {
+      "report": {
+        "path": "outputs/crca-work-2026-12-16/world-dental-fast-bins/report.json",
+        "sha256": "e9005cf6c368f199f11e19b6840ad78fb299db6b8c5a3985b1859ea4f19f39a4"
+      },
+      "source_hashes": {
+        "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+        "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+        "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+        "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+        "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+        "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+        "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+        "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+        "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+        "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+        "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+        "src/venue_map_extraction/document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+        "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+        "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+        "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+        "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+        "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+        "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+        "src/venue_map_extraction/extractor.py": "27aaa35dd5c1b6f28c620b6e81ac4109a3d46d1f6a5fc146485e59b83ae4739b",
+        "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+        "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+        "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+        "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+        "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+        "src/venue_map_extraction/open_partitions.py": "2ec63e14579f502b0eaadb5c6a028cc816f812f76cd93fd323260399bddd791c",
+        "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+        "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+        "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+        "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+        "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+        "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+        "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+        "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+      },
+      "execution": {
+        "workers": 1,
+        "opencv_threads": 22,
+        "opencv_thread_environment": null
+      },
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prediction_sha256": "f57b871d76a7e5abd3a088b3022722eb856e589ea7aa1a9fa43595a52a459fa6",
+      "elapsed_seconds": 87.348,
+      "status": "succeeded",
+      "complete_json_identical": true
+    }
+  ],
+  "prior_fp_reviewed": 26,
+  "artifacts": [
+    {
+      "path": "data/evaluations/development-runtime-2026-12-14.json",
+      "sha256": "b8bcebbbc715f497a47dffc79946631ec6ba334d896e57189822de24a4dd9eed"
+    },
+    {
+      "path": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+      "sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1"
+    },
+    {
+      "path": "data/models/japan_PP-OCRv4_rec_mobile.onnx",
+      "sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-diagnosis-2026-12-16.json",
+      "sha256": "4bea670c63aa56a3e22d3a36865a93ddffdbe73b668701a0465f0cb43198be9c"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-errors-2026-12-16.json",
+      "sha256": "f9b328d4290565e8267e74fcfd9abdbcf10cb3764d3b4e8e8e2a59b905ad3cae"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-attempt1-2026-12-16.json",
+      "sha256": "6ae8297bc8cdd8ae6bf766f8873ed79dd4271734c1ffc7268e1b844bfa740dd0"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-attempt1-comparison-2026-12-16.json",
+      "sha256": "1a6db8b6701a4626a45eadcc9764c18d0c69d286573be37793aaa29cef1b8803"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-attempt2-2026-12-16.json",
+      "sha256": "c9130449407b76cdc50a45502d53e23d4ffa0608073d9c819c325714e071261a"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-attempt2-comparison-2026-12-16.json",
+      "sha256": "17933f3f9f23bbd468ac20aca501b921b5fee540b2c1776a05eb9757452e57b5"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-2026-12-16.json",
+      "sha256": "00c80eb9cc0fa4c5f00bdd1594f208bc2792865267c16c78163c6c9893e14d47"
+    },
+    {
+      "path": "data/evaluations/development-crca-recovery-comparison-2026-12-16.json",
+      "sha256": "80d764c7bf91eae03588b951270c238d03b061c72d1292f60950db304e7562ac"
+    },
+    {
+      "path": "outputs/crca-work-2026-12-16/python-tests.log",
+      "sha256": "cd9052119c416f3584d0d01fcfff9dd93e3217750e53c15e05f1c3942f1927c2"
+    },
+    {
+      "path": "outputs/crca-work-2026-12-16/node-tests.log",
+      "sha256": "aa10fabcc8f64bd6fe68b5faf0768212c1badd6e7994876842dfb9995e2b3d94"
+    }
+  ]
+}

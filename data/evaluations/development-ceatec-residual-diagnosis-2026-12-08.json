@@ -1,0 +1,5779 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "4d3e104",
+  "baseline_report": "data/evaluations/development-ceatec-narrow-2026-12-07.json",
+  "baseline_report_sha256": "5e7289e6b4b221faceb89d79db39de2ea65ac0aaf7545540b5a9c4d948148cbb",
+  "baseline_errors": "data/evaluations/development-ceatec-narrow-errors-2026-12-07.json",
+  "baseline_errors_sha256": "234c820dfade33b63d7c4111a7aa37bcbc05a15484a19cd58fec9946071820af",
+  "baseline_prediction_sha256": "bbc27e724d5779239bb7715b7a5d2325fa0eee7c57a08f036ed5c0e1cead05af",
+  "input": "data/external/rendered/ceatec-2025-p01.png",
+  "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+  "annotation": "data/annotations/development/ceatec-2025.json",
+  "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+  "annotation_revision": "v3 unchanged",
+  "observed_source_hashes": {
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0"
+  },
+  "observations_do_not_change_candidates": true,
+  "all_sources_reviewed": true,
+  "protocol": "All 104 frozen omissions. Nearest source-generated proposal bbox IoU > 0.8 identifies gates. Reference-review flags are manual source observations and do not change v3 scoring or runtime behavior.",
+  "summary": {
+    "target_count": 104,
+    "baseline_gates": {
+      "no_matching_proposal": 28,
+      "white_surface": 19,
+      "accepted": 3,
+      "source_corners": 4,
+      "short_tick_stems": 1,
+      "caption_row": 30,
+      "old_neighbors": 19
+    },
+    "categories": {
+      "no_matching_proposal": 10,
+      "reference_review_gray_structure": 9,
+      "white_surface": 19,
+      "occupancy_after_accepted_candidate": 3,
+      "source_corners": 4,
+      "short_tick_stems": 1,
+      "caption_row": 30,
+      "reference_review_stage": 1,
+      "old_neighbors": 19,
+      "shallow_booth_below_12": 5,
+      "nonrectangular_booth": 3
+    }
+  },
+  "cases": [
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-005",
+      "truth_index": 4,
+      "bounds_pixels": [
+        663,
+        1343,
+        21,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        663.999,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1045,
+          76,
+          401
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5570612941330884,
+        "source_edge_support": [
+          0.9473684210526315,
+          0.9473684210526315,
+          0.4488778054862843,
+          0.4488778054862843
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.011895306880872172,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-008",
+      "truth_index": 5,
+      "bounds_pixels": [
+        3360,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        3360.92,
+        734.343,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2339,
+          584,
+          1323,
+          871
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.8130974293021201,
+        "source_edge_support": [
+          0.08087679516250945,
+          0.5865457294028723,
+          0.4661308840413318,
+          0.3340987370838117
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0007079197436852062,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-011",
+      "truth_index": 7,
+      "bounds_pixels": [
+        2651,
+        943,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2651.664,
+        943.797,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "strong": false,
+        "line_length": 9,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5474128428809876,
+        "source_edge_support": [
+          0.8141592920353983,
+          0.5132743362831859,
+          0.30604982206405695,
+          0.6886120996441281
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.01102978780316597,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-012",
+      "truth_index": 8,
+      "bounds_pixels": [
+        2170,
+        1315,
+        20,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2170.892,
+        1315.102,
+        19.041000000000167,
+        28.561999999999898
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2182,
+          1224,
+          158,
+          128
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5480617088607594,
+        "source_edge_support": [
+          0.8607594936708861,
+          0.4430379746835443,
+          0.875,
+          0.4296875
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.011030592677330912,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-035",
+      "truth_index": 29,
+      "bounds_pixels": [
+        2137,
+        805,
+        30,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2137.572,
+        805.748,
+        28.559999999999945,
+        28.561999999999898
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2137,
+          805,
+          29,
+          30
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9310344827586207,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            30,
+            30
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9292609783077609,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-044",
+      "truth_index": 37,
+      "bounds_pixels": [
+        2170,
+        1181,
+        30,
+        68
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2170.892,
+        1181.813,
+        28.56100000000015,
+        66.644
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2182,
+          1224,
+          158,
+          128
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5480617088607594,
+        "source_edge_support": [
+          0.8607594936708861,
+          0.4430379746835443,
+          0.875,
+          0.4296875
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.019669897894705995,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-135",
+      "truth_index": 125,
+      "bounds_pixels": [
+        2565,
+        943,
+        30,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2565.982,
+        943.797,
+        28.559999999999945,
+        57.124000000000024
+      ],
+      "baseline_gate": "accepted",
+      "category": "occupancy_after_accepted_candidate",
+      "nearest_proposal": {
+        "bounds": [
+          2566,
+          943,
+          29,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9470868014268727,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7758620689655172
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            58,
+            58
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "output_bounds": [
+          2566,
+          943,
+          28,
+          57
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9687497672350361,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-161",
+      "truth_index": 151,
+      "bounds_pixels": [
+        2727,
+        1305,
+        30,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-1.jpg",
+      "reference_bounds": [
+        2727.826,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2728,
+          1305,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9274673008323424,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            13,
+            3
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.949028500541041,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "f6f0a1f4725d3707e9a981cea079143a6580dc81bcd2c2fb27daeac4cb97a52a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-162",
+      "truth_index": 152,
+      "bounds_pixels": [
+        2865,
+        1305,
+        30,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        2865.869,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1305,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.6551724137931034
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            15,
+            4
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9518344930082782,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-178",
+      "truth_index": 168,
+      "bounds_pixels": [
+        3075,
+        1305,
+        29,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        3075.314,
+        1305.581,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "baseline_gate": "source_corners",
+      "category": "source_corners",
+      "nearest_proposal": {
+        "bounds": [
+          3075,
+          1305,
+          28,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5954433497536946,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.9356494019710299,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-187",
+      "truth_index": 177,
+      "bounds_pixels": [
+        3394,
+        1115,
+        29,
+        29
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.016906700062617408,
+      "union_prediction_coverage": 0.03210463733650416,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 211,
+          "iou": 0.016906700062617408,
+          "truth_fraction": 0.03210463733650416,
+          "prediction_fraction": 0.034482758620689655,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        3394.241,
+        1115.168,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          1115,
+          28,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9261083743842364,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            17,
+            11
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9496301026316807,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-189",
+      "truth_index": 179,
+      "bounds_pixels": [
+        3394,
+        1172,
+        29,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        3394.241,
+        1172.292,
+        28.56100000000015,
+        28.562000000000126
+      ],
+      "baseline_gate": "short_tick_stems",
+      "category": "short_tick_stems",
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          1172,
+          28,
+          29
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.6951970443349754,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.5862068965517241,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            9,
+            5
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "reason": "short_tick_stems"
+      },
+      "proposal_bbox_iou": 0.9496301026316807,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-194",
+      "truth_index": 184,
+      "bounds_pixels": [
+        3318,
+        1248,
+        29,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        3318.079,
+        1248.457,
+        28.560999999999694,
+        28.561999999999898
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          3318,
+          1248,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9687169322690129,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-196",
+      "truth_index": 186,
+      "bounds_pixels": [
+        3103,
+        1334,
+        30,
+        29
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.017857142857142856,
+      "union_prediction_coverage": 0.034482758620689655,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 325,
+          "iou": 0.017857142857142856,
+          "truth_fraction": 0.034482758620689655,
+          "prediction_fraction": 0.03571428571428571,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        3103.874,
+        1334.143,
+        28.56100000000015,
+        28.561999999999898
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          3104,
+          1335,
+          29,
+          28
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9248768472906403,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8571428571428571
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9378833998297172,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-202",
+      "truth_index": 192,
+      "bounds_pixels": [
+        2456,
+        943,
+        30,
+        58
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.017543859649122806,
+      "union_prediction_coverage": 0.034482758620689655,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 303,
+          "iou": 0.017543859649122806,
+          "truth_fraction": 0.034482758620689655,
+          "prediction_fraction": 0.034482758620689655,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        2456.499,
+        943.797,
+        28.56100000000015,
+        57.124000000000024
+      ],
+      "baseline_gate": "accepted",
+      "category": "occupancy_after_accepted_candidate",
+      "nearest_proposal": {
+        "bounds": [
+          2456,
+          943,
+          29,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9476813317479191,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7413793103448276
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            58,
+            58
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "output_bounds": [
+          2456,
+          943,
+          28,
+          57
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9659811424453938,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-206",
+      "truth_index": 196,
+      "bounds_pixels": [
+        2727,
+        858,
+        30,
+        29
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.017543859649122806,
+      "union_prediction_coverage": 0.034482758620689655,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 140,
+          "iou": 0.017543859649122806,
+          "truth_fraction": 0.034482758620689655,
+          "prediction_fraction": 0.034482758620689655,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-2.jpg",
+      "reference_bounds": [
+        2727.826,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2728,
+          858,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7586206896551724,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            10,
+            12
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9583804806041137,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "31534da05a86d2c6c77d5db73b8df5487ce079234ad9d77ecc5d2d24683587cc"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-209",
+      "truth_index": 199,
+      "bounds_pixels": [
+        2565,
+        858,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        2565.982,
+        858.111,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "baseline_gate": "source_corners",
+      "category": "source_corners",
+      "nearest_proposal": {
+        "bounds": [
+          2566,
+          858,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.8198573127229488,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7241379310344828
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.9687497672350361,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-212",
+      "truth_index": 202,
+      "bounds_pixels": [
+        2537,
+        915,
+        29,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        2537.421,
+        915.235,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2537,
+          915,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.8989298454221165,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            16,
+            3
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9699872556480437,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-214",
+      "truth_index": 204,
+      "bounds_pixels": [
+        2537,
+        972,
+        29,
+        29
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.01723076923076923,
+      "union_prediction_coverage": 0.03329369797859691,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 191,
+          "iou": 0.01723076923076923,
+          "truth_fraction": 0.03329369797859691,
+          "prediction_fraction": 0.034482758620689655,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        2537.421,
+        972.359,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "baseline_gate": "accepted",
+      "category": "occupancy_after_accepted_candidate",
+      "nearest_proposal": {
+        "bounds": [
+          2537,
+          972,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.896551724137931,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            15,
+            11
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "output_bounds": [
+          2537,
+          972,
+          28,
+          28
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.9699872556480437,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-216",
+      "truth_index": 206,
+      "bounds_pixels": [
+        2999,
+        886,
+        29,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        2999.152,
+        886.673,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "baseline_gate": "source_corners",
+      "category": "source_corners",
+      "nearest_proposal": {
+        "bounds": [
+          2999,
+          886,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7241379310344828
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.9543565523935242,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-225",
+      "truth_index": 215,
+      "bounds_pixels": [
+        3289,
+        972,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        3289.519,
+        972.359,
+        28.5600000000004,
+        28.562000000000012
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          3289,
+          972,
+          29,
+          29
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5523186682520809,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9655172413793104,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated_contrast",
+        "vertical_end_runs": [
+          [
+            16,
+            12
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9646820634025022,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-226",
+      "truth_index": 216,
+      "bounds_pixels": [
+        3394,
+        886,
+        29,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        3394.241,
+        886.673,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          3394,
+          886,
+          29,
+          29
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7752675386444708,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7241379310344828,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            9,
+            4
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9543897036662272,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-230",
+      "truth_index": 220,
+      "bounds_pixels": [
+        3422,
+        915,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        3422.802,
+        915.235,
+        28.559999999999945,
+        28.562000000000012
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          3423,
+          915,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9286563614744352,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8275862068965517
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            17,
+            3
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9567948927539743,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-231",
+      "truth_index": 221,
+      "bounds_pixels": [
+        944,
+        1293,
+        245,
+        163
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.04144823066841415,
+      "union_prediction_coverage": 0.04144823066841415,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 18,
+          "iou": 0.04144823066841415,
+          "truth_fraction": 0.04144823066841415,
+          "prediction_fraction": 1.0,
+          "substantial_truth_count": 0
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-3.jpg",
+      "reference_bounds": [
+        944.876,
+        1293.204,
+        244.00299999999993,
+        161.8510000000001
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_stage",
+      "nearest_proposal": {
+        "bounds": [
+          1044,
+          1360,
+          46,
+          48
+        ],
+        "strong": false,
+        "line_length": 9,
+        "gap_kernel": 61,
+        "contour_fraction": 0.8344655797101449,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.5208333333333334,
+          0.5208333333333334
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.055909874321585416,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "AX stage and audience seating visible; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "d1881592d625b5db1421d2124d050b4ab27853e1680b8d26f7a47ced7ced9f2a"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-234",
+      "truth_index": 224,
+      "bounds_pixels": [
+        549,
+        848,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        549.756,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          848,
+          20,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.895,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-238",
+      "truth_index": 228,
+      "bounds_pixels": [
+        606,
+        848,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        606.877,
+        848.591,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          848,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8710526315789474,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9421345222031942,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-239",
+      "truth_index": 229,
+      "bounds_pixels": [
+        625,
+        848,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.026277372262773723,
+      "union_prediction_coverage": 0.04986149584487535,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 106,
+          "iou": 0.026277372262773723,
+          "truth_fraction": 0.04986149584487535,
+          "prediction_fraction": 0.05263157894736842,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        625.918,
+        848.591,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          848,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7605263157894737,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.946058259431411,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-240",
+      "truth_index": 230,
+      "bounds_pixels": [
+        644,
+        848,
+        40,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        644.958,
+        848.591,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          848,
+          38,
+          20
+        ],
+        "strong": false,
+        "line_length": 7,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9026315789473685,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9501218514683144,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-241",
+      "truth_index": 231,
+      "bounds_pixels": [
+        606,
+        867,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        606.877,
+        867.632,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          606,
+          867,
+          20,
+          20
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.665,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.95,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            15,
+            4
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9063992025000053,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-243",
+      "truth_index": 233,
+      "bounds_pixels": [
+        644,
+        867,
+        40,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        644.958,
+        867.632,
+        38.08100000000002,
+        19.041000000000054
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          867,
+          38,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 61,
+        "contour_fraction": 0.9184210526315789,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.85
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9501218514683201,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-249",
+      "truth_index": 239,
+      "bounds_pixels": [
+        549,
+        943,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        549.756,
+        943.797,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          943,
+          20,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.88125,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-250",
+      "truth_index": 240,
+      "bounds_pixels": [
+        606,
+        924,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-4.jpg",
+      "reference_bounds": [
+        606.877,
+        924.756,
+        19.041000000000054,
+        19.041000000000054
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          924,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8868421052631579,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9421345222032,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "770b573210f0e6dc69698884cb786b36156d4a966878cf7d87aaecc97d285a72"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-251",
+      "truth_index": 241,
+      "bounds_pixels": [
+        625,
+        924,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.026277372262773723,
+      "union_prediction_coverage": 0.04986149584487535,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 111,
+          "iou": 0.026277372262773723,
+          "truth_fraction": 0.04986149584487535,
+          "prediction_fraction": 0.05263157894736842,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        625.918,
+        924.756,
+        19.039999999999964,
+        19.041000000000054
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          924,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.781578947368421,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.946058259431416,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-265",
+      "truth_index": 255,
+      "bounds_pixels": [
+        644,
+        1096,
+        40,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        644.958,
+        1096.127,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1096,
+          38,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9182825484764543,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8947368421052632
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9825293038035348,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-270",
+      "truth_index": 260,
+      "bounds_pixels": [
+        606,
+        1096,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        606.877,
+        1096.127,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          1096,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8767313019390581,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.8947368421052632,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            10,
+            4
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9741328001379034,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-271",
+      "truth_index": 261,
+      "bounds_pixels": [
+        625,
+        1096,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        625.918,
+        1096.127,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1096,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8656509695290858,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9782582301733554,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-273",
+      "truth_index": 263,
+      "bounds_pixels": [
+        606,
+        1115,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        606.877,
+        1115.168,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          607,
+          1115,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 61,
+        "contour_fraction": 0.871191135734072,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            19,
+            19
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.969913639179824,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-274",
+      "truth_index": 264,
+      "bounds_pixels": [
+        625,
+        1115,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        625.918,
+        1115.168,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1115,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.868421052631579,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9740123866194639,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-275",
+      "truth_index": 265,
+      "bounds_pixels": [
+        644,
+        1019,
+        20,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        644.958,
+        1019.962,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1020,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8476454293628809,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9955935605601725,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-288",
+      "truth_index": 278,
+      "bounds_pixels": [
+        549,
+        1324,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-5.jpg",
+      "reference_bounds": [
+        549.756,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          1324,
+          20,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8925,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.5,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9063992024999996,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "e67822f6a2df48109581e97044f742deabeddd2c5ce3d57c0fcacfc1cbecf3cb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-289",
+      "truth_index": 279,
+      "bounds_pixels": [
+        492,
+        1343,
+        39,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        492.635,
+        1343.664,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          530,
+          1343,
+          20,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8925,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.5,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "output_bounds": [
+          531,
+          1344,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.012266091957128153,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-291",
+      "truth_index": 281,
+      "bounds_pixels": [
+        549,
+        1343,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        549.756,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          549,
+          1343,
+          20,
+          13
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8653846153846154,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.5,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.6059014975640202,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-294",
+      "truth_index": 284,
+      "bounds_pixels": [
+        663,
+        1419,
+        21,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        663.999,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1419,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8921052631578947,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9501456081552742,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-300",
+      "truth_index": 290,
+      "bounds_pixels": [
+        721,
+        1267,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.02631578947368421,
+      "union_prediction_coverage": 0.05,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 198,
+          "iou": 0.02631578947368421,
+          "truth_fraction": 0.05,
+          "prediction_fraction": 0.05263157894736842,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        721.12,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1248,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8921052631578947,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "output_bounds": [
+          721,
+          1249,
+          19,
+          19
+        ],
+        "reason": "accepted"
+      },
+      "proposal_bbox_iou": 0.012902899125466674,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-304",
+      "truth_index": 294,
+      "bounds_pixels": [
+        721,
+        1343,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        721.12,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1045,
+          76,
+          401
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5570612941330884,
+        "source_edge_support": [
+          0.9473684210526315,
+          0.9473684210526315,
+          0.4488778054862843,
+          0.4488778054862843
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.011794794147917691,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-306",
+      "truth_index": 296,
+      "bounds_pixels": [
+        721,
+        1419,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        721.12,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1419,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.781578947368421,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9385127489462363,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-307",
+      "truth_index": 297,
+      "bounds_pixels": [
+        740,
+        1419,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.0013157894736842105,
+      "union_prediction_coverage": 0.002770083102493075,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 321,
+          "iou": 0.0013157894736842105,
+          "truth_fraction": 0.002770083102493075,
+          "prediction_fraction": 0.0025,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        740.16,
+        1419.829,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          740,
+          1419,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8868421052631579,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9346195415035669,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-308",
+      "truth_index": 298,
+      "bounds_pixels": [
+        721,
+        1438,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-6.jpg",
+      "reference_bounds": [
+        721.12,
+        1438.87,
+        19.039999999999964,
+        19.041000000000167
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1439,
+          19,
+          19
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7091412742382271,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9741848425171917,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "61263d4cf7789cffd40487741d3121026e2bd5967dc78ee839f88185c95e76e9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-309",
+      "truth_index": 299,
+      "bounds_pixels": [
+        740,
+        1438,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.025606469002695417,
+      "union_prediction_coverage": 0.05263157894736842,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 321,
+          "iou": 0.025606469002695417,
+          "truth_fraction": 0.05263157894736842,
+          "prediction_fraction": 0.0475,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        740.16,
+        1438.87,
+        19.041000000000054,
+        19.041000000000167
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          740,
+          1439,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8836565096952909,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9700683197373914,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-311",
+      "truth_index": 301,
+      "bounds_pixels": [
+        759,
+        1267,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.02564102564102564,
+      "union_prediction_coverage": 0.05,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 199,
+          "iou": 0.02564102564102564,
+          "truth_fraction": 0.05,
+          "prediction_fraction": 0.05,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        759.201,
+        1267.499,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          747,
+          1267,
+          13,
+          15
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7153846153846154,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.7333333333333333,
+          1.0
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.021222102527434065,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-313",
+      "truth_index": 303,
+      "bounds_pixels": [
+        759,
+        1343,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        759.201,
+        1343.664,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          759,
+          1362,
+          15,
+          58
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 41,
+        "contour_fraction": 0.6431034482758621,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.2413793103448276,
+          0.29310344827586204
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.008537134681895653,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-314",
+      "truth_index": 304,
+      "bounds_pixels": [
+        759,
+        1419,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.025606469002695417,
+      "union_prediction_coverage": 0.05263157894736842,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 321,
+          "iou": 0.025606469002695417,
+          "truth_fraction": 0.05263157894736842,
+          "prediction_fraction": 0.0475,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        759.201,
+        1419.829,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          759,
+          1419,
+          20,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.86625,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9063515999999956,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-317",
+      "truth_index": 307,
+      "bounds_pixels": [
+        816,
+        1324,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        816.322,
+        1324.623,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          816,
+          1324,
+          20,
+          39
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 61,
+        "contour_fraction": 0.9044871794871795,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9487179487179487,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.46482010384615374,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-318",
+      "truth_index": 308,
+      "bounds_pixels": [
+        816,
+        1343,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        816.322,
+        1343.664,
+        19.041000000000054,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          816,
+          1336,
+          20,
+          27
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.6981481481481482,
+        "source_edge_support": [
+          0.85,
+          1.0,
+          0.9259259259259259,
+          1.0
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.6714068166666665,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-322",
+      "truth_index": 312,
+      "bounds_pixels": [
+        835,
+        1343,
+        39,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        835.363,
+        1343.664,
+        38.080999999999904,
+        19.04099999999994
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "no_matching_proposal",
+      "nearest_proposal": {
+        "bounds": [
+          835,
+          1343,
+          12,
+          20
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.8,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.65
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.29801492388228223,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-323",
+      "truth_index": 313,
+      "bounds_pixels": [
+        911,
+        1419,
+        39,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-7.jpg",
+      "reference_bounds": [
+        911.524,
+        1419.829,
+        38.08100000000002,
+        19.04099999999994
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          911,
+          1419,
+          39,
+          20
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9217948717948717,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9296157961538437,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "550e0696983c4a94da6fadbb8081026d95fdf8ab9fdf8d249b3ab9d6e0ff6fb9"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-324",
+      "truth_index": 314,
+      "bounds_pixels": [
+        911,
+        1438,
+        39,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        911.524,
+        1438.87,
+        38.08100000000002,
+        19.041000000000167
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          911,
+          1439,
+          39,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9190283400809717,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            19,
+            19
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.965412265341508,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-325",
+      "truth_index": 315,
+      "bounds_pixels": [
+        721,
+        1019,
+        20,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        721.12,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1020,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7174515235457064,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9832777005160719,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-327",
+      "truth_index": 317,
+      "bounds_pixels": [
+        721,
+        1039,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        721.12,
+        1039.003,
+        19.039999999999964,
+        19.042000000000144
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          721,
+          1039,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8836565096952909,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9829185451911393,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-329",
+      "truth_index": 319,
+      "bounds_pixels": [
+        844,
+        1495,
+        97,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        844.883,
+        1495.994,
+        95.202,
+        19.041000000000167
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          845,
+          1496,
+          95,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9362880886426593,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            19,
+            19
+          ],
+          [
+            19,
+            19
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9957295163535556,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-330",
+      "truth_index": 320,
+      "bounds_pixels": [
+        940,
+        1495,
+        20,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        940.085,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          940,
+          1496,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7340720221606648,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9868478473383949,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-331",
+      "truth_index": 321,
+      "bounds_pixels": [
+        959,
+        1495,
+        20,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        959.126,
+        1495.994,
+        19.040000000000077,
+        19.041000000000167
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          958,
+          1496,
+          21,
+          19
+        ],
+        "strong": false,
+        "line_length": 0,
+        "gap_kernel": 0,
+        "proposal": "source_junctions",
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9048962451008096,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-332",
+      "truth_index": 322,
+      "bounds_pixels": [
+        978,
+        1495,
+        20,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        978.166,
+        1495.994,
+        19.04099999999994,
+        19.041000000000167
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          978,
+          1496,
+          19,
+          19
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7811634349030471,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8421052631578947
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9784867741931591,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-353",
+      "truth_index": 343,
+      "bounds_pixels": [
+        2189,
+        1248,
+        20,
+        10
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-8.jpg",
+      "reference_bounds": [
+        2189.933,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "shallow_booth_below_12",
+      "nearest_proposal": {
+        "bounds": [
+          2199,
+          1224,
+          67,
+          128
+        ],
+        "strong": false,
+        "line_length": 7,
+        "gap_kernel": 61,
+        "contour_fraction": 0.7737873134328358,
+        "source_edge_support": [
+          0.8805970149253731,
+          0.7164179104477612,
+          0.7109375,
+          0.328125
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.010962695707461955,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "d433c0f74cf01d49d047db316a9e804c8adbf340c5cb5e39a2ee8ba59ea5abbb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-354",
+      "truth_index": 344,
+      "bounds_pixels": [
+        2170,
+        1248,
+        20,
+        10
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2170.892,
+        1248.457,
+        19.041000000000167,
+        9.520999999999958
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "shallow_booth_below_12",
+      "nearest_proposal": {
+        "bounds": [
+          2182,
+          1224,
+          158,
+          128
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5480617088607594,
+        "source_edge_support": [
+          0.8607594936708861,
+          0.4430379746835443,
+          0.875,
+          0.4296875
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0037152477805719782,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-360",
+      "truth_index": 350,
+      "bounds_pixels": [
+        2161,
+        1172,
+        39,
+        10
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2161.372,
+        1172.292,
+        38.08100000000013,
+        9.521000000000186
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "shallow_booth_below_12",
+      "nearest_proposal": {
+        "bounds": [
+          2098,
+          588,
+          242,
+          668
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 41,
+        "contour_fraction": 0.5428719008264463,
+        "source_edge_support": [
+          0.16942148760330578,
+          0.2809917355371901,
+          0.9520958083832335,
+          0.44461077844311375
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0022428440701242657,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-362",
+      "truth_index": 352,
+      "bounds_pixels": [
+        2161,
+        1343,
+        39,
+        11
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2161.372,
+        1343.664,
+        38.08100000000013,
+        9.519999999999982
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "shallow_booth_below_12",
+      "nearest_proposal": {
+        "bounds": [
+          2182,
+          1224,
+          158,
+          128
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.5480617088607594,
+        "source_edge_support": [
+          0.8607594936708861,
+          0.4430379746835443,
+          0.875,
+          0.4296875
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.007117455240729941,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-367",
+      "truth_index": 357,
+      "bounds_pixels": [
+        2170,
+        1305,
+        20,
+        11
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2170.892,
+        1305.581,
+        19.041000000000167,
+        9.521000000000186
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "shallow_booth_below_12",
+      "nearest_proposal": {
+        "bounds": [
+          2170,
+          1258,
+          13,
+          48
+        ],
+        "strong": false,
+        "line_length": 0,
+        "gap_kernel": 0,
+        "proposal": "source_junctions",
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.16666666666666666,
+          1.0
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.006339852376055099,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-376",
+      "truth_index": 366,
+      "bounds_pixels": [
+        2651,
+        858,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2651.664,
+        858.111,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "strong": false,
+        "line_length": 9,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5474128428809876,
+        "source_edge_support": [
+          0.8141592920353983,
+          0.5132743362831859,
+          0.30604982206405695,
+          0.6886120996441281
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0042645169766173845,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-377",
+      "truth_index": 367,
+      "bounds_pixels": [
+        2651,
+        1248,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2651.664,
+        1248.457,
+        19.039999999999964,
+        57.123999999999796
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "strong": false,
+        "line_length": 9,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5474128428809876,
+        "source_edge_support": [
+          0.8141592920353983,
+          0.5132743362831859,
+          0.30604982206405695,
+          0.6886120996441281
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.011029787803165924,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-378",
+      "truth_index": 368,
+      "bounds_pixels": [
+        2651,
+        1334,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2651.664,
+        1334.143,
+        19.039999999999964,
+        57.124000000000024
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2551,
+          893,
+          113,
+          562
+        ],
+        "strong": false,
+        "line_length": 9,
+        "gap_kernel": 61,
+        "contour_fraction": 0.5474128428809876,
+        "source_edge_support": [
+          0.8141592920353983,
+          0.5132743362831859,
+          0.30604982206405695,
+          0.6886120996441281
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.01102978780316597,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-379",
+      "truth_index": 369,
+      "bounds_pixels": [
+        2104,
+        1191,
+        10,
+        172
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-9.jpg",
+      "reference_bounds": [
+        2104.251,
+        1191.334,
+        9.519999999999982,
+        171.37099999999987
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2098,
+          588,
+          242,
+          948
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.5549198835303554,
+        "source_edge_support": [
+          0.16942148760330578,
+          0.29338842975206614,
+          0.959915611814346,
+          0.45569620253164556
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.007111325801164677,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "94dc00f50865cc46e5baa0381631a259367a33aebb11692b7e1390a2dccb43a1"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-383",
+      "truth_index": 373,
+      "bounds_pixels": [
+        1364,
+        1400,
+        30,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1364.674,
+        1400.788,
+        28.560999999999922,
+        57.12300000000005
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1364,
+          1400,
+          30,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9488505747126437,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            58,
+            58
+          ],
+          [
+            58,
+            58
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9376379327586188,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-385",
+      "truth_index": 375,
+      "bounds_pixels": [
+        1340,
+        1400,
+        25,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1340.874,
+        1400.788,
+        23.799999999999955,
+        57.12300000000005
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1400,
+          25,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9406896551724138,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9376051034482749,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-386",
+      "truth_index": 376,
+      "bounds_pixels": [
+        1154,
+        1400,
+        164,
+        87
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1154.286,
+        1400.788,
+        163.711,
+        85.68499999999995
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "nonrectangular_booth",
+      "nearest_proposal": {
+        "bounds": [
+          530,
+          786,
+          953,
+          773
+        ],
+        "strong": false,
+        "line_length": 7,
+        "gap_kernel": 41,
+        "contour_fraction": 0.6125953447206276,
+        "source_edge_support": [
+          0.3830010493179433,
+          0.30325288562434416,
+          0.4333764553686934,
+          0.3078913324708926
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.019041899462309386,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-387",
+      "truth_index": 377,
+      "bounds_pixels": [
+        1220,
+        1315,
+        120,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1220.244,
+        1315.102,
+        119.67800000000011,
+        57.124000000000024
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "nonrectangular_booth",
+      "nearest_proposal": {
+        "bounds": [
+          530,
+          786,
+          953,
+          773
+        ],
+        "strong": false,
+        "line_length": 7,
+        "gap_kernel": 41,
+        "contour_fraction": 0.6125953447206276,
+        "source_edge_support": [
+          0.3830010493179433,
+          0.30325288562434416,
+          0.4333764553686934,
+          0.3078913324708926
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.009280268440778706,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-388",
+      "truth_index": 378,
+      "bounds_pixels": [
+        1269,
+        1210,
+        190,
+        77
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1269.712,
+        1210.375,
+        189.22399999999993,
+        76.16499999999996
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "nonrectangular_booth",
+      "nearest_proposal": {
+        "bounds": [
+          530,
+          786,
+          953,
+          773
+        ],
+        "strong": false,
+        "line_length": 7,
+        "gap_kernel": 41,
+        "contour_fraction": 0.6125953447206276,
+        "source_edge_support": [
+          0.3830010493179433,
+          0.30325288562434416,
+          0.4333764553686934,
+          0.3078913324708926
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.019564072819678834,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-389",
+      "truth_index": 379,
+      "bounds_pixels": [
+        1458,
+        1210,
+        25,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1458.925,
+        1210.375,
+        23.80100000000016,
+        57.124000000000024
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1459,
+          1210,
+          24,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9396551724137931,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            58,
+            58
+          ],
+          [
+            58,
+            58
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9706648022899093,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-390",
+      "truth_index": 380,
+      "bounds_pixels": [
+        1458,
+        1267,
+        25,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1458.936,
+        1267.499,
+        23.79000000000019,
+        19.04099999999994
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1459,
+          1267,
+          24,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9041666666666667,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9387973438035501,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-398",
+      "truth_index": 383,
+      "bounds_pixels": [
+        1339,
+        1315,
+        59,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-10.jpg",
+      "reference_bounds": [
+        1339.922,
+        1315.102,
+        57.12200000000007,
+        28.561999999999898
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1315,
+          57,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9473684210526315,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9828247334033063,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "c7b04460041fb7621942dda69c3176abee8c46b79c2fd076f78230fb2e37d664"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-404",
+      "truth_index": 389,
+      "bounds_pixels": [
+        1397,
+        1315,
+        58,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        1397.044,
+        1315.102,
+        57.12099999999987,
+        28.561999999999898
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1397,
+          1315,
+          58,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9476813317479191,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9699702746730027,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-405",
+      "truth_index": 390,
+      "bounds_pixels": [
+        1454,
+        1315,
+        29,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        1454.165,
+        1315.102,
+        28.567999999999984,
+        28.561999999999898
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1454,
+          1315,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9197384066587396,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.8275862068965517
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            15,
+            9
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9702249892984504,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-406",
+      "truth_index": 391,
+      "bounds_pixels": [
+        1339,
+        1343,
+        116,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        1339.922,
+        1343.664,
+        114.24299999999994,
+        28.562000000000126
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1340,
+          1343,
+          115,
+          30
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9576811594202899,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            30,
+            30
+          ],
+          [
+            30,
+            30
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9445438959724596,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-407",
+      "truth_index": 392,
+      "bounds_pixels": [
+        1454,
+        1343,
+        29,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        1454.165,
+        1343.664,
+        28.567999999999984,
+        28.562000000000126
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1454,
+          1343,
+          29,
+          30
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9310344827586207,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 4.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            30,
+            30
+          ],
+          [
+            30,
+            30
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9378841563218427,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-408",
+      "truth_index": 393,
+      "bounds_pixels": [
+        797,
+        1019,
+        58,
+        59
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        797.282,
+        1019.962,
+        57.12099999999998,
+        57.124000000000024
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          797,
+          1020,
+          58,
+          57
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9609800362976406,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          0.9473684210526315,
+          0.9298245614035088
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.982739338576498,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-409",
+      "truth_index": 394,
+      "bounds_pixels": [
+        1530,
+        1429,
+        87,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        1530.334,
+        1429.35,
+        85.68200000000002,
+        57.12300000000005
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1530,
+          1429,
+          86,
+          58
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9709302325581395,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            58,
+            58
+          ],
+          [
+            58,
+            58
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9808745850074749,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-410",
+      "truth_index": 395,
+      "bounds_pixels": [
+        644,
+        1172,
+        20,
+        20
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        644.958,
+        1172.292,
+        19.041000000000054,
+        19.042000000000144
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          645,
+          1172,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.8868421052631579,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9500503734555953,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-415",
+      "truth_index": 400,
+      "bounds_pixels": [
+        663,
+        1019,
+        21,
+        21
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-11.jpg",
+      "reference_bounds": [
+        663.999,
+        1019.962,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          664,
+          1020,
+          19,
+          19
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7950138504155124,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9957504350408878,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "290d7f24049ebef5199ac95c52c1d27079b972395a892940e185687fc02978de"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-416",
+      "truth_index": 401,
+      "bounds_pixels": [
+        3165,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        3165.755,
+        734.343,
+        28.560999999999694,
+        28.562000000000012
+      ],
+      "baseline_gate": "no_matching_proposal",
+      "category": "reference_review_gray_structure",
+      "nearest_proposal": {
+        "bounds": [
+          2339,
+          584,
+          1323,
+          871
+        ],
+        "strong": false,
+        "line_length": 5,
+        "gap_kernel": 21,
+        "contour_fraction": 0.8130974293021201,
+        "source_edge_support": [
+          0.08087679516250945,
+          0.5865457294028723,
+          0.4661308840413318,
+          0.3340987370838117
+        ],
+        "reason": "source_edges"
+      },
+      "proposal_bbox_iou": 0.0007079197436851948,
+      "source_visually_reviewed": true,
+      "source_decision": "pending_reference_review",
+      "source_note": "Unnumbered solid gray structure; retain v3 pending a separate reference revision.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-419",
+      "truth_index": 404,
+      "bounds_pixels": [
+        1018,
+        1197,
+        58,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1018.553,
+        1197.998,
+        57.12099999999998,
+        23.801999999999907
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1018,
+          1198,
+          59,
+          25
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9410169491525424,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            25,
+            25
+          ],
+          [
+            25,
+            25
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9216098396262378,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-420",
+      "truth_index": 405,
+      "bounds_pixels": [
+        1075,
+        1197,
+        30,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1075.674,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          1076,
+          1198,
+          29,
+          25
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9131034482758621,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9170010910325129,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-421",
+      "truth_index": 406,
+      "bounds_pixels": [
+        1104,
+        1197,
+        29,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1104.235,
+        1197.998,
+        28.560000000000173,
+        23.801999999999907
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          1104,
+          1198,
+          30,
+          25
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.88,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.9062349811438415,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-422",
+      "truth_index": 407,
+      "bounds_pixels": [
+        1132,
+        1197,
+        30,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1132.795,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          1133,
+          1198,
+          29,
+          25
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9172413793103448,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.924564190837512,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-423",
+      "truth_index": 408,
+      "bounds_pixels": [
+        1161,
+        1197,
+        29,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1161.356,
+        1197.998,
+        28.560999999999922,
+        23.801999999999907
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1161,
+          1198,
+          30,
+          25
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9253333333333333,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.84
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            25,
+            25
+          ],
+          [
+            12,
+            5
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9062667096440128,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-424",
+      "truth_index": 409,
+      "bounds_pixels": [
+        1018,
+        1221,
+        30,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1018.553,
+        1221.8,
+        28.561000000000035,
+        23.80100000000016
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1018,
+          1222,
+          30,
+          24
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9222222222222223,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9288367496095599,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-425",
+      "truth_index": 410,
+      "bounds_pixels": [
+        1104,
+        1221,
+        29,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-12.jpg",
+      "reference_bounds": [
+        1104.235,
+        1221.8,
+        28.560000000000173,
+        23.80100000000016
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1104,
+          1222,
+          30,
+          24
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9222222222222223,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9288044844235813,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "cade03b6b82e6897d2b45415b87de06d0509d57f057e9c3ef0b1289dc8d0c8bb"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-426",
+      "truth_index": 411,
+      "bounds_pixels": [
+        1132,
+        1221,
+        58,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        1132.795,
+        1221.8,
+        57.121999999999844,
+        23.80100000000016
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1133,
+          1222,
+          58,
+          24
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9403735632183908,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9538690527112329,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-430",
+      "truth_index": 415,
+      "bounds_pixels": [
+        1047,
+        1221,
+        29,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        1047.113,
+        1221.8,
+        28.560999999999922,
+        23.80100000000016
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1047,
+          1222,
+          30,
+          24
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9222222222222223,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole_contrast",
+        "vertical_end_runs": [
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9288367496095561,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-431",
+      "truth_index": 416,
+      "bounds_pixels": [
+        1080,
+        1221,
+        20,
+        25
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        1080.434,
+        1221.8,
+        19.04099999999994,
+        23.80100000000016
+      ],
+      "baseline_gate": "old_neighbors",
+      "category": "old_neighbors",
+      "nearest_proposal": {
+        "bounds": [
+          1080,
+          1222,
+          20,
+          24
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.9041666666666667,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "line_separated",
+        "vertical_end_runs": [
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "short_side_evidence": "long_stems",
+        "reason": "old_neighbors"
+      },
+      "proposal_bbox_iou": 0.9288528821958784,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-434",
+      "truth_index": 419,
+      "bounds_pixels": [
+        2865,
+        1086,
+        30,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        2865.869,
+        1086.607,
+        28.559999999999945,
+        28.560999999999922
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1086,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.929845422116528,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.6206896551724138
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9501682274225214,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-435",
+      "truth_index": 420,
+      "bounds_pixels": [
+        2865,
+        1115,
+        30,
+        29
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.017543859649122806,
+      "union_prediction_coverage": 0.034482758620689655,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 232,
+          "iou": 0.017543859649122806,
+          "truth_fraction": 0.034482758620689655,
+          "prediction_fraction": 0.034482758620689655,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        2865.869,
+        1115.168,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1115,
+          29,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9286563614744352,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.896551724137931
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            17,
+            3
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9612277610727341,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-437",
+      "truth_index": 422,
+      "bounds_pixels": [
+        2865,
+        1172,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        2865.869,
+        1172.292,
+        28.559999999999945,
+        28.562000000000126
+      ],
+      "baseline_gate": "white_surface",
+      "category": "white_surface",
+      "nearest_proposal": {
+        "bounds": [
+          2866,
+          1172,
+          29,
+          29
+        ],
+        "strong": false,
+        "line_length": 0,
+        "gap_kernel": 0,
+        "proposal": "source_junctions",
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7586206896551724
+        ],
+        "caption_height": 5.0,
+        "caption_evidence": "whole",
+        "vertical_end_runs": [
+          [
+            29,
+            29
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "short_side_evidence": "continuous_opposite_wall",
+        "reason": "white_surface"
+      },
+      "proposal_bbox_iou": 0.9612277610727341,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-448",
+      "truth_index": 433,
+      "bounds_pixels": [
+        3360,
+        705,
+        30,
+        30
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        3360.92,
+        705.781,
+        28.56100000000015,
+        28.562000000000012
+      ],
+      "baseline_gate": "source_corners",
+      "category": "source_corners",
+      "nearest_proposal": {
+        "bounds": [
+          3362,
+          705,
+          28,
+          29
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 21,
+        "contour_fraction": 0.9285714285714286,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          0.7586206896551724
+        ],
+        "reason": "source_corners"
+      },
+      "proposal_bbox_iou": 0.9099037407785108,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-455",
+      "truth_index": 438,
+      "bounds_pixels": [
+        625,
+        1324,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.026277372262773723,
+      "union_prediction_coverage": 0.04986149584487535,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 99,
+          "iou": 0.026277372262773723,
+          "truth_fraction": 0.04986149584487535,
+          "prediction_fraction": 0.05263157894736842,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-narrow-errors-2026-12-07/ceatec-2025-fn-13.jpg",
+      "reference_bounds": [
+        625.918,
+        1324.623,
+        19.039999999999964,
+        19.04099999999994
+      ],
+      "baseline_gate": "caption_row",
+      "category": "caption_row",
+      "nearest_proposal": {
+        "bounds": [
+          626,
+          1324,
+          19,
+          20
+        ],
+        "strong": true,
+        "line_length": 11,
+        "gap_kernel": 11,
+        "contour_fraction": 0.7842105263157895,
+        "source_edge_support": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reason": "caption_row"
+      },
+      "proposal_bbox_iou": 0.946058259431411,
+      "source_visually_reviewed": true,
+      "source_decision": "numbered_exhibition_booth",
+      "source_note": "A printed exhibitor number and physical boundary are visible. No reference geometry changed.",
+      "contact_sheet_sha256": "a4fe4a2c44f3ef0c9552599cdd58e99bb7fcdf11a0d64ed31fee5ce50e81b666"
+    }
+  ]
+}

@@ -1,0 +1,3948 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "timezone": "Asia/Seoul",
+  "split": "development",
+  "extractor_commit": "90a29364410f9a67d7514398f5aa35479680f3a0",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "2a0dec53c2b5b056b9498b88686121fae2cfff6adae12d18629e0e96b8226b79",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "4a3cc676a1baeb40d801895201f2b382858c0fd44b5e73f64efce36c2224972e",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "opencv": "4.13.0"
+  },
+  "protocol": {
+    "input": "pinned full image, no crops/rescaling",
+    "unit_pixels": "automatic",
+    "unit_meters": 3,
+    "partition_mode": "auto",
+    "time_limit_seconds": 90.0,
+    "thresholds": [
+      0.5,
+      0.85
+    ],
+    "matching": "maximum-cardinality one-to-one at each threshold",
+    "failure_scoring": "empty predictions for reviewed maps; timeout is a pipeline failure",
+    "map_pass": "all truth matched at IoU>=0.85; no extras; no overlaps",
+    "holdout_executed": false
+  },
+  "results": [
+    {
+      "map_id": "afsa-2025",
+      "split": "development",
+      "group_id": "afsa",
+      "input": "data/external/rendered/afsa-2025-p01.png",
+      "input_sha256": "3de7130665b6f90fe112f572ecbc7946cd9193685e52813a4d89d8fe72a70127",
+      "annotation_sha256": "af51739f18865d9a01e1be425d3a2db3a45961972daef5e1dc913e8e785d00a4",
+      "annotation_status": "reviewed",
+      "metrics": {
+        "predicted": 14,
+        "expected": 44,
+        "count_error": -30,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "14",
+                "iou": 0.9443822321761851
+              },
+              {
+                "prediction": 1,
+                "truth_id": "15",
+                "iou": 0.9445268099827032
+              },
+              {
+                "prediction": 2,
+                "truth_id": "10",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 3,
+                "truth_id": "11",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 4,
+                "truth_id": "12",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 5,
+                "truth_id": "13",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 6,
+                "truth_id": "16",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 7,
+                "truth_id": "17",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 8,
+                "truth_id": "18",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 9,
+                "truth_id": "19",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 10,
+                "truth_id": "20",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 11,
+                "truth_id": "21",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 12,
+                "truth_id": "22",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 13,
+                "truth_id": "23",
+                "iou": 0.9531134173461824
+              }
+            ]
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 30,
+            "precision": 1.0,
+            "recall": 0.3181818181818182,
+            "f1": 0.4827586206896552,
+            "matched_mean_iou": 0.9537765037406222,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "14",
+                "iou": 0.9443822321761851
+              },
+              {
+                "prediction": 1,
+                "truth_id": "15",
+                "iou": 0.9445268099827032
+              },
+              {
+                "prediction": 2,
+                "truth_id": "10",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 3,
+                "truth_id": "11",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 4,
+                "truth_id": "12",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 5,
+                "truth_id": "13",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 6,
+                "truth_id": "16",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 7,
+                "truth_id": "17",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 8,
+                "truth_id": "18",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 9,
+                "truth_id": "19",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 10,
+                "truth_id": "20",
+                "iou": 0.9531134173461824
+              },
+              {
+                "prediction": 11,
+                "truth_id": "21",
+                "iou": 0.9529675251959686
+              },
+              {
+                "prediction": 12,
+                "truth_id": "22",
+                "iou": 0.959873086972751
+              },
+              {
+                "prediction": 13,
+                "truth_id": "23",
+                "iou": 0.9531134173461824
+              }
+            ]
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "architectural_or_auxiliary"
+      ],
+      "returncode": 0,
+      "stdout": "Exported 14 booths to C:\\SSAFY\\97-poc\\01-venue-map-extraction-poc\\outputs\\development-ceatec-cleanup-final-2026-12-08\\afsa-2025\\booths.json",
+      "stderr": "Warning: No sufficiently large booth regions found.",
+      "execution_status": "succeeded",
+      "predicted_count": 14,
+      "prediction_sha256": "328a5f8c9cfd7ec5cf08dc867f3b9ea1f6b797431e7e533aef4174670dbd57ca",
+      "diagnostics": {
+        "pitchMethod": "outline_pitch",
+        "partitionMode": "boundaries",
+        "partitionModeRequested": "auto",
+        "regions": 0,
+        "candidateScalePixels": 141.5,
+        "warnings": [
+          "No sufficiently large booth regions found."
+        ],
+        "colorExtractionFailure": "No sufficiently large booth regions found.",
+        "outlinedCandidates": 14,
+        "outlinedBoothsAdded": 14,
+        "outlinedCandidatesBlocked": 0,
+        "outlinedBoothAdditions": [
+          {
+            "candidateIndex": 0,
+            "boundsPixels": [
+              1960,
+              474,
+              138,
+              110
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 0
+          },
+          {
+            "candidateIndex": 1,
+            "boundsPixels": [
+              2101,
+              474,
+              139,
+              110
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 1
+          },
+          {
+            "candidateIndex": 2,
+            "boundsPixels": [
+              1179,
+              477,
+              139,
+              111
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 2
+          },
+          {
+            "candidateIndex": 3,
+            "boundsPixels": [
+              1416,
+              477,
+              139,
+              111
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 3
+          },
+          {
+            "candidateIndex": 4,
+            "boundsPixels": [
+              1557,
+              477,
+              139,
+              111
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 4
+          },
+          {
+            "candidateIndex": 5,
+            "boundsPixels": [
+              1698,
+              477,
+              139,
+              111
+            ],
+            "peerCount": 5,
+            "finalPredictionIndex": 5
+          },
+          {
+            "candidateIndex": 6,
+            "boundsPixels": [
+              2429,
+              647,
+              111,
+              138
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 6
+          },
+          {
+            "candidateIndex": 7,
+            "boundsPixels": [
+              2429,
+              788,
+              111,
+              139
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 7
+          },
+          {
+            "candidateIndex": 8,
+            "boundsPixels": [
+              2429,
+              929,
+              111,
+              139
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 8
+          },
+          {
+            "candidateIndex": 9,
+            "boundsPixels": [
+              2429,
+              1071,
+              111,
+              138
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 9
+          },
+          {
+            "candidateIndex": 10,
+            "boundsPixels": [
+              2429,
+              1212,
+              111,
+              139
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 10
+          },
+          {
+            "candidateIndex": 11,
+            "boundsPixels": [
+              2429,
+              1354,
+              111,
+              138
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 11
+          },
+          {
+            "candidateIndex": 12,
+            "boundsPixels": [
+              2429,
+              1495,
+              111,
+              139
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 12
+          },
+          {
+            "candidateIndex": 13,
+            "boundsPixels": [
+              2429,
+              1636,
+              111,
+              139
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 13
+          }
+        ],
+        "facilityOcr": {
+          "status": "enabled",
+          "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+          "runtime": "1.32.0",
+          "provider": "CPUExecutionProvider"
+        },
+        "facilityRejections": [],
+        "facilityRetainedIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "outlinedBoothsRetained": 14
+      },
+      "elapsed_seconds": 26.284,
+      "scoring_status": "scored"
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "split": "development",
+      "group_id": "coex-related",
+      "input": "data/external/rendered/ai-summit-seoul-2025-p01.png",
+      "input_sha256": "7d50355375945729c0a9ea78a2d6deefcd53f1597fdc47403a382af355b511c8",
+      "annotation_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6",
+      "annotation_status": "reviewed",
+      "metrics": {
+        "predicted": 74,
+        "expected": 72,
+        "count_error": 2,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 71,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.9594594594594594,
+            "recall": 0.9861111111111112,
+            "f1": 0.9726027397260274,
+            "matched_mean_iou": 0.989975166833143,
+            "matches": [
+              {
+                "prediction": 1,
+                "truth_id": "D700",
+                "iou": 0.9973958333333334
+              },
+              {
+                "prediction": 2,
+                "truth_id": "B701",
+                "iou": 1.0
+              },
+              {
+                "prediction": 3,
+                "truth_id": "B704",
+                "iou": 1.0
+              },
+              {
+                "prediction": 4,
+                "truth_id": "B700",
+                "iou": 1.0
+              },
+              {
+                "prediction": 5,
+                "truth_id": "A117",
+                "iou": 1.0
+              },
+              {
+                "prediction": 6,
+                "truth_id": "E601",
+                "iou": 1.0
+              },
+              {
+                "prediction": 7,
+                "truth_id": "D601",
+                "iou": 0.9955443429431751
+              },
+              {
+                "prediction": 8,
+                "truth_id": "B602",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 9,
+                "truth_id": "B601",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 10,
+                "truth_id": "A116",
+                "iou": 1.0
+              },
+              {
+                "prediction": 11,
+                "truth_id": "E603",
+                "iou": 1.0
+              },
+              {
+                "prediction": 12,
+                "truth_id": "E600",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 14,
+                "truth_id": "B600",
+                "iou": 0.9864946705426356
+              },
+              {
+                "prediction": 15,
+                "truth_id": "F115",
+                "iou": 1.0
+              },
+              {
+                "prediction": 16,
+                "truth_id": "A115",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 17,
+                "truth_id": "F114",
+                "iou": 1.0
+              },
+              {
+                "prediction": 18,
+                "truth_id": "E502",
+                "iou": 1.0
+              },
+              {
+                "prediction": 19,
+                "truth_id": "E501",
+                "iou": 1.0
+              },
+              {
+                "prediction": 20,
+                "truth_id": "B502",
+                "iou": 1.0
+              },
+              {
+                "prediction": 21,
+                "truth_id": "B501",
+                "iou": 1.0
+              },
+              {
+                "prediction": 22,
+                "truth_id": "F113",
+                "iou": 1.0
+              },
+              {
+                "prediction": 23,
+                "truth_id": "A114",
+                "iou": 1.0
+              },
+              {
+                "prediction": 24,
+                "truth_id": "E500",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 25,
+                "truth_id": "B503",
+                "iou": 1.0
+              },
+              {
+                "prediction": 26,
+                "truth_id": "B500",
+                "iou": 1.0
+              },
+              {
+                "prediction": 27,
+                "truth_id": "F112",
+                "iou": 1.0
+              },
+              {
+                "prediction": 28,
+                "truth_id": "A113",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 29,
+                "truth_id": "F111",
+                "iou": 1.0
+              },
+              {
+                "prediction": 30,
+                "truth_id": "A112",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 31,
+                "truth_id": "E402",
+                "iou": 1.0
+              },
+              {
+                "prediction": 32,
+                "truth_id": "E401",
+                "iou": 1.0
+              },
+              {
+                "prediction": 33,
+                "truth_id": "B401",
+                "iou": 1.0
+              },
+              {
+                "prediction": 34,
+                "truth_id": "F110",
+                "iou": 1.0
+              },
+              {
+                "prediction": 35,
+                "truth_id": "A110",
+                "iou": 1.0
+              },
+              {
+                "prediction": 36,
+                "truth_id": "E400",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 37,
+                "truth_id": "B400",
+                "iou": 1.0
+              },
+              {
+                "prediction": 38,
+                "truth_id": "F109",
+                "iou": 1.0
+              },
+              {
+                "prediction": 39,
+                "truth_id": "A109",
+                "iou": 1.0
+              },
+              {
+                "prediction": 40,
+                "truth_id": "E301",
+                "iou": 1.0
+              },
+              {
+                "prediction": 41,
+                "truth_id": "D300",
+                "iou": 0.9973958333333334
+              },
+              {
+                "prediction": 42,
+                "truth_id": "B301",
+                "iou": 1.0
+              },
+              {
+                "prediction": 43,
+                "truth_id": "F107",
+                "iou": 1.0
+              },
+              {
+                "prediction": 44,
+                "truth_id": "A106",
+                "iou": 1.0
+              },
+              {
+                "prediction": 45,
+                "truth_id": "E300",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 46,
+                "truth_id": "C300",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 47,
+                "truth_id": "B303",
+                "iou": 1.0
+              },
+              {
+                "prediction": 48,
+                "truth_id": "B300",
+                "iou": 1.0
+              },
+              {
+                "prediction": 49,
+                "truth_id": "F106",
+                "iou": 1.0
+              },
+              {
+                "prediction": 50,
+                "truth_id": "E200",
+                "iou": 1.0
+              },
+              {
+                "prediction": 51,
+                "truth_id": "D201",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 52,
+                "truth_id": "C202",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 53,
+                "truth_id": "D202",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 54,
+                "truth_id": "C201",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 56,
+                "truth_id": "B202",
+                "iou": 1.0
+              },
+              {
+                "prediction": 57,
+                "truth_id": "F103",
+                "iou": 1.0
+              },
+              {
+                "prediction": 58,
+                "truth_id": "A104",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 59,
+                "truth_id": "D200",
+                "iou": 0.5
+              },
+              {
+                "prediction": 60,
+                "truth_id": "C203",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 61,
+                "truth_id": "B200",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 62,
+                "truth_id": "B201",
+                "iou": 1.0
+              },
+              {
+                "prediction": 63,
+                "truth_id": "B203",
+                "iou": 1.0
+              },
+              {
+                "prediction": 64,
+                "truth_id": "A103",
+                "iou": 1.0
+              },
+              {
+                "prediction": 65,
+                "truth_id": "F102",
+                "iou": 1.0
+              },
+              {
+                "prediction": 66,
+                "truth_id": "A101",
+                "iou": 1.0
+              },
+              {
+                "prediction": 67,
+                "truth_id": "D100",
+                "iou": 0.9941520467836257
+              },
+              {
+                "prediction": 68,
+                "truth_id": "C101",
+                "iou": 1.0
+              },
+              {
+                "prediction": 69,
+                "truth_id": "B100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 70,
+                "truth_id": "E100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 71,
+                "truth_id": "F100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 72,
+                "truth_id": "C100",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 73,
+                "truth_id": "A100",
+                "iou": 1.0
+              }
+            ]
+          },
+          "0.85": {
+            "tp": 70,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.9459459459459459,
+            "recall": 0.9722222222222222,
+            "f1": 0.958904109589041,
+            "matched_mean_iou": 0.9969748120736165,
+            "matches": [
+              {
+                "prediction": 1,
+                "truth_id": "D700",
+                "iou": 0.9973958333333334
+              },
+              {
+                "prediction": 2,
+                "truth_id": "B701",
+                "iou": 1.0
+              },
+              {
+                "prediction": 3,
+                "truth_id": "B704",
+                "iou": 1.0
+              },
+              {
+                "prediction": 4,
+                "truth_id": "B700",
+                "iou": 1.0
+              },
+              {
+                "prediction": 5,
+                "truth_id": "A117",
+                "iou": 1.0
+              },
+              {
+                "prediction": 6,
+                "truth_id": "E601",
+                "iou": 1.0
+              },
+              {
+                "prediction": 7,
+                "truth_id": "D601",
+                "iou": 0.9955443429431751
+              },
+              {
+                "prediction": 8,
+                "truth_id": "B602",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 9,
+                "truth_id": "B601",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 10,
+                "truth_id": "A116",
+                "iou": 1.0
+              },
+              {
+                "prediction": 11,
+                "truth_id": "E603",
+                "iou": 1.0
+              },
+              {
+                "prediction": 12,
+                "truth_id": "E600",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 14,
+                "truth_id": "B600",
+                "iou": 0.9864946705426356
+              },
+              {
+                "prediction": 15,
+                "truth_id": "F115",
+                "iou": 1.0
+              },
+              {
+                "prediction": 16,
+                "truth_id": "A115",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 17,
+                "truth_id": "F114",
+                "iou": 1.0
+              },
+              {
+                "prediction": 18,
+                "truth_id": "E502",
+                "iou": 1.0
+              },
+              {
+                "prediction": 19,
+                "truth_id": "E501",
+                "iou": 1.0
+              },
+              {
+                "prediction": 20,
+                "truth_id": "B502",
+                "iou": 1.0
+              },
+              {
+                "prediction": 21,
+                "truth_id": "B501",
+                "iou": 1.0
+              },
+              {
+                "prediction": 22,
+                "truth_id": "F113",
+                "iou": 1.0
+              },
+              {
+                "prediction": 23,
+                "truth_id": "A114",
+                "iou": 1.0
+              },
+              {
+                "prediction": 24,
+                "truth_id": "E500",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 25,
+                "truth_id": "B503",
+                "iou": 1.0
+              },
+              {
+                "prediction": 26,
+                "truth_id": "B500",
+                "iou": 1.0
+              },
+              {
+                "prediction": 27,
+                "truth_id": "F112",
+                "iou": 1.0
+              },
+              {
+                "prediction": 28,
+                "truth_id": "A113",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 29,
+                "truth_id": "F111",
+                "iou": 1.0
+              },
+              {
+                "prediction": 30,
+                "truth_id": "A112",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 31,
+                "truth_id": "E402",
+                "iou": 1.0
+              },
+              {
+                "prediction": 32,
+                "truth_id": "E401",
+                "iou": 1.0
+              },
+              {
+                "prediction": 33,
+                "truth_id": "B401",
+                "iou": 1.0
+              },
+              {
+                "prediction": 34,
+                "truth_id": "F110",
+                "iou": 1.0
+              },
+              {
+                "prediction": 35,
+                "truth_id": "A110",
+                "iou": 1.0
+              },
+              {
+                "prediction": 36,
+                "truth_id": "E400",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 37,
+                "truth_id": "B400",
+                "iou": 1.0
+              },
+              {
+                "prediction": 38,
+                "truth_id": "F109",
+                "iou": 1.0
+              },
+              {
+                "prediction": 39,
+                "truth_id": "A109",
+                "iou": 1.0
+              },
+              {
+                "prediction": 40,
+                "truth_id": "E301",
+                "iou": 1.0
+              },
+              {
+                "prediction": 41,
+                "truth_id": "D300",
+                "iou": 0.9973958333333334
+              },
+              {
+                "prediction": 42,
+                "truth_id": "B301",
+                "iou": 1.0
+              },
+              {
+                "prediction": 43,
+                "truth_id": "F107",
+                "iou": 1.0
+              },
+              {
+                "prediction": 44,
+                "truth_id": "A106",
+                "iou": 1.0
+              },
+              {
+                "prediction": 45,
+                "truth_id": "E300",
+                "iou": 0.99609375
+              },
+              {
+                "prediction": 46,
+                "truth_id": "C300",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 47,
+                "truth_id": "B303",
+                "iou": 1.0
+              },
+              {
+                "prediction": 48,
+                "truth_id": "B300",
+                "iou": 1.0
+              },
+              {
+                "prediction": 49,
+                "truth_id": "F106",
+                "iou": 1.0
+              },
+              {
+                "prediction": 50,
+                "truth_id": "E200",
+                "iou": 1.0
+              },
+              {
+                "prediction": 51,
+                "truth_id": "D201",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 52,
+                "truth_id": "C202",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 53,
+                "truth_id": "D202",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 54,
+                "truth_id": "C201",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 56,
+                "truth_id": "B202",
+                "iou": 1.0
+              },
+              {
+                "prediction": 57,
+                "truth_id": "F103",
+                "iou": 1.0
+              },
+              {
+                "prediction": 58,
+                "truth_id": "A104",
+                "iou": 0.9921875
+              },
+              {
+                "prediction": 60,
+                "truth_id": "C203",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 61,
+                "truth_id": "B200",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 62,
+                "truth_id": "B201",
+                "iou": 1.0
+              },
+              {
+                "prediction": 63,
+                "truth_id": "B203",
+                "iou": 1.0
+              },
+              {
+                "prediction": 64,
+                "truth_id": "A103",
+                "iou": 1.0
+              },
+              {
+                "prediction": 65,
+                "truth_id": "F102",
+                "iou": 1.0
+              },
+              {
+                "prediction": 66,
+                "truth_id": "A101",
+                "iou": 1.0
+              },
+              {
+                "prediction": 67,
+                "truth_id": "D100",
+                "iou": 0.9941520467836257
+              },
+              {
+                "prediction": 68,
+                "truth_id": "C101",
+                "iou": 1.0
+              },
+              {
+                "prediction": 69,
+                "truth_id": "B100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 70,
+                "truth_id": "E100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 71,
+                "truth_id": "F100",
+                "iou": 1.0
+              },
+              {
+                "prediction": 72,
+                "truth_id": "C100",
+                "iou": 0.9844961240310077
+              },
+              {
+                "prediction": 73,
+                "truth_id": "A100",
+                "iou": 1.0
+              }
+            ]
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "returncode": 0,
+      "stdout": "Exported 74 booths to C:\\SSAFY\\97-poc\\01-venue-map-extraction-poc\\outputs\\development-ceatec-cleanup-final-2026-12-08\\ai-summit-seoul-2025\\booths.json",
+      "stderr": "Warning: No enclosing neutral hall border; using image bounds.",
+      "execution_status": "succeeded",
+      "predicted_count": 74,
+      "prediction_sha256": "2d056d11ab10465a168cb185dda3da25ed5d369c427fef382632c055cce12fb4",
+      "diagnostics": {
+        "pitchMethod": "region_pitch",
+        "regions": 75,
+        "warnings": [
+          "No enclosing neutral hall border; using image bounds."
+        ],
+        "partitionMode": "boundaries",
+        "partitionModeRequested": "auto",
+        "gridSupport": {
+          "squareCountFraction": 0.6711,
+          "squareAreaFraction": 0.4277,
+          "integerSizeAreaFraction": 0.979
+        },
+        "candidateScalePixels": 123.0,
+        "textRegionsRejected": 196,
+        "labelFrameJoins": 0,
+        "strokeFramesRejected": 0,
+        "closedColorFrames": 1,
+        "weakFrameDividersJoined": 0,
+        "documentRegionsRejected": 1,
+        "documentTextRejected": 0,
+        "documentDirectoryRejected": 1,
+        "documentRejections": [
+          {
+            "candidateIndex": 0,
+            "reason": "directory_column",
+            "boundsPixels": [
+              2487.254,
+              285.254,
+              161.498,
+              50.496
+            ]
+          }
+        ],
+        "darkFrameBoundaryRepairs": 0,
+        "boundaryRepairs": [],
+        "sourceFillRepairs": 0,
+        "fillRepairs": [],
+        "textSeamJoins": 0,
+        "textSeamRepairs": [],
+        "recoveredColorFrames": 0,
+        "frameRecoveries": [],
+        "sourceProtectedTextCandidates": 0,
+        "textCandidateProtections": [],
+        "deferredSourceFillRepairs": 0,
+        "deferredTextFillRepairs": [],
+        "outlinedCandidates": 46,
+        "outlinedBoothsAdded": 0,
+        "outlinedCandidatesBlocked": 46,
+        "outlinedBoothAdditions": [],
+        "facilityOcr": {
+          "status": "enabled",
+          "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+          "runtime": "1.32.0",
+          "provider": "CPUExecutionProvider"
+        },
+        "facilityRejections": [],
+        "facilityRetainedIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73
+        ],
+        "outlinedBoothsRetained": 0
+      },
+      "elapsed_seconds": 47.323,
+      "scoring_status": "scored"
+    },
+    {
+      "map_id": "asset-performance-2025",
+      "split": "development",
+      "group_id": "asset-performance",
+      "input": "data/external/rendered/asset-performance-2025-p16.png",
+      "input_sha256": "1fbeeb512a08f7790b3dbc28a3d6b47c15b9bdd0a4bd970755bae213c8485565",
+      "annotation_sha256": "d8f1d741962b676710dd58125db46a0846e0c3ff200a968a097668a13e2fd361",
+      "annotation_status": "reviewed",
+      "metrics": {
+        "predicted": 36,
+        "expected": 28,
+        "count_error": 8,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 21,
+            "fp": 15,
+            "fn": 7,
+            "precision": 0.5833333333333334,
+            "recall": 0.75,
+            "f1": 0.65625,
+            "matched_mean_iou": 0.8759302802415295,
+            "matches": [
+              {
+                "prediction": 3,
+                "truth_id": "D7",
+                "iou": 0.9152478244419221
+              },
+              {
+                "prediction": 4,
+                "truth_id": "A4",
+                "iou": 0.9704082767827344
+              },
+              {
+                "prediction": 5,
+                "truth_id": "D8",
+                "iou": 0.9369838648202261
+              },
+              {
+                "prediction": 6,
+                "truth_id": "B2",
+                "iou": 0.78975
+              },
+              {
+                "prediction": 7,
+                "truth_id": "B1",
+                "iou": 0.7834821428571429
+              },
+              {
+                "prediction": 8,
+                "truth_id": "A3",
+                "iou": 0.6822632058287796
+              },
+              {
+                "prediction": 9,
+                "truth_id": "A2",
+                "iou": 0.9838709677419355
+              },
+              {
+                "prediction": 10,
+                "truth_id": "A1",
+                "iou": 0.8452868852459017
+              },
+              {
+                "prediction": 14,
+                "truth_id": "D6",
+                "iou": 0.9607519369998729
+              },
+              {
+                "prediction": 18,
+                "truth_id": "D5",
+                "iou": 0.968377928562284
+              },
+              {
+                "prediction": 21,
+                "truth_id": "D4",
+                "iou": 0.9607519369998729
+              },
+              {
+                "prediction": 22,
+                "truth_id": "D2",
+                "iou": 0.9221073859339551
+              },
+              {
+                "prediction": 23,
+                "truth_id": "D1",
+                "iou": 0.9151863897923442
+              },
+              {
+                "prediction": 24,
+                "truth_id": "D3",
+                "iou": 0.8911819887429644
+              },
+              {
+                "prediction": 25,
+                "truth_id": "C6",
+                "iou": 0.960690437192894
+              },
+              {
+                "prediction": 26,
+                "truth_id": "B4",
+                "iou": 0.8530465949820788
+              },
+              {
+                "prediction": 27,
+                "truth_id": "B5",
+                "iou": 0.9231905465288035
+              },
+              {
+                "prediction": 28,
+                "truth_id": "B7",
+                "iou": 0.8069677419354838
+              },
+              {
+                "prediction": 29,
+                "truth_id": "B8",
+                "iou": 0.807347670250896
+              },
+              {
+                "prediction": 30,
+                "truth_id": "B3",
+                "iou": 0.5944516129032258
+              },
+              {
+                "prediction": 31,
+                "truth_id": "B6",
+                "iou": 0.9231905465288035
+              }
+            ]
+          },
+          "0.85": {
+            "tp": 14,
+            "fp": 22,
+            "fn": 14,
+            "precision": 0.3888888888888889,
+            "recall": 0.5,
+            "f1": 0.4375,
+            "matched_mean_iou": 0.9346419018607637,
+            "matches": [
+              {
+                "prediction": 3,
+                "truth_id": "D7",
+                "iou": 0.9152478244419221
+              },
+              {
+                "prediction": 4,
+                "truth_id": "A4",
+                "iou": 0.9704082767827344
+              },
+              {
+                "prediction": 5,
+                "truth_id": "D8",
+                "iou": 0.9369838648202261
+              },
+              {
+                "prediction": 9,
+                "truth_id": "A2",
+                "iou": 0.9838709677419355
+              },
+              {
+                "prediction": 14,
+                "truth_id": "D6",
+                "iou": 0.9607519369998729
+              },
+              {
+                "prediction": 18,
+                "truth_id": "D5",
+                "iou": 0.968377928562284
+              },
+              {
+                "prediction": 21,
+                "truth_id": "D4",
+                "iou": 0.9607519369998729
+              },
+              {
+                "prediction": 22,
+                "truth_id": "D2",
+                "iou": 0.9221073859339551
+              },
+              {
+                "prediction": 23,
+                "truth_id": "D1",
+                "iou": 0.9151863897923442
+              },
+              {
+                "prediction": 24,
+                "truth_id": "D3",
+                "iou": 0.8911819887429644
+              },
+              {
+                "prediction": 25,
+                "truth_id": "C6",
+                "iou": 0.960690437192894
+              },
+              {
+                "prediction": 26,
+                "truth_id": "B4",
+                "iou": 0.8530465949820788
+              },
+              {
+                "prediction": 27,
+                "truth_id": "B5",
+                "iou": 0.9231905465288035
+              },
+              {
+                "prediction": 31,
+                "truth_id": "B6",
+                "iou": 0.9231905465288035
+              }
+            ]
+          }
+        },
+        "overlap_pixels": 6380,
+        "exact_map_pass_at_85": false
+      },
+      "screening_categories": [
+        "colored_grid",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "returncode": 0,
+      "stdout": "Exported 36 booths to C:\\SSAFY\\97-poc\\01-venue-map-extraction-poc\\outputs\\development-ceatec-cleanup-final-2026-12-08\\asset-performance-2025\\booths.json",
+      "stderr": "Warning: No enclosing neutral hall border; using image bounds.",
+      "execution_status": "succeeded",
+      "predicted_count": 36,
+      "prediction_sha256": "f644743efcc984e0b2ae275c481d1f86be3d37c5c3045ea3bf8d5a731bab22d8",
+      "diagnostics": {
+        "pitchMethod": "region_pitch",
+        "regions": 36,
+        "warnings": [
+          "No enclosing neutral hall border; using image bounds."
+        ],
+        "partitionMode": "boundaries",
+        "partitionModeRequested": "auto",
+        "gridSupport": {
+          "squareCountFraction": 0.0,
+          "squareAreaFraction": 0.0,
+          "integerSizeAreaFraction": 0.1426
+        },
+        "candidateScalePixels": 55.0,
+        "textRegionsRejected": 7,
+        "labelFrameJoins": 0,
+        "strokeFramesRejected": 0,
+        "closedColorFrames": 0,
+        "weakFrameDividersJoined": 0,
+        "documentRegionsRejected": 0,
+        "documentTextRejected": 0,
+        "documentDirectoryRejected": 0,
+        "documentRejections": [],
+        "darkFrameBoundaryRepairs": 12,
+        "boundaryRepairs": [
+          {
+            "candidateIndex": 3,
+            "beforeBoundsPixels": [
+              2944.252,
+              817.252,
+              127.502,
+              60.499
+            ],
+            "afterBoundsPixels": [
+              2944,
+              818,
+              125,
+              60
+            ]
+          },
+          {
+            "candidateIndex": 5,
+            "beforeBoundsPixels": [
+              2793.249,
+              820.248,
+              117.505,
+              54.5
+            ],
+            "afterBoundsPixels": [
+              2788,
+              818,
+              126,
+              60
+            ]
+          },
+          {
+            "candidateIndex": 9,
+            "beforeBoundsPixels": [
+              2067.245,
+              822.25,
+              135.504,
+              54.5
+            ],
+            "afterBoundsPixels": [
+              2064,
+              818,
+              144,
+              62
+            ]
+          },
+          {
+            "candidateIndex": 14,
+            "beforeBoundsPixels": [
+              3236.246,
+              943.248,
+              55.501,
+              118.499
+            ],
+            "afterBoundsPixels": [
+              3232,
+              940,
+              62,
+              126
+            ]
+          },
+          {
+            "candidateIndex": 18,
+            "beforeBoundsPixels": [
+              3236.246,
+              1099.25,
+              54.5,
+              121.502
+            ],
+            "afterBoundsPixels": [
+              3232,
+              1098,
+              62,
+              125
+            ]
+          },
+          {
+            "candidateIndex": 21,
+            "beforeBoundsPixels": [
+              3232.249,
+              1254.25,
+              63.502,
+              125.5
+            ],
+            "afterBoundsPixels": [
+              3232,
+              1254,
+              62,
+              126
+            ]
+          },
+          {
+            "candidateIndex": 22,
+            "beforeBoundsPixels": [
+              2812.248,
+              1476.245,
+              125.5,
+              59.498
+            ],
+            "afterBoundsPixels": [
+              2812,
+              1476,
+              125,
+              60
+            ]
+          },
+          {
+            "candidateIndex": 23,
+            "beforeBoundsPixels": [
+              2665.25,
+              1479.249,
+              119.5,
+              54.5
+            ],
+            "afterBoundsPixels": [
+              2662,
+              1476,
+              126,
+              60
+            ]
+          },
+          {
+            "candidateIndex": 24,
+            "beforeBoundsPixels": [
+              2960.248,
+              1479.249,
+              119.5,
+              52.505
+            ],
+            "afterBoundsPixels": [
+              2958,
+              1476,
+              126,
+              58
+            ]
+          },
+          {
+            "candidateIndex": 25,
+            "beforeBoundsPixels": [
+              742.25,
+              1480.25,
+              117.505,
+              53.499
+            ],
+            "afterBoundsPixels": [
+              738,
+              1476,
+              126,
+              62
+            ]
+          },
+          {
+            "candidateIndex": 27,
+            "beforeBoundsPixels": [
+              1376.252,
+              1480.25,
+              125.5,
+              60.499
+            ],
+            "afterBoundsPixels": [
+              1375,
+              1479,
+              127,
+              62
+            ]
+          },
+          {
+            "candidateIndex": 31,
+            "beforeBoundsPixels": [
+              1692.252,
+              1483.246,
+              116.504,
+              54.5
+            ],
+            "afterBoundsPixels": [
+              1687,
+              1479,
+              127,
+              62
+            ]
+          }
+        ],
+        "sourceFillRepairs": 7,
+        "fillRepairs": [
+          {
+            "candidateIndex": 6,
+            "filledPixels": 114,
+            "boundsPixels": [
+              807,
+              821,
+              117,
+              54
+            ]
+          },
+          {
+            "candidateIndex": 7,
+            "filledPixels": 1565,
+            "boundsPixels": [
+              961,
+              821,
+              117,
+              54
+            ]
+          },
+          {
+            "candidateIndex": 10,
+            "filledPixels": 407,
+            "boundsPixels": [
+              2214,
+              822,
+              135,
+              55
+            ]
+          },
+          {
+            "candidateIndex": 26,
+            "filledPixels": 250,
+            "boundsPixels": [
+              1024,
+              1480,
+              119,
+              56
+            ]
+          },
+          {
+            "candidateIndex": 28,
+            "filledPixels": 135,
+            "boundsPixels": [
+              2068,
+              1480,
+              118,
+              53
+            ]
+          },
+          {
+            "candidateIndex": 29,
+            "filledPixels": 384,
+            "boundsPixels": [
+              2217,
+              1480,
+              119,
+              53
+            ]
+          },
+          {
+            "candidateIndex": 34,
+            "filledPixels": 133,
+            "boundsPixels": [
+              765,
+              2378,
+              416,
+              68
+            ]
+          }
+        ],
+        "textSeamJoins": 0,
+        "textSeamRepairs": [],
+        "recoveredColorFrames": 0,
+        "frameRecoveries": [],
+        "sourceProtectedTextCandidates": 0,
+        "textCandidateProtections": [],
+        "deferredSourceFillRepairs": 0,
+        "deferredTextFillRepairs": [],
+        "facilityOcr": {
+          "status": "enabled",
+          "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+          "runtime": "1.32.0",
+          "provider": "CPUExecutionProvider"
+        },
+        "facilityRejections": [],
+        "facilityRetainedIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "elapsed_seconds": 40.628,
+      "scoring_status": "scored"
+    },
+    {
+      "map_id": "bath-book-2025",
+      "split": "development",
+      "group_id": "bath-book",
+      "input": "data/external/rendered/bath-book-2025-p03.png",
+      "input_sha256": "169c2c105b9e0e465316024451a7cbcfc975701d83160a6c70dbfcef8d62dad3",
+      "annotation_sha256": "f52d75a1ddd76e746b5784ae824447a65cefee21a9ad72792b97edf25994bb28",
+      "annotation_status": "reviewed",
+      "metrics": {
+        "predicted": 70,
+        "expected": 90,
+        "count_error": -20,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "10",
+                "iou": 0.9552684311597228
+              },
+              {
+                "prediction": 1,
+                "truth_id": "12",
+                "iou": 0.9526524323134493
+              },
+              {
+                "prediction": 2,
+                "truth_id": "13",
+                "iou": 0.9550869936609271
+              },
+              {
+                "prediction": 3,
+                "truth_id": "14",
+                "iou": 0.9527412659979246
+              },
+              {
+                "prediction": 4,
+                "truth_id": "15",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 5,
+                "truth_id": "16",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 6,
+                "truth_id": "18",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 7,
+                "truth_id": "19",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 8,
+                "truth_id": "20",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 9,
+                "truth_id": "21",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 10,
+                "truth_id": "22",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 11,
+                "truth_id": "23",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 12,
+                "truth_id": "24",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 13,
+                "truth_id": "25",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 14,
+                "truth_id": "26",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 15,
+                "truth_id": "27",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 16,
+                "truth_id": "28",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 17,
+                "truth_id": "29",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 18,
+                "truth_id": "30",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 19,
+                "truth_id": "31",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 20,
+                "truth_id": "32",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 21,
+                "truth_id": "33",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 22,
+                "truth_id": "34",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 23,
+                "truth_id": "35",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 24,
+                "truth_id": "36",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 25,
+                "truth_id": "37",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 26,
+                "truth_id": "38",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 27,
+                "truth_id": "39",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 28,
+                "truth_id": "40",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 29,
+                "truth_id": "41",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 30,
+                "truth_id": "42",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 31,
+                "truth_id": "43",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 32,
+                "truth_id": "44",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 33,
+                "truth_id": "45",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 34,
+                "truth_id": "46",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 35,
+                "truth_id": "47",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 36,
+                "truth_id": "48",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 37,
+                "truth_id": "49",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 38,
+                "truth_id": "50",
+                "iou": 0.9575098572233243
+              },
+              {
+                "prediction": 39,
+                "truth_id": "51",
+                "iou": 0.9607947607947608
+              },
+              {
+                "prediction": 40,
+                "truth_id": "52",
+                "iou": 0.9634331186055324
+              },
+              {
+                "prediction": 41,
+                "truth_id": "53",
+                "iou": 0.9607553586611178
+              },
+              {
+                "prediction": 42,
+                "truth_id": "54",
+                "iou": 0.9607947607947608
+              },
+              {
+                "prediction": 43,
+                "truth_id": "55",
+                "iou": 0.9632501303588836
+              },
+              {
+                "prediction": 44,
+                "truth_id": "56",
+                "iou": 0.9608843537414966
+              },
+              {
+                "prediction": 45,
+                "truth_id": "57",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 46,
+                "truth_id": "58",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 47,
+                "truth_id": "59",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 48,
+                "truth_id": "60",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 49,
+                "truth_id": "61",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 50,
+                "truth_id": "62",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 51,
+                "truth_id": "63",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 52,
+                "truth_id": "64",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 53,
+                "truth_id": "65",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 54,
+                "truth_id": "66",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 55,
+                "truth_id": "67",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 56,
+                "truth_id": "68",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 57,
+                "truth_id": "69",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 58,
+                "truth_id": "70",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 59,
+                "truth_id": "71",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 60,
+                "truth_id": "72",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 61,
+                "truth_id": "73",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 62,
+                "truth_id": "74",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 63,
+                "truth_id": "75",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 64,
+                "truth_id": "76",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 65,
+                "truth_id": "77",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 66,
+                "truth_id": "78",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 67,
+                "truth_id": "79",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 68,
+                "truth_id": "80",
+                "iou": 0.9636803874092009
+              },
+              {
+                "prediction": 69,
+                "truth_id": "81",
+                "iou": 0.9610829848117983
+              }
+            ]
+          },
+          "0.85": {
+            "tp": 70,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875,
+            "matched_mean_iou": 0.9633023752202269,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "10",
+                "iou": 0.9552684311597228
+              },
+              {
+                "prediction": 1,
+                "truth_id": "12",
+                "iou": 0.9526524323134493
+              },
+              {
+                "prediction": 2,
+                "truth_id": "13",
+                "iou": 0.9550869936609271
+              },
+              {
+                "prediction": 3,
+                "truth_id": "14",
+                "iou": 0.9527412659979246
+              },
+              {
+                "prediction": 4,
+                "truth_id": "15",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 5,
+                "truth_id": "16",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 6,
+                "truth_id": "18",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 7,
+                "truth_id": "19",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 8,
+                "truth_id": "20",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 9,
+                "truth_id": "21",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 10,
+                "truth_id": "22",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 11,
+                "truth_id": "23",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 12,
+                "truth_id": "24",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 13,
+                "truth_id": "25",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 14,
+                "truth_id": "26",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 15,
+                "truth_id": "27",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 16,
+                "truth_id": "28",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 17,
+                "truth_id": "29",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 18,
+                "truth_id": "30",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 19,
+                "truth_id": "31",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 20,
+                "truth_id": "32",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 21,
+                "truth_id": "33",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 22,
+                "truth_id": "34",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 23,
+                "truth_id": "35",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 24,
+                "truth_id": "36",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 25,
+                "truth_id": "37",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 26,
+                "truth_id": "38",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 27,
+                "truth_id": "39",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 28,
+                "truth_id": "40",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 29,
+                "truth_id": "41",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 30,
+                "truth_id": "42",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 31,
+                "truth_id": "43",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 32,
+                "truth_id": "44",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 33,
+                "truth_id": "45",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 34,
+                "truth_id": "46",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 35,
+                "truth_id": "47",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 36,
+                "truth_id": "48",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 37,
+                "truth_id": "49",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 38,
+                "truth_id": "50",
+                "iou": 0.9575098572233243
+              },
+              {
+                "prediction": 39,
+                "truth_id": "51",
+                "iou": 0.9607947607947608
+              },
+              {
+                "prediction": 40,
+                "truth_id": "52",
+                "iou": 0.9634331186055324
+              },
+              {
+                "prediction": 41,
+                "truth_id": "53",
+                "iou": 0.9607553586611178
+              },
+              {
+                "prediction": 42,
+                "truth_id": "54",
+                "iou": 0.9607947607947608
+              },
+              {
+                "prediction": 43,
+                "truth_id": "55",
+                "iou": 0.9632501303588836
+              },
+              {
+                "prediction": 44,
+                "truth_id": "56",
+                "iou": 0.9608843537414966
+              },
+              {
+                "prediction": 45,
+                "truth_id": "57",
+                "iou": 0.9659833957828227
+              },
+              {
+                "prediction": 46,
+                "truth_id": "58",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 47,
+                "truth_id": "59",
+                "iou": 0.9719590754073513
+              },
+              {
+                "prediction": 48,
+                "truth_id": "60",
+                "iou": 0.9692576184722782
+              },
+              {
+                "prediction": 49,
+                "truth_id": "61",
+                "iou": 0.9692973692973693
+              },
+              {
+                "prediction": 50,
+                "truth_id": "62",
+                "iou": 0.971774467795688
+              },
+              {
+                "prediction": 51,
+                "truth_id": "63",
+                "iou": 0.9693877551020408
+              },
+              {
+                "prediction": 52,
+                "truth_id": "64",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 53,
+                "truth_id": "65",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 54,
+                "truth_id": "66",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 55,
+                "truth_id": "67",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 56,
+                "truth_id": "68",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 57,
+                "truth_id": "69",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 58,
+                "truth_id": "70",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 59,
+                "truth_id": "71",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 60,
+                "truth_id": "72",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 61,
+                "truth_id": "73",
+                "iou": 0.9637221340903398
+              },
+              {
+                "prediction": 62,
+                "truth_id": "74",
+                "iou": 0.9610435708581063
+              },
+              {
+                "prediction": 63,
+                "truth_id": "75",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 64,
+                "truth_id": "76",
+                "iou": 0.9635390909499618
+              },
+              {
+                "prediction": 65,
+                "truth_id": "77",
+                "iou": 0.9611726046350744
+              },
+              {
+                "prediction": 66,
+                "truth_id": "78",
+                "iou": 0.9577970958185615
+              },
+              {
+                "prediction": 67,
+                "truth_id": "79",
+                "iou": 0.9610829848117983
+              },
+              {
+                "prediction": 68,
+                "truth_id": "80",
+                "iou": 0.9636803874092009
+              },
+              {
+                "prediction": 69,
+                "truth_id": "81",
+                "iou": 0.9610829848117983
+              }
+            ]
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": false
+      },
+      "screening_categories": [
+        "pale_or_unfilled",
+        "adjacent_booths_with_lines"
+      ],
+      "returncode": 0,
+      "stdout": "Exported 70 booths to C:\\SSAFY\\97-poc\\01-venue-map-extraction-poc\\outputs\\development-ceatec-cleanup-final-2026-12-08\\bath-book-2025\\booths.json",
+      "stderr": "Warning: No colored booth regions found; grayscale maps are not supported.",
+      "execution_status": "succeeded",
+      "predicted_count": 70,
+      "prediction_sha256": "45bcdd30abd25f96fd3fc9769e0757c484989e697029534121b056a94601159a",
+      "diagnostics": {
+        "pitchMethod": "outline_pitch",
+        "partitionMode": "boundaries",
+        "partitionModeRequested": "auto",
+        "regions": 0,
+        "candidateScalePixels": 121.0,
+        "warnings": [
+          "No colored booth regions found; grayscale maps are not supported."
+        ],
+        "colorExtractionFailure": "No colored booth regions found; grayscale maps are not supported.",
+        "outlinedCandidates": 70,
+        "outlinedBoothsAdded": 70,
+        "outlinedCandidatesBlocked": 0,
+        "outlinedBoothAdditions": [
+          {
+            "candidateIndex": 0,
+            "boundsPixels": [
+              1450,
+              661,
+              405,
+              113
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 0
+          },
+          {
+            "candidateIndex": 1,
+            "boundsPixels": [
+              2238,
+              661,
+              383,
+              113
+            ],
+            "peerCount": 8,
+            "finalPredictionIndex": 1
+          },
+          {
+            "candidateIndex": 2,
+            "boundsPixels": [
+              2623,
+              661,
+              376,
+              113
+            ],
+            "peerCount": 8,
+            "finalPredictionIndex": 2
+          },
+          {
+            "candidateIndex": 3,
+            "boundsPixels": [
+              3000,
+              661,
+              390,
+              113
+            ],
+            "peerCount": 8,
+            "finalPredictionIndex": 3
+          },
+          {
+            "candidateIndex": 4,
+            "boundsPixels": [
+              718,
+              782,
+              346,
+              114
+            ],
+            "peerCount": 9,
+            "finalPredictionIndex": 4
+          },
+          {
+            "candidateIndex": 5,
+            "boundsPixels": [
+              1066,
+              782,
+              383,
+              114
+            ],
+            "peerCount": 9,
+            "finalPredictionIndex": 5
+          },
+          {
+            "candidateIndex": 6,
+            "boundsPixels": [
+              1857,
+              782,
+              380,
+              114
+            ],
+            "peerCount": 9,
+            "finalPredictionIndex": 6
+          },
+          {
+            "candidateIndex": 7,
+            "boundsPixels": [
+              2238,
+              782,
+              383,
+              114
+            ],
+            "peerCount": 10,
+            "finalPredictionIndex": 7
+          },
+          {
+            "candidateIndex": 8,
+            "boundsPixels": [
+              2623,
+              782,
+              376,
+              114
+            ],
+            "peerCount": 10,
+            "finalPredictionIndex": 8
+          },
+          {
+            "candidateIndex": 9,
+            "boundsPixels": [
+              3000,
+              782,
+              390,
+              114
+            ],
+            "peerCount": 10,
+            "finalPredictionIndex": 9
+          },
+          {
+            "candidateIndex": 10,
+            "boundsPixels": [
+              718,
+              1010,
+              346,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 10
+          },
+          {
+            "candidateIndex": 11,
+            "boundsPixels": [
+              1066,
+              1010,
+              383,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 11
+          },
+          {
+            "candidateIndex": 12,
+            "boundsPixels": [
+              1450,
+              1010,
+              405,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 12
+          },
+          {
+            "candidateIndex": 13,
+            "boundsPixels": [
+              1857,
+              1010,
+              380,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 13
+          },
+          {
+            "candidateIndex": 14,
+            "boundsPixels": [
+              2238,
+              1010,
+              383,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 14
+          },
+          {
+            "candidateIndex": 15,
+            "boundsPixels": [
+              2623,
+              1010,
+              376,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 15
+          },
+          {
+            "candidateIndex": 16,
+            "boundsPixels": [
+              3000,
+              1010,
+              390,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 16
+          },
+          {
+            "candidateIndex": 17,
+            "boundsPixels": [
+              718,
+              1131,
+              346,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 17
+          },
+          {
+            "candidateIndex": 18,
+            "boundsPixels": [
+              1066,
+              1131,
+              383,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 18
+          },
+          {
+            "candidateIndex": 19,
+            "boundsPixels": [
+              1450,
+              1131,
+              405,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 19
+          },
+          {
+            "candidateIndex": 20,
+            "boundsPixels": [
+              1857,
+              1131,
+              380,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 20
+          },
+          {
+            "candidateIndex": 21,
+            "boundsPixels": [
+              2238,
+              1131,
+              383,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 21
+          },
+          {
+            "candidateIndex": 22,
+            "boundsPixels": [
+              2623,
+              1131,
+              376,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 22
+          },
+          {
+            "candidateIndex": 23,
+            "boundsPixels": [
+              3000,
+              1131,
+              390,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 23
+          },
+          {
+            "candidateIndex": 24,
+            "boundsPixels": [
+              718,
+              1366,
+              346,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 24
+          },
+          {
+            "candidateIndex": 25,
+            "boundsPixels": [
+              1066,
+              1366,
+              383,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 25
+          },
+          {
+            "candidateIndex": 26,
+            "boundsPixels": [
+              1450,
+              1366,
+              405,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 26
+          },
+          {
+            "candidateIndex": 27,
+            "boundsPixels": [
+              1857,
+              1366,
+              380,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 27
+          },
+          {
+            "candidateIndex": 28,
+            "boundsPixels": [
+              2238,
+              1366,
+              383,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 28
+          },
+          {
+            "candidateIndex": 29,
+            "boundsPixels": [
+              2623,
+              1366,
+              376,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 29
+          },
+          {
+            "candidateIndex": 30,
+            "boundsPixels": [
+              3000,
+              1366,
+              390,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 30
+          },
+          {
+            "candidateIndex": 31,
+            "boundsPixels": [
+              718,
+              1487,
+              346,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 31
+          },
+          {
+            "candidateIndex": 32,
+            "boundsPixels": [
+              1066,
+              1487,
+              383,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 32
+          },
+          {
+            "candidateIndex": 33,
+            "boundsPixels": [
+              1450,
+              1487,
+              405,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 33
+          },
+          {
+            "candidateIndex": 34,
+            "boundsPixels": [
+              1857,
+              1487,
+              380,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 34
+          },
+          {
+            "candidateIndex": 35,
+            "boundsPixels": [
+              2238,
+              1487,
+              383,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 35
+          },
+          {
+            "candidateIndex": 36,
+            "boundsPixels": [
+              2623,
+              1487,
+              376,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 36
+          },
+          {
+            "candidateIndex": 37,
+            "boundsPixels": [
+              3000,
+              1487,
+              390,
+              114
+            ],
+            "peerCount": 15,
+            "finalPredictionIndex": 37
+          },
+          {
+            "candidateIndex": 38,
+            "boundsPixels": [
+              718,
+              1737,
+              346,
+              113
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 38
+          },
+          {
+            "candidateIndex": 39,
+            "boundsPixels": [
+              1066,
+              1737,
+              383,
+              113
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 39
+          },
+          {
+            "candidateIndex": 40,
+            "boundsPixels": [
+              1450,
+              1737,
+              405,
+              113
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 40
+          },
+          {
+            "candidateIndex": 41,
+            "boundsPixels": [
+              1857,
+              1737,
+              380,
+              113
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 41
+          },
+          {
+            "candidateIndex": 42,
+            "boundsPixels": [
+              2238,
+              1737,
+              383,
+              113
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 42
+          },
+          {
+            "candidateIndex": 43,
+            "boundsPixels": [
+              2623,
+              1737,
+              376,
+              113
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 43
+          },
+          {
+            "candidateIndex": 44,
+            "boundsPixels": [
+              3000,
+              1737,
+              390,
+              113
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 44
+          },
+          {
+            "candidateIndex": 45,
+            "boundsPixels": [
+              718,
+              1858,
+              346,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 45
+          },
+          {
+            "candidateIndex": 46,
+            "boundsPixels": [
+              1066,
+              1858,
+              383,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 46
+          },
+          {
+            "candidateIndex": 47,
+            "boundsPixels": [
+              1450,
+              1858,
+              405,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 47
+          },
+          {
+            "candidateIndex": 48,
+            "boundsPixels": [
+              1857,
+              1858,
+              380,
+              114
+            ],
+            "peerCount": 14,
+            "finalPredictionIndex": 48
+          },
+          {
+            "candidateIndex": 49,
+            "boundsPixels": [
+              2238,
+              1858,
+              383,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 49
+          },
+          {
+            "candidateIndex": 50,
+            "boundsPixels": [
+              2623,
+              1858,
+              376,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 50
+          },
+          {
+            "candidateIndex": 51,
+            "boundsPixels": [
+              3000,
+              1858,
+              390,
+              114
+            ],
+            "peerCount": 13,
+            "finalPredictionIndex": 51
+          },
+          {
+            "candidateIndex": 52,
+            "boundsPixels": [
+              718,
+              2093,
+              346,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 52
+          },
+          {
+            "candidateIndex": 53,
+            "boundsPixels": [
+              1066,
+              2093,
+              383,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 53
+          },
+          {
+            "candidateIndex": 54,
+            "boundsPixels": [
+              1450,
+              2093,
+              405,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 54
+          },
+          {
+            "candidateIndex": 55,
+            "boundsPixels": [
+              1857,
+              2093,
+              380,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 55
+          },
+          {
+            "candidateIndex": 56,
+            "boundsPixels": [
+              2238,
+              2093,
+              383,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 56
+          },
+          {
+            "candidateIndex": 57,
+            "boundsPixels": [
+              2623,
+              2093,
+              376,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 57
+          },
+          {
+            "candidateIndex": 58,
+            "boundsPixels": [
+              3000,
+              2093,
+              390,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 58
+          },
+          {
+            "candidateIndex": 59,
+            "boundsPixels": [
+              718,
+              2214,
+              346,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 59
+          },
+          {
+            "candidateIndex": 60,
+            "boundsPixels": [
+              1066,
+              2214,
+              383,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 60
+          },
+          {
+            "candidateIndex": 61,
+            "boundsPixels": [
+              1450,
+              2214,
+              405,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 61
+          },
+          {
+            "candidateIndex": 62,
+            "boundsPixels": [
+              1857,
+              2214,
+              380,
+              114
+            ],
+            "peerCount": 12,
+            "finalPredictionIndex": 62
+          },
+          {
+            "candidateIndex": 63,
+            "boundsPixels": [
+              2238,
+              2214,
+              383,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 63
+          },
+          {
+            "candidateIndex": 64,
+            "boundsPixels": [
+              2623,
+              2214,
+              376,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 64
+          },
+          {
+            "candidateIndex": 65,
+            "boundsPixels": [
+              3000,
+              2214,
+              390,
+              114
+            ],
+            "peerCount": 11,
+            "finalPredictionIndex": 65
+          },
+          {
+            "candidateIndex": 66,
+            "boundsPixels": [
+              718,
+              2524,
+              346,
+              114
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 66
+          },
+          {
+            "candidateIndex": 67,
+            "boundsPixels": [
+              1066,
+              2524,
+              383,
+              114
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 67
+          },
+          {
+            "candidateIndex": 68,
+            "boundsPixels": [
+              1450,
+              2524,
+              398,
+              114
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 68
+          },
+          {
+            "candidateIndex": 69,
+            "boundsPixels": [
+              1850,
+              2524,
+              383,
+              114
+            ],
+            "peerCount": 7,
+            "finalPredictionIndex": 69
+          }
+        ],
+        "facilityOcr": {
+          "status": "enabled",
+          "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+          "runtime": "1.32.0",
+          "provider": "CPUExecutionProvider"
+        },
+        "facilityRejections": [],
+        "facilityRetainedIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "outlinedBoothsRetained": 70
+      },
+      "elapsed_seconds": 16.992,
+      "scoring_status": "scored"
+    },
+    {
+      "map_id": "original-sample",
+      "split": "development",
+      "group_id": "original-sample-unknown",
+      "input": "data/samples/map.png",
+      "input_sha256": "b0e8b77489c66001e0b0eccd92187f5068dadf45ca7de9be071bddf4ceb08aed",
+      "annotation_sha256": "c284860d98013e970ba8966b9c0bf6bf057acaf72161ccf1cc39ae7fbc420a7f",
+      "annotation_status": "reviewed",
+      "metrics": {
+        "predicted": 30,
+        "expected": 30,
+        "count_error": 0,
+        "out_of_bounds_predictions": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "2",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 1,
+                "truth_id": "3",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 2,
+                "truth_id": "4",
+                "iou": 1.0
+              },
+              {
+                "prediction": 3,
+                "truth_id": "5",
+                "iou": 0.988950276243094
+              },
+              {
+                "prediction": 4,
+                "truth_id": "6",
+                "iou": 0.989010989010989
+              },
+              {
+                "prediction": 5,
+                "truth_id": "7",
+                "iou": 0.986784140969163
+              },
+              {
+                "prediction": 6,
+                "truth_id": "24",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 7,
+                "truth_id": "25",
+                "iou": 1.0
+              },
+              {
+                "prediction": 8,
+                "truth_id": "26",
+                "iou": 1.0
+              },
+              {
+                "prediction": 9,
+                "truth_id": "27",
+                "iou": 1.0
+              },
+              {
+                "prediction": 10,
+                "truth_id": "28",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 11,
+                "truth_id": "8",
+                "iou": 0.9565217391304348
+              },
+              {
+                "prediction": 12,
+                "truth_id": "9",
+                "iou": 0.946236559139785
+              },
+              {
+                "prediction": 13,
+                "truth_id": "23",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 14,
+                "truth_id": "21",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 15,
+                "truth_id": "20",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 16,
+                "truth_id": "19",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 17,
+                "truth_id": "10",
+                "iou": 0.9428571428571428
+              },
+              {
+                "prediction": 18,
+                "truth_id": "22",
+                "iou": 0.9709090909090909
+              },
+              {
+                "prediction": 19,
+                "truth_id": "18",
+                "iou": 0.9816978511316284
+              },
+              {
+                "prediction": 20,
+                "truth_id": "1",
+                "iou": 1.0
+              },
+              {
+                "prediction": 21,
+                "truth_id": "14",
+                "iou": 1.0
+              },
+              {
+                "prediction": 22,
+                "truth_id": "16",
+                "iou": 1.0
+              },
+              {
+                "prediction": 23,
+                "truth_id": "17",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 24,
+                "truth_id": "13-a",
+                "iou": 1.0
+              },
+              {
+                "prediction": 25,
+                "truth_id": "13-b",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 26,
+                "truth_id": "13-c",
+                "iou": 1.0
+              },
+              {
+                "prediction": 27,
+                "truth_id": "11",
+                "iou": 0.9510619606221901
+              },
+              {
+                "prediction": 28,
+                "truth_id": "15",
+                "iou": 1.0
+              },
+              {
+                "prediction": 29,
+                "truth_id": "12",
+                "iou": 0.9519230769230769
+              }
+            ]
+          },
+          "0.85": {
+            "tp": 30,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "matched_mean_iou": 0.9848195326718461,
+            "matches": [
+              {
+                "prediction": 0,
+                "truth_id": "2",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 1,
+                "truth_id": "3",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 2,
+                "truth_id": "4",
+                "iou": 1.0
+              },
+              {
+                "prediction": 3,
+                "truth_id": "5",
+                "iou": 0.988950276243094
+              },
+              {
+                "prediction": 4,
+                "truth_id": "6",
+                "iou": 0.989010989010989
+              },
+              {
+                "prediction": 5,
+                "truth_id": "7",
+                "iou": 0.986784140969163
+              },
+              {
+                "prediction": 6,
+                "truth_id": "24",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 7,
+                "truth_id": "25",
+                "iou": 1.0
+              },
+              {
+                "prediction": 8,
+                "truth_id": "26",
+                "iou": 1.0
+              },
+              {
+                "prediction": 9,
+                "truth_id": "27",
+                "iou": 1.0
+              },
+              {
+                "prediction": 10,
+                "truth_id": "28",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 11,
+                "truth_id": "8",
+                "iou": 0.9565217391304348
+              },
+              {
+                "prediction": 12,
+                "truth_id": "9",
+                "iou": 0.946236559139785
+              },
+              {
+                "prediction": 13,
+                "truth_id": "23",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 14,
+                "truth_id": "21",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 15,
+                "truth_id": "20",
+                "iou": 0.994475138121547
+              },
+              {
+                "prediction": 16,
+                "truth_id": "19",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 17,
+                "truth_id": "10",
+                "iou": 0.9428571428571428
+              },
+              {
+                "prediction": 18,
+                "truth_id": "22",
+                "iou": 0.9709090909090909
+              },
+              {
+                "prediction": 19,
+                "truth_id": "18",
+                "iou": 0.9816978511316284
+              },
+              {
+                "prediction": 20,
+                "truth_id": "1",
+                "iou": 1.0
+              },
+              {
+                "prediction": 21,
+                "truth_id": "14",
+                "iou": 1.0
+              },
+              {
+                "prediction": 22,
+                "truth_id": "16",
+                "iou": 1.0
+              },
+              {
+                "prediction": 23,
+                "truth_id": "17",
+                "iou": 0.9888888888888889
+              },
+              {
+                "prediction": 24,
+                "truth_id": "13-a",
+                "iou": 1.0
+              },
+              {
+                "prediction": 25,
+                "truth_id": "13-b",
+                "iou": 0.978021978021978
+              },
+              {
+                "prediction": 26,
+                "truth_id": "13-c",
+                "iou": 1.0
+              },
+              {
+                "prediction": 27,
+                "truth_id": "11",
+                "iou": 0.9510619606221901
+              },
+              {
+                "prediction": 28,
+                "truth_id": "15",
+                "iou": 1.0
+              },
+              {
+                "prediction": 29,
+                "truth_id": "12",
+                "iou": 0.9519230769230769
+              }
+            ]
+          }
+        },
+        "overlap_pixels": 0,
+        "exact_map_pass_at_85": true
+      },
+      "screening_categories": [
+        "colored_grid",
+        "dense_text_or_small_booths",
+        "adjacent_booths_with_lines",
+        "mixed_sizes_or_irregular",
+        "architectural_or_auxiliary"
+      ],
+      "returncode": 0,
+      "stdout": "Exported 30 booths to C:\\SSAFY\\97-poc\\01-venue-map-extraction-poc\\outputs\\development-ceatec-cleanup-final-2026-12-08\\original-sample\\booths.json",
+      "stderr": "",
+      "execution_status": "succeeded",
+      "predicted_count": 30,
+      "prediction_sha256": "fa2fbcfa15e84f0f42c42cb5918b3a33b777ca94ccb38cdd5dca994b52ed58f5",
+      "diagnostics": {
+        "pitchMethod": "region_pitch",
+        "regions": 159,
+        "warnings": [],
+        "partitionMode": "grid",
+        "partitionModeRequested": "auto",
+        "gridSupport": {
+          "squareCountFraction": 0.9937,
+          "squareAreaFraction": 0.9902,
+          "integerSizeAreaFraction": 0.9902
+        },
+        "candidateScalePixels": 45.0,
+        "textRegionsRejected": 0,
+        "labelFrameJoins": 0,
+        "strokeFramesRejected": 0,
+        "closedColorFrames": 0,
+        "weakFrameDividersJoined": 0,
+        "documentRegionsRejected": 0,
+        "documentTextRejected": 0,
+        "documentDirectoryRejected": 0,
+        "documentRejections": [],
+        "darkFrameBoundaryRepairs": 0,
+        "boundaryRepairs": [],
+        "sourceFillRepairs": 0,
+        "fillRepairs": [],
+        "textSeamJoins": 0,
+        "textSeamRepairs": [],
+        "recoveredColorFrames": 0,
+        "frameRecoveries": [],
+        "sourceProtectedTextCandidates": 0,
+        "textCandidateProtections": [],
+        "deferredSourceFillRepairs": 0,
+        "deferredTextFillRepairs": [],
+        "facilityOcr": {
+          "status": "enabled",
+          "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+          "runtime": "1.32.0",
+          "provider": "CPUExecutionProvider"
+        },
+        "facilityRejections": [],
+        "facilityRetainedIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "elapsed_seconds": 3.084,
+      "scoring_status": "scored"
+    }
+  ]
+}

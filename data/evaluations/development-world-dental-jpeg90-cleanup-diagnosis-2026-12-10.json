@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-10",
+  "split": "development_transformation",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "scope": "JPEG90 source review by implementing agent, not independent semantic adjudication; diagnostic coordinates never enter production rules.",
+  "experiment": "data/evaluations/world-dental-jpeg90-cleanup-experiment-2026-12-10.json",
+  "cases": [
+    {
+      "prediction_index": 0,
+      "booth_id": "booth_16",
+      "bounds_pixels": [
+        2084.2505,
+        522.5011,
+        73.5,
+        49.0
+      ],
+      "best_truth_id": "region-001",
+      "max_iou": 0.0,
+      "spatial_class": "other_extra",
+      "resolution": "source_architectural_symbol_removed",
+      "evidence": {
+        "candidateIndex": 0,
+        "boothId": "booth_16",
+        "reason": "door_flanked_wall_pocket",
+        "wall_hue": 30,
+        "supporting_networks": 4,
+        "arcs": [
+          {
+            "bounds": [
+              2058,
+              499,
+              24,
+              15
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              0.9333333333333333,
+              0.20833333333333334
+            ]
+          },
+          {
+            "bounds": [
+              2158,
+              499,
+              24,
+              15
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              0.20833333333333334
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prediction_index": 125,
+      "booth_id": "booth_162",
+      "bounds_pixels": [
+        2992.9996,
+        1198.0004000000001,
+        60.0005000000001,
+        169.00099999999998
+      ],
+      "best_truth_id": "4D",
+      "max_iou": 0.6483375959079284,
+      "spatial_class": "boundary_mismatch",
+      "resolution": "shared_source_frame_reconciled",
+      "after_match": {
+        "prediction": 124,
+        "truth_id": "4D",
+        "iou": 0.9084398976982098
+      },
+      "evidence": {
+        "kind": "inset_filled_booth",
+        "inputIndices": [
+          159,
+          243
+        ],
+        "retainedId": "booth_162",
+        "boundsPixels": [
+          2993,
+          1198,
+          64,
+          222
+        ],
+        "beforeBooths": [
+          {
+            "x": 121.5408,
+            "y": 48.4592,
+            "width": 2.449,
+            "height": 6.898,
+            "areaUnits": 16.893,
+            "color": "#00ffff",
+            "name": "",
+            "description": "",
+            "polygons": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2.449,
+                  0
+                ],
+                [
+                  2.449,
+                  6.898
+                ],
+                [
+                  0,
+                  6.898
+                ]
+              ]
+            ],
+            "id": "booth_162"
+          },
+          {
+            "x": 121.7857,
+            "y": 55.6429,
+            "width": 2.3673,
+            "height": 1.8776,
+            "areaUnits": 2.5581,
+            "color": "#fffe03",
+            "name": "",
+            "description": "",
+            "polygons": [
+              [
+                [
+                  0.0816,
+                  0.0
+                ],
+                [
+                  0.0816,
+                  1.3061
+                ],
+                [
+                  0.0408,
+                  1.3469
+                ],
+                [
+                  0.0,
+                  1.3469
+                ],
+                [
+                  0.0,
+                  1.3878
+                ],
+                [
+                  0.0408,
+                  1.3878
+                ],
+                [
+                  0.0816,
+                  1.4286
+                ],
+                [
+                  0.0816,
+                  1.8367
+                ],
+                [
+                  2.3265,
+                  1.8367
+                ],
+                [
+                  2.3265,
+                  0.0
+                ]
+              ],
+              [
+                [
+                  1.1429,
+                  0.2449
+                ],
+                [
+                  1.7551,
+                  0.2449
+                ],
+                [
+                  1.7959,
+                  0.2857
+                ],
+                [
+                  1.9184,
+                  0.3265
+                ],
+                [
+                  2.0,
+                  0.4082
+                ],
+                [
+                  2.0,
+                  0.449
+                ],
+                [
+                  2.0816,
+                  0.5714
+                ],
+                [
+                  2.0816,
+                  0.7347
+                ],
+                [
+                  2.1224,
+                  0.7755
+                ],
+                [
+                  2.1224,
+                  0.8571
+                ],
+                [
+                  2.0816,
+                  0.898
+                ],
+                [
+                  2.0816,
+                  1.0612
+                ],
+                [
+                  2.0408,
+                  1.102
+                ],
+                [
+                  2.0,
+                  1.2245
+                ],
+                [
+                  1.8776,
+                  1.3469
+                ],
+                [
+                  1.7959,
+                  1.3469
+                ],
+                [
+                  1.7551,
+                  1.3878
+                ],
+                [
+                  1.6327,
+                  1.3878
+                ],
+                [
+                  1.5918,
+                  1.4286
+                ],
+                [
+                  1.3061,
+                  1.4286
+                ],
+                [
+                  1.2653,
+                  1.3878
+                ],
+                [
+                  1.1429,
+                  1.3878
+                ],
+                [
+                  1.102,
+                  1.3469
+                ],
+                [
+                  1.102,
+                  0.2857
+                ]
+              ],
+              [
+                [
+                  0.6939,
+                  0.2449
+                ],
+                [
+                  0.8163,
+                  0.2449
+                ],
+                [
+                  0.8571,
+                  0.2857
+                ],
+                [
+                  0.8571,
+                  0.9388
+                ],
+                [
+                  0.9388,
+                  0.9388
+                ],
+                [
+                  0.9796,
+                  0.9796
+                ],
+                [
+                  0.9796,
+                  1.102
+                ],
+                [
+                  0.8571,
+                  1.1837
+                ],
+                [
+                  0.8571,
+                  1.3469
+                ],
+                [
+                  0.8163,
+                  1.3878
+                ],
+                [
+                  0.6939,
+                  1.3878
+                ],
+                [
+                  0.6531,
+                  1.3469
+                ],
+                [
+                  0.6531,
+                  1.2653
+                ],
+                [
+                  0.6122,
+                  1.2245
+                ],
+                [
+                  0.6122,
+                  1.1429
+                ],
+                [
+                  0.2041,
+                  1.1429
+                ],
+                [
+                  0.1633,
+                  1.102
+                ],
+                [
+                  0.1633,
+                  0.9796
+                ],
+                [
+                  0.2041,
+                  0.9388
+                ],
+                [
+                  0.2041,
+                  0.898
+                ],
+                [
+                  0.2857,
+                  0.8163
+                ],
+                [
+                  0.2857,
+                  0.7755
+                ],
+                [
+                  0.3673,
+                  0.6939
+                ],
+                [
+                  0.3673,
+                  0.6531
+                ],
+                [
+                  0.4898,
+                  0.5306
+                ],
+                [
+                  0.4898,
+                  0.4898
+                ],
+                [
+                  0.5714,
+                  0.4082
+                ],
+                [
+                  0.5714,
+                  0.3673
+                ]
+              ]
+            ],
+            "id": "booth_246"
+          }
+        ],
+        "afterBooth": {
+          "x": 121.540816,
+          "y": 48.459184,
+          "width": 2.612245,
+          "height": 9.061224,
+          "areaUnits": 23.670137,
+          "color": "#00ffff",
+          "name": "",
+          "description": "",
+          "polygons": [
+            [
+              [
+                0.010204000398516655,
+                0.010204000398516655
+              ],
+              [
+                0.010204000398516655,
+                9.051020622253418
+              ],
+              [
+                2.602041006088257,
+                9.051020622253418
+              ],
+              [
+                2.602041006088257,
+                0.010204000398516655
+              ]
+            ]
+          ],
+          "id": "booth_162"
+        },
+        "sourceEvidence": {
+          "kind": "inset_filled_booth",
+          "hue": 90,
+          "source_component": [
+            2993,
+            1198,
+            64,
+            222
+          ],
+          "gate": "reconciled",
+          "bounds": [
+            2993,
+            1198,
+            64,
+            222
+          ],
+          "caption_inserts": [
+            {
+              "hue": 30,
+              "bounds": [
+                2999,
+                1374,
+                58,
+                46
+              ],
+              "glyphs": 2,
+              "frame_supported_adjacency": {
+                "adjacent_body": [
+                  2993,
+                  1198,
+                  62,
+                  170
+                ],
+                "shared_frame": [
+                  2990,
+                  1196,
+                  68,
+                  231
+                ],
+                "edge_support": [
+                  1.0,
+                  1.0,
+                  0.9875,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "company_panels": [],
+          "input_indices": [
+            159,
+            243
+          ]
+        },
+        "clippedConflictPixels": 0,
+        "finalPredictionIndex": 124
+      }
+    },
+    {
+      "prediction_index": 194,
+      "booth_id": "booth_246",
+      "bounds_pixels": [
+        2998.99965,
+        1374.0010499999999,
+        56.99924999999985,
+        44.9991500000001
+      ],
+      "best_truth_id": "4D",
+      "max_iou": 0.09865728900255755,
+      "spatial_class": "other_extra",
+      "resolution": "number_panel_merged_into_body",
+      "retained_id": "booth_162"
+    },
+    {
+      "prediction_index": 278,
+      "booth_id": "booth_388",
+      "bounds_pixels": [
+        52.0,
+        2493.99895,
+        16.000950000000003,
+        18.99974999999995
+      ],
+      "best_truth_id": "region-001",
+      "max_iou": 0.0,
+      "spatial_class": "other_extra",
+      "resolution": "source_architectural_symbol_removed",
+      "evidence": {
+        "candidateIndex": 278,
+        "boothId": "booth_388",
+        "reason": "door_hinge_wall_fragment",
+        "wall_hue": 30,
+        "wall_bounds": [
+          51,
+          2499,
+          17,
+          49
+        ],
+        "hinge": [
+          67,
+          2512
+        ],
+        "arc": {
+          "bounds": [
+            67,
+            2512,
+            33,
+            35
+          ],
+          "hue": 15,
+          "corner": 2,
+          "arc_support": 1.0,
+          "radial_support": [
+            0.21212121212121213,
+            1.0
+          ]
+        },
+        "wall_linear_bounds": [
+          59,
+          2499,
+          4,
+          49
+        ]
+      }
+    }
+  ],
+  "source_traces": {
+    "original": {
+      "caption_ring_fraction": 0.16558441558441558,
+      "flanking_arcs": {
+        "before": [
+          {
+            "bounds": [
+              2058,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "bounds": [
+              2158,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.24
+            ]
+          },
+          {
+            "bounds": [
+              2190,
+              499,
+              24,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              0.16666666666666666
+            ]
+          }
+        ],
+        "after": [
+          {
+            "bounds": [
+              2058,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "bounds": [
+              2158,
+              499,
+              25,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 0.9666666666666667,
+            "radial_support": [
+              1.0,
+              0.24
+            ]
+          },
+          {
+            "bounds": [
+              2190,
+              499,
+              24,
+              16
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              0.16666666666666666
+            ]
+          }
+        ]
+      },
+      "wall_components": [
+        [
+          58,
+          2499,
+          10,
+          49,
+          215
+        ],
+        [
+          51,
+          2508,
+          7,
+          39,
+          157
+        ]
+      ]
+    },
+    "jpeg90": {
+      "caption_ring_fraction": 0.13392857142857142,
+      "flanking_arcs": {
+        "before": [],
+        "after": [
+          {
+            "bounds": [
+              2058,
+              499,
+              24,
+              15
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              0.9333333333333333,
+              0.20833333333333334
+            ]
+          },
+          {
+            "bounds": [
+              2158,
+              499,
+              24,
+              15
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              0.20833333333333334
+            ]
+          },
+          {
+            "bounds": [
+              2190,
+              499,
+              24,
+              15
+            ],
+            "hue": 15,
+            "corner": 1,
+            "arc_support": 1.0,
+            "radial_support": [
+              1.0,
+              0.20833333333333334
+            ]
+          }
+        ]
+      },
+      "wall_components": [
+        [
+          51,
+          2499,
+          17,
+          49,
+          412
+        ]
+      ]
+    }
+  },
+  "remaining_false_positives": 0,
+  "remaining_false_negatives": 0,
+  "preview": "outputs/world-dental-jpeg90-cleanup-work-2026-12-10/jpeg90-cases-before-after.png",
+  "preview_sha256": "be24032063fa108312fb366e5856aecf6340f58bd99c745a766a1da9f4f32a28"
+}

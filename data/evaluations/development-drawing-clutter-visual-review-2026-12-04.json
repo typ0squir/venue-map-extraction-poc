@@ -1,0 +1,3144 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "Codex source and polygon-overlay inspection, not independent adjudication",
+  "scope": "All 72 removed predictions, including all 18 K-EDU WAVE false positives. Surviving predictions are checked mechanically; not a new independent semantic review of every remaining error.",
+  "report": "data/evaluations/development-drawing-clutter-2026-12-04.json",
+  "report_sha256": "2d8f5f383d9a3016af7505e1385891722b6ffde5fab39bbbd192f49d18f54198",
+  "prior_report": "data/evaluations/development-outline-recovery-2026-12-03.json",
+  "prior_report_sha256": "e9c9353346457f05e6833adbfc13dd93f62042c05d3741b15e8b4b753d7c8aa5",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_classification_sources": {
+    "data/evaluations/pending-source-review-2026-12-03.json": "de8eb1090e93da0dfc1b1cd30d1acaf21767020753e5eb7bdf7ad0efadd265b8",
+    "data/evaluations/development-outline-recovery-visual-review-2026-12-03.json": "c542bbeacffa5bb61ec324127a77964b67f6d6901e56a81519ee99e2688b3d65"
+  },
+  "summary": {
+    "removed_predictions_reviewed": 72,
+    "semantic_counts": {
+      "non_booth": 72
+    },
+    "per_map": {
+      "crca-2024": 2,
+      "foodweek-2025": 1,
+      "interbattery-europe-2025": 34,
+      "k-edu-wave-2025": 18,
+      "megazoo-2025": 2,
+      "pifa-2025": 10,
+      "world-dental-2025": 5
+    }
+  },
+  "cases": [
+    {
+      "map_id": "crca-2024",
+      "prior_prediction_index": 3,
+      "booth_id": "booth_3",
+      "bounds_pixels": [
+        135.253,
+        240.257,
+        37.49,
+        52.502
+      ],
+      "removal_evidence": {
+        "candidateIndex": 3,
+        "boothId": "booth_3",
+        "boundsPixels": [
+          135.253,
+          240.257,
+          37.49,
+          52.502
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 120,
+        "font": 61.0,
+        "characters": 5
+      },
+      "input": "data/external/rendered/crca-2024-p01.png",
+      "input_sha256": "96ebe2e727f475707b3c46f1a517b0ddda8f173f1e0e0cdab12a62023e46d478",
+      "prior_prediction_sha256": "173a5c72adf91bb42367c19423b8cb62426e9b38476d1fb83fe12a10111a49c2",
+      "final_prediction_sha256": "e653ab8ec65d00ea489c3a42f552488623c9ac94a22f5c5386baa197dc06e786",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/crca-2024-1.jpg",
+      "contact_sheet_sha256": "7b2c054798f14d1d748ad4cd560ca7416e920c30cc514968969d5b89d9d513b3",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Gradient-filled fragments inside the large page title, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "crca-2024",
+        "prior_index": 3,
+        "group": "non_booth",
+        "fragment_stage_index": 3
+      }
+    },
+    {
+      "map_id": "crca-2024",
+      "prior_prediction_index": 4,
+      "booth_id": "booth_4",
+      "bounds_pixels": [
+        249.248,
+        253.249,
+        36.5,
+        53.492
+      ],
+      "removal_evidence": {
+        "candidateIndex": 4,
+        "boothId": "booth_4",
+        "boundsPixels": [
+          249.248,
+          253.249,
+          36.5,
+          53.492
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 120,
+        "font": 61.0,
+        "characters": 5
+      },
+      "input": "data/external/rendered/crca-2024-p01.png",
+      "input_sha256": "96ebe2e727f475707b3c46f1a517b0ddda8f173f1e0e0cdab12a62023e46d478",
+      "prior_prediction_sha256": "173a5c72adf91bb42367c19423b8cb62426e9b38476d1fb83fe12a10111a49c2",
+      "final_prediction_sha256": "e653ab8ec65d00ea489c3a42f552488623c9ac94a22f5c5386baa197dc06e786",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/crca-2024-1.jpg",
+      "contact_sheet_sha256": "7b2c054798f14d1d748ad4cd560ca7416e920c30cc514968969d5b89d9d513b3",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Gradient-filled fragments inside the large page title, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "crca-2024",
+        "prior_index": 4,
+        "group": "non_booth",
+        "fragment_stage_index": 4
+      }
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prior_prediction_index": 38,
+      "booth_id": "booth_38",
+      "bounds_pixels": [
+        2379.246,
+        773.247,
+        20.502,
+        16.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 38,
+        "boothId": "booth_38",
+        "boundsPixels": [
+          2379.246,
+          773.247,
+          20.502,
+          16.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 75,
+        "font": 16.5,
+        "characters": 10
+      },
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "86d49babecf7992b973afe0db7a616f6c4789afc362e8ca59d2e1921b063a362",
+      "final_prediction_sha256": "1935532362b033f6e65e8b2a3d9472dfef3c5f407bc7f60ae44488128553bf19",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "c938397143b120ae6f5243ecb537d2d87d594f0eec0740b25ff986cc622d3873",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "A Korean character in the page heading, outside the booth drawing.",
+      "prior_classification_lineage": {
+        "map_id": "foodweek-2025",
+        "prior_index": 38,
+        "group": "non_booth",
+        "fragment_stage_index": 38
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 1,
+      "booth_id": "booth_1",
+      "bounds_pixels": [
+        166.246,
+        0.245,
+        243.506,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 1,
+        "boothId": "booth_1",
+        "boundsPixels": [
+          166.246,
+          0.245,
+          243.506,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          0,
+          0,
+          558,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 1,
+        "group": "non_booth",
+        "fragment_stage_index": 1
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 2,
+      "booth_id": "booth_2",
+      "bounds_pixels": [
+        373.248,
+        0.245,
+        204.506,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 2,
+        "boothId": "booth_2",
+        "boundsPixels": [
+          373.248,
+          0.245,
+          204.506,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          0,
+          0,
+          632,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 2,
+        "group": "non_booth",
+        "fragment_stage_index": 2
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 3,
+      "booth_id": "booth_3",
+      "bounds_pixels": [
+        530.246,
+        0.245,
+        163.498,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 3,
+        "boothId": "booth_3",
+        "boundsPixels": [
+          530.246,
+          0.245,
+          163.498,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          500,
+          0,
+          203,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 3,
+        "group": "non_booth",
+        "fragment_stage_index": 3
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 4,
+      "booth_id": "booth_4",
+      "bounds_pixels": [
+        660.246,
+        0.245,
+        170.498,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 4,
+        "boothId": "booth_4",
+        "boundsPixels": [
+          660.246,
+          0.245,
+          170.498,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          630,
+          0,
+          586,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 4,
+        "group": "non_booth",
+        "fragment_stage_index": 4
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 7,
+      "booth_id": "booth_7",
+      "bounds_pixels": [
+        1193.246,
+        0.245,
+        159.505,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 7,
+        "boothId": "booth_7",
+        "boundsPixels": [
+          1193.246,
+          0.245,
+          159.505,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          788,
+          0,
+          3156,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 7,
+        "group": "non_booth",
+        "fragment_stage_index": 7
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 8,
+      "booth_id": "booth_8",
+      "bounds_pixels": [
+        1322.248,
+        0.245,
+        155.501,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 8,
+        "boothId": "booth_8",
+        "boundsPixels": [
+          1322.248,
+          0.245,
+          155.501,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          789,
+          0,
+          3211,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-1.jpg",
+      "contact_sheet_sha256": "f08070ce14b5ce3761e7e998bc51bc1053114476b4d60bae014c44338551d550",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 8,
+        "group": "non_booth",
+        "fragment_stage_index": 8
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 9,
+      "booth_id": "booth_9",
+      "bounds_pixels": [
+        1359.251,
+        0.245,
+        34.497,
+        54.496
+      ],
+      "removal_evidence": {
+        "candidateIndex": 9,
+        "boothId": "booth_9",
+        "boundsPixels": [
+          1359.251,
+          0.245,
+          34.497,
+          54.496
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          805,
+          0,
+          2690,
+          98
+        ],
+        "bridge_pixels": 27
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 9,
+        "group": "non_booth",
+        "fragment_stage_index": 9
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 10,
+      "booth_id": "booth_10",
+      "bounds_pixels": [
+        1466.246,
+        0.245,
+        67.496,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 10,
+        "boothId": "booth_10",
+        "boundsPixels": [
+          1466.246,
+          0.245,
+          67.496,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          794,
+          0,
+          3206,
+          110
+        ],
+        "bridge_pixels": 51
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 10,
+        "group": "non_booth",
+        "fragment_stage_index": 10
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 11,
+      "booth_id": "booth_11",
+      "bounds_pixels": [
+        1535.25,
+        0.245,
+        226.502,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 11,
+        "boothId": "booth_11",
+        "boundsPixels": [
+          1535.25,
+          0.245,
+          226.502,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          789,
+          0,
+          3211,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 11,
+        "group": "non_booth",
+        "fragment_stage_index": 11
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 12,
+      "booth_id": "booth_12",
+      "bounds_pixels": [
+        1754.253,
+        0.245,
+        55.505,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 12,
+        "boothId": "booth_12",
+        "boundsPixels": [
+          1754.253,
+          0.245,
+          55.505,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          918,
+          0,
+          3082,
+          106
+        ],
+        "bridge_pixels": 43
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 12,
+        "group": "non_booth",
+        "fragment_stage_index": 12
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 13,
+      "booth_id": "booth_13",
+      "bounds_pixels": [
+        1763.249,
+        0.245,
+        62.504,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 13,
+        "boothId": "booth_13",
+        "boundsPixels": [
+          1763.249,
+          0.245,
+          62.504,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          827,
+          0,
+          3173,
+          108
+        ],
+        "bridge_pixels": 47
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 13,
+        "group": "non_booth",
+        "fragment_stage_index": 13
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 14,
+      "booth_id": "booth_14",
+      "bounds_pixels": [
+        1826.252,
+        0.245,
+        63.502,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 14,
+        "boothId": "booth_14",
+        "boundsPixels": [
+          1826.252,
+          0.245,
+          63.502,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          915,
+          0,
+          3085,
+          109
+        ],
+        "bridge_pixels": 49
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-2.jpg",
+      "contact_sheet_sha256": "18fb39553df26545e41c15592ac316b309796fe29421643d8a26cd34f226f57f",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 14,
+        "group": "non_booth",
+        "fragment_stage_index": 14
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 15,
+      "booth_id": "booth_15",
+      "bounds_pixels": [
+        1970.251,
+        0.245,
+        63.502,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 15,
+        "boothId": "booth_15",
+        "boundsPixels": [
+          1970.251,
+          0.245,
+          63.502,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          826,
+          0,
+          3174,
+          109
+        ],
+        "bridge_pixels": 49
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 15,
+        "group": "non_booth",
+        "fragment_stage_index": 15
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 16,
+      "booth_id": "booth_16",
+      "bounds_pixels": [
+        1987.255,
+        0.245,
+        54.496,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 16,
+        "boothId": "booth_16",
+        "boundsPixels": [
+          1987.255,
+          0.245,
+          54.496,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          830,
+          0,
+          3170,
+          105
+        ],
+        "bridge_pixels": 41
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 16,
+        "group": "non_booth",
+        "fragment_stage_index": 16
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 17,
+      "booth_id": "booth_17",
+      "bounds_pixels": [
+        2042.25,
+        0.245,
+        41.496,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 17,
+        "boothId": "booth_17",
+        "boundsPixels": [
+          2042.25,
+          0.245,
+          41.496,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          924,
+          0,
+          3076,
+          100
+        ],
+        "bridge_pixels": 31
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 17,
+        "group": "non_booth",
+        "fragment_stage_index": 17
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 18,
+      "booth_id": "booth_18",
+      "bounds_pixels": [
+        2047.252,
+        0.245,
+        410.498,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 18,
+        "boothId": "booth_18",
+        "boundsPixels": [
+          2047.252,
+          0.245,
+          410.498,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          789,
+          0,
+          3211,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 18,
+        "group": "non_booth",
+        "fragment_stage_index": 18
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 19,
+      "booth_id": "booth_19",
+      "bounds_pixels": [
+        2363.246,
+        0.245,
+        38.501,
+        81.505
+      ],
+      "removal_evidence": {
+        "candidateIndex": 19,
+        "boothId": "booth_19",
+        "boundsPixels": [
+          2363.246,
+          0.245,
+          38.501,
+          81.505
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          805,
+          0,
+          3195,
+          99
+        ],
+        "bridge_pixels": 29
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 19,
+        "group": "non_booth",
+        "fragment_stage_index": 19
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 20,
+      "booth_id": "booth_20",
+      "bounds_pixels": [
+        2415.246,
+        0.245,
+        250.505,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 20,
+        "boothId": "booth_20",
+        "boundsPixels": [
+          2415.246,
+          0.245,
+          250.505,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          789,
+          0,
+          3211,
+          115
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-3.jpg",
+      "contact_sheet_sha256": "623985477b07614e4dbaa53bc8822e98803464730167e6c31e4d2bc109385d3c",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 20,
+        "group": "non_booth",
+        "fragment_stage_index": 20
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 21,
+      "booth_id": "booth_21",
+      "bounds_pixels": [
+        2578.245,
+        0.245,
+        39.499,
+        53.498
+      ],
+      "removal_evidence": {
+        "candidateIndex": 21,
+        "boothId": "booth_21",
+        "boundsPixels": [
+          2578.245,
+          0.245,
+          39.499,
+          53.498
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          805,
+          0,
+          2691,
+          99
+        ],
+        "bridge_pixels": 29
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 21,
+        "group": "non_booth",
+        "fragment_stage_index": 21
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 22,
+      "booth_id": "booth_22",
+      "bounds_pixels": [
+        2633.251,
+        0.245,
+        57.502,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 22,
+        "boothId": "booth_22",
+        "boundsPixels": [
+          2633.251,
+          0.245,
+          57.502,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          797,
+          0,
+          2707,
+          107
+        ],
+        "bridge_pixels": 45
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 22,
+        "group": "non_booth",
+        "fragment_stage_index": 22
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 23,
+      "booth_id": "booth_23",
+      "bounds_pixels": [
+        2690.253,
+        0.245,
+        47.497,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 23,
+        "boothId": "booth_23",
+        "boundsPixels": [
+          2690.253,
+          0.245,
+          47.497,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          802,
+          0,
+          2769,
+          102
+        ],
+        "bridge_pixels": 35
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 23,
+        "group": "non_booth",
+        "fragment_stage_index": 23
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 24,
+      "booth_id": "booth_24",
+      "bounds_pixels": [
+        2692.25,
+        0.245,
+        69.503,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 24,
+        "boothId": "booth_24",
+        "boundsPixels": [
+          2692.25,
+          0.245,
+          69.503,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          793,
+          0,
+          2787,
+          111
+        ],
+        "bridge_pixels": 53
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 24,
+        "group": "non_booth",
+        "fragment_stage_index": 24
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 26,
+      "booth_id": "booth_26",
+      "bounds_pixels": [
+        2834.252,
+        0.245,
+        71.5,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 26,
+        "boothId": "booth_26",
+        "boundsPixels": [
+          2834.252,
+          0.245,
+          71.5,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          792,
+          0,
+          3208,
+          112
+        ],
+        "bridge_pixels": 55
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 26,
+        "group": "non_booth",
+        "fragment_stage_index": 26
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 27,
+      "booth_id": "booth_27",
+      "bounds_pixels": [
+        2863.247,
+        0.245,
+        42.505,
+        69.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 27,
+        "boothId": "booth_27",
+        "boundsPixels": [
+          2863.247,
+          0.245,
+          42.505,
+          69.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          803,
+          0,
+          3197,
+          101
+        ],
+        "bridge_pixels": 33
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-4.jpg",
+      "contact_sheet_sha256": "80814b686e6eee7e70ab90f7b76d33ccc648ebb1c0dca0de474614ce6562143b",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 27,
+        "group": "non_booth",
+        "fragment_stage_index": 27
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 28,
+      "booth_id": "booth_28",
+      "bounds_pixels": [
+        2906.251,
+        0.245,
+        71.5,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 28,
+        "boothId": "booth_28",
+        "boundsPixels": [
+          2906.251,
+          0.245,
+          71.5,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          792,
+          0,
+          3208,
+          112
+        ],
+        "bridge_pixels": 55
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 28,
+        "group": "non_booth",
+        "fragment_stage_index": 28
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 30,
+      "booth_id": "booth_30",
+      "bounds_pixels": [
+        3122.248,
+        0.245,
+        46.498,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 30,
+        "boothId": "booth_30",
+        "boundsPixels": [
+          3122.248,
+          0.245,
+          46.498,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          1124,
+          0,
+          2876,
+          102
+        ],
+        "bridge_pixels": 35
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 30,
+        "group": "non_booth",
+        "fragment_stage_index": 30
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 31,
+      "booth_id": "booth_31",
+      "bounds_pixels": [
+        3127.251,
+        0.245,
+        66.498,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 31,
+        "boothId": "booth_31",
+        "boundsPixels": [
+          3127.251,
+          0.245,
+          66.498,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          1051,
+          0,
+          2949,
+          110
+        ],
+        "bridge_pixels": 51
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 31,
+        "group": "non_booth",
+        "fragment_stage_index": 31
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 32,
+      "booth_id": "booth_32",
+      "bounds_pixels": [
+        3194.248,
+        0.245,
+        67.496,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 32,
+        "boothId": "booth_32",
+        "boundsPixels": [
+          3194.248,
+          0.245,
+          67.496,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          1143,
+          0,
+          2857,
+          110
+        ],
+        "bridge_pixels": 51
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 32,
+        "group": "non_booth",
+        "fragment_stage_index": 32
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 33,
+      "booth_id": "booth_33",
+      "bounds_pixels": [
+        3231.251,
+        0.245,
+        34.497,
+        84.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 33,
+        "boothId": "booth_33",
+        "boundsPixels": [
+          3231.251,
+          0.245,
+          34.497,
+          84.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          1128,
+          0,
+          2872,
+          98
+        ],
+        "bridge_pixels": 27
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 33,
+        "group": "non_booth",
+        "fragment_stage_index": 33
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 35,
+      "booth_id": "booth_35",
+      "bounds_pixels": [
+        3315.252,
+        0.245,
+        22.506,
+        61.506
+      ],
+      "removal_evidence": {
+        "candidateIndex": 35,
+        "boothId": "booth_35",
+        "boundsPixels": [
+          3315.252,
+          0.245,
+          22.506,
+          61.506
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          1133,
+          0,
+          2867,
+          93
+        ],
+        "bridge_pixels": 17
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-5.jpg",
+      "contact_sheet_sha256": "5328bd15cc968f179fff8d29c32317fe6ba50bcfb7655be34ae9147d1a6f38e5",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 35,
+        "group": "non_booth",
+        "fragment_stage_index": 35
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 36,
+      "booth_id": "booth_36",
+      "bounds_pixels": [
+        1898.252,
+        3.25,
+        67.496,
+        81.505
+      ],
+      "removal_evidence": {
+        "candidateIndex": 36,
+        "boothId": "booth_36",
+        "boundsPixels": [
+          1898.252,
+          3.25,
+          67.496,
+          81.505
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          914,
+          0,
+          3086,
+          110
+        ],
+        "bridge_pixels": 51
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-6.jpg",
+      "contact_sheet_sha256": "a5e441b1663a4a0c5d43ebb26749fa26d7da206d38b3027997432c30ff1f8ae4",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 36,
+        "group": "non_booth",
+        "fragment_stage_index": 36
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 37,
+      "booth_id": "booth_37",
+      "bounds_pixels": [
+        2114.249,
+        6.245,
+        39.499,
+        78.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 37,
+        "boothId": "booth_37",
+        "boundsPixels": [
+          2114.249,
+          6.245,
+          39.499,
+          78.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          925,
+          0,
+          3075,
+          99
+        ],
+        "bridge_pixels": 29
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-6.jpg",
+      "contact_sheet_sha256": "a5e441b1663a4a0c5d43ebb26749fa26d7da206d38b3027997432c30ff1f8ae4",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 37,
+        "group": "non_booth",
+        "fragment_stage_index": 37
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 38,
+      "booth_id": "booth_38",
+      "bounds_pixels": [
+        2906.251,
+        6.245,
+        47.497,
+        78.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 38,
+        "boothId": "booth_38",
+        "boundsPixels": [
+          2906.251,
+          6.245,
+          47.497,
+          78.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          833,
+          0,
+          3167,
+          102
+        ],
+        "bridge_pixels": 35
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-6.jpg",
+      "contact_sheet_sha256": "a5e441b1663a4a0c5d43ebb26749fa26d7da206d38b3027997432c30ff1f8ae4",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 38,
+        "group": "non_booth",
+        "fragment_stage_index": 38
+      }
+    },
+    {
+      "map_id": "interbattery-europe-2025",
+      "prior_prediction_index": 39,
+      "booth_id": "booth_39",
+      "bounds_pixels": [
+        2474.245,
+        15.252,
+        39.499,
+        69.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 39,
+        "boothId": "booth_39",
+        "boundsPixels": [
+          2474.245,
+          15.252,
+          39.499,
+          69.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          805,
+          0,
+          3195,
+          99
+        ],
+        "bridge_pixels": 29
+      },
+      "input": "data/external/rendered/interbattery-europe-2025-p01.png",
+      "input_sha256": "2a8d61c86030f3eace8c2aaf4264f4eac45c42f15c5f4595bf5ca26d5787802d",
+      "prior_prediction_sha256": "2a6e222d151fd52c4d6fb0901bce52328093ce704a093e3f791f24395365d4c1",
+      "final_prediction_sha256": "c76f69d1d3b255558b5331214590b0c1c38bfcb1b72c0c4420dded47a178e165",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/interbattery-europe-2025-6.jpg",
+      "contact_sheet_sha256": "a5e441b1663a4a0c5d43ebb26749fa26d7da206d38b3027997432c30ff1f8ae4",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Fragments of the colored patterned strip at the top page edge, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "interbattery-europe-2025",
+        "prior_index": 39,
+        "group": "non_booth",
+        "fragment_stage_index": 39
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 0,
+      "booth_id": "booth_0",
+      "bounds_pixels": [
+        3668.25,
+        91.251,
+        17.503,
+        27.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 0,
+        "boothId": "booth_0",
+        "boundsPixels": [
+          3668.25,
+          91.251,
+          17.503,
+          27.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3446,
+          0,
+          554,
+          353
+        ],
+        "bridge_pixels": 15
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Interior of the white title letter/number on a pink page field.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 0,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 1,
+      "booth_id": "booth_1",
+      "bounds_pixels": [
+        0.25,
+        183.25,
+        108.501,
+        243.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 1,
+        "boothId": "booth_1",
+        "boundsPixels": [
+          0.25,
+          183.25,
+          108.501,
+          243.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          0,
+          155,
+          212,
+          406
+        ],
+        "bridge_pixels": 57
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Colored page decoration, including a separated cap connected by source color to an edge stripe.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 1,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 2,
+      "booth_id": "booth_2",
+      "bounds_pixels": [
+        3704.251,
+        223.247,
+        13.499,
+        27.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 2,
+        "boothId": "booth_2",
+        "boundsPixels": [
+          3704.251,
+          223.247,
+          13.499,
+          27.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3448,
+          0,
+          552,
+          351
+        ],
+        "bridge_pixels": 11
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Interior of the white title letter/number on a pink page field.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 2,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 3,
+      "booth_id": "booth_3",
+      "bounds_pixels": [
+        766.251,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 3,
+        "boothId": "booth_3",
+        "boundsPixels": [
+          766.251,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 3,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 4,
+      "booth_id": "booth_4",
+      "bounds_pixels": [
+        784.248,
+        1679.252,
+        15.501,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 4,
+        "boothId": "booth_4",
+        "boundsPixels": [
+          784.248,
+          1679.252,
+          15.501,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 4,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 5,
+      "booth_id": "booth_5",
+      "bounds_pixels": [
+        1038.252,
+        1679.252,
+        14.5,
+        13.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 5,
+        "boothId": "booth_5",
+        "boundsPixels": [
+          1038.252,
+          1679.252,
+          14.5,
+          13.499
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-1.jpg",
+      "contact_sheet_sha256": "6a1805f0880a656c0e792ff84fbb17dae30392326b657442bae65454a0bf8860",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 5,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 6,
+      "booth_id": "booth_6",
+      "bounds_pixels": [
+        1371.248,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 6,
+        "boothId": "booth_6",
+        "boundsPixels": [
+          1371.248,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 4
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 6,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 7,
+      "booth_id": "booth_7",
+      "bounds_pixels": [
+        1704.253,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 7,
+        "boothId": "booth_7",
+        "boundsPixels": [
+          1704.253,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 2
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 7,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 8,
+      "booth_id": "booth_8",
+      "bounds_pixels": [
+        2291.253,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 8,
+        "boothId": "booth_8",
+        "boundsPixels": [
+          2291.253,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 8,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 9,
+      "booth_id": "booth_9",
+      "bounds_pixels": [
+        2681.25,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 9,
+        "boothId": "booth_9",
+        "boundsPixels": [
+          2681.25,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 2
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 9,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 10,
+      "booth_id": "booth_10",
+      "bounds_pixels": [
+        3014.247,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 10,
+        "boothId": "booth_10",
+        "boundsPixels": [
+          3014.247,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 17.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 10,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 11,
+      "booth_id": "booth_11",
+      "bounds_pixels": [
+        3218.251,
+        1679.252,
+        14.5,
+        14.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 11,
+        "boothId": "booth_11",
+        "boundsPixels": [
+          3218.251,
+          1679.252,
+          14.5,
+          14.5
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 60,
+        "font": 16.5,
+        "characters": 4
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-2.jpg",
+      "contact_sheet_sha256": "bf37c38f45c51e403a4b4259bfc01530755b75e0edb2b3f4f316c98e325f68c6",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Green dimension digit zero beside the floorplan dimension line.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 11,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 12,
+      "booth_id": "booth_12",
+      "bounds_pixels": [
+        2961.251,
+        2040.248,
+        514.5,
+        209.502
+      ],
+      "removal_evidence": {
+        "candidateIndex": 12,
+        "boothId": "booth_12",
+        "boundsPixels": [
+          2961.251,
+          2040.248,
+          514.5,
+          209.502
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          2932,
+          2012,
+          572,
+          238
+        ],
+        "bridge_pixels": 57
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Colored page decoration, including a separated cap connected by source color to an edge stripe.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 12,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 13,
+      "booth_id": "booth_13",
+      "bounds_pixels": [
+        3586.247,
+        2040.248,
+        128.5,
+        60.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 13,
+        "boothId": "booth_13",
+        "boundsPixels": [
+          3586.247,
+          2040.248,
+          128.5,
+          60.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3563,
+          1598,
+          437,
+          526
+        ],
+        "bridge_pixels": 47
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Colored page decoration, including a separated cap connected by source color to an edge stripe.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 13,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 14,
+      "booth_id": "booth_14",
+      "bounds_pixels": [
+        3620.252,
+        2042.25,
+        319.498,
+        207.5
+      ],
+      "removal_evidence": {
+        "candidateIndex": 14,
+        "boothId": "booth_14",
+        "boundsPixels": [
+          3620.252,
+          2042.25,
+          319.498,
+          207.5
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3591,
+          2014,
+          377,
+          236
+        ],
+        "bridge_pixels": 57
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Colored page decoration, including a separated cap connected by source color to an edge stripe.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 14,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 15,
+      "booth_id": "booth_15",
+      "bounds_pixels": [
+        1181.001,
+        429.003,
+        187.001,
+        103.997
+      ],
+      "removal_evidence": {
+        "candidateIndex": 15,
+        "boothId": "booth_15",
+        "boundsPixels": [
+          1181.001,
+          429.003,
+          187.001,
+          103.997
+        ],
+        "reason": "leader_callout",
+        "leader": [
+          1096,
+          534,
+          1148,
+          446
+        ],
+        "stub": [
+          1145,
+          448,
+          1157,
+          449
+        ]
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Pale facility callout labeled loading dock or restroom, with a bent external leader.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 15,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 16,
+      "booth_id": "booth_16",
+      "bounds_pixels": [
+        1440.997,
+        429.003,
+        187.001,
+        103.997
+      ],
+      "removal_evidence": {
+        "candidateIndex": 16,
+        "boothId": "booth_16",
+        "boundsPixels": [
+          1440.997,
+          429.003,
+          187.001,
+          103.997
+        ],
+        "reason": "leader_callout",
+        "leader": [
+          1393,
+          470,
+          1407,
+          446
+        ],
+        "stub": [
+          1404,
+          450,
+          1423,
+          446
+        ]
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Pale facility callout labeled loading dock or restroom, with a bent external leader.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 16,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "k-edu-wave-2025",
+      "prior_prediction_index": 17,
+      "booth_id": "booth_17",
+      "bounds_pixels": [
+        2547.002,
+        429.003,
+        187.001,
+        103.997
+      ],
+      "removal_evidence": {
+        "candidateIndex": 17,
+        "boothId": "booth_17",
+        "boundsPixels": [
+          2547.002,
+          429.003,
+          187.001,
+          103.997
+        ],
+        "reason": "leader_callout",
+        "leader": [
+          2457,
+          548,
+          2516,
+          446
+        ],
+        "stub": [
+          2509,
+          452,
+          2526,
+          446
+        ]
+      },
+      "input": "data/external/rendered/k-edu-wave-2025-p04.png",
+      "input_sha256": "86ed8a300c4c00c9890384a71f7a9d00c757a100611b9fd4517ef54f981b0dfb",
+      "prior_prediction_sha256": "f87984b564954bd7ebe4f49acd54c26b22a3d41410417a09c6bffb583186ee61",
+      "final_prediction_sha256": "ce98382afbe705df8eabffbb9560178873858a0603dd5e75c013806be604b778",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/k-edu-wave-2025-3.jpg",
+      "contact_sheet_sha256": "4e1c6ee0366ef69a3cd80cc7b2412f8d3234b4d694f099b418e65b5d897d2dcd",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Pale facility callout labeled loading dock or restroom, with a bent external leader.",
+      "prior_classification_lineage": {
+        "map_id": "k-edu-wave-2025",
+        "prior_index": 17,
+        "group": "non_booth",
+        "prior_review": "development-outline-recovery-visual-review-2026-12-03.json"
+      }
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prior_prediction_index": 1,
+      "booth_id": "booth_1",
+      "bounds_pixels": [
+        1124.248,
+        88.247,
+        19.5,
+        45.501
+      ],
+      "removal_evidence": {
+        "candidateIndex": 1,
+        "boothId": "booth_1",
+        "boundsPixels": [
+          1124.248,
+          88.247,
+          19.5,
+          45.501
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 120,
+        "font": 44.0,
+        "characters": 7
+      },
+      "input": "data/external/rendered/megazoo-2025-p01.png",
+      "input_sha256": "c85aefd5b0f8df6c74dc1372d709ed2d8dbd8432b3620ac2b97afd32c63f726a",
+      "prior_prediction_sha256": "93a89964806b758f3be3fe153855c2f26c32740e8713ca7687398a392079e1d5",
+      "final_prediction_sha256": "4e8fc31459bb1b2e84113e651e9a61cd1a270281ca147978ccce074a055f7ced",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/megazoo-2025-1.jpg",
+      "contact_sheet_sha256": "91b6084e4a62b473cdfd33ad84835581b86344db1d92073b3c47c9dce3907cf8",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Characters in the large blue map heading, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "megazoo-2025",
+        "prior_index": 1,
+        "group": "non_booth",
+        "fragment_stage_index": 1
+      }
+    },
+    {
+      "map_id": "megazoo-2025",
+      "prior_prediction_index": 5,
+      "booth_id": "booth_5",
+      "bounds_pixels": [
+        1203.25,
+        89.248,
+        46.502,
+        43.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 5,
+        "boothId": "booth_5",
+        "boundsPixels": [
+          1203.25,
+          89.248,
+          46.502,
+          43.503
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 120,
+        "font": 44.0,
+        "characters": 7
+      },
+      "input": "data/external/rendered/megazoo-2025-p01.png",
+      "input_sha256": "c85aefd5b0f8df6c74dc1372d709ed2d8dbd8432b3620ac2b97afd32c63f726a",
+      "prior_prediction_sha256": "93a89964806b758f3be3fe153855c2f26c32740e8713ca7687398a392079e1d5",
+      "final_prediction_sha256": "4e8fc31459bb1b2e84113e651e9a61cd1a270281ca147978ccce074a055f7ced",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/megazoo-2025-1.jpg",
+      "contact_sheet_sha256": "91b6084e4a62b473cdfd33ad84835581b86344db1d92073b3c47c9dce3907cf8",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Characters in the large blue map heading, outside the booth layout.",
+      "prior_classification_lineage": {
+        "map_id": "megazoo-2025",
+        "prior_index": 5,
+        "group": "non_booth",
+        "fragment_stage_index": 5
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 0,
+      "booth_id": "booth_0",
+      "bounds_pixels": [
+        2709.246,
+        0.243,
+        194.496,
+        80.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 0,
+        "boothId": "booth_0",
+        "boundsPixels": [
+          2709.246,
+          0.243,
+          194.496,
+          80.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          2668,
+          0,
+          267,
+          111
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 0,
+        "group": "non_booth",
+        "fragment_stage_index": 0
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 1,
+      "booth_id": "booth_1",
+      "bounds_pixels": [
+        622.246,
+        17.247,
+        108.507,
+        63.496
+      ],
+      "removal_evidence": {
+        "candidateIndex": 1,
+        "boothId": "booth_1",
+        "boundsPixels": [
+          622.246,
+          17.247,
+          108.507,
+          63.496
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          593,
+          0,
+          161,
+          104
+        ],
+        "bridge_pixels": 47
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 1,
+        "group": "non_booth",
+        "fragment_stage_index": 1
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 19,
+      "booth_id": "booth_19",
+      "bounds_pixels": [
+        2973.251,
+        214.244,
+        241.499,
+        45.496
+      ],
+      "removal_evidence": {
+        "candidateIndex": 19,
+        "boothId": "booth_19",
+        "boundsPixels": [
+          2973.251,
+          214.244,
+          241.499,
+          45.496
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          2956,
+          64,
+          1044,
+          247
+        ],
+        "bridge_pixels": 35
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 19,
+        "group": "non_booth",
+        "fragment_stage_index": 19
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 20,
+      "booth_id": "booth_20",
+      "bounds_pixels": [
+        3117.246,
+        214.244,
+        361.508,
+        79.504
+      ],
+      "removal_evidence": {
+        "candidateIndex": 20,
+        "boothId": "booth_20",
+        "boundsPixels": [
+          3117.246,
+          214.244,
+          361.508,
+          79.504
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          2943,
+          51,
+          1057,
+          273
+        ],
+        "bridge_pixels": 61
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 20,
+        "group": "non_booth",
+        "fragment_stage_index": 20
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 21,
+      "booth_id": "booth_21",
+      "bounds_pixels": [
+        446.247,
+        226.244,
+        192.505,
+        67.504
+      ],
+      "removal_evidence": {
+        "candidateIndex": 21,
+        "boothId": "booth_21",
+        "boundsPixels": [
+          446.247,
+          226.244,
+          192.505,
+          67.504
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 15,
+        "font": 173.0,
+        "characters": 2
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 21,
+        "group": "non_booth",
+        "fragment_stage_index": 21
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 22,
+      "booth_id": "booth_22",
+      "bounds_pixels": [
+        3922.254,
+        517.248,
+        77.5,
+        488.499
+      ],
+      "removal_evidence": {
+        "candidateIndex": 22,
+        "boothId": "booth_22",
+        "boundsPixels": [
+          3922.254,
+          517.248,
+          77.5,
+          488.499
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3893,
+          487,
+          107,
+          548
+        ],
+        "bridge_pixels": 59
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-1.jpg",
+      "contact_sheet_sha256": "cd326c60aaffa81cbea0726fcef16307fe85226f421aff1c31a6042b97774293",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 22,
+        "group": "non_booth",
+        "fragment_stage_index": 22
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 23,
+      "booth_id": "booth_23",
+      "bounds_pixels": [
+        0.245,
+        1939.252,
+        77.5,
+        243.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 23,
+        "boothId": "booth_23",
+        "boundsPixels": [
+          0.245,
+          1939.252,
+          77.5,
+          243.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          0,
+          1909,
+          107,
+          303
+        ],
+        "bridge_pixels": 59
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-2.jpg",
+      "contact_sheet_sha256": "f8352116fd1d01d2d2e73987ca5b87974a348620e65f2027b81d2d06c7ce8d01",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 23,
+        "group": "non_booth",
+        "fragment_stage_index": 23
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 24,
+      "booth_id": "booth_24",
+      "bounds_pixels": [
+        3922.254,
+        1976.247,
+        77.5,
+        130.502
+      ],
+      "removal_evidence": {
+        "candidateIndex": 24,
+        "boothId": "booth_24",
+        "boundsPixels": [
+          3922.254,
+          1976.247,
+          77.5,
+          130.502
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3893,
+          1946,
+          107,
+          190
+        ],
+        "bridge_pixels": 59
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-2.jpg",
+      "contact_sheet_sha256": "f8352116fd1d01d2d2e73987ca5b87974a348620e65f2027b81d2d06c7ce8d01",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 24,
+        "group": "non_booth",
+        "fragment_stage_index": 24
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 25,
+      "booth_id": "booth_25",
+      "bounds_pixels": [
+        497.246,
+        2708.249,
+        265.498,
+        115.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 25,
+        "boothId": "booth_25",
+        "boundsPixels": [
+          497.246,
+          2708.249,
+          265.498,
+          115.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          462,
+          2673,
+          337,
+          151
+        ],
+        "bridge_pixels": 71
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-2.jpg",
+      "contact_sheet_sha256": "f8352116fd1d01d2d2e73987ca5b87974a348620e65f2027b81d2d06c7ce8d01",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 25,
+        "group": "non_booth",
+        "fragment_stage_index": 25
+      }
+    },
+    {
+      "map_id": "pifa-2025",
+      "prior_prediction_index": 26,
+      "booth_id": "booth_26",
+      "bounds_pixels": [
+        3101.251,
+        2708.249,
+        110.499,
+        115.503
+      ],
+      "removal_evidence": {
+        "candidateIndex": 26,
+        "boothId": "booth_26",
+        "boundsPixels": [
+          3101.251,
+          2708.249,
+          110.499,
+          115.503
+        ],
+        "reason": "page_edge_artwork",
+        "component_bounds": [
+          3066,
+          2700,
+          167,
+          124
+        ],
+        "bridge_pixels": 71
+      },
+      "input": "data/external/rendered/pifa-2025-p02.png",
+      "input_sha256": "73a8503a443ac65063c0542d55fdf321f4ebef72444229bf7da6ec9cd0fd1c36",
+      "prior_prediction_sha256": "600780b738d2e3d3b5103ee1613bfa7a36e5abd6cdcc229439291c0bd710d462",
+      "final_prediction_sha256": "6b24c07433bc67a5309414687256046d976ba428294811ad6789d9a09cf7d3f5",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/pifa-2025-2.jpg",
+      "contact_sheet_sha256": "f8352116fd1d01d2d2e73987ca5b87974a348620e65f2027b81d2d06c7ce8d01",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Curved colored page decoration around the title and footer; no booth enclosure or exhibitor number.",
+      "prior_classification_lineage": {
+        "map_id": "pifa-2025",
+        "prior_index": 26,
+        "group": "non_booth",
+        "fragment_stage_index": 26
+      }
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prior_prediction_index": 4,
+      "booth_id": "booth_4",
+      "bounds_pixels": [
+        268.999,
+        122.999,
+        18.0,
+        18.0
+      ],
+      "removal_evidence": {
+        "candidateIndex": 4,
+        "boothId": "booth_4",
+        "boundsPixels": [
+          268.999,
+          122.999,
+          18.0,
+          18.0
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 120,
+        "font": 16.0,
+        "characters": 2
+      },
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "7c2854527d7ac6c80e9a0472e6e593bb53734345b07d4bb12d4d202c3a2704b8",
+      "final_prediction_sha256": "41d87c757358faf8f985b50364f386507e8bcd2e1bd5c8812dbc93afe6a72c0f",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "3fa42604c2ae21cc9558f1a2b1b4675d4a138843adfcd4fd0a1d567b08b606e9",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Page emblem/title or architectural fixture/door symbol, not an exhibitor booth.",
+      "prior_classification_lineage": {
+        "map_id": "world-dental-2025",
+        "prior_index": 4,
+        "group": "non_booth",
+        "fragment_stage_index": 4
+      }
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prior_prediction_index": 7,
+      "booth_id": "booth_7",
+      "bounds_pixels": [
+        2166.0,
+        157.0,
+        86.0,
+        97.0
+      ],
+      "removal_evidence": {
+        "candidateIndex": 7,
+        "boothId": "booth_7",
+        "boundsPixels": [
+          2166.0,
+          157.0,
+          86.0,
+          97.0
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 75,
+        "font": 100.0,
+        "characters": 14
+      },
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "7c2854527d7ac6c80e9a0472e6e593bb53734345b07d4bb12d4d202c3a2704b8",
+      "final_prediction_sha256": "41d87c757358faf8f985b50364f386507e8bcd2e1bd5c8812dbc93afe6a72c0f",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "3fa42604c2ae21cc9558f1a2b1b4675d4a138843adfcd4fd0a1d567b08b606e9",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Page emblem/title or architectural fixture/door symbol, not an exhibitor booth.",
+      "prior_classification_lineage": {
+        "map_id": "world-dental-2025",
+        "prior_index": 7,
+        "group": "non_booth",
+        "fragment_stage_index": 7
+      }
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prior_prediction_index": 26,
+      "booth_id": "booth_26",
+      "bounds_pixels": [
+        3026.001,
+        536.001,
+        16.001,
+        17.001
+      ],
+      "removal_evidence": {
+        "candidateIndex": 26,
+        "boothId": "booth_26",
+        "boundsPixels": [
+          3026.001,
+          536.001,
+          16.001,
+          17.001
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 30,
+        "font": 42.0,
+        "characters": 5
+      },
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "7c2854527d7ac6c80e9a0472e6e593bb53734345b07d4bb12d4d202c3a2704b8",
+      "final_prediction_sha256": "41d87c757358faf8f985b50364f386507e8bcd2e1bd5c8812dbc93afe6a72c0f",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "3fa42604c2ae21cc9558f1a2b1b4675d4a138843adfcd4fd0a1d567b08b606e9",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Page emblem/title or architectural fixture/door symbol, not an exhibitor booth.",
+      "prior_classification_lineage": {
+        "map_id": "world-dental-2025",
+        "prior_index": 26,
+        "group": "non_booth",
+        "fragment_stage_index": 26
+      }
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prior_prediction_index": 154,
+      "booth_id": "booth_154",
+      "bounds_pixels": [
+        3855.0,
+        998.0,
+        16.001,
+        18.0
+      ],
+      "removal_evidence": {
+        "candidateIndex": 154,
+        "boothId": "booth_154",
+        "boundsPixels": [
+          3855.0,
+          998.0,
+          16.001,
+          18.0
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 15,
+        "font": 19.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "7c2854527d7ac6c80e9a0472e6e593bb53734345b07d4bb12d4d202c3a2704b8",
+      "final_prediction_sha256": "41d87c757358faf8f985b50364f386507e8bcd2e1bd5c8812dbc93afe6a72c0f",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "3fa42604c2ae21cc9558f1a2b1b4675d4a138843adfcd4fd0a1d567b08b606e9",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Page emblem/title or architectural fixture/door symbol, not an exhibitor booth.",
+      "prior_classification_lineage": {
+        "map_id": "world-dental-2025",
+        "prior_index": 154,
+        "group": "non_booth",
+        "fragment_stage_index": 154
+      }
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prior_prediction_index": 155,
+      "booth_id": "booth_155",
+      "bounds_pixels": [
+        3891.001,
+        998.0,
+        16.001,
+        18.0
+      ],
+      "removal_evidence": {
+        "candidateIndex": 155,
+        "boothId": "booth_155",
+        "boundsPixels": [
+          3891.001,
+          998.0,
+          16.001,
+          18.0
+        ],
+        "reason": "chromatic_text_line",
+        "hue": 15,
+        "font": 19.0,
+        "characters": 3
+      },
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "7c2854527d7ac6c80e9a0472e6e593bb53734345b07d4bb12d4d202c3a2704b8",
+      "final_prediction_sha256": "41d87c757358faf8f985b50364f386507e8bcd2e1bd5c8812dbc93afe6a72c0f",
+      "contact_sheet": "outputs/drawing-clutter-final-review-2026-12-04/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "3fa42604c2ae21cc9558f1a2b1b4675d4a138843adfcd4fd0a1d567b08b606e9",
+      "visually_reviewed": true,
+      "semantic_group": "non_booth",
+      "finding": "Page emblem/title or architectural fixture/door symbol, not an exhibitor booth.",
+      "prior_classification_lineage": {
+        "map_id": "world-dental-2025",
+        "prior_index": 155,
+        "group": "non_booth",
+        "fragment_stage_index": 155
+      }
+    }
+  ],
+  "remaining_fp_groups": {
+    "non_booth": 375,
+    "geometry": 245,
+    "unresolved": 1
+  },
+  "remaining_groups_method": "Prior outline-recovery totals 447/245/1, minus 72 confirmed non-booths. For 54 pre-existing cases, identical native masks link to the fragment-stage catalog; the 18 K-EDU cases link to the outline-recovery review. Remaining cases inherit earlier classification; not a fresh independent all-FP review."
+}

@@ -1,0 +1,2943 @@
+{
+  "date": "2026-12-01",
+  "split": "development",
+  "holdout_executed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "4174c9c60ccd84630564732ed995c68897069d737e2ac7766986492ff74a8c1c",
+    "src/venue_map_extraction/frames.py": "9add117222d5aca0fb4e59846c81a90b39bfb0df37b8968f368973b0a8a5c1ef",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "reports": {
+    "previous": {
+      "path": "data/evaluations/development-recall-recovery-2026-12-01.json",
+      "sha256": "e094123de06fe834af63102d8cc40d0f60329fc738692a09020fe8c6d844d8f0"
+    },
+    "current": {
+      "path": "data/evaluations/development-local-frames-2026-12-01.json",
+      "sha256": "ff1c5d223aa682f25b20736fc62ec3ed83643e99cf6659ce6ccebec7920e740e"
+    }
+  },
+  "protocol": "Full pinned images and frozen annotations; cache raw color regions; change one stage at a time.",
+  "variants": {
+    "current": "Unchanged production pipeline.",
+    "without_local_frames": "Bypass _framed_regions.",
+    "without_weak_divider_join": "Keep local frames but bypass _join_weak_dividers."
+  },
+  "results": [
+    {
+      "map_id": "klibf-2025",
+      "input_sha256": "516965daea3736409f65854cdfcf52bcc1fc0e73cae292797560f616ed31d104",
+      "annotation_sha256": "d473499c6a7e9eca053ea407a0b6ac32a75d6da136eda5c25aa0423ecf1bc50e",
+      "variants": {
+        "current": {
+          "metrics": {
+            "predicted": 49,
+            "expected": 26,
+            "count_error": 23,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 23,
+                "fp": 26,
+                "fn": 3,
+                "precision": 0.46938775510204084,
+                "recall": 0.8846153846153846,
+                "f1": 0.6133333333333333,
+                "matched_mean_iou": 0.8794913662338064,
+                "matches": [
+                  {
+                    "prediction": 6,
+                    "truth_id": "04A",
+                    "iou": 0.9630714427073026
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "02B",
+                    "iou": 0.9246395283995857
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "02A",
+                    "iou": 0.9390147315064153
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "01A",
+                    "iou": 0.8413461538461539
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "01C",
+                    "iou": 0.8250197941409343
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "02C",
+                    "iou": 0.9145945945945946
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "02E",
+                    "iou": 0.9135118010454617
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "04B",
+                    "iou": 0.8330637988194388
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "03-lot-A",
+                    "iou": 0.880653828929691
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "01F",
+                    "iou": 0.7656297191180912
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "04C",
+                    "iou": 0.8603988603988604
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "03-lot-B",
+                    "iou": 0.8603739782779084
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "01E",
+                    "iou": 0.7627450980392156
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "02F",
+                    "iou": 0.8358542582519931
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "02D",
+                    "iou": 0.9441489361702128
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "01G",
+                    "iou": 0.8117939881294275
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "08A",
+                    "iou": 0.9253945480631277
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "06B",
+                    "iou": 0.8883116883116883
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "02H",
+                    "iou": 0.9267651888341544
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "05A",
+                    "iou": 0.9673289771969596
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 16,
+                "fp": 33,
+                "fn": 10,
+                "precision": 0.32653061224489793,
+                "recall": 0.6153846153846154,
+                "f1": 0.4266666666666667,
+                "matched_mean_iou": 0.9095530383145184,
+                "matches": [
+                  {
+                    "prediction": 6,
+                    "truth_id": "04A",
+                    "iou": 0.9630714427073026
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "02B",
+                    "iou": 0.9246395283995857
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "02A",
+                    "iou": 0.9390147315064153
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "02C",
+                    "iou": 0.9145945945945946
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "02E",
+                    "iou": 0.9135118010454617
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "03-lot-A",
+                    "iou": 0.880653828929691
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "04C",
+                    "iou": 0.8603988603988604
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "03-lot-B",
+                    "iou": 0.8603739782779084
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "02D",
+                    "iou": 0.9441489361702128
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "08A",
+                    "iou": 0.9253945480631277
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "06B",
+                    "iou": 0.8883116883116883
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "02H",
+                    "iou": 0.9267651888341544
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "05A",
+                    "iou": 0.9673289771969596
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 49,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.3371,
+              "squareAreaFraction": 0.348,
+              "integerSizeAreaFraction": 0.348
+            },
+            "candidateScalePixels": 64.0,
+            "textRegionsRejected": 36,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 1,
+            "closedColorFrames": 15,
+            "weakFrameDividersJoined": 1
+          }
+        },
+        "without_local_frames": {
+          "metrics": {
+            "predicted": 73,
+            "expected": 26,
+            "count_error": 47,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 9,
+                "fp": 64,
+                "fn": 17,
+                "precision": 0.1232876712328767,
+                "recall": 0.34615384615384615,
+                "f1": 0.18181818181818182,
+                "matched_mean_iou": 0.7946263054014077,
+                "matches": [
+                  {
+                    "prediction": 7,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "01A",
+                    "iou": 0.8413461538461539
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "01C",
+                    "iou": 0.8250197941409343
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "01F",
+                    "iou": 0.7656297191180912
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "01E",
+                    "iou": 0.7625942684766214
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "01G",
+                    "iou": 0.8117939881294275
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "02H",
+                    "iou": 0.5006123163051085
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 3,
+                "fp": 70,
+                "fn": 23,
+                "precision": 0.0410958904109589,
+                "recall": 0.11538461538461539,
+                "f1": 0.06060606060606061,
+                "matched_mean_iou": 0.8815468361987774,
+                "matches": [
+                  {
+                    "prediction": 7,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 73,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.3371,
+              "squareAreaFraction": 0.348,
+              "integerSizeAreaFraction": 0.348
+            },
+            "candidateScalePixels": 64.0,
+            "textRegionsRejected": 36,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 1,
+            "closedColorFrames": 0,
+            "weakFrameDividersJoined": 0
+          }
+        },
+        "without_weak_divider_join": {
+          "metrics": {
+            "predicted": 50,
+            "expected": 26,
+            "count_error": 24,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 23,
+                "fp": 27,
+                "fn": 3,
+                "precision": 0.46,
+                "recall": 0.8846153846153846,
+                "f1": 0.6052631578947368,
+                "matched_mean_iou": 0.8609667836785381,
+                "matches": [
+                  {
+                    "prediction": 6,
+                    "truth_id": "04A",
+                    "iou": 0.9630714427073026
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "02B",
+                    "iou": 0.9246395283995857
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "02A",
+                    "iou": 0.9390147315064153
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "01A",
+                    "iou": 0.8413461538461539
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "01C",
+                    "iou": 0.8250197941409343
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "02C",
+                    "iou": 0.9145945945945946
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "02E",
+                    "iou": 0.9135118010454617
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "04B",
+                    "iou": 0.8330637988194388
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "03-lot-A",
+                    "iou": 0.880653828929691
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "01F",
+                    "iou": 0.7656297191180912
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "04C",
+                    "iou": 0.8603988603988604
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "03-lot-B",
+                    "iou": 0.8603739782779084
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "01E",
+                    "iou": 0.7627450980392156
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "02F",
+                    "iou": 0.8358542582519931
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "02D",
+                    "iou": 0.9441489361702128
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "01G",
+                    "iou": 0.8117939881294275
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "08A",
+                    "iou": 0.9253945480631277
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "06B",
+                    "iou": 0.8883116883116883
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "02H",
+                    "iou": 0.5006997900629812
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "05A",
+                    "iou": 0.9673289771969596
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 15,
+                "fp": 35,
+                "fn": 11,
+                "precision": 0.3,
+                "recall": 0.5769230769230769,
+                "f1": 0.39473684210526316,
+                "matched_mean_iou": 0.9084055616132093,
+                "matches": [
+                  {
+                    "prediction": 6,
+                    "truth_id": "04A",
+                    "iou": 0.9630714427073026
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "02B",
+                    "iou": 0.9246395283995857
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "02A",
+                    "iou": 0.9390147315064153
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "01B",
+                    "iou": 0.9134615384615384
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "02C",
+                    "iou": 0.9145945945945946
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "02E",
+                    "iou": 0.9135118010454617
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "03-lot-A",
+                    "iou": 0.880653828929691
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "01D",
+                    "iou": 0.8669814392705959
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "04C",
+                    "iou": 0.8603988603988604
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "03-lot-B",
+                    "iou": 0.8603739782779084
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "02D",
+                    "iou": 0.9441489361702128
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "08A",
+                    "iou": 0.9253945480631277
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "06B",
+                    "iou": 0.8883116883116883
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "01H",
+                    "iou": 0.8641975308641975
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "05A",
+                    "iou": 0.9673289771969596
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 50,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.3371,
+              "squareAreaFraction": 0.348,
+              "integerSizeAreaFraction": 0.348
+            },
+            "candidateScalePixels": 64.0,
+            "textRegionsRejected": 36,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 1,
+            "closedColorFrames": 14,
+            "weakFrameDividersJoined": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "ai-summit-seoul-2025",
+      "input_sha256": "7d50355375945729c0a9ea78a2d6deefcd53f1597fdc47403a382af355b511c8",
+      "annotation_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6",
+      "variants": {
+        "current": {
+          "metrics": {
+            "predicted": 75,
+            "expected": 72,
+            "count_error": 3,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 71,
+                "fp": 4,
+                "fn": 1,
+                "precision": 0.9466666666666667,
+                "recall": 0.9861111111111112,
+                "f1": 0.9659863945578231,
+                "matched_mean_iou": 0.989975166833143,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 60,
+                    "truth_id": "D200",
+                    "iou": 0.5
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 70,
+                "fp": 5,
+                "fn": 2,
+                "precision": 0.9333333333333333,
+                "recall": 0.9722222222222222,
+                "f1": 0.9523809523809523,
+                "matched_mean_iou": 0.9969748120736165,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 75,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.6711,
+              "squareAreaFraction": 0.4277,
+              "integerSizeAreaFraction": 0.979
+            },
+            "candidateScalePixels": 123.0,
+            "textRegionsRejected": 196,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 0,
+            "closedColorFrames": 1,
+            "weakFrameDividersJoined": 0
+          }
+        },
+        "without_local_frames": {
+          "metrics": {
+            "predicted": 76,
+            "expected": 72,
+            "count_error": 4,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 72,
+                "fp": 4,
+                "fn": 0,
+                "precision": 0.9473684210526315,
+                "recall": 1.0,
+                "f1": 0.972972972972973,
+                "matched_mean_iou": 0.9967350065164466,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 60,
+                    "truth_id": "D200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C200",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 75,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 72,
+                "fp": 4,
+                "fn": 0,
+                "precision": 0.9473684210526315,
+                "recall": 1.0,
+                "f1": 0.972972972972973,
+                "matched_mean_iou": 0.9967350065164466,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 60,
+                    "truth_id": "D200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C200",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 75,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 76,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.6711,
+              "squareAreaFraction": 0.4277,
+              "integerSizeAreaFraction": 0.979
+            },
+            "candidateScalePixels": 123.0,
+            "textRegionsRejected": 196,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 0,
+            "closedColorFrames": 0,
+            "weakFrameDividersJoined": 0
+          }
+        },
+        "without_weak_divider_join": {
+          "metrics": {
+            "predicted": 75,
+            "expected": 72,
+            "count_error": 3,
+            "out_of_bounds_predictions": 0,
+            "thresholds": {
+              "0.5": {
+                "tp": 71,
+                "fp": 4,
+                "fn": 1,
+                "precision": 0.9466666666666667,
+                "recall": 0.9861111111111112,
+                "f1": 0.9659863945578231,
+                "matched_mean_iou": 0.989975166833143,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 60,
+                    "truth_id": "D200",
+                    "iou": 0.5
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              },
+              "0.85": {
+                "tp": 70,
+                "fp": 5,
+                "fn": 2,
+                "precision": 0.9333333333333333,
+                "recall": 0.9722222222222222,
+                "f1": 0.9523809523809523,
+                "matched_mean_iou": 0.9969748120736165,
+                "matches": [
+                  {
+                    "prediction": 2,
+                    "truth_id": "D700",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 3,
+                    "truth_id": "B701",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 4,
+                    "truth_id": "B704",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 5,
+                    "truth_id": "B700",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 6,
+                    "truth_id": "A117",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 7,
+                    "truth_id": "E601",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 8,
+                    "truth_id": "D601",
+                    "iou": 0.9955443429431751
+                  },
+                  {
+                    "prediction": 9,
+                    "truth_id": "B602",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 10,
+                    "truth_id": "B601",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 11,
+                    "truth_id": "A116",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 12,
+                    "truth_id": "E603",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 13,
+                    "truth_id": "E600",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 15,
+                    "truth_id": "B600",
+                    "iou": 0.9864946705426356
+                  },
+                  {
+                    "prediction": 16,
+                    "truth_id": "F115",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 17,
+                    "truth_id": "A115",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 18,
+                    "truth_id": "F114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 19,
+                    "truth_id": "E502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 20,
+                    "truth_id": "E501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 21,
+                    "truth_id": "B502",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 22,
+                    "truth_id": "B501",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 23,
+                    "truth_id": "F113",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 24,
+                    "truth_id": "A114",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 25,
+                    "truth_id": "E500",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 26,
+                    "truth_id": "B503",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 27,
+                    "truth_id": "B500",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 28,
+                    "truth_id": "F112",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 29,
+                    "truth_id": "A113",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 30,
+                    "truth_id": "F111",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 31,
+                    "truth_id": "A112",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 32,
+                    "truth_id": "E402",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 33,
+                    "truth_id": "E401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 34,
+                    "truth_id": "B401",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 35,
+                    "truth_id": "F110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 36,
+                    "truth_id": "A110",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 37,
+                    "truth_id": "E400",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 38,
+                    "truth_id": "B400",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 39,
+                    "truth_id": "F109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 40,
+                    "truth_id": "A109",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 41,
+                    "truth_id": "E301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 42,
+                    "truth_id": "D300",
+                    "iou": 0.9973958333333334
+                  },
+                  {
+                    "prediction": 43,
+                    "truth_id": "B301",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 44,
+                    "truth_id": "F107",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 45,
+                    "truth_id": "A106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 46,
+                    "truth_id": "E300",
+                    "iou": 0.99609375
+                  },
+                  {
+                    "prediction": 47,
+                    "truth_id": "C300",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 48,
+                    "truth_id": "B303",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 49,
+                    "truth_id": "B300",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 50,
+                    "truth_id": "F106",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 51,
+                    "truth_id": "E200",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 52,
+                    "truth_id": "D201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 53,
+                    "truth_id": "C202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 54,
+                    "truth_id": "D202",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 55,
+                    "truth_id": "C201",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 57,
+                    "truth_id": "B202",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 58,
+                    "truth_id": "F103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 59,
+                    "truth_id": "A104",
+                    "iou": 0.9921875
+                  },
+                  {
+                    "prediction": 61,
+                    "truth_id": "C203",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 62,
+                    "truth_id": "B200",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 63,
+                    "truth_id": "B201",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 64,
+                    "truth_id": "B203",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 65,
+                    "truth_id": "A103",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 66,
+                    "truth_id": "F102",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 67,
+                    "truth_id": "A101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 68,
+                    "truth_id": "D100",
+                    "iou": 0.9941520467836257
+                  },
+                  {
+                    "prediction": 69,
+                    "truth_id": "C101",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 70,
+                    "truth_id": "B100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 71,
+                    "truth_id": "E100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 72,
+                    "truth_id": "F100",
+                    "iou": 1.0
+                  },
+                  {
+                    "prediction": 73,
+                    "truth_id": "C100",
+                    "iou": 0.9844961240310077
+                  },
+                  {
+                    "prediction": 74,
+                    "truth_id": "A100",
+                    "iou": 1.0
+                  }
+                ]
+              }
+            },
+            "overlap_pixels": 0,
+            "exact_map_pass_at_85": false
+          },
+          "diagnostics": {
+            "pitchMethod": "region_pitch",
+            "regions": 75,
+            "warnings": [
+              "No enclosing neutral hall border; using image bounds."
+            ],
+            "partitionMode": "boundaries",
+            "partitionModeRequested": "auto",
+            "gridSupport": {
+              "squareCountFraction": 0.6711,
+              "squareAreaFraction": 0.4277,
+              "integerSizeAreaFraction": 0.979
+            },
+            "candidateScalePixels": 123.0,
+            "textRegionsRejected": 196,
+            "labelFrameJoins": 0,
+            "strokeFramesRejected": 0,
+            "closedColorFrames": 1,
+            "weakFrameDividersJoined": 0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-02",
+  "split": "development",
+  "holdout_executed": false,
+  "python_tests_passed": 61,
+  "node_tests_passed": 6,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "1dea844458600ad6d4d1a0a906c4b446dcc87fa664cc82e361e8e48cfce36a18",
+    "src/venue_map_extraction/frames.py": "9add117222d5aca0fb4e59846c81a90b39bfb0df37b8968f368973b0a8a5c1ef",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "artifacts": {
+    "data/evaluations/development-pale-fill-2026-12-02.json": "830de90bdff398ae7e087d8a9dd9a2c359791b61aa8caf9d23399b206b5251ac",
+    "data/evaluations/development-pale-fill-comparison-2026-12-02.json": "6d93839fec74f2c451a9b487454b1ffe70021f3786fc0c2df0337607641ae39a",
+    "scripts/experiments/pale_fill_ablation.py": "e8d5b9c31d956b1ce4bb91252e941291322de85c81e3fc841c6f11ab82169a74",
+    "tests/test_pale_fill_refinement.py": "6618beda393be899edc444dc8eea709835851167e27add9f145d9d0feac134d4",
+    "data/annotations/revisions/2026-12-01-source-review/index.json": "e98e0c48f577018c999b4a42c4a653b0ad73aab9fb8a28f7956395b3e17e62f4",
+    "data/evaluations/development-boundary-refinement-comparison-2026-12-01.json": "db1b1222df44d41f5f340b662fe9158e9d79c881706878cfd29bde44104a4d2f",
+    "outputs/pale-fill-python-tests-2026-12-02.txt": "31ea3dbf460fedd7d29f1a6a6f57978f4978051b66f58df8094d2777ee8d6c25",
+    "outputs/pale-fill-node-tests-2026-12-02.txt": "0da99f1f230491312fae26ed3c2f2b2e00f1aeb91537241928114a40464d37f6"
+  },
+  "summary": {
+    "refined_candidates": 227,
+    "geometry_changed_maps": 10,
+    "replay_equal_maps": 24,
+    "unchanged_all_metrics_maps": 24,
+    "f1_improved_maps": 5,
+    "f1_lower_maps": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 1,
+      "0.85": 89
+    },
+    "remaining_historical_groups": {
+      "non_booth": 426,
+      "geometry": 264,
+      "unresolved": 6
+    },
+    "unresolved_retained": 6,
+    "unresolved_geometry_changed": [
+      {
+        "map_id": "kpet-setec-2025",
+        "prediction_index": 142
+      }
+    ]
+  },
+  "before": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3298,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2676,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.45603509374583623,
+          "micro_f1": 0.631504424778761,
+          "precision": 0.8114008489993936,
+          "recall": 0.5169016805099479
+        },
+        "0.85": {
+          "tp": 2513,
+          "fp": 785,
+          "fn": 2664,
+          "macro_f1": 0.41951325045355337,
+          "micro_f1": 0.5930383480825959,
+          "precision": 0.7619769557307459,
+          "recall": 0.48541626424570217
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3268,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2646,
+          "fp": 622,
+          "fn": 2501,
+          "macro_f1": 0.4372776831853478,
+          "micro_f1": 0.6288770053475936,
+          "precision": 0.8096695226438189,
+          "recall": 0.5140858752671459
+        },
+        "0.85": {
+          "tp": 2483,
+          "fp": 785,
+          "fn": 2664,
+          "macro_f1": 0.3994964659864345,
+          "micro_f1": 0.590136660724896,
+          "precision": 0.7597919216646267,
+          "recall": 0.4824169419079075
+        }
+      }
+    }
+  },
+  "after": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3298,
+      "expected": 5177,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2677,
+          "fp": 621,
+          "fn": 2500,
+          "macro_f1": 0.45612567345598115,
+          "micro_f1": 0.631740412979351,
+          "precision": 0.8117040630685264,
+          "recall": 0.5170948425729187
+        },
+        "0.85": {
+          "tp": 2602,
+          "fp": 696,
+          "fn": 2575,
+          "macro_f1": 0.4353583440826544,
+          "micro_f1": 0.6140412979351032,
+          "precision": 0.7889630078835658,
+          "recall": 0.5026076878501062
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3268,
+      "expected": 5147,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2647,
+          "fp": 621,
+          "fn": 2500,
+          "macro_f1": 0.43737138633377365,
+          "micro_f1": 0.6291146761734997,
+          "precision": 0.8099755201958384,
+          "recall": 0.5142801632018652
+        },
+        "0.85": {
+          "tp": 2572,
+          "fp": 696,
+          "fn": 2575,
+          "macro_f1": 0.41588794215447006,
+          "micro_f1": 0.6112893642305407,
+          "precision": 0.7870257037943696,
+          "recall": 0.49970856809792114
+        }
+      }
+    }
+  },
+  "source_annotations_and_predictions_hash_checked": true,
+  "max_extraction_elapsed_seconds": 40.524,
+  "visual_review_examples": {
+    "kpet-setec-2025": [
+      "region-004",
+      "region-051",
+      "region-087",
+      "region-127"
+    ],
+    "education-korea-2025": [
+      "region-010",
+      "region-114",
+      "region-118",
+      "region-202"
+    ],
+    "asset-performance-2025": [
+      "B4"
+    ],
+    "world-dental-2025": [
+      "region-022",
+      "region-030",
+      "region-059",
+      "region-100"
+    ],
+    "fhca-2025": [
+      "region-113"
+    ]
+  },
+  "unresolved_visual_review": [
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 142,
+      "status": "unresolved",
+      "bounds_pixels": [
+        331,
+        740,
+        41,
+        17
+      ],
+      "filled_pixels": 138,
+      "note": "Fill below CHONKER text is restored; booth identity or segmentation still unresolved. Retained as FP; no annotation edit."
+    }
+  ],
+  "notes": "Same v2 before/after. All 24 successes equal frozen-control refinement replay. Per-pixel overlap positions checked. Historical semantic labels are not a new review. Canonical annotations and evaluator unchanged; no independent review or holdout execution. Test logs are local ignored files; their hashes are retained."
+}

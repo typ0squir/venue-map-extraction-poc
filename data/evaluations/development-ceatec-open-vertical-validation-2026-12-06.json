@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-06",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "baseline_commit": "4547793",
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "df4a710bfbd22e59b026d890ef33c80c1a6e7b1f81c9c655093bd8d7b6810876",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "c7db2558ab22942bd1e74dedc4353583f7c68786e54bc5a3c395452580fd8b2e",
+    "src/venue_map_extraction/facility_labels.py": "72c0be4637204cc089adf10e2316cc3c20a070c625134f9bf21e669e5b9d7726",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "source_files_changed": [
+    "src/venue_map_extraction/drawing_clutter.py",
+    "src/venue_map_extraction/extractor.py",
+    "src/venue_map_extraction/facility_labels.py",
+    "src/venue_map_extraction/open_cad_frames.py"
+  ],
+  "preserved_booth_json": 4791,
+  "reconciled_existing_predictions": [],
+  "unchanged_complete_json_maps": [
+    "afsa-2025",
+    "ai-summit-seoul-2025",
+    "asset-performance-2025",
+    "bath-book-2025",
+    "buildex-2024",
+    "ces-unveiled-2025",
+    "crca-2024",
+    "ebme-2025",
+    "education-korea-2025",
+    "efttex-2025",
+    "fhca-2025",
+    "foodweek-2025",
+    "interbattery-europe-2025",
+    "k-edu-wave-2025",
+    "klibf-2025",
+    "korea-expo-2025",
+    "kpet-setec-2025",
+    "leadingage-2025",
+    "megazoo-2025",
+    "mwe-2025",
+    "nanotexnology-2025",
+    "original-sample",
+    "ors-2025",
+    "pifa-2025",
+    "soracom-2025",
+    "spe-well-2025",
+    "tceq-etfc-2025",
+    "world-dental-2025"
+  ],
+  "existing_match_iou_changes": [],
+  "python_tests": 203,
+  "node_tests": 6,
+  "execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "max_elapsed_seconds": 34.071,
+  "model_sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a",
+  "biaxial_attempt_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4864,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 4323,
+          "fp": 541,
+          "fn": 855,
+          "macro_f1": 0.675584534024674,
+          "micro_f1": 0.8609838677554272,
+          "precision": 0.8887746710526315,
+          "recall": 0.8348783314020858
+        },
+        "0.85": {
+          "tp": 4249,
+          "fp": 615,
+          "fn": 929,
+          "macro_f1": 0.6543483380587672,
+          "micro_f1": 0.8462457677753435,
+          "precision": 0.8735608552631579,
+          "recall": 0.8205870992661259
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4834,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 4293,
+          "fp": 541,
+          "fn": 855,
+          "macro_f1": 0.6643977938186283,
+          "micro_f1": 0.8601482668803847,
+          "precision": 0.8880844021514274,
+          "recall": 0.833916083916084
+        },
+        "0.85": {
+          "tp": 4219,
+          "fp": 615,
+          "fn": 929,
+          "macro_f1": 0.6424293152332075,
+          "micro_f1": 0.8453215788419155,
+          "precision": 0.8727761688043029,
+          "recall": 0.8195415695415695
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "data/evaluations/development-ceatec-open-vertical-2026-12-06.json": "f27bc4cca68b61fc4bd9fcebd340083f0e9ebe4293a40afaef7d157a329b5bfa",
+    "data/evaluations/development-ceatec-open-vertical-comparison-2026-12-06.json": "bf7bc29664226f8c43967dfb6e3813d58541bfb109294cf93e4f8297f39ba4ca",
+    "data/evaluations/development-ceatec-open-vertical-trace-2026-12-06.json": "0bdef6e8bf2aefd507ce047dfbb21ae11ced8fd386bf3c468accd6ef9ffe3b8a",
+    "data/evaluations/development-ceatec-open-vertical-visual-review-2026-12-06.json": "74cb6b163a7b1b2dce2cedc31088cf7360bd56d76387fe30e2f231f41f26e7fa",
+    "outputs/ceatec-open-work-2026-12-06/python-tests.txt": "0bcc24347bf6786e48acba1176bcab653e1a35f950b8176452b3f105077a98cd",
+    "outputs/ceatec-open-work-2026-12-06/node-tests.txt": "748d8d5245634181d21f5587caac0cd587281cfb15b6734f47ca55bd28193e37",
+    "data/evaluations/development-ceatec-open-biaxial-2026-12-06.json": "929df1a0121f15205d1526e5b6ba88229d68b04d984dc95b5d70a83a9c276622",
+    "data/evaluations/development-ceatec-open-diagnosis-2026-12-06.json": "6ceb7c794ff08e15575c8f86de345f6e6c42338b228b7467849dfb48c643a409",
+    "data/evaluations/development-ceatec-open-vertical-occupancy-2026-12-06.json": "588c70974950e934bb4d327a67278a812da2755ad084467ad56bba5b6f24ab9b",
+    "outputs/ceatec-open-work-2026-12-06/biaxial-tests.txt": "a36003637e542dc35c402ec699a6fe13939073d0fa5a20d90014fb4179553a73",
+    "scripts/experiments/ceatec_open_occupancy.py": "2caeec7f62a2f7e5c03f3178bd7de2bfbcf83316b9ef940f4abaf2425221f8df",
+    "data/evaluations/development-ceatec-open-biaxial-source-2026-12-06.json": "d5736b143830d51f816cfaf3b1e375a808f9c41d28c2fdb7ac4b5ebe66ec1117",
+    "data/evaluations/development-ceatec-open-vertical-diagnosis-2026-12-06.json": "8ac83696335d53b9babf20c781ab2ccba74aaa9bb9b06203884dfc024b658777",
+    "data/evaluations/development-ceatec-open-vertical-errors-2026-12-06.json": "1f17b65d8dcf82972a661fec34fa52730033d236eb5b4622ad81aa5a1f583e5d",
+    "tests/test_open_cad_frames.py": "69ed39c12879f4daa5ef730306290a4125354e5ead41d038a3b7bd7ed2639f73",
+    "scripts/experiments/ceatec_open_ablation.py": "9b1762856183030626d98c67ee3ff4a7f029b6dce592bdc77e60fb7cd9b3f422",
+    "scripts/experiments/ceatec_open_trace.py": "d6f72c53eb2968136422f5565a3ffe6c66281df3f68d3732c3f4071974305546",
+    "scripts/experiments/ceatec_open_diagnosis.py": "209f86d03904ee5a2b5dfe47a2f34a0bb28c30aa70c2354e4d0f777b69bb4db0",
+    "scripts/render_ceatec_open_review.py": "21efd894d19ed3eb158440d708b4c4a27b2591dfcf014ad4fe0384aaae47c6e0",
+    "scripts/experiments/validate_ceatec_open.py": "89fc2334c3d56593356f9e756347761ac0585d1ceca56e2dea8fce85f4acb8ca"
+  },
+  "checks": {
+    "same_v3": true,
+    "all30_executed": true,
+    "old_sources_verified_from_git": true,
+    "old_artifacts_unchanged": true,
+    "source_and_input_hashes_checked": true,
+    "full_on_off_json_replay": true,
+    "no_lost_truth": true,
+    "no_new_fp": true,
+    "no_new_overlap": true,
+    "unchanged_native_masks_keep_booth_json": true,
+    "all_prior_ids_and_halls_preserved": true,
+    "new_and_changed_sources_reviewed": true,
+    "all_186_targeted_omissions_traced": true,
+    "biaxial_attempt_preserved": true
+  }
+}

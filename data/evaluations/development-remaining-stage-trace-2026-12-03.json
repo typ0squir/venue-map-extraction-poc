@@ -1,0 +1,3565 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "0b69781dc21ff3514f542d9fb99dce88f836a94d749216d75fe800d5467e3cf2",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "analysis_sha256": "a0202be4ad137d58c64a216ed800fbfed067f9012973bd8d485123dfe20c31ac",
+  "maps": [
+    {
+      "map_id": "klibf-2025",
+      "annotation_sha256": "d473499c6a7e9eca053ea407a0b6ac32a75d6da136eda5c25aa0423ecf1bc50e",
+      "input_sha256": "516965daea3736409f65854cdfcf52bcc1fc0e73cae292797560f616ed31d104",
+      "stages": {
+        "_regions": {
+          "region_count": 139,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.5248397435897436,
+              "max_iou": 0.5009615384615385,
+              "candidates": [
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    2194,
+                    832,
+                    64,
+                    68
+                  ],
+                  "iou": 0.5009615384615385,
+                  "truth_coverage": 0.5009615384615385
+                },
+                {
+                  "region_index": 77,
+                  "bounds": [
+                    2200,
+                    853,
+                    17,
+                    24
+                  ],
+                  "iou": 0.023878205128205127,
+                  "truth_coverage": 0.023878205128205127
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.6328525641025641,
+              "max_iou": 0.6088141025641025,
+              "candidates": [
+                {
+                  "region_index": 44,
+                  "bounds": [
+                    2731,
+                    832,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6088141025641025,
+                  "truth_coverage": 0.6088141025641025
+                },
+                {
+                  "region_index": 75,
+                  "bounds": [
+                    2770,
+                    852,
+                    16,
+                    23
+                  ],
+                  "iou": 0.02403846153846154,
+                  "truth_coverage": 0.02403846153846154
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.693815987933635,
+              "max_iou": 0.6618401206636501,
+              "candidates": [
+                {
+                  "region_index": 48,
+                  "bounds": [
+                    2817,
+                    1111,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6618401206636501,
+                  "truth_coverage": 0.6618401206636501
+                },
+                {
+                  "region_index": 82,
+                  "bounds": [
+                    2843,
+                    1141,
+                    14,
+                    21
+                  ],
+                  "iou": 0.01568627450980392,
+                  "truth_coverage": 0.01568627450980392
+                },
+                {
+                  "region_index": 83,
+                  "bounds": [
+                    2882,
+                    1141,
+                    15,
+                    21
+                  ],
+                  "iou": 0.016269960831575777,
+                  "truth_coverage": 0.016289592760180997
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.5631229235880398,
+              "max_iou": 0.546964663243733,
+              "candidates": [
+                {
+                  "region_index": 47,
+                  "bounds": [
+                    2990,
+                    1101,
+                    73,
+                    65
+                  ],
+                  "iou": 0.546964663243733,
+                  "truth_coverage": 0.546964663243733
+                },
+                {
+                  "region_index": 81,
+                  "bounds": [
+                    3007,
+                    1124,
+                    14,
+                    20
+                  ],
+                  "iou": 0.016158260344306855,
+                  "truth_coverage": 0.016158260344306855
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.6097175587596286,
+              "max_iou": 0.6097175587596286,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    1885,
+                    1239,
+                    73,
+                    49
+                  ],
+                  "iou": 0.6097175587596286,
+                  "truth_coverage": 0.6097175587596286
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.6355985527764669,
+              "max_iou": 0.32853547270725186,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    2110,
+                    1116,
+                    74,
+                    64
+                  ],
+                  "iou": 0.32853547270725186,
+                  "truth_coverage": 0.32853547270725186
+                },
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    2187,
+                    1116,
+                    72,
+                    64
+                  ],
+                  "iou": 0.307063080069215,
+                  "truth_coverage": 0.307063080069215
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.6443993506493506,
+              "max_iou": 0.32516233766233765,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    2784,
+                    1279,
+                    69,
+                    67
+                  ],
+                  "iou": 0.319237012987013,
+                  "truth_coverage": 0.319237012987013
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2781,
+                    1352,
+                    72,
+                    67
+                  ],
+                  "iou": 0.32516233766233765,
+                  "truth_coverage": 0.32516233766233765
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_without_stroke_frames": {
+          "region_count": 138,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.5248397435897436,
+              "max_iou": 0.5009615384615385,
+              "candidates": [
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    2194,
+                    832,
+                    64,
+                    68
+                  ],
+                  "iou": 0.5009615384615385,
+                  "truth_coverage": 0.5009615384615385
+                },
+                {
+                  "region_index": 77,
+                  "bounds": [
+                    2200,
+                    853,
+                    17,
+                    24
+                  ],
+                  "iou": 0.023878205128205127,
+                  "truth_coverage": 0.023878205128205127
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.6328525641025641,
+              "max_iou": 0.6088141025641025,
+              "candidates": [
+                {
+                  "region_index": 44,
+                  "bounds": [
+                    2731,
+                    832,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6088141025641025,
+                  "truth_coverage": 0.6088141025641025
+                },
+                {
+                  "region_index": 75,
+                  "bounds": [
+                    2770,
+                    852,
+                    16,
+                    23
+                  ],
+                  "iou": 0.02403846153846154,
+                  "truth_coverage": 0.02403846153846154
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.693815987933635,
+              "max_iou": 0.6618401206636501,
+              "candidates": [
+                {
+                  "region_index": 48,
+                  "bounds": [
+                    2817,
+                    1111,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6618401206636501,
+                  "truth_coverage": 0.6618401206636501
+                },
+                {
+                  "region_index": 82,
+                  "bounds": [
+                    2843,
+                    1141,
+                    14,
+                    21
+                  ],
+                  "iou": 0.01568627450980392,
+                  "truth_coverage": 0.01568627450980392
+                },
+                {
+                  "region_index": 83,
+                  "bounds": [
+                    2882,
+                    1141,
+                    15,
+                    21
+                  ],
+                  "iou": 0.016269960831575777,
+                  "truth_coverage": 0.016289592760180997
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.5631229235880398,
+              "max_iou": 0.546964663243733,
+              "candidates": [
+                {
+                  "region_index": 47,
+                  "bounds": [
+                    2990,
+                    1101,
+                    73,
+                    65
+                  ],
+                  "iou": 0.546964663243733,
+                  "truth_coverage": 0.546964663243733
+                },
+                {
+                  "region_index": 81,
+                  "bounds": [
+                    3007,
+                    1124,
+                    14,
+                    20
+                  ],
+                  "iou": 0.016158260344306855,
+                  "truth_coverage": 0.016158260344306855
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.6097175587596286,
+              "max_iou": 0.6097175587596286,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    1885,
+                    1239,
+                    73,
+                    49
+                  ],
+                  "iou": 0.6097175587596286,
+                  "truth_coverage": 0.6097175587596286
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.6355985527764669,
+              "max_iou": 0.32853547270725186,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    2110,
+                    1116,
+                    74,
+                    64
+                  ],
+                  "iou": 0.32853547270725186,
+                  "truth_coverage": 0.32853547270725186
+                },
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    2187,
+                    1116,
+                    72,
+                    64
+                  ],
+                  "iou": 0.307063080069215,
+                  "truth_coverage": 0.307063080069215
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.6443993506493506,
+              "max_iou": 0.32516233766233765,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    2784,
+                    1279,
+                    69,
+                    67
+                  ],
+                  "iou": 0.319237012987013,
+                  "truth_coverage": 0.319237012987013
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2781,
+                    1352,
+                    72,
+                    67
+                  ],
+                  "iou": 0.32516233766233765,
+                  "truth_coverage": 0.32516233766233765
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_join_label_frames": {
+          "region_count": 138,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.5248397435897436,
+              "max_iou": 0.5009615384615385,
+              "candidates": [
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    2194,
+                    832,
+                    64,
+                    68
+                  ],
+                  "iou": 0.5009615384615385,
+                  "truth_coverage": 0.5009615384615385
+                },
+                {
+                  "region_index": 77,
+                  "bounds": [
+                    2200,
+                    853,
+                    17,
+                    24
+                  ],
+                  "iou": 0.023878205128205127,
+                  "truth_coverage": 0.023878205128205127
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.6328525641025641,
+              "max_iou": 0.6088141025641025,
+              "candidates": [
+                {
+                  "region_index": 44,
+                  "bounds": [
+                    2731,
+                    832,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6088141025641025,
+                  "truth_coverage": 0.6088141025641025
+                },
+                {
+                  "region_index": 75,
+                  "bounds": [
+                    2770,
+                    852,
+                    16,
+                    23
+                  ],
+                  "iou": 0.02403846153846154,
+                  "truth_coverage": 0.02403846153846154
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.693815987933635,
+              "max_iou": 0.6618401206636501,
+              "candidates": [
+                {
+                  "region_index": 48,
+                  "bounds": [
+                    2817,
+                    1111,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6618401206636501,
+                  "truth_coverage": 0.6618401206636501
+                },
+                {
+                  "region_index": 82,
+                  "bounds": [
+                    2843,
+                    1141,
+                    14,
+                    21
+                  ],
+                  "iou": 0.01568627450980392,
+                  "truth_coverage": 0.01568627450980392
+                },
+                {
+                  "region_index": 83,
+                  "bounds": [
+                    2882,
+                    1141,
+                    15,
+                    21
+                  ],
+                  "iou": 0.016269960831575777,
+                  "truth_coverage": 0.016289592760180997
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.5631229235880398,
+              "max_iou": 0.546964663243733,
+              "candidates": [
+                {
+                  "region_index": 47,
+                  "bounds": [
+                    2990,
+                    1101,
+                    73,
+                    65
+                  ],
+                  "iou": 0.546964663243733,
+                  "truth_coverage": 0.546964663243733
+                },
+                {
+                  "region_index": 81,
+                  "bounds": [
+                    3007,
+                    1124,
+                    14,
+                    20
+                  ],
+                  "iou": 0.016158260344306855,
+                  "truth_coverage": 0.016158260344306855
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.6097175587596286,
+              "max_iou": 0.6097175587596286,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    1885,
+                    1239,
+                    73,
+                    49
+                  ],
+                  "iou": 0.6097175587596286,
+                  "truth_coverage": 0.6097175587596286
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.6355985527764669,
+              "max_iou": 0.32853547270725186,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    2110,
+                    1116,
+                    74,
+                    64
+                  ],
+                  "iou": 0.32853547270725186,
+                  "truth_coverage": 0.32853547270725186
+                },
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    2187,
+                    1116,
+                    72,
+                    64
+                  ],
+                  "iou": 0.307063080069215,
+                  "truth_coverage": 0.307063080069215
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.6443993506493506,
+              "max_iou": 0.32516233766233765,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    2784,
+                    1279,
+                    69,
+                    67
+                  ],
+                  "iou": 0.319237012987013,
+                  "truth_coverage": 0.319237012987013
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2781,
+                    1352,
+                    72,
+                    67
+                  ],
+                  "iou": 0.32516233766233765,
+                  "truth_coverage": 0.32516233766233765
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_without_text_rows": {
+          "region_count": 102,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.5009615384615385,
+              "max_iou": 0.5009615384615385,
+              "candidates": [
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    2194,
+                    832,
+                    64,
+                    68
+                  ],
+                  "iou": 0.5009615384615385,
+                  "truth_coverage": 0.5009615384615385
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.6328525641025641,
+              "max_iou": 0.6088141025641025,
+              "candidates": [
+                {
+                  "region_index": 44,
+                  "bounds": [
+                    2731,
+                    832,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6088141025641025,
+                  "truth_coverage": 0.6088141025641025
+                },
+                {
+                  "region_index": 69,
+                  "bounds": [
+                    2770,
+                    852,
+                    16,
+                    23
+                  ],
+                  "iou": 0.02403846153846154,
+                  "truth_coverage": 0.02403846153846154
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.6618401206636501,
+              "max_iou": 0.6618401206636501,
+              "candidates": [
+                {
+                  "region_index": 48,
+                  "bounds": [
+                    2817,
+                    1111,
+                    72,
+                    69
+                  ],
+                  "iou": 0.6618401206636501,
+                  "truth_coverage": 0.6618401206636501
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.546964663243733,
+              "max_iou": 0.546964663243733,
+              "candidates": [
+                {
+                  "region_index": 47,
+                  "bounds": [
+                    2990,
+                    1101,
+                    73,
+                    65
+                  ],
+                  "iou": 0.546964663243733,
+                  "truth_coverage": 0.546964663243733
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.6097175587596286,
+              "max_iou": 0.6097175587596286,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    1885,
+                    1239,
+                    73,
+                    49
+                  ],
+                  "iou": 0.6097175587596286,
+                  "truth_coverage": 0.6097175587596286
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.6355985527764669,
+              "max_iou": 0.32853547270725186,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    2110,
+                    1116,
+                    74,
+                    64
+                  ],
+                  "iou": 0.32853547270725186,
+                  "truth_coverage": 0.32853547270725186
+                },
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    2187,
+                    1116,
+                    72,
+                    64
+                  ],
+                  "iou": 0.307063080069215,
+                  "truth_coverage": 0.307063080069215
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.6443993506493506,
+              "max_iou": 0.32516233766233765,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    2784,
+                    1279,
+                    69,
+                    67
+                  ],
+                  "iou": 0.319237012987013,
+                  "truth_coverage": 0.319237012987013
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2781,
+                    1352,
+                    72,
+                    67
+                  ],
+                  "iou": 0.32516233766233765,
+                  "truth_coverage": 0.32516233766233765
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_boundary_regions": {
+          "region_count": 73,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.8413461538461539,
+              "max_iou": 0.8413461538461539,
+              "candidates": [
+                {
+                  "region_index": 40,
+                  "bounds": [
+                    2192,
+                    829,
+                    70,
+                    75
+                  ],
+                  "iou": 0.8413461538461539,
+                  "truth_coverage": 0.8413461538461539
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.8334935897435898,
+              "max_iou": 0.8235946159936659,
+              "candidates": [
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    2728,
+                    829,
+                    78,
+                    75
+                  ],
+                  "iou": 0.8235946159936659,
+                  "truth_coverage": 0.8334935897435898
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.7622926093514328,
+              "max_iou": 0.7622926093514328,
+              "candidates": [
+                {
+                  "region_index": 46,
+                  "bounds": [
+                    2817,
+                    1111,
+                    75,
+                    71
+                  ],
+                  "iou": 0.7622926093514328,
+                  "truth_coverage": 0.7622926093514328
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.7656297191180912,
+              "max_iou": 0.7656297191180912,
+              "candidates": [
+                {
+                  "region_index": 45,
+                  "bounds": [
+                    2988,
+                    1101,
+                    78,
+                    65
+                  ],
+                  "iou": 0.7656297191180912,
+                  "truth_coverage": 0.7656297191180912
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.837448153268813,
+              "max_iou": 0.8117939881294275,
+              "candidates": [
+                {
+                  "region_index": 47,
+                  "bounds": [
+                    1882,
+                    1235,
+                    80,
+                    55
+                  ],
+                  "iou": 0.8117939881294275,
+                  "truth_coverage": 0.837448153268813
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.8385244612238477,
+              "max_iou": 0.4233128834355828,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    2108,
+                    1113,
+                    78,
+                    69
+                  ],
+                  "iou": 0.4233128834355828,
+                  "truth_coverage": 0.4233128834355828
+                },
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    2186,
+                    1113,
+                    79,
+                    69
+                  ],
+                  "iou": 0.4152115777882649,
+                  "truth_coverage": 0.4152115777882649
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.9074675324675324,
+              "max_iou": 0.45982575024201355,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    2784,
+                    1274,
+                    73,
+                    74
+                  ],
+                  "iou": 0.4298854284331128,
+                  "truth_coverage": 0.43246753246753245
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2781,
+                    1348,
+                    76,
+                    76
+                  ],
+                  "iou": 0.45982575024201355,
+                  "truth_coverage": 0.46266233766233766
+                },
+                {
+                  "region_index": 30,
+                  "bounds": [
+                    2700,
+                    1348,
+                    78,
+                    76
+                  ],
+                  "iou": 0.008399646330680813,
+                  "truth_coverage": 0.012337662337662338
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_framed_regions": {
+          "region_count": 42,
+          "truth": {
+            "01A": {
+              "union_coverage": 0.9022435897435898,
+              "max_iou": 0.8413461538461539,
+              "candidates": [
+                {
+                  "region_index": 6,
+                  "bounds": [
+                    2192,
+                    829,
+                    70,
+                    75
+                  ],
+                  "iou": 0.8413461538461539,
+                  "truth_coverage": 0.8413461538461539
+                },
+                {
+                  "region_index": 30,
+                  "bounds": [
+                    2262,
+                    828,
+                    161,
+                    76
+                  ],
+                  "iou": 0.020999115826702032,
+                  "truth_coverage": 0.060897435897435896
+                }
+              ]
+            },
+            "01C": {
+              "union_coverage": 0.8334935897435898,
+              "max_iou": 0.8235946159936659,
+              "candidates": [
+                {
+                  "region_index": 8,
+                  "bounds": [
+                    2728,
+                    829,
+                    78,
+                    75
+                  ],
+                  "iou": 0.8235946159936659,
+                  "truth_coverage": 0.8334935897435898
+                }
+              ]
+            },
+            "01E": {
+              "union_coverage": 0.7622926093514328,
+              "max_iou": 0.7622926093514328,
+              "candidates": [
+                {
+                  "region_index": 12,
+                  "bounds": [
+                    2817,
+                    1111,
+                    75,
+                    71
+                  ],
+                  "iou": 0.7622926093514328,
+                  "truth_coverage": 0.7622926093514328
+                }
+              ]
+            },
+            "01F": {
+              "union_coverage": 0.8290546662639686,
+              "max_iou": 0.7656297191180912,
+              "candidates": [
+                {
+                  "region_index": 11,
+                  "bounds": [
+                    2988,
+                    1101,
+                    78,
+                    65
+                  ],
+                  "iou": 0.7656297191180912,
+                  "truth_coverage": 0.7656297191180912
+                },
+                {
+                  "region_index": 31,
+                  "bounds": [
+                    2980,
+                    952,
+                    85,
+                    146
+                  ],
+                  "iou": 0.02256608639587363,
+                  "truth_coverage": 0.06342494714587738
+                }
+              ]
+            },
+            "01G": {
+              "union_coverage": 0.9522022516294687,
+              "max_iou": 0.8117939881294275,
+              "candidates": [
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    1882,
+                    1235,
+                    80,
+                    55
+                  ],
+                  "iou": 0.8117939881294275,
+                  "truth_coverage": 0.837448153268813
+                },
+                {
+                  "region_index": 28,
+                  "bounds": [
+                    1880,
+                    1291,
+                    84,
+                    145
+                  ],
+                  "iou": 0.03486976353378946,
+                  "truth_coverage": 0.11475409836065574
+                }
+              ]
+            },
+            "02F": {
+              "union_coverage": 0.8823344344816737,
+              "max_iou": 0.8358542582519931,
+              "candidates": [
+                {
+                  "region_index": 27,
+                  "bounds": [
+                    2103,
+                    1113,
+                    159,
+                    75
+                  ],
+                  "iou": 0.8358542582519931,
+                  "truth_coverage": 0.8823344344816737
+                }
+              ]
+            },
+            "02G": {
+              "union_coverage": 0.8951298701298701,
+              "max_iou": 0.45982575024201355,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    2784,
+                    1274,
+                    73,
+                    74
+                  ],
+                  "iou": 0.4298854284331128,
+                  "truth_coverage": 0.43246753246753245
+                },
+                {
+                  "region_index": 2,
+                  "bounds": [
+                    2781,
+                    1348,
+                    76,
+                    76
+                  ],
+                  "iou": 0.45982575024201355,
+                  "truth_coverage": 0.46266233766233766
+                }
+              ]
+            },
+            "04B": {
+              "union_coverage": 0.8441558441558441,
+              "max_iou": 0.8330637988194388,
+              "candidates": [
+                {
+                  "region_index": 35,
+                  "bounds": [
+                    2184,
+                    1033,
+                    322,
+                    65
+                  ],
+                  "iou": 0.8330637988194388,
+                  "truth_coverage": 0.8441558441558441
+                }
+              ]
+            }
+          }
+        }
+      },
+      "final_equals_frozen": true,
+      "prediction_sha256": "26aa00766ae61f8c37b8541557db8cb29b970eb9de7788655f0ee11f93a0f75e"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "annotation_sha256": "99d62f75a3e91e2aeb3b75a6871c9fb6062d674cd240f1c755e7fc23f172c4dc",
+      "input_sha256": "4a788824e1c9b8155b8854c99c2d8883b2a0dd423daeefa9ddd37d7e0d3dbc4f",
+      "stages": {
+        "_regions": {
+          "region_count": 234,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8240284619594964,
+              "max_iou": 0.8240284619594964,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8240284619594964,
+                  "truth_coverage": 0.8240284619594964
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.4166666666666667,
+              "max_iou": 0.26700680272108845,
+              "candidates": [
+                {
+                  "region_index": 6,
+                  "bounds": [
+                    2252,
+                    304,
+                    39,
+                    31
+                  ],
+                  "iou": 0.26700680272108845,
+                  "truth_coverage": 0.26700680272108845
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2251,
+                    336,
+                    40,
+                    8
+                  ],
+                  "iou": 0.14965986394557823,
+                  "truth_coverage": 0.14965986394557823
+                }
+              ]
+            },
+            "region-010": {
+              "union_coverage": 0.5249433106575964,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                },
+                {
+                  "region_index": 14,
+                  "bounds": [
+                    278,
+                    329,
+                    11,
+                    7
+                  ],
+                  "iou": 0.020975056689342405,
+                  "truth_coverage": 0.020975056689342405
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7953514739229025,
+              "candidates": [
+                {
+                  "region_index": 21,
+                  "bounds": [
+                    1776,
+                    399,
+                    40,
+                    41
+                  ],
+                  "iou": 0.7953514739229025,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.5420819490586932,
+              "max_iou": 0.5420819490586932,
+              "candidates": [
+                {
+                  "region_index": 27,
+                  "bounds": [
+                    2189,
+                    400,
+                    41,
+                    41
+                  ],
+                  "iou": 0.5420819490586932,
+                  "truth_coverage": 0.5420819490586932
+                }
+              ]
+            },
+            "region-040": {
+              "union_coverage": 0.5952380952380952,
+              "max_iou": 0.564625850340136,
+              "candidates": [
+                {
+                  "region_index": 33,
+                  "bounds": [
+                    331,
+                    404,
+                    41,
+                    41
+                  ],
+                  "iou": 0.564625850340136,
+                  "truth_coverage": 0.564625850340136
+                },
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    346,
+                    422,
+                    12,
+                    10
+                  ],
+                  "iou": 0.030612244897959183,
+                  "truth_coverage": 0.030612244897959183
+                }
+              ]
+            },
+            "region-055": {
+              "union_coverage": 0.526578073089701,
+              "max_iou": 0.46511627906976744,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    2051,
+                    444,
+                    42,
+                    41
+                  ],
+                  "iou": 0.46511627906976744,
+                  "truth_coverage": 0.46511627906976744
+                },
+                {
+                  "region_index": 62,
+                  "bounds": [
+                    2061,
+                    451,
+                    21,
+                    12
+                  ],
+                  "iou": 0.061461794019933555,
+                  "truth_coverage": 0.061461794019933555
+                }
+              ]
+            },
+            "region-056": {
+              "union_coverage": 0.586803677663602,
+              "max_iou": 0.3023255813953488,
+              "candidates": [
+                {
+                  "region_index": 50,
+                  "bounds": [
+                    2144,
+                    444,
+                    41,
+                    25
+                  ],
+                  "iou": 0.2844780962682531,
+                  "truth_coverage": 0.2844780962682531
+                },
+                {
+                  "region_index": 66,
+                  "bounds": [
+                    2144,
+                    468,
+                    42,
+                    17
+                  ],
+                  "iou": 0.3023255813953488,
+                  "truth_coverage": 0.3023255813953488
+                }
+              ]
+            },
+            "region-079": {
+              "union_coverage": 0.6558956916099773,
+              "max_iou": 0.6558956916099773,
+              "candidates": [
+                {
+                  "region_index": 68,
+                  "bounds": [
+                    1731,
+                    533,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6558956916099773,
+                  "truth_coverage": 0.6558956916099773
+                }
+              ]
+            },
+            "region-088": {
+              "union_coverage": 0.553156146179402,
+              "max_iou": 0.5238095238095238,
+              "candidates": [
+                {
+                  "region_index": 78,
+                  "bounds": [
+                    235,
+                    537,
+                    41,
+                    42
+                  ],
+                  "iou": 0.5238095238095238,
+                  "truth_coverage": 0.5238095238095238
+                },
+                {
+                  "region_index": 87,
+                  "bounds": [
+                    251,
+                    544,
+                    11,
+                    9
+                  ],
+                  "iou": 0.029346622369878183,
+                  "truth_coverage": 0.029346622369878183
+                }
+              ]
+            },
+            "region-098": {
+              "union_coverage": 0.4604978354978355,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 88,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                },
+                {
+                  "region_index": 89,
+                  "bounds": [
+                    116,
+                    552,
+                    19,
+                    42
+                  ],
+                  "iou": 0.20238095238095238,
+                  "truth_coverage": 0.20238095238095238
+                },
+                {
+                  "region_index": 91,
+                  "bounds": [
+                    111,
+                    560,
+                    12,
+                    9
+                  ],
+                  "iou": 0.027597402597402596,
+                  "truth_coverage": 0.027597402597402596
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.47732426303854875,
+              "max_iou": 0.47732426303854875,
+              "candidates": [
+                {
+                  "region_index": 95,
+                  "bounds": [
+                    1731,
+                    577,
+                    41,
+                    42
+                  ],
+                  "iou": 0.47732426303854875,
+                  "truth_coverage": 0.47732426303854875
+                }
+              ]
+            },
+            "region-104": {
+              "union_coverage": 0.6561461794019934,
+              "max_iou": 0.6561461794019934,
+              "candidates": [
+                {
+                  "region_index": 97,
+                  "bounds": [
+                    1869,
+                    577,
+                    42,
+                    41
+                  ],
+                  "iou": 0.6561461794019934,
+                  "truth_coverage": 0.6561461794019934
+                }
+              ]
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 112,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.6927990708478513,
+              "max_iou": 0.6927990708478513,
+              "candidates": [
+                {
+                  "region_index": 114,
+                  "bounds": [
+                    515,
+                    626,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6927990708478513,
+                  "truth_coverage": 0.6927990708478513
+                }
+              ]
+            },
+            "region-124": {
+              "union_coverage": 0.7403628117913832,
+              "max_iou": 0.739524348810872,
+              "candidates": [
+                {
+                  "region_index": 113,
+                  "bounds": [
+                    793,
+                    625,
+                    42,
+                    42
+                  ],
+                  "iou": 0.739524348810872,
+                  "truth_coverage": 0.7403628117913832
+                }
+              ]
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7766439909297053,
+              "candidates": [
+                {
+                  "region_index": 221,
+                  "bounds": [
+                    1415,
+                    664,
+                    42,
+                    40
+                  ],
+                  "iou": 0.7766439909297053,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.6689342403628118,
+              "max_iou": 0.6689342403628118,
+              "candidates": [
+                {
+                  "region_index": 124,
+                  "bounds": [
+                    1776,
+                    668,
+                    40,
+                    40
+                  ],
+                  "iou": 0.6689342403628118,
+                  "truth_coverage": 0.6689342403628118
+                }
+              ]
+            },
+            "region-148": {
+              "union_coverage": 0.5897009966777409,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 130,
+                  "bounds": [
+                    331,
+                    715,
+                    42,
+                    21
+                  ],
+                  "iou": 0.28017718715393136,
+                  "truth_coverage": 0.28017718715393136
+                },
+                {
+                  "region_index": 139,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.4308390022675737,
+              "max_iou": 0.21598639455782312,
+              "candidates": [
+                {
+                  "region_index": 132,
+                  "bounds": [
+                    375,
+                    716,
+                    41,
+                    17
+                  ],
+                  "iou": 0.21485260770975056,
+                  "truth_coverage": 0.21485260770975056
+                },
+                {
+                  "region_index": 138,
+                  "bounds": [
+                    375,
+                    735,
+                    41,
+                    21
+                  ],
+                  "iou": 0.21598639455782312,
+                  "truth_coverage": 0.21598639455782312
+                }
+              ]
+            },
+            "region-151": {
+              "union_coverage": 0.4631519274376417,
+              "max_iou": 0.3968253968253968,
+              "candidates": [
+                {
+                  "region_index": 133,
+                  "bounds": [
+                    610,
+                    716,
+                    41,
+                    40
+                  ],
+                  "iou": 0.3968253968253968,
+                  "truth_coverage": 0.3968253968253968
+                },
+                {
+                  "region_index": 137,
+                  "bounds": [
+                    620,
+                    722,
+                    19,
+                    11
+                  ],
+                  "iou": 0.0663265306122449,
+                  "truth_coverage": 0.0663265306122449
+                }
+              ]
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 151,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.5045351473922902,
+              "max_iou": 0.27834467120181405,
+              "candidates": [
+                {
+                  "region_index": 163,
+                  "bounds": [
+                    376,
+                    848,
+                    40,
+                    27
+                  ],
+                  "iou": 0.27834467120181405,
+                  "truth_coverage": 0.27834467120181405
+                },
+                {
+                  "region_index": 164,
+                  "bounds": [
+                    387,
+                    848,
+                    10,
+                    7
+                  ],
+                  "iou": 0.022675736961451247,
+                  "truth_coverage": 0.022675736961451247
+                },
+                {
+                  "region_index": 168,
+                  "bounds": [
+                    376,
+                    879,
+                    40,
+                    11
+                  ],
+                  "iou": 0.20351473922902494,
+                  "truth_coverage": 0.20351473922902494
+                }
+              ]
+            },
+            "region-181": {
+              "union_coverage": 0.6173469387755102,
+              "max_iou": 0.6173469387755102,
+              "candidates": [
+                {
+                  "region_index": 166,
+                  "bounds": [
+                    515,
+                    848,
+                    41,
+                    42
+                  ],
+                  "iou": 0.6173469387755102,
+                  "truth_coverage": 0.6173469387755102
+                }
+              ]
+            }
+          }
+        },
+        "_without_stroke_frames": {
+          "region_count": 234,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8240284619594964,
+              "max_iou": 0.8240284619594964,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8240284619594964,
+                  "truth_coverage": 0.8240284619594964
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.4166666666666667,
+              "max_iou": 0.26700680272108845,
+              "candidates": [
+                {
+                  "region_index": 6,
+                  "bounds": [
+                    2252,
+                    304,
+                    39,
+                    31
+                  ],
+                  "iou": 0.26700680272108845,
+                  "truth_coverage": 0.26700680272108845
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2251,
+                    336,
+                    40,
+                    8
+                  ],
+                  "iou": 0.14965986394557823,
+                  "truth_coverage": 0.14965986394557823
+                }
+              ]
+            },
+            "region-010": {
+              "union_coverage": 0.5249433106575964,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                },
+                {
+                  "region_index": 14,
+                  "bounds": [
+                    278,
+                    329,
+                    11,
+                    7
+                  ],
+                  "iou": 0.020975056689342405,
+                  "truth_coverage": 0.020975056689342405
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7953514739229025,
+              "candidates": [
+                {
+                  "region_index": 21,
+                  "bounds": [
+                    1776,
+                    399,
+                    40,
+                    41
+                  ],
+                  "iou": 0.7953514739229025,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.5420819490586932,
+              "max_iou": 0.5420819490586932,
+              "candidates": [
+                {
+                  "region_index": 27,
+                  "bounds": [
+                    2189,
+                    400,
+                    41,
+                    41
+                  ],
+                  "iou": 0.5420819490586932,
+                  "truth_coverage": 0.5420819490586932
+                }
+              ]
+            },
+            "region-040": {
+              "union_coverage": 0.5952380952380952,
+              "max_iou": 0.564625850340136,
+              "candidates": [
+                {
+                  "region_index": 33,
+                  "bounds": [
+                    331,
+                    404,
+                    41,
+                    41
+                  ],
+                  "iou": 0.564625850340136,
+                  "truth_coverage": 0.564625850340136
+                },
+                {
+                  "region_index": 42,
+                  "bounds": [
+                    346,
+                    422,
+                    12,
+                    10
+                  ],
+                  "iou": 0.030612244897959183,
+                  "truth_coverage": 0.030612244897959183
+                }
+              ]
+            },
+            "region-055": {
+              "union_coverage": 0.526578073089701,
+              "max_iou": 0.46511627906976744,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    2051,
+                    444,
+                    42,
+                    41
+                  ],
+                  "iou": 0.46511627906976744,
+                  "truth_coverage": 0.46511627906976744
+                },
+                {
+                  "region_index": 62,
+                  "bounds": [
+                    2061,
+                    451,
+                    21,
+                    12
+                  ],
+                  "iou": 0.061461794019933555,
+                  "truth_coverage": 0.061461794019933555
+                }
+              ]
+            },
+            "region-056": {
+              "union_coverage": 0.586803677663602,
+              "max_iou": 0.3023255813953488,
+              "candidates": [
+                {
+                  "region_index": 50,
+                  "bounds": [
+                    2144,
+                    444,
+                    41,
+                    25
+                  ],
+                  "iou": 0.2844780962682531,
+                  "truth_coverage": 0.2844780962682531
+                },
+                {
+                  "region_index": 66,
+                  "bounds": [
+                    2144,
+                    468,
+                    42,
+                    17
+                  ],
+                  "iou": 0.3023255813953488,
+                  "truth_coverage": 0.3023255813953488
+                }
+              ]
+            },
+            "region-079": {
+              "union_coverage": 0.6558956916099773,
+              "max_iou": 0.6558956916099773,
+              "candidates": [
+                {
+                  "region_index": 68,
+                  "bounds": [
+                    1731,
+                    533,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6558956916099773,
+                  "truth_coverage": 0.6558956916099773
+                }
+              ]
+            },
+            "region-088": {
+              "union_coverage": 0.553156146179402,
+              "max_iou": 0.5238095238095238,
+              "candidates": [
+                {
+                  "region_index": 78,
+                  "bounds": [
+                    235,
+                    537,
+                    41,
+                    42
+                  ],
+                  "iou": 0.5238095238095238,
+                  "truth_coverage": 0.5238095238095238
+                },
+                {
+                  "region_index": 87,
+                  "bounds": [
+                    251,
+                    544,
+                    11,
+                    9
+                  ],
+                  "iou": 0.029346622369878183,
+                  "truth_coverage": 0.029346622369878183
+                }
+              ]
+            },
+            "region-098": {
+              "union_coverage": 0.4604978354978355,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 88,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                },
+                {
+                  "region_index": 89,
+                  "bounds": [
+                    116,
+                    552,
+                    19,
+                    42
+                  ],
+                  "iou": 0.20238095238095238,
+                  "truth_coverage": 0.20238095238095238
+                },
+                {
+                  "region_index": 91,
+                  "bounds": [
+                    111,
+                    560,
+                    12,
+                    9
+                  ],
+                  "iou": 0.027597402597402596,
+                  "truth_coverage": 0.027597402597402596
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.47732426303854875,
+              "max_iou": 0.47732426303854875,
+              "candidates": [
+                {
+                  "region_index": 95,
+                  "bounds": [
+                    1731,
+                    577,
+                    41,
+                    42
+                  ],
+                  "iou": 0.47732426303854875,
+                  "truth_coverage": 0.47732426303854875
+                }
+              ]
+            },
+            "region-104": {
+              "union_coverage": 0.6561461794019934,
+              "max_iou": 0.6561461794019934,
+              "candidates": [
+                {
+                  "region_index": 97,
+                  "bounds": [
+                    1869,
+                    577,
+                    42,
+                    41
+                  ],
+                  "iou": 0.6561461794019934,
+                  "truth_coverage": 0.6561461794019934
+                }
+              ]
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 112,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.6927990708478513,
+              "max_iou": 0.6927990708478513,
+              "candidates": [
+                {
+                  "region_index": 114,
+                  "bounds": [
+                    515,
+                    626,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6927990708478513,
+                  "truth_coverage": 0.6927990708478513
+                }
+              ]
+            },
+            "region-124": {
+              "union_coverage": 0.7403628117913832,
+              "max_iou": 0.739524348810872,
+              "candidates": [
+                {
+                  "region_index": 113,
+                  "bounds": [
+                    793,
+                    625,
+                    42,
+                    42
+                  ],
+                  "iou": 0.739524348810872,
+                  "truth_coverage": 0.7403628117913832
+                }
+              ]
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7766439909297053,
+              "candidates": [
+                {
+                  "region_index": 221,
+                  "bounds": [
+                    1415,
+                    664,
+                    42,
+                    40
+                  ],
+                  "iou": 0.7766439909297053,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.6689342403628118,
+              "max_iou": 0.6689342403628118,
+              "candidates": [
+                {
+                  "region_index": 124,
+                  "bounds": [
+                    1776,
+                    668,
+                    40,
+                    40
+                  ],
+                  "iou": 0.6689342403628118,
+                  "truth_coverage": 0.6689342403628118
+                }
+              ]
+            },
+            "region-148": {
+              "union_coverage": 0.5897009966777409,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 130,
+                  "bounds": [
+                    331,
+                    715,
+                    42,
+                    21
+                  ],
+                  "iou": 0.28017718715393136,
+                  "truth_coverage": 0.28017718715393136
+                },
+                {
+                  "region_index": 139,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.4308390022675737,
+              "max_iou": 0.21598639455782312,
+              "candidates": [
+                {
+                  "region_index": 132,
+                  "bounds": [
+                    375,
+                    716,
+                    41,
+                    17
+                  ],
+                  "iou": 0.21485260770975056,
+                  "truth_coverage": 0.21485260770975056
+                },
+                {
+                  "region_index": 138,
+                  "bounds": [
+                    375,
+                    735,
+                    41,
+                    21
+                  ],
+                  "iou": 0.21598639455782312,
+                  "truth_coverage": 0.21598639455782312
+                }
+              ]
+            },
+            "region-151": {
+              "union_coverage": 0.4631519274376417,
+              "max_iou": 0.3968253968253968,
+              "candidates": [
+                {
+                  "region_index": 133,
+                  "bounds": [
+                    610,
+                    716,
+                    41,
+                    40
+                  ],
+                  "iou": 0.3968253968253968,
+                  "truth_coverage": 0.3968253968253968
+                },
+                {
+                  "region_index": 137,
+                  "bounds": [
+                    620,
+                    722,
+                    19,
+                    11
+                  ],
+                  "iou": 0.0663265306122449,
+                  "truth_coverage": 0.0663265306122449
+                }
+              ]
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 151,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.5045351473922902,
+              "max_iou": 0.27834467120181405,
+              "candidates": [
+                {
+                  "region_index": 163,
+                  "bounds": [
+                    376,
+                    848,
+                    40,
+                    27
+                  ],
+                  "iou": 0.27834467120181405,
+                  "truth_coverage": 0.27834467120181405
+                },
+                {
+                  "region_index": 164,
+                  "bounds": [
+                    387,
+                    848,
+                    10,
+                    7
+                  ],
+                  "iou": 0.022675736961451247,
+                  "truth_coverage": 0.022675736961451247
+                },
+                {
+                  "region_index": 168,
+                  "bounds": [
+                    376,
+                    879,
+                    40,
+                    11
+                  ],
+                  "iou": 0.20351473922902494,
+                  "truth_coverage": 0.20351473922902494
+                }
+              ]
+            },
+            "region-181": {
+              "union_coverage": 0.6173469387755102,
+              "max_iou": 0.6173469387755102,
+              "candidates": [
+                {
+                  "region_index": 166,
+                  "bounds": [
+                    515,
+                    848,
+                    41,
+                    42
+                  ],
+                  "iou": 0.6173469387755102,
+                  "truth_coverage": 0.6173469387755102
+                }
+              ]
+            }
+          }
+        },
+        "_join_label_frames": {
+          "region_count": 230,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8240284619594964,
+              "max_iou": 0.8240284619594964,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8240284619594964,
+                  "truth_coverage": 0.8240284619594964
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.4166666666666667,
+              "max_iou": 0.26700680272108845,
+              "candidates": [
+                {
+                  "region_index": 6,
+                  "bounds": [
+                    2252,
+                    304,
+                    39,
+                    31
+                  ],
+                  "iou": 0.26700680272108845,
+                  "truth_coverage": 0.26700680272108845
+                },
+                {
+                  "region_index": 15,
+                  "bounds": [
+                    2251,
+                    336,
+                    40,
+                    8
+                  ],
+                  "iou": 0.14965986394557823,
+                  "truth_coverage": 0.14965986394557823
+                }
+              ]
+            },
+            "region-010": {
+              "union_coverage": 0.5249433106575964,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 10,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                },
+                {
+                  "region_index": 14,
+                  "bounds": [
+                    278,
+                    329,
+                    11,
+                    7
+                  ],
+                  "iou": 0.020975056689342405,
+                  "truth_coverage": 0.020975056689342405
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7953514739229025,
+              "candidates": [
+                {
+                  "region_index": 20,
+                  "bounds": [
+                    1776,
+                    399,
+                    40,
+                    41
+                  ],
+                  "iou": 0.7953514739229025,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.5420819490586932,
+              "max_iou": 0.5420819490586932,
+              "candidates": [
+                {
+                  "region_index": 26,
+                  "bounds": [
+                    2189,
+                    400,
+                    41,
+                    41
+                  ],
+                  "iou": 0.5420819490586932,
+                  "truth_coverage": 0.5420819490586932
+                }
+              ]
+            },
+            "region-040": {
+              "union_coverage": 0.5952380952380952,
+              "max_iou": 0.564625850340136,
+              "candidates": [
+                {
+                  "region_index": 32,
+                  "bounds": [
+                    331,
+                    404,
+                    41,
+                    41
+                  ],
+                  "iou": 0.564625850340136,
+                  "truth_coverage": 0.564625850340136
+                },
+                {
+                  "region_index": 41,
+                  "bounds": [
+                    346,
+                    422,
+                    12,
+                    10
+                  ],
+                  "iou": 0.030612244897959183,
+                  "truth_coverage": 0.030612244897959183
+                }
+              ]
+            },
+            "region-055": {
+              "union_coverage": 0.526578073089701,
+              "max_iou": 0.46511627906976744,
+              "candidates": [
+                {
+                  "region_index": 48,
+                  "bounds": [
+                    2051,
+                    444,
+                    42,
+                    41
+                  ],
+                  "iou": 0.46511627906976744,
+                  "truth_coverage": 0.46511627906976744
+                },
+                {
+                  "region_index": 61,
+                  "bounds": [
+                    2061,
+                    451,
+                    21,
+                    12
+                  ],
+                  "iou": 0.061461794019933555,
+                  "truth_coverage": 0.061461794019933555
+                }
+              ]
+            },
+            "region-056": {
+              "union_coverage": 0.6371011357490536,
+              "max_iou": 0.6371011357490536,
+              "candidates": [
+                {
+                  "region_index": 49,
+                  "bounds": [
+                    2144,
+                    444,
+                    42,
+                    41
+                  ],
+                  "iou": 0.6371011357490536,
+                  "truth_coverage": 0.6371011357490536
+                }
+              ]
+            },
+            "region-079": {
+              "union_coverage": 0.6558956916099773,
+              "max_iou": 0.6558956916099773,
+              "candidates": [
+                {
+                  "region_index": 66,
+                  "bounds": [
+                    1731,
+                    533,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6558956916099773,
+                  "truth_coverage": 0.6558956916099773
+                }
+              ]
+            },
+            "region-088": {
+              "union_coverage": 0.553156146179402,
+              "max_iou": 0.5238095238095238,
+              "candidates": [
+                {
+                  "region_index": 76,
+                  "bounds": [
+                    235,
+                    537,
+                    41,
+                    42
+                  ],
+                  "iou": 0.5238095238095238,
+                  "truth_coverage": 0.5238095238095238
+                },
+                {
+                  "region_index": 85,
+                  "bounds": [
+                    251,
+                    544,
+                    11,
+                    9
+                  ],
+                  "iou": 0.029346622369878183,
+                  "truth_coverage": 0.029346622369878183
+                }
+              ]
+            },
+            "region-098": {
+              "union_coverage": 0.4604978354978355,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 86,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                },
+                {
+                  "region_index": 87,
+                  "bounds": [
+                    116,
+                    552,
+                    19,
+                    42
+                  ],
+                  "iou": 0.20238095238095238,
+                  "truth_coverage": 0.20238095238095238
+                },
+                {
+                  "region_index": 89,
+                  "bounds": [
+                    111,
+                    560,
+                    12,
+                    9
+                  ],
+                  "iou": 0.027597402597402596,
+                  "truth_coverage": 0.027597402597402596
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.47732426303854875,
+              "max_iou": 0.47732426303854875,
+              "candidates": [
+                {
+                  "region_index": 93,
+                  "bounds": [
+                    1731,
+                    577,
+                    41,
+                    42
+                  ],
+                  "iou": 0.47732426303854875,
+                  "truth_coverage": 0.47732426303854875
+                }
+              ]
+            },
+            "region-104": {
+              "union_coverage": 0.6561461794019934,
+              "max_iou": 0.6561461794019934,
+              "candidates": [
+                {
+                  "region_index": 95,
+                  "bounds": [
+                    1869,
+                    577,
+                    42,
+                    41
+                  ],
+                  "iou": 0.6561461794019934,
+                  "truth_coverage": 0.6561461794019934
+                }
+              ]
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 110,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.6927990708478513,
+              "max_iou": 0.6927990708478513,
+              "candidates": [
+                {
+                  "region_index": 112,
+                  "bounds": [
+                    515,
+                    626,
+                    41,
+                    41
+                  ],
+                  "iou": 0.6927990708478513,
+                  "truth_coverage": 0.6927990708478513
+                }
+              ]
+            },
+            "region-124": {
+              "union_coverage": 0.7403628117913832,
+              "max_iou": 0.739524348810872,
+              "candidates": [
+                {
+                  "region_index": 111,
+                  "bounds": [
+                    793,
+                    625,
+                    42,
+                    42
+                  ],
+                  "iou": 0.739524348810872,
+                  "truth_coverage": 0.7403628117913832
+                }
+              ]
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7766439909297053,
+              "candidates": [
+                {
+                  "region_index": 218,
+                  "bounds": [
+                    1415,
+                    664,
+                    42,
+                    40
+                  ],
+                  "iou": 0.7766439909297053,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.6689342403628118,
+              "max_iou": 0.6689342403628118,
+              "candidates": [
+                {
+                  "region_index": 122,
+                  "bounds": [
+                    1776,
+                    668,
+                    40,
+                    40
+                  ],
+                  "iou": 0.6689342403628118,
+                  "truth_coverage": 0.6689342403628118
+                }
+              ]
+            },
+            "region-148": {
+              "union_coverage": 0.5897009966777409,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 128,
+                  "bounds": [
+                    331,
+                    715,
+                    42,
+                    21
+                  ],
+                  "iou": 0.28017718715393136,
+                  "truth_coverage": 0.28017718715393136
+                },
+                {
+                  "region_index": 137,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.4308390022675737,
+              "max_iou": 0.21598639455782312,
+              "candidates": [
+                {
+                  "region_index": 130,
+                  "bounds": [
+                    375,
+                    716,
+                    41,
+                    17
+                  ],
+                  "iou": 0.21485260770975056,
+                  "truth_coverage": 0.21485260770975056
+                },
+                {
+                  "region_index": 136,
+                  "bounds": [
+                    375,
+                    735,
+                    41,
+                    21
+                  ],
+                  "iou": 0.21598639455782312,
+                  "truth_coverage": 0.21598639455782312
+                }
+              ]
+            },
+            "region-151": {
+              "union_coverage": 0.4631519274376417,
+              "max_iou": 0.3968253968253968,
+              "candidates": [
+                {
+                  "region_index": 131,
+                  "bounds": [
+                    610,
+                    716,
+                    41,
+                    40
+                  ],
+                  "iou": 0.3968253968253968,
+                  "truth_coverage": 0.3968253968253968
+                },
+                {
+                  "region_index": 135,
+                  "bounds": [
+                    620,
+                    722,
+                    19,
+                    11
+                  ],
+                  "iou": 0.0663265306122449,
+                  "truth_coverage": 0.0663265306122449
+                }
+              ]
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 149,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.5045351473922902,
+              "max_iou": 0.27834467120181405,
+              "candidates": [
+                {
+                  "region_index": 161,
+                  "bounds": [
+                    376,
+                    848,
+                    40,
+                    27
+                  ],
+                  "iou": 0.27834467120181405,
+                  "truth_coverage": 0.27834467120181405
+                },
+                {
+                  "region_index": 162,
+                  "bounds": [
+                    387,
+                    848,
+                    10,
+                    7
+                  ],
+                  "iou": 0.022675736961451247,
+                  "truth_coverage": 0.022675736961451247
+                },
+                {
+                  "region_index": 166,
+                  "bounds": [
+                    376,
+                    879,
+                    40,
+                    11
+                  ],
+                  "iou": 0.20351473922902494,
+                  "truth_coverage": 0.20351473922902494
+                }
+              ]
+            },
+            "region-181": {
+              "union_coverage": 0.6173469387755102,
+              "max_iou": 0.6173469387755102,
+              "candidates": [
+                {
+                  "region_index": 164,
+                  "bounds": [
+                    515,
+                    848,
+                    41,
+                    42
+                  ],
+                  "iou": 0.6173469387755102,
+                  "truth_coverage": 0.6173469387755102
+                }
+              ]
+            }
+          }
+        },
+        "_without_text_rows": {
+          "region_count": 199,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8240284619594964,
+              "max_iou": 0.8240284619594964,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8240284619594964,
+                  "truth_coverage": 0.8240284619594964
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.14965986394557823,
+              "max_iou": 0.14965986394557823,
+              "candidates": [
+                {
+                  "region_index": 14,
+                  "bounds": [
+                    2251,
+                    336,
+                    40,
+                    8
+                  ],
+                  "iou": 0.14965986394557823,
+                  "truth_coverage": 0.14965986394557823
+                }
+              ]
+            },
+            "region-010": {
+              "union_coverage": 0.5249433106575964,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                },
+                {
+                  "region_index": 13,
+                  "bounds": [
+                    278,
+                    329,
+                    11,
+                    7
+                  ],
+                  "iou": 0.020975056689342405,
+                  "truth_coverage": 0.020975056689342405
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7953514739229025,
+              "candidates": [
+                {
+                  "region_index": 19,
+                  "bounds": [
+                    1776,
+                    399,
+                    40,
+                    41
+                  ],
+                  "iou": 0.7953514739229025,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-040": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-055": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-056": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-079": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-088": {
+              "union_coverage": 0.029346622369878183,
+              "max_iou": 0.029346622369878183,
+              "candidates": [
+                {
+                  "region_index": 73,
+                  "bounds": [
+                    251,
+                    544,
+                    11,
+                    9
+                  ],
+                  "iou": 0.029346622369878183,
+                  "truth_coverage": 0.029346622369878183
+                }
+              ]
+            },
+            "region-098": {
+              "union_coverage": 0.2305194805194805,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 74,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-104": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 94,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-124": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7766439909297053,
+              "candidates": [
+                {
+                  "region_index": 188,
+                  "bounds": [
+                    1415,
+                    664,
+                    42,
+                    40
+                  ],
+                  "iou": 0.7766439909297053,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-148": {
+              "union_coverage": 0.30952380952380953,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 115,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.21485260770975056,
+              "max_iou": 0.21485260770975056,
+              "candidates": [
+                {
+                  "region_index": 110,
+                  "bounds": [
+                    375,
+                    716,
+                    41,
+                    17
+                  ],
+                  "iou": 0.21485260770975056,
+                  "truth_coverage": 0.21485260770975056
+                }
+              ]
+            },
+            "region-151": {
+              "union_coverage": 0.0663265306122449,
+              "max_iou": 0.0663265306122449,
+              "candidates": [
+                {
+                  "region_index": 114,
+                  "bounds": [
+                    620,
+                    722,
+                    19,
+                    11
+                  ],
+                  "iou": 0.0663265306122449,
+                  "truth_coverage": 0.0663265306122449
+                }
+              ]
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 127,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.2261904761904762,
+              "max_iou": 0.20351473922902494,
+              "candidates": [
+                {
+                  "region_index": 139,
+                  "bounds": [
+                    387,
+                    848,
+                    10,
+                    7
+                  ],
+                  "iou": 0.022675736961451247,
+                  "truth_coverage": 0.022675736961451247
+                },
+                {
+                  "region_index": 142,
+                  "bounds": [
+                    376,
+                    879,
+                    40,
+                    11
+                  ],
+                  "iou": 0.20351473922902494,
+                  "truth_coverage": 0.20351473922902494
+                }
+              ]
+            },
+            "region-181": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_boundary_regions": {
+          "region_count": 179,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8253968253968254,
+              "max_iou": 0.8253968253968254,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8253968253968254,
+                  "truth_coverage": 0.8253968253968254
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-010": {
+              "union_coverage": 0.503968253968254,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7777161862527716,
+              "candidates": [
+                {
+                  "region_index": 17,
+                  "bounds": [
+                    1776,
+                    398,
+                    40,
+                    42
+                  ],
+                  "iou": 0.7777161862527716,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-040": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-055": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-056": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-079": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-088": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-098": {
+              "union_coverage": 0.2305194805194805,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 70,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-104": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 89,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-124": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7594235033259423,
+              "candidates": [
+                {
+                  "region_index": 171,
+                  "bounds": [
+                    1415,
+                    664,
+                    43,
+                    40
+                  ],
+                  "iou": 0.7594235033259423,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-148": {
+              "union_coverage": 0.30952380952380953,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 108,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-151": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 120,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-181": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        },
+        "_framed_regions": {
+          "region_count": 179,
+          "truth": {
+            "region-002": {
+              "union_coverage": 0.8253968253968254,
+              "max_iou": 0.8253968253968254,
+              "candidates": [
+                {
+                  "region_index": 1,
+                  "bounds": [
+                    1767,
+                    304,
+                    86,
+                    41
+                  ],
+                  "iou": 0.8253968253968254,
+                  "truth_coverage": 0.8253968253968254
+                }
+              ]
+            },
+            "region-007": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-010": {
+              "union_coverage": 0.503968253968254,
+              "max_iou": 0.503968253968254,
+              "candidates": [
+                {
+                  "region_index": 9,
+                  "bounds": [
+                    265,
+                    308,
+                    42,
+                    40
+                  ],
+                  "iou": 0.503968253968254,
+                  "truth_coverage": 0.503968253968254
+                }
+              ]
+            },
+            "region-030": {
+              "union_coverage": 0.7953514739229025,
+              "max_iou": 0.7777161862527716,
+              "candidates": [
+                {
+                  "region_index": 17,
+                  "bounds": [
+                    1776,
+                    398,
+                    40,
+                    42
+                  ],
+                  "iou": 0.7777161862527716,
+                  "truth_coverage": 0.7953514739229025
+                }
+              ]
+            },
+            "region-035": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-040": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-055": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-056": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-079": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-088": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-098": {
+              "union_coverage": 0.2305194805194805,
+              "max_iou": 0.2305194805194805,
+              "candidates": [
+                {
+                  "region_index": 70,
+                  "bounds": [
+                    95,
+                    552,
+                    15,
+                    42
+                  ],
+                  "iou": 0.2305194805194805,
+                  "truth_coverage": 0.2305194805194805
+                }
+              ]
+            },
+            "region-102": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-104": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-120": {
+              "union_coverage": 0.8207443897099069,
+              "max_iou": 0.8207443897099069,
+              "candidates": [
+                {
+                  "region_index": 89,
+                  "bounds": [
+                    890,
+                    618,
+                    41,
+                    86
+                  ],
+                  "iou": 0.8207443897099069,
+                  "truth_coverage": 0.8207443897099069
+                }
+              ]
+            },
+            "region-123": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-124": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-131": {
+              "union_coverage": 0.7766439909297053,
+              "max_iou": 0.7594235033259423,
+              "candidates": [
+                {
+                  "region_index": 171,
+                  "bounds": [
+                    1415,
+                    664,
+                    43,
+                    40
+                  ],
+                  "iou": 0.7594235033259423,
+                  "truth_coverage": 0.7766439909297053
+                }
+              ]
+            },
+            "region-133": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-148": {
+              "union_coverage": 0.30952380952380953,
+              "max_iou": 0.30952380952380953,
+              "candidates": [
+                {
+                  "region_index": 108,
+                  "bounds": [
+                    331,
+                    740,
+                    41,
+                    17
+                  ],
+                  "iou": 0.30952380952380953,
+                  "truth_coverage": 0.30952380952380953
+                }
+              ]
+            },
+            "region-149": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-151": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-166": {
+              "union_coverage": 0.49206349206349204,
+              "max_iou": 0.49206349206349204,
+              "candidates": [
+                {
+                  "region_index": 120,
+                  "bounds": [
+                    1776,
+                    800,
+                    40,
+                    40
+                  ],
+                  "iou": 0.49206349206349204,
+                  "truth_coverage": 0.49206349206349204
+                }
+              ]
+            },
+            "region-179": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            },
+            "region-181": {
+              "union_coverage": 0.0,
+              "max_iou": 0,
+              "candidates": []
+            }
+          }
+        }
+      },
+      "final_equals_frozen": true,
+      "prediction_sha256": "bd801c1017a8f28ad76695bc1f35e6921efb7be3cd198fd0c747fa68751f228d"
+    }
+  ]
+}

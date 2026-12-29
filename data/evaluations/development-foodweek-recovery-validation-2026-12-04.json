@@ -1,0 +1,3764 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "work_start_commit": "243b9eb9a43f5f668a730750fc7c4f0b2390d39f",
+  "evaluated_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "e3e750ab1896d96e5ab31b81a41bd09546db3c5e79dd5b9b86fa1a854c196f66",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "changed_production_files": [
+    "src/venue_map_extraction/outlined_booths.py"
+  ],
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "scorer_unchanged": true,
+  "prior_validation": "data/evaluations/development-outline-label-validation-2026-12-04.json",
+  "prior_validation_sha256": "783e8a6ce8a712c8ef63f9bb7d2dd042524e4fce0d57ad21badce1fcea1408c2",
+  "prior_artifacts_unchanged": true,
+  "prior_sources_verified_against_frozen_snapshot": true,
+  "artifacts": {
+    "data/evaluations/development-foodweek-recovery-2026-12-04.json": "f2cbc5bf9cd5f28ee7ae4bb7abbf9e50e6289eb6bb7cc293954c586e22836574",
+    "data/evaluations/development-foodweek-recovery-comparison-2026-12-04.json": "d0b0f7985cff14fce045d216c672784aa1ae46cb0b04e4cc31392864bf64c919",
+    "data/evaluations/development-foodweek-recovery-errors-2026-12-04.json": "6202f7c480ca57233743f3da2e1bab27754ba84e46418c5d7e8ee740105f5113",
+    "data/evaluations/development-foodweek-recovery-visual-review-2026-12-04.json": "c6474a843d349fc225e28fd1d2edc5d4da09b31729c29640b0c4772b5fe6eb55",
+    "data/evaluations/development-foodweek-trace-2026-12-04.json": "9bdcf1d0a425ba093a331178492ee44e7181aaaa13e20268313249fc90d26093",
+    "data/evaluations/development-foodweek-residual-trace-2026-12-04.json": "522841d6407c3bf59947d3378dccb9a14a5e50214339d4431a99f8daae96b2a7",
+    "scripts/experiments/foodweek_outline_trace.py": "45fe8d77e0cf8a7be63cee4b77d9a72e3badbd88aacaec8e2d52152459532ad7",
+    "scripts/experiments/foodweek_recovery_ablation.py": "a4cc65ade47716878ea8cda48239507d5e61306c214dcfb6450c19337a324118",
+    "scripts/render_foodweek_recovery_review.py": "955bc371a8589286ff2418daec4e1d01c8570118cd8347be70d7259937fcf45f",
+    "scripts/analyze_remaining_errors.py": "e7e27bec16c2c0149cc0185987abb37008d77f9d220cb092c5262d618d8c68cb",
+    "tests/test_outline_evidence.py": "cc9e576741ec4f7ffbc28d9dda6219d86d99661e9c0ffd7e62657cc095386b91",
+    "outputs/foodweek-control-2026-12-04/python-tests.txt": "d3e1c6d3d29e6ced7d0771fdf9d27605ceb4ddf8b087c0660c8c1c85e4284b4a",
+    "outputs/foodweek-control-2026-12-04/node-tests.txt": "551fb683b09b25544ebed74add6ebc7c407e9b07cc4c7f3bc7306f32200f4044"
+  },
+  "python_tests_passed": 124,
+  "node_tests_passed": 6,
+  "test_commands": [
+    "python -X utf8 -m unittest discover -s tests -v",
+    "node --test tests/test_editor.cjs"
+  ],
+  "original_variants": {
+    "cases": [
+      "original",
+      "scale_0.5",
+      "scale_2",
+      "brightness_80",
+      "jpeg_90"
+    ],
+    "matched_at_85_each": 30,
+    "overlap_pixels_each": 0
+  },
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 30.014,
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4369,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 3830,
+          "fp": 539,
+          "fn": 1348,
+          "macro_f1": 0.623981253948881,
+          "micro_f1": 0.8023462867916623,
+          "precision": 0.8766308079652094,
+          "recall": 0.7396678254152182
+        },
+        "0.85": {
+          "tp": 3746,
+          "fp": 623,
+          "fn": 1432,
+          "macro_f1": 0.6021266287931166,
+          "micro_f1": 0.784749135854195,
+          "precision": 0.8574044403753719,
+          "recall": 0.7234453456933179
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4339,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3800,
+          "fp": 539,
+          "fn": 1348,
+          "macro_f1": 0.611015090291946,
+          "micro_f1": 0.8010962369558343,
+          "precision": 0.8757778289928555,
+          "recall": 0.7381507381507382
+        },
+        "0.85": {
+          "tp": 3716,
+          "fp": 623,
+          "fn": 1432,
+          "macro_f1": 0.5884068573721896,
+          "micro_f1": 0.7833877938231264,
+          "precision": 0.8564185296151187,
+          "recall": 0.7218337218337219
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4496,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 3957,
+          "fp": 539,
+          "fn": 1221,
+          "macro_f1": 0.6303287512481847,
+          "micro_f1": 0.8180690510647095,
+          "precision": 0.8801156583629893,
+          "recall": 0.7641946697566628
+        },
+        "0.85": {
+          "tp": 3882,
+          "fp": 614,
+          "fn": 1296,
+          "macro_f1": 0.609036296491842,
+          "micro_f1": 0.80256357246227,
+          "precision": 0.8634341637010676,
+          "recall": 0.7497103128621089
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4466,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3927,
+          "fp": 539,
+          "fn": 1221,
+          "macro_f1": 0.6175814668084669,
+          "micro_f1": 0.816933638443936,
+          "precision": 0.8793103448275862,
+          "recall": 0.7628205128205128
+        },
+        "0.85": {
+          "tp": 3852,
+          "fp": 614,
+          "fn": 1296,
+          "macro_f1": 0.5955547894743193,
+          "micro_f1": 0.8013313917204078,
+          "precision": 0.8625167935512763,
+          "recall": 0.7482517482517482
+        }
+      }
+    }
+  },
+  "ablation": {
+    "verified_maps": 30,
+    "replay_maps": 5,
+    "unchanged_all_metrics_maps": 25,
+    "f1_improved_maps": 3,
+    "f1_lower_maps": 0,
+    "preserved_native_masks": 3771,
+    "changed_native_masks": 598,
+    "lost_prediction_count": 0,
+    "added_predictions": 127,
+    "new_false_positives": 0,
+    "resolved_prior_false_positives": 9,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 127,
+      "0.85": 136
+    }
+  },
+  "visual_review_summary": {
+    "reviewed_predictions": 136,
+    "new_predictions": 127,
+    "corrected_existing_boundaries": 9,
+    "per_map": {
+      "ceatec-2025": 13,
+      "foodweek-2025": 116,
+      "mwe-2025": 7
+    },
+    "semantic_counts": {
+      "actual_booth": 136
+    }
+  },
+  "before_trace_summary": {
+    "missing": 275,
+    "selected_outlines": 200,
+    "reasons": {
+      "repetition_or_size_gate": 121,
+      "not _label_shape([stats[i] for i in indices], w, h) AND not contrast_labels or not _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)": 86,
+      "selected_outline_blocked_or_mismatched": 5,
+      "no_matching_closed_contour": 35,
+      "not 0.015 <= float(core.mean()) <= 0.35": 15,
+      "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85": 4,
+      "selected_outline_boundary_mismatch": 9
+    },
+    "spatial_counts": {
+      "no_predicted_overlap": 241,
+      "partial_coverage": 23,
+      "boundary_mismatch": 10,
+      "split_candidates": 1
+    }
+  },
+  "after_trace_summary": {
+    "missing": 159,
+    "selected_outlines": 309,
+    "reasons": {
+      "repetition_or_size_gate": 77,
+      "selected_outline_blocked_or_mismatched": 7,
+      "no_matching_closed_contour": 35,
+      "not 0.015 <= float(core.mean()) <= 0.35": 15,
+      "min(w, h) < max(10, min(ink.shape) * 0.003) or max(w, h) > min(w, h) * 8 or cv2.contourArea(contour) < w * h * 0.85": 4,
+      "not _label_shape([stats[i] for i in indices], w, h) AND NOT (contrast_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h)) AND NOT (contrast_labels and adaptive_labels and _contrast_label(core, hsv[y + 1:y + h - 1, x + 1:x + w - 1], white, w, h, adaptive=True))": 21
+    },
+    "spatial_counts": {
+      "no_predicted_overlap": 146,
+      "partial_coverage": 11,
+      "split_candidates": 1,
+      "boundary_mismatch": 1
+    }
+  },
+  "targeted_boundary_corrections": [
+    {
+      "truth_id": "region-302",
+      "before_iou": 0.8432055749128919,
+      "after_iou": 0.9149338374291115,
+      "current_prediction_index": 439
+    },
+    {
+      "truth_id": "region-580",
+      "before_iou": 0.8432055749128919,
+      "after_iou": 0.9149338374291115,
+      "current_prediction_index": 496
+    }
+  ],
+  "existing_match_iou_changes": [
+    {
+      "map_id": "ceatec-2025",
+      "existing_matches": 65,
+      "mean_iou_before": 0.9210472051998335,
+      "mean_iou_after": 0.9239226264614814,
+      "minimum_iou_after": 0.8548812664907651,
+      "improved": 4,
+      "lower": 3,
+      "changes": [
+        {
+          "truth_id": "region-232",
+          "before_iou": 0.8560411311053985,
+          "after_iou": 0.9224376731301939,
+          "delta": 0.06639654202479539
+        },
+        {
+          "truth_id": "region-235",
+          "before_iou": 0.8560411311053985,
+          "after_iou": 0.9224376731301939,
+          "delta": 0.06639654202479539
+        },
+        {
+          "truth_id": "region-244",
+          "before_iou": 0.8560411311053985,
+          "after_iou": 0.9224376731301939,
+          "delta": 0.06639654202479539
+        },
+        {
+          "truth_id": "region-276",
+          "before_iou": 0.9487179487179487,
+          "after_iou": 0.9224376731301939,
+          "delta": -0.02628027558775481
+        },
+        {
+          "truth_id": "region-278",
+          "before_iou": 0.9487179487179487,
+          "after_iou": 0.9224376731301939,
+          "delta": -0.02628027558775481
+        },
+        {
+          "truth_id": "region-282",
+          "before_iou": 0.9024390243902439,
+          "after_iou": 0.8763157894736842,
+          "delta": -0.026123234916559768
+        },
+        {
+          "truth_id": "region-286",
+          "before_iou": 0.8560411311053985,
+          "after_iou": 0.9224376731301939,
+          "delta": 0.06639654202479539
+        }
+      ]
+    },
+    {
+      "map_id": "fhca-2025",
+      "existing_matches": 275,
+      "mean_iou_before": 0.9657763419414336,
+      "mean_iou_after": 0.9656090865164462,
+      "minimum_iou_after": 0.8881839809674861,
+      "improved": 0,
+      "lower": 2,
+      "changes": [
+        {
+          "truth_id": "region-190",
+          "before_iou": 1.0,
+          "after_iou": 0.9770023790642347,
+          "delta": -0.022997620935765295
+        },
+        {
+          "truth_id": "region-186",
+          "before_iou": 1.0,
+          "after_iou": 0.9770023790642347,
+          "delta": -0.022997620935765295
+        }
+      ]
+    },
+    {
+      "map_id": "foodweek-2025",
+      "existing_matches": 377,
+      "mean_iou_before": 0.9335037968312249,
+      "mean_iou_after": 0.9357236379264448,
+      "minimum_iou_after": 0.8784029038112523,
+      "improved": 33,
+      "lower": 36,
+      "changes": [
+        {
+          "truth_id": "region-146",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-145",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-410",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-409",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-408",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-142",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-141",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-148",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-147",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-144",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-143",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-367",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-366",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-081",
+          "before_iou": 0.9149338374291115,
+          "after_iou": 1.0,
+          "delta": 0.0850661625708885
+        },
+        {
+          "truth_id": "region-054",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-033",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-342",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-039",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-059",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-070",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-074",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-397",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-398",
+          "before_iou": 0.9149338374291115,
+          "after_iou": 1.0,
+          "delta": 0.0850661625708885
+        },
+        {
+          "truth_id": "region-038",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-060",
+          "before_iou": 1.0,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0850661625708885
+        },
+        {
+          "truth_id": "region-624",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-623",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-621",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-622",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-249",
+          "before_iou": 0.8792184724689165,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.05650931581085672
+        },
+        {
+          "truth_id": "region-219",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-217",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-222",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-301",
+          "before_iou": 0.8792184724689165,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.05650931581085672
+        },
+        {
+          "truth_id": "region-218",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-215",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-221",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-400",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-175",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-248",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-247",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-186",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-185",
+          "before_iou": 0.9149338374291115,
+          "after_iou": 1.0,
+          "delta": 0.0850661625708885
+        },
+        {
+          "truth_id": "region-300",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-306",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-251",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.01906112161310658
+        },
+        {
+          "truth_id": "region-299",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-207",
+          "before_iou": 1.0,
+          "after_iou": 0.9357277882797732,
+          "delta": -0.06427221172022679
+        },
+        {
+          "truth_id": "region-510",
+          "before_iou": 0.9149338374291115,
+          "after_iou": 1.0,
+          "delta": 0.0850661625708885
+        },
+        {
+          "truth_id": "region-520",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.01906112161310658
+        },
+        {
+          "truth_id": "region-533",
+          "before_iou": 0.9306569343065694,
+          "after_iou": 0.9640831758034026,
+          "delta": 0.033426241496833264
+        },
+        {
+          "truth_id": "region-535",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.01906112161310658
+        },
+        {
+          "truth_id": "region-537",
+          "before_iou": 0.8975521305530372,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.058969608577397636
+        },
+        {
+          "truth_id": "region-538",
+          "before_iou": 0.9714285714285714,
+          "after_iou": 0.9640831758034026,
+          "delta": -0.007345395625168782
+        },
+        {
+          "truth_id": "region-556",
+          "before_iou": 0.8792184724689165,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.05650931581085672
+        },
+        {
+          "truth_id": "region-204",
+          "before_iou": 0.917535115541459,
+          "after_iou": 0.9569943289224953,
+          "delta": 0.03945921338103631
+        },
+        {
+          "truth_id": "region-205",
+          "before_iou": 0.9370661730680241,
+          "after_iou": 0.9782608695652174,
+          "delta": 0.04119469649719332
+        },
+        {
+          "truth_id": "region-164",
+          "before_iou": 0.8975521305530372,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.058969608577397636
+        },
+        {
+          "truth_id": "region-163",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.01906112161310658
+        },
+        {
+          "truth_id": "region-467",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-579",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-587",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-480",
+          "before_iou": 0.9149338374291115,
+          "after_iou": 1.0,
+          "delta": 0.0850661625708885
+        },
+        {
+          "truth_id": "region-239",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9149338374291115,
+          "delta": -0.0017328292375551335
+        },
+        {
+          "truth_id": "region-630",
+          "before_iou": 0.8792184724689165,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.05650931581085672
+        },
+        {
+          "truth_id": "region-629",
+          "before_iou": 0.8792184724689165,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.05650931581085672
+        },
+        {
+          "truth_id": "region-577",
+          "before_iou": 0.9166666666666666,
+          "after_iou": 0.9357277882797732,
+          "delta": 0.01906112161310658
+        },
+        {
+          "truth_id": "region-517",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        },
+        {
+          "truth_id": "region-513",
+          "before_iou": 0.8784029038112523,
+          "after_iou": 0.9565217391304348,
+          "delta": 0.07811883531918251
+        }
+      ]
+    },
+    {
+      "map_id": "tceq-etfc-2025",
+      "existing_matches": 512,
+      "mean_iou_before": 0.9536153924264436,
+      "mean_iou_after": 0.9645253994147668,
+      "minimum_iou_after": 0.9298469387755102,
+      "improved": 219,
+      "lower": 268,
+      "changes": [
+        {
+          "truth_id": "483",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "582",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "583",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "682",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "683",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "782",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "783",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "882",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "481",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "580",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "581",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "680",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "681",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "780",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "781",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "880",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "277",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "376",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "377",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "476",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "477",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "576",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "577",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "676",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "677",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "776",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "777",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "876",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "275",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "374",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "375",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "474",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "475",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "574",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "575",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "674",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "675",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "774",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "775",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "874",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "273",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "372",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "373",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "472",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "473",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "572",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "573",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "672",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "673",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "772",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "773",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "872",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "370",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "371",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "470",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "471",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "570",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "571",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "670",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "671",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "770",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "771",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "870",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "269",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "368",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "469",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "568",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "569",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "668",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "769",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "868",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "165",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "265",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "364",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "365",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "464",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "465",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "564",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "565",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "664",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "665",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "764",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "765",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "864",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "163",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "262",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "263",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "362",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "363",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "462",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "463",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "562",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "563",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "662",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "663",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "762",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "763",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "862",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "863",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "962",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "161",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "260",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "261",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "360",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "361",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "460",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "461",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "560",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "561",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "660",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "661",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "760",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "761",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "860",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "861",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "960",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "159",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "258",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "259",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "358",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "359",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "458",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "459",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "558",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "559",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "658",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "659",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "758",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "759",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "858",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "859",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "958",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "157",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "256",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "257",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "356",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "357",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "456",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "457",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "556",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "557",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "656",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "657",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "756",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "757",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "856",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "857",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "956",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "155",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "254",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 1.0,
+          "delta": 0.03539540816326525
+        },
+        {
+          "truth_id": "354",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "355",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "454",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "455",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "554",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "555",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "654",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "655",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "754",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "755",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "854",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "855",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "954",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "153",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "253",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "352",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "353",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "452",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "453",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "552",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "653",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "752",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "753",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "852",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "853",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "952",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "151",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "251",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "350",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "451",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "550",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "751",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "850",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "851",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "950",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "147",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "246",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "247",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "346",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "347",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "446",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "647",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "746",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "747",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "846",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "847",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "946",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "145",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "244",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "245",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "344",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "345",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "444",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "645",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "744",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "745",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "844",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "845",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "944",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "143",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "242",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "243",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "342",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "343",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "442",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "643",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "742",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "743",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "842",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "843",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "942",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "141",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "240",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 1.0,
+          "delta": 0.03539540816326525
+        },
+        {
+          "truth_id": "340",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "341",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "440",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "641",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "740",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "741",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "840",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "841",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "940",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "139",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "239",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "338",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "339",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "438",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "639",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "738",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "739",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "838",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "839",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "938",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "137",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "237",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "336",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "337",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "436",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "637",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "736",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "737",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "836",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "837",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "936",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "135",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "235",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "334",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "335",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "434",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "435",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "534",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "535",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "634",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "635",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "734",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "735",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "834",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "835",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "934",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "133",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "232",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "233",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "332",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "433",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "532",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "533",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "632",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "733",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "832",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "833",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "932",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "129",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "228",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "229",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "328",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "329",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "428",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "429",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "528",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "529",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "628",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "629",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "728",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "729",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "828",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "829",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "928",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "127",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "226",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "227",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "326",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "327",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "426",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "427",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "526",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "527",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "626",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "627",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "726",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "727",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "826",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "827",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "926",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "125",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "224",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "225",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "324",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "325",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "424",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "425",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "524",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "525",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "624",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "625",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "724",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "725",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "824",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "825",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "924",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "123",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "222",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 1.0,
+          "delta": 0.03539540816326525
+        },
+        {
+          "truth_id": "322",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "323",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "422",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "423",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "522",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "523",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "622",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "623",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "722",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "723",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "822",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "823",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "922",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "121",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "221",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "320",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "321",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "420",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "421",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "520",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "521",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "620",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "621",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "720",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "721",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "820",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "821",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "920",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "119",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "219",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "318",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "319",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "418",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "419",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "518",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "519",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "618",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "619",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "718",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "819",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "918",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "117",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "217",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "316",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "317",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "416",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "417",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "516",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "517",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "616",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "617",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "716",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "817",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "916",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "115",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "214",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "215",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "314",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "415",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "514",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "515",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 0.9298469387755102,
+          "delta": -0.03475765306122458
+        },
+        {
+          "truth_id": "614",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "815",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "914",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "111",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "210",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "211",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "310",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "311",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "410",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "411",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "510",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "511",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "610",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "611",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "710",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "711",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "810",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "811",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "910",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "109",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "208",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "209",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "308",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "309",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "408",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "409",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "508",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "509",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.0009123635351977466
+        },
+        {
+          "truth_id": "608",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "609",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "708",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "709",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "808",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "809",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "908",
+          "before_iou": 0.9316291961810902,
+          "after_iou": 0.9646045918367347,
+          "delta": 0.03297539565564456
+        },
+        {
+          "truth_id": "107",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "206",
+          "before_iou": 0.9646045918367347,
+          "after_iou": 1.0,
+          "delta": 0.03539540816326525
+        },
+        {
+          "truth_id": "306",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "307",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "406",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "407",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "506",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "507",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9642857142857143,
+          "delta": -0.0006265664160400863
+        },
+        {
+          "truth_id": "606",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "607",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "706",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "707",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "806",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "807",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "906",
+          "before_iou": 0.94797869006581,
+          "after_iou": 0.9821428571428571,
+          "delta": 0.03416416707704706
+        },
+        {
+          "truth_id": "105",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "205",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "304",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "305",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "404",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "405",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "504",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "505",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "604",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "605",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "704",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "705",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "804",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "805",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "904",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "103",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "203",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "302",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "303",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "402",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "403",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "502",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "503",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "602",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "603",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "702",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "703",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "802",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "803",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "902",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "101",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "201",
+          "before_iou": 1.0,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.03539540816326525
+        },
+        {
+          "truth_id": "300",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "301",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "400",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "401",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "500",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "501",
+          "before_iou": 0.9821428571428571,
+          "after_iou": 0.9470663265306123,
+          "delta": -0.035076530612244805
+        },
+        {
+          "truth_id": "600",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "601",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "700",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "701",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "800",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "801",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        },
+        {
+          "truth_id": "900",
+          "before_iou": 0.9649122807017544,
+          "after_iou": 0.9646045918367347,
+          "delta": -0.00030768886501963966
+        }
+      ]
+    }
+  ],
+  "remaining_fp_groups": {
+    "non_booth": 375,
+    "geometry": 238,
+    "unresolved": 1
+  },
+  "remaining_fp_native_masks_unchanged": 614,
+  "unresolved_foodweek": {
+    "prior_prediction_index": 59,
+    "current_prediction_index": 59,
+    "booth_id": "booth_60",
+    "identical_booth_json": true,
+    "still_false_positive": true,
+    "decision": "unresolved; not a confirmed negative"
+  },
+  "kpet_preserved_matches": {
+    "B-13": {
+      "truth_id": "region-088",
+      "iou": 0.9534883720930233
+    },
+    "D-08": {
+      "truth_id": "region-151",
+      "iou": 0.9297052154195011
+    }
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 392,
+    "boundary_mismatch": 75,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "fn_spatial_counts": {
+    "no_predicted_overlap": 1118,
+    "boundary_mismatch": 62,
+    "split_candidates": 41,
+    "partial_coverage": 63,
+    "extraction_failed": 12
+  },
+  "notes": [
+    "Full run output uses the initial folder name; no rejected full trial. That first all30 run was accepted after both-threshold regression and source review.",
+    "Raw report uses v1; comparisons, error analysis and this validation use the same v3 on both stages.",
+    "598 previous native masks deliberately change to crisp-frame interiors. 3771 are pixel-identical. All previous 4369 predictions have a one-to-one geometry correspondence.",
+    "Existing-match IoU can decrease while staying >= 0.85: counts and per-truth before/after values are archived, not hidden behind aggregate F1.",
+    "Food Week still has 159 omissions, and the separate 30-map holdout and independent review have not run."
+  ],
+  "changed_native_masks_with_thin_frame_diagnostic": 598
+}

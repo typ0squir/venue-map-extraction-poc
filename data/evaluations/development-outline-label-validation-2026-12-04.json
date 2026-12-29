@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "work_start_commit": "ae6d8e1aaa4654a2fa3462ed349c1202d0e593d1",
+  "evaluated_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "628122d7033978312f002a3ab143dc2c43021e637fcec1e580a28d1547dfac0d",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_validation": "data/evaluations/development-drawing-clutter-validation-2026-12-04.json",
+  "prior_validation_sha256": "f44b7a53e79b3c3f010a4deec14bdf685f51f01316910836243d37ec8c1ea917",
+  "prior_artifacts_unchanged": true,
+  "prior_sources_verified_against_frozen_snapshot": true,
+  "changed_production_files": [
+    "src/venue_map_extraction/outlined_booths.py"
+  ],
+  "scorer_unchanged": true,
+  "artifacts": {
+    "data/evaluations/development-outline-label-2026-12-04.json": "228afd0c0980327c33eddabbc43dc3be2a3069d273a1a36ef9377ee7612f6142",
+    "data/evaluations/development-outline-label-comparison-2026-12-04.json": "03a8f589935a389f0e13a3bd1ef78b635995b52f81c61ee6cda01163d0254556",
+    "data/evaluations/development-outline-label-trace-2026-12-04.json": "9860e3c082eea09f3d7b3794c3d38c993bd220b04efe25275bd13afbad2dee73",
+    "data/evaluations/development-outline-label-errors-2026-12-04.json": "328d714658592a02165df0961a47b4dfaebcdf07d494246dbdd9b5149bd06db9",
+    "data/evaluations/development-outline-label-visual-review-2026-12-04.json": "c58ffcdfa8c54afc945949d58c34950262bef1ff3bb2156ade19c6292355ba5b",
+    "scripts/experiments/outline_label_ablation.py": "466699e0f0fb926b83962eb6aef77123ebd86dd2cfc45781a293fa90f6dacf41",
+    "scripts/experiments/outline_label_trace.py": "1c952a01f6d060a27a2db2b621aa33ac09f014e02af5a4447aeec2397b0861e7",
+    "scripts/render_outline_label_review.py": "7d15ae2f3e4dbae070b6d4c8a7327c5330096988bbdf8d5229591f481eec3eda",
+    "scripts/analyze_remaining_errors.py": "e7e27bec16c2c0149cc0185987abb37008d77f9d220cb092c5262d618d8c68cb",
+    "tests/test_outline_labels.py": "8527e342a5957476511220c03b69bfd9ed810638ddaa0b5531965c34c300bd44",
+    "outputs/kedu-recall-control-2026-12-04/python-tests.txt": "9c96fdf3180bf2299126ccd13ced443be48d61d1446d1104139c743d4314ffeb",
+    "outputs/kedu-recall-control-2026-12-04/node-tests.txt": "2834bece4a4786c41e7a888386f0f56405a20abcb711ef2b75f0b63cdeca9b65"
+  },
+  "python_tests_passed": 115,
+  "node_tests_passed": 6,
+  "test_commands": [
+    "python -X utf8 -m unittest discover -s tests -v",
+    "node --test tests/test_editor.cjs"
+  ],
+  "original_variants": {
+    "cases": [
+      "original",
+      "scale_0.5",
+      "scale_2",
+      "brightness_80",
+      "jpeg_90"
+    ],
+    "matched_at_85_each": 30,
+    "predicted_each": 30,
+    "overlap_pixels_each": 0
+  },
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 39.342,
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4283,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3744,
+          "fp": 539,
+          "fn": 1434,
+          "macro_f1": 0.6145298275712865,
+          "micro_f1": 0.7914596765669591,
+          "precision": 0.8741536306327341,
+          "recall": 0.7230590961761297
+        },
+        "0.85": {
+          "tp": 3662,
+          "fp": 621,
+          "fn": 1516,
+          "macro_f1": 0.5927881023794713,
+          "micro_f1": 0.7741253567276186,
+          "precision": 0.8550081718421667,
+          "recall": 0.7072228659714175
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4253,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 3714,
+          "fp": 539,
+          "fn": 1434,
+          "macro_f1": 0.6012377526599515,
+          "micro_f1": 0.7901287097117328,
+          "precision": 0.8732659299318128,
+          "recall": 0.7214452214452215
+        },
+        "0.85": {
+          "tp": 3632,
+          "fp": 621,
+          "fn": 1516,
+          "macro_f1": 0.5787463128063497,
+          "micro_f1": 0.7726837570471227,
+          "precision": 0.85398542205502,
+          "recall": 0.7055167055167055
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4369,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 3,
+      "thresholds": {
+        "0.5": {
+          "tp": 3830,
+          "fp": 539,
+          "fn": 1348,
+          "macro_f1": 0.623981253948881,
+          "micro_f1": 0.8023462867916623,
+          "precision": 0.8766308079652094,
+          "recall": 0.7396678254152182
+        },
+        "0.85": {
+          "tp": 3746,
+          "fp": 623,
+          "fn": 1432,
+          "macro_f1": 0.6021266287931166,
+          "micro_f1": 0.784749135854195,
+          "precision": 0.8574044403753719,
+          "recall": 0.7234453456933179
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4339,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3800,
+          "fp": 539,
+          "fn": 1348,
+          "macro_f1": 0.611015090291946,
+          "micro_f1": 0.8010962369558343,
+          "precision": 0.8757778289928555,
+          "recall": 0.7381507381507382
+        },
+        "0.85": {
+          "tp": 3716,
+          "fp": 623,
+          "fn": 1432,
+          "macro_f1": 0.5884068573721896,
+          "micro_f1": 0.7833877938231264,
+          "precision": 0.8564185296151187,
+          "recall": 0.7218337218337219
+        }
+      }
+    }
+  },
+  "ablation": {
+    "verified_maps": 30,
+    "ablation_maps": 3,
+    "unchanged_all_metrics_maps": 27,
+    "f1_improved_maps": 3,
+    "f1_lower_maps": 0,
+    "preserved_prediction_masks": 4283,
+    "added_predictions": 86,
+    "new_false_positives": 2,
+    "old_false_positives_preserved": 621,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 86,
+      "0.85": 84
+    }
+  },
+  "visual_review_summary": {
+    "added_predictions_reviewed": 86,
+    "semantic_counts": {
+      "actual_numbered_booth": 86
+    },
+    "per_map": {
+      "ceatec-2025": 2,
+      "foodweek-2025": 23,
+      "k-edu-wave-2025": 61
+    },
+    "matched_at_85": 84,
+    "new_boundary_false_positives": 2,
+    "independent_review_completed": false
+  },
+  "cause_trace_summary": {
+    "missing": 61,
+    "reasons": {
+      "dense_connected_label_rejected": 60,
+      "insufficient_surviving_peers": 1
+    },
+    "selected_outlines": 95
+  },
+  "trace_replay_equals_frozen_artifact": true,
+  "kedu_recovered_61": {
+    "min_iou": 0.8560868560868561,
+    "mean_iou": 0.8812933281631877,
+    "contrast_retry": 60,
+    "restored_peer_support": 1
+  },
+  "kedu_previous_non_booth_rejections": {
+    "count": 18,
+    "same_indices_and_reasons": true,
+    "max_bounds_rounding_difference_pixels": 0.02
+  },
+  "kedu_serialization": {
+    "before_hall": {
+      "cols": 56,
+      "rows": 32,
+      "unitSizePixels": 71.5,
+      "unitSizeMeters": 3.0,
+      "originPixels": [
+        0.0,
+        32.75
+      ],
+      "boundsPixels": [
+        0,
+        0,
+        4000,
+        2250
+      ]
+    },
+    "after_hall": {
+      "cols": 56,
+      "rows": 31,
+      "unitSizePixels": 72.0,
+      "unitSizeMeters": 3.0,
+      "originPixels": [
+        0.0,
+        18.5
+      ],
+      "boundsPixels": [
+        0,
+        0,
+        4000,
+        2250
+      ]
+    },
+    "retained_native_occupied_pixel_masks_equal": 92,
+    "all_hall_metadata_unchanged": false,
+    "note": "Automatic scale is estimated from all accepted outlines; added candidates change pitch/origin, indices and IDs. Occupied original-resolution pixels of all prior booths remain exactly equal; zero padding and fractional serialization can differ."
+  },
+  "remaining_fp_groups": {
+    "non_booth": 375,
+    "geometry": 247,
+    "unresolved": 1
+  },
+  "unresolved_foodweek": {
+    "prior_prediction_index": 59,
+    "current_prediction_index": 59,
+    "booth_id": "booth_60",
+    "identical_booth_json": true,
+    "still_false_positive": true,
+    "decision": "unresolved; not a confirmed negative"
+  },
+  "kpet_preserved_matches": {
+    "B-13": {
+      "truth_id": "region-088",
+      "iou": 0.9534883720930233
+    },
+    "D-08": {
+      "truth_id": "region-151",
+      "iou": 0.9297052154195011
+    }
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 392,
+    "boundary_mismatch": 84,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "fn_spatial_counts": {
+    "no_predicted_overlap": 1235,
+    "boundary_mismatch": 71,
+    "split_candidates": 41,
+    "partial_coverage": 73,
+    "extraction_failed": 12
+  },
+  "notes": [
+    "Raw execution report uses v1 scoring; comparison, validation and errors use the same v3 for both stages.",
+    "New FP count +2 is a measured boundary-quality regression, not suppressed from reporting. At IoU 0.5 both newly recovered booths match.",
+    "Development tuning only. No independent or holdout generalization claim. Prior reports and annotations preserved.",
+    "Scaled/heavily blurred/JPEG synthetic cases verify label evidence only; unchanged strong-frame gates may still reject them. Full gray-code pipeline and colored outline proposals are covered separately.",
+    "Ignored outputs contain source previews, test logs and predictions. Hashes bind tracked code and evaluation artifacts."
+  ]
+}

@@ -1,0 +1,3643 @@
+{
+  "date": "2026-12-16",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+    "src/venue_map_extraction/document_regions.py": "8780367c2c8e4e29fb1424ef48b63daf2f631185a168f63e0397726db291df7f",
+    "src/venue_map_extraction/drawing_clutter.py": "7f5a2406f709ba3599f77d0170087b97dd7c5e3c198af564a663e9bc8e083838",
+    "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+    "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+    "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+    "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "999b670cb9e7cb17662e34870bdc8b549e2cf003310eac7338c4c09dae61ddc7",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/open_partitions.py": "2ec63e14579f502b0eaadb5c6a028cc816f812f76cd93fd323260399bddd791c",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+    "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424",
+    "src/venue_map_extraction/triangular_stands.py": "c0f5948ff55967edaa4812a3925c65c4d66a0983450c3966455b281f4921f6e4"
+  },
+  "before_report": {
+    "path": "data/evaluations/development-crca-recovery-2026-12-16.json",
+    "sha256": "00c80eb9cc0fa4c5f00bdd1594f208bc2792865267c16c78163c6c9893e14d47"
+  },
+  "after_report": {
+    "path": "data/evaluations/development-leadingage-recovery-2026-12-16.json",
+    "sha256": "40a5bbcd17a62757c89dc3d50f360c0f3632696c218fa56b3f4cf9f284aba286"
+  },
+  "revision": {
+    "path": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+    "sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1"
+  },
+  "annotation": {
+    "path": "data/annotations/development/leadingage-2025.json",
+    "sha256": "eaf2da02e4fc71540e3fa9260e02e48c3065f28c7a1ad278fc146f0861553847"
+  },
+  "pdf": {
+    "path": "data/external/raw/leadingage-2025.pdf",
+    "sha256": "fcc2c4e76e32fd954a01f7c74d8b38aac2ca77f1cf9803b1d35a2eaff24df995"
+  },
+  "source": {
+    "path": "data/external/rendered/leadingage-2025-p01.png",
+    "sha256": "8d38a54b81f156a4d2f93940a36fc8d5258cdab72f188d65b5bf331129472ca2"
+  },
+  "before": {
+    "path": "outputs/development-crca-recovery-2026-12-16-final/leadingage-2025/booths.json",
+    "sha256": "52e32eece2748787f68126f06dc0e10e06bdabbed68448a4e07e355371da9833"
+  },
+  "after": {
+    "path": "outputs/development-leadingage-recovery-2026-12-16/leadingage-2025/booths.json",
+    "sha256": "cd4ab0b24013f994607b8245f87f77e263c18f5330b5a5cff6cc6e55b97f999e"
+  },
+  "diagnosis": {
+    "before_region_counts": {
+      "find_outlined_booths": 0,
+      "_regions": 37,
+      "_without_text_rows": 18,
+      "_boundary_regions": 5,
+      "_framed_regions": 5
+    },
+    "before_max_mask_iou_by_stage": {
+      "find_outlined_booths": 0.0,
+      "_regions": 0.37504159733777037,
+      "_without_text_rows": 0.37504159733777037,
+      "_boundary_regions": 0.37504159733777037,
+      "_framed_regions": 0.37504159733777037
+    },
+    "fn_causes": {
+      "no_predicted_overlap": 50,
+      "inset_only": 4
+    },
+    "fn_markings": {
+      "plain": 28,
+      "cross": 9,
+      "cross_over_highlight": 8,
+      "highlight": 9
+    },
+    "fp_sources": {
+      "number_background": 4,
+      "upgrade_legend": 1
+    },
+    "frames_by_numbered_faces": {
+      "4": 12,
+      "3": 2
+    },
+    "min_iou": 0.900099441597185,
+    "false_negatives": [
+      {
+        "truth_id": "413",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              1249.231
+            ],
+            [
+              1365.576,
+              1249.231
+            ],
+            [
+              1253.316,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1365.0,
+              1250.0
+            ],
+            [
+              1143.0,
+              1250.0
+            ],
+            [
+              1254.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10135802469135803,
+          "highlight_hue": null,
+          "boothId": "triangle_2",
+          "finalPredictionIndex": 2
+        },
+        "after_iou": 0.9610626486915147
+      },
+      {
+        "truth_id": "414",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              1249.231
+            ],
+            [
+              1365.576,
+              1027.692
+            ],
+            [
+              1253.316,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1365.0,
+              1028.0
+            ],
+            [
+              1365.0,
+              1250.0
+            ],
+            [
+              1254.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10555555555555556,
+          "highlight_hue": null,
+          "boothId": "triangle_1",
+          "finalPredictionIndex": 1
+        },
+        "after_iou": 0.9697813121272366
+      },
+      {
+        "truth_id": "415",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              1027.692
+            ],
+            [
+              1141.056,
+              1027.692
+            ],
+            [
+              1253.316,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1143.0,
+              1028.0
+            ],
+            [
+              1365.0,
+              1028.0
+            ],
+            [
+              1254.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.0745679012345679,
+          "highlight_hue": null,
+          "boothId": "triangle_0",
+          "finalPredictionIndex": 0
+        },
+        "after_iou": 0.9875791329433449
+      },
+      {
+        "truth_id": "416",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              1027.692
+            ],
+            [
+              1141.056,
+              1249.231
+            ],
+            [
+              1253.316,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.06678990515994213,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1143.0,
+              1250.0
+            ],
+            [
+              1143.0,
+              1028.0
+            ],
+            [
+              1254.0,
+              1139.0
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.09,
+          "highlight_hue": 23,
+          "boothId": "triangle_3",
+          "finalPredictionIndex": 3
+        },
+        "after_iou": 0.9446674537583628
+      },
+      {
+        "truth_id": "409",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              1692.308
+            ],
+            [
+              1365.576,
+              1692.308
+            ],
+            [
+              1253.316,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1365.0,
+              1693.0
+            ],
+            [
+              1143.0,
+              1693.0
+            ],
+            [
+              1254.0,
+              1581.5
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.0937614454889513,
+          "highlight_hue": null,
+          "boothId": "triangle_14",
+          "finalPredictionIndex": 14
+        },
+        "after_iou": 0.9670870013482433
+      },
+      {
+        "truth_id": "410",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              1692.308
+            ],
+            [
+              1365.576,
+              1470.769
+            ],
+            [
+              1253.316,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1365.0,
+              1470.0
+            ],
+            [
+              1365.0,
+              1693.0
+            ],
+            [
+              1254.0,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11318438497422048,
+          "highlight_hue": null,
+          "boothId": "triangle_13",
+          "finalPredictionIndex": 13
+        },
+        "after_iou": 0.9766886784947092
+      },
+      {
+        "truth_id": "411",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              1470.769
+            ],
+            [
+              1141.056,
+              1470.769
+            ],
+            [
+              1253.316,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1143.0,
+              1470.0
+            ],
+            [
+              1365.0,
+              1470.0
+            ],
+            [
+              1254.0,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09583689415211818,
+          "highlight_hue": null,
+          "boothId": "triangle_12",
+          "finalPredictionIndex": 12
+        },
+        "after_iou": 0.9667194928684627
+      },
+      {
+        "truth_id": "412",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              1470.769
+            ],
+            [
+              1141.056,
+              1692.308
+            ],
+            [
+              1253.316,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.1066548786368751,
+          "_without_text_rows": 0.027326796334994373,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1143.0,
+              1693.0
+            ],
+            [
+              1143.0,
+              1470.0
+            ],
+            [
+              1254.0,
+              1581.5
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.07917996562730174,
+          "highlight_hue": 23,
+          "boothId": "triangle_15",
+          "finalPredictionIndex": 15
+        },
+        "after_iou": 0.9405219026722044
+      },
+      {
+        "truth_id": "405",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              2138.462
+            ],
+            [
+              1365.576,
+              2138.462
+            ],
+            [
+              1253.316,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1365.0,
+              2138.0
+            ],
+            [
+              1143.0,
+              2138.0
+            ],
+            [
+              1254.0,
+              2026.5
+            ]
+          ],
+          "components": 2,
+          "dark_fraction": 0.11598095470638506,
+          "highlight_hue": null,
+          "boothId": "triangle_32",
+          "finalPredictionIndex": 32
+        },
+        "after_iou": 0.9866046362396728
+      },
+      {
+        "truth_id": "406",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              2138.462
+            ],
+            [
+              1365.576,
+              1916.923
+            ],
+            [
+              1253.316,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1365.0,
+              1915.0
+            ],
+            [
+              1365.0,
+              2138.0
+            ],
+            [
+              1254.0,
+              2026.5
+            ]
+          ],
+          "components": 2,
+          "dark_fraction": 0.12386447336115886,
+          "highlight_hue": null,
+          "boothId": "triangle_31",
+          "finalPredictionIndex": 31
+        },
+        "after_iou": 0.9605460427680896
+      },
+      {
+        "truth_id": "407",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              1916.923
+            ],
+            [
+              1141.056,
+              1916.923
+            ],
+            [
+              1253.316,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1143.0,
+              1915.0
+            ],
+            [
+              1365.0,
+              1915.0
+            ],
+            [
+              1254.0,
+              2026.5
+            ]
+          ],
+          "components": 2,
+          "dark_fraction": 0.10853375656208034,
+          "highlight_hue": null,
+          "boothId": "triangle_30",
+          "finalPredictionIndex": 30
+        },
+        "after_iou": 0.9320584577114428
+      },
+      {
+        "truth_id": "408",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              1916.923
+            ],
+            [
+              1141.056,
+              2138.462
+            ],
+            [
+              1253.316,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.09668086474322912,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1143.0,
+              2138.0
+            ],
+            [
+              1143.0,
+              1915.0
+            ],
+            [
+              1254.0,
+              2026.5
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.09562975693591946,
+          "highlight_hue": 23,
+          "boothId": "triangle_33",
+          "finalPredictionIndex": 33
+        },
+        "after_iou": 0.9406002664367996
+      },
+      {
+        "truth_id": "401",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              2581.538
+            ],
+            [
+              1365.576,
+              2581.538
+            ],
+            [
+              1253.316,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.06420481735524007,
+          "_without_text_rows": 0.06420481735524007,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1365.0,
+              2580.0
+            ],
+            [
+              1143.0,
+              2580.0
+            ],
+            [
+              1254.0,
+              2469.0
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.08333333333333333,
+          "highlight_hue": 23,
+          "boothId": "triangle_44",
+          "finalPredictionIndex": 44
+        },
+        "after_iou": 0.9434992976432027
+      },
+      {
+        "truth_id": "402",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              2581.538
+            ],
+            [
+              1365.576,
+              2360.0
+            ],
+            [
+              1253.316,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1365.0,
+              2358.0
+            ],
+            [
+              1365.0,
+              2580.0
+            ],
+            [
+              1254.0,
+              2469.0
+            ]
+          ],
+          "components": 2,
+          "dark_fraction": 0.11753086419753087,
+          "highlight_hue": null,
+          "boothId": "triangle_43",
+          "finalPredictionIndex": 43
+        },
+        "after_iou": 0.9523021128981394
+      },
+      {
+        "truth_id": "403",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1365.576,
+              2360.0
+            ],
+            [
+              1141.056,
+              2360.0
+            ],
+            [
+              1253.316,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1143.0,
+              2358.0
+            ],
+            [
+              1365.0,
+              2358.0
+            ],
+            [
+              1254.0,
+              2469.0
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.07987654320987654,
+          "highlight_hue": null,
+          "boothId": "triangle_42",
+          "finalPredictionIndex": 42
+        },
+        "after_iou": 0.9311898105001554
+      },
+      {
+        "truth_id": "404",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1141.056,
+              2360.0
+            ],
+            [
+              1141.056,
+              2581.538
+            ],
+            [
+              1253.316,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.12419665809768637,
+          "_without_text_rows": 0.07165809768637532,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1143,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1143.0,
+              2580.0
+            ],
+            [
+              1143.0,
+              2358.0
+            ],
+            [
+              1254.0,
+              2469.0
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.08654320987654321,
+          "highlight_hue": 23,
+          "boothId": "triangle_45",
+          "finalPredictionIndex": 45
+        },
+        "after_iou": 0.9391584236143822
+      },
+      {
+        "truth_id": "313",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              1249.231
+            ],
+            [
+              1833.071,
+              1249.231
+            ],
+            [
+              1720.81,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1830.0,
+              1250.0
+            ],
+            [
+              1608.0,
+              1250.0
+            ],
+            [
+              1719.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09666666666666666,
+          "highlight_hue": null,
+          "boothId": "triangle_6",
+          "finalPredictionIndex": 6
+        },
+        "after_iou": 0.9440729961456776
+      },
+      {
+        "truth_id": "314",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              1249.231
+            ],
+            [
+              1833.071,
+              1027.692
+            ],
+            [
+              1720.81,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1830.0,
+              1028.0
+            ],
+            [
+              1830.0,
+              1250.0
+            ],
+            [
+              1719.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10135802469135803,
+          "highlight_hue": null,
+          "boothId": "triangle_5",
+          "finalPredictionIndex": 5
+        },
+        "after_iou": 0.900099441597185
+      },
+      {
+        "truth_id": "315",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              1027.692
+            ],
+            [
+              1608.55,
+              1027.692
+            ],
+            [
+              1720.81,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1608.0,
+              1028.0
+            ],
+            [
+              1830.0,
+              1028.0
+            ],
+            [
+              1719.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.0954320987654321,
+          "highlight_hue": null,
+          "boothId": "triangle_4",
+          "finalPredictionIndex": 4
+        },
+        "after_iou": 0.9605754709482553
+      },
+      {
+        "truth_id": "316",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              1027.692
+            ],
+            [
+              1608.55,
+              1249.231
+            ],
+            [
+              1720.81,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1028,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1608.0,
+              1250.0
+            ],
+            [
+              1608.0,
+              1028.0
+            ],
+            [
+              1719.0,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10358024691358024,
+          "highlight_hue": null,
+          "boothId": "triangle_7",
+          "finalPredictionIndex": 7
+        },
+        "after_iou": 0.9556599267632543
+      },
+      {
+        "truth_id": "309",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              1692.308
+            ],
+            [
+              1833.071,
+              1692.308
+            ],
+            [
+              1720.81,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1830.0,
+              1693.0
+            ],
+            [
+              1608.0,
+              1693.0
+            ],
+            [
+              1719.0,
+              1581.5
+            ]
+          ],
+          "components": 6,
+          "dark_fraction": 0.09449395678183373,
+          "highlight_hue": null,
+          "boothId": "triangle_18",
+          "finalPredictionIndex": 18
+        },
+        "after_iou": 0.9509757632987095
+      },
+      {
+        "truth_id": "310",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              1692.308
+            ],
+            [
+              1833.071,
+              1470.769
+            ],
+            [
+              1720.81,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1830.0,
+              1470.0
+            ],
+            [
+              1830.0,
+              1693.0
+            ],
+            [
+              1719.0,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.1070464031426467,
+          "highlight_hue": null,
+          "boothId": "triangle_17",
+          "finalPredictionIndex": 17
+        },
+        "after_iou": 0.906688241639698
+      },
+      {
+        "truth_id": "311",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              1470.769
+            ],
+            [
+              1608.55,
+              1470.769
+            ],
+            [
+              1720.81,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1608.0,
+              1470.0
+            ],
+            [
+              1830.0,
+              1470.0
+            ],
+            [
+              1719.0,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09119765596386277,
+          "highlight_hue": null,
+          "boothId": "triangle_16",
+          "finalPredictionIndex": 16
+        },
+        "after_iou": 0.9513921661160925
+      },
+      {
+        "truth_id": "312",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              1470.769
+            ],
+            [
+              1608.55,
+              1692.308
+            ],
+            [
+              1720.81,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1470,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1608.0,
+              1693.0
+            ],
+            [
+              1608.0,
+              1470.0
+            ],
+            [
+              1719.0,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.0959980358458139,
+          "highlight_hue": null,
+          "boothId": "triangle_19",
+          "finalPredictionIndex": 19
+        },
+        "after_iou": 0.9632224168126094
+      },
+      {
+        "truth_id": "305",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              2138.462
+            ],
+            [
+              1833.071,
+              2138.462
+            ],
+            [
+              1720.81,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1830.0,
+              2138.0
+            ],
+            [
+              1608.0,
+              2138.0
+            ],
+            [
+              1719.0,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11121963130264925,
+          "highlight_hue": null,
+          "boothId": "triangle_36",
+          "finalPredictionIndex": 36
+        },
+        "after_iou": 0.9671089219035512
+      },
+      {
+        "truth_id": "306",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              2138.462
+            ],
+            [
+              1833.071,
+              1916.923
+            ],
+            [
+              1720.81,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1830.0,
+              1915.0
+            ],
+            [
+              1830.0,
+              2138.0
+            ],
+            [
+              1719.0,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11907684753253131,
+          "highlight_hue": null,
+          "boothId": "triangle_35",
+          "finalPredictionIndex": 35
+        },
+        "after_iou": 0.9066111881645862
+      },
+      {
+        "truth_id": "307",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              1916.923
+            ],
+            [
+              1608.55,
+              1916.923
+            ],
+            [
+              1720.81,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1608.0,
+              1915.0
+            ],
+            [
+              1830.0,
+              1915.0
+            ],
+            [
+              1719.0,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10377243315834453,
+          "highlight_hue": null,
+          "boothId": "triangle_34",
+          "finalPredictionIndex": 34
+        },
+        "after_iou": 0.9315867216046023
+      },
+      {
+        "truth_id": "308",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              1916.923
+            ],
+            [
+              1608.55,
+              2138.462
+            ],
+            [
+              1720.81,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          1915,
+          222,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1608.0,
+              2138.0
+            ],
+            [
+              1608.0,
+              1915.0
+            ],
+            [
+              1719.0,
+              2026.5
+            ]
+          ],
+          "components": 4,
+          "dark_fraction": 0.0979621900319175,
+          "highlight_hue": null,
+          "boothId": "triangle_37",
+          "finalPredictionIndex": 37
+        },
+        "after_iou": 0.9590085795996187
+      },
+      {
+        "truth_id": "301",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              2581.538
+            ],
+            [
+              1833.071,
+              2581.538
+            ],
+            [
+              1720.81,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.07814992025518341,
+          "_without_text_rows": 0.05861244019138756,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              1830.0,
+              2580.0
+            ],
+            [
+              1608.0,
+              2580.0
+            ],
+            [
+              1719.0,
+              2469.0
+            ]
+          ],
+          "components": 6,
+          "dark_fraction": 0.08345679012345679,
+          "highlight_hue": 23,
+          "boothId": "triangle_48",
+          "finalPredictionIndex": 48
+        },
+        "after_iou": 0.9273656496825151
+      },
+      {
+        "truth_id": "302",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              2581.538
+            ],
+            [
+              1833.071,
+              2360.0
+            ],
+            [
+              1720.81,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              1830.0,
+              2358.0
+            ],
+            [
+              1830.0,
+              2580.0
+            ],
+            [
+              1719.0,
+              2469.0
+            ]
+          ],
+          "components": 6,
+          "dark_fraction": 0.07641975308641975,
+          "highlight_hue": null,
+          "boothId": "triangle_47",
+          "finalPredictionIndex": 47
+        },
+        "after_iou": 0.9009726583441832
+      },
+      {
+        "truth_id": "303",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              1833.071,
+              2360.0
+            ],
+            [
+              1608.55,
+              2360.0
+            ],
+            [
+              1720.81,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              1608.0,
+              2358.0
+            ],
+            [
+              1830.0,
+              2358.0
+            ],
+            [
+              1719.0,
+              2469.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10753086419753087,
+          "highlight_hue": null,
+          "boothId": "triangle_46",
+          "finalPredictionIndex": 46
+        },
+        "after_iou": 0.920621359223301
+      },
+      {
+        "truth_id": "304",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              1608.55,
+              2360.0
+            ],
+            [
+              1608.55,
+              2581.538
+            ],
+            [
+              1720.81,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          1608,
+          2358,
+          222,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              1608.0,
+              2580.0
+            ],
+            [
+              1608.0,
+              2358.0
+            ],
+            [
+              1719.0,
+              2469.0
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.08790123456790123,
+          "highlight_hue": null,
+          "boothId": "triangle_49",
+          "finalPredictionIndex": 49
+        },
+        "after_iou": 0.9477647431832593
+      },
+      {
+        "truth_id": "213",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              1249.231
+            ],
+            [
+              2297.49,
+              1249.231
+            ],
+            [
+              2185.229,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1028,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              2296.0,
+              1250.0
+            ],
+            [
+              2073.0,
+              1250.0
+            ],
+            [
+              2184.5,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09600982197667281,
+          "highlight_hue": null,
+          "boothId": "triangle_10",
+          "finalPredictionIndex": 10
+        },
+        "after_iou": 0.9601650531661641
+      },
+      {
+        "truth_id": "214",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              1249.231
+            ],
+            [
+              2297.49,
+              1027.692
+            ],
+            [
+              2185.229,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "inset_only",
+        "prior_predictions": [
+          0
+        ],
+        "best_prior_iou": 0.3148673858382675,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.31300186552031795,
+          "_without_text_rows": 0.31300186552031795,
+          "_boundary_regions": 0.31300186552031795,
+          "_framed_regions": 0.31300186552031795
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1028,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              2296.0,
+              1028.0
+            ],
+            [
+              2296.0,
+              1250.0
+            ],
+            [
+              2184.5,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.0996458664061546,
+          "highlight_hue": 23,
+          "boothId": "triangle_9",
+          "finalPredictionIndex": 9
+        },
+        "after_iou": 0.9572365820883725
+      },
+      {
+        "truth_id": "215",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              1027.692
+            ],
+            [
+              2072.969,
+              1027.692
+            ],
+            [
+              2185.229,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1028,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              2073.0,
+              1028.0
+            ],
+            [
+              2296.0,
+              1028.0
+            ],
+            [
+              2184.5,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09441375076734193,
+          "highlight_hue": null,
+          "boothId": "triangle_8",
+          "finalPredictionIndex": 8
+        },
+        "after_iou": 0.9872001288037353
+      },
+      {
+        "truth_id": "216",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              1027.692
+            ],
+            [
+              2072.969,
+              1249.231
+            ],
+            [
+              2185.229,
+              1138.462
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1028,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              2073.0,
+              1250.0
+            ],
+            [
+              2073.0,
+              1028.0
+            ],
+            [
+              2184.5,
+              1139.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10230741057257967,
+          "highlight_hue": null,
+          "boothId": "triangle_11",
+          "finalPredictionIndex": 11
+        },
+        "after_iou": 0.9905524419535628
+      },
+      {
+        "truth_id": "209",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              1692.308
+            ],
+            [
+              2297.49,
+              1692.308
+            ],
+            [
+              2185.229,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1470,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              2296.0,
+              1693.0
+            ],
+            [
+              2073.0,
+              1693.0
+            ],
+            [
+              2184.5,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11874696454589606,
+          "highlight_hue": null,
+          "boothId": "triangle_22",
+          "finalPredictionIndex": 22
+        },
+        "after_iou": 0.9716374036704536
+      },
+      {
+        "truth_id": "210",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              1692.308
+            ],
+            [
+              2297.49,
+              1470.769
+            ],
+            [
+              2185.229,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.2902911833887582,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1470,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              2296.0,
+              1470.0
+            ],
+            [
+              2296.0,
+              1693.0
+            ],
+            [
+              2184.5,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10613236187006679,
+          "highlight_hue": 23,
+          "boothId": "triangle_21",
+          "finalPredictionIndex": 21
+        },
+        "after_iou": 0.9640952153490964
+      },
+      {
+        "truth_id": "211",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              1470.769
+            ],
+            [
+              2072.969,
+              1470.769
+            ],
+            [
+              2185.229,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1470,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              2073.0,
+              1470.0
+            ],
+            [
+              2296.0,
+              1470.0
+            ],
+            [
+              2184.5,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09057795046138903,
+          "highlight_hue": null,
+          "boothId": "triangle_20",
+          "finalPredictionIndex": 20
+        },
+        "after_iou": 0.9673067767021107
+      },
+      {
+        "truth_id": "212",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              1470.769
+            ],
+            [
+              2072.969,
+              1692.308
+            ],
+            [
+              2185.229,
+              1581.538
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1470,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              2073.0,
+              1693.0
+            ],
+            [
+              2073.0,
+              1470.0
+            ],
+            [
+              2184.5,
+              1581.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.09482758620689655,
+          "highlight_hue": null,
+          "boothId": "triangle_23",
+          "finalPredictionIndex": 23
+        },
+        "after_iou": 0.9925736644573984
+      },
+      {
+        "truth_id": "205",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              2138.462
+            ],
+            [
+              2297.49,
+              2138.462
+            ],
+            [
+              2185.229,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1915,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              2296.0,
+              2138.0
+            ],
+            [
+              2073.0,
+              2138.0
+            ],
+            [
+              2184.5,
+              2026.5
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.0794074793589121,
+          "highlight_hue": null,
+          "boothId": "triangle_40",
+          "finalPredictionIndex": 40
+        },
+        "after_iou": 0.9891679370937977
+      },
+      {
+        "truth_id": "206",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              2138.462
+            ],
+            [
+              2297.49,
+              1916.923
+            ],
+            [
+              2185.229,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.2926670992861778,
+          "_without_text_rows": 0.03398767034393251,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1915,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              2296.0,
+              1915.0
+            ],
+            [
+              2296.0,
+              2138.0
+            ],
+            [
+              2184.5,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.1180327868852459,
+          "highlight_hue": 23,
+          "boothId": "triangle_39",
+          "finalPredictionIndex": 39
+        },
+        "after_iou": 0.9579498571881943
+      },
+      {
+        "truth_id": "207",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              1916.923
+            ],
+            [
+              2072.969,
+              1916.923
+            ],
+            [
+              2185.229,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1915,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              2073.0,
+              1915.0
+            ],
+            [
+              2296.0,
+              1915.0
+            ],
+            [
+              2184.5,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10308402136959689,
+          "highlight_hue": null,
+          "boothId": "triangle_38",
+          "finalPredictionIndex": 38
+        },
+        "after_iou": 0.9304658940654896
+      },
+      {
+        "truth_id": "208",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              1916.923
+            ],
+            [
+              2072.969,
+              2138.462
+            ],
+            [
+              2185.229,
+              2027.692
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          1915,
+          223,
+          223
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              2073.0,
+              2138.0
+            ],
+            [
+              2073.0,
+              1915.0
+            ],
+            [
+              2184.5,
+              2026.5
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.12481787275376396,
+          "highlight_hue": null,
+          "boothId": "triangle_41",
+          "finalPredictionIndex": 41
+        },
+        "after_iou": 0.9776421152778879
+      },
+      {
+        "truth_id": "201",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              2581.538
+            ],
+            [
+              2297.49,
+              2581.538
+            ],
+            [
+              2185.229,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.08373205741626795,
+          "_without_text_rows": 0.057974481658692185,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          2358,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              2296.0,
+              2580.0
+            ],
+            [
+              2073.0,
+              2580.0
+            ],
+            [
+              2184.5,
+              2469.0
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.08238182934315531,
+          "highlight_hue": 23,
+          "boothId": "triangle_52",
+          "finalPredictionIndex": 52
+        },
+        "after_iou": 0.947285971645649
+      },
+      {
+        "truth_id": "202",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              2581.538
+            ],
+            [
+              2297.49,
+              2360.0
+            ],
+            [
+              2185.229,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "inset_only",
+        "prior_predictions": [
+          3
+        ],
+        "best_prior_iou": 0.315131845841785,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.31010141987829615,
+          "_without_text_rows": 0.31010141987829615,
+          "_boundary_regions": 0.31010141987829615,
+          "_framed_regions": 0.31010141987829615
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          2358,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              2296.0,
+              2358.0
+            ],
+            [
+              2296.0,
+              2580.0
+            ],
+            [
+              2184.5,
+              2469.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11173525460984247,
+          "highlight_hue": 23,
+          "boothId": "triangle_51",
+          "finalPredictionIndex": 51
+        },
+        "after_iou": 0.9505988023952096
+      },
+      {
+        "truth_id": "203",
+        "source_review": "plain",
+        "reference_polygon": [
+          [
+            [
+              2297.49,
+              2360.0
+            ],
+            [
+              2072.969,
+              2360.0
+            ],
+            [
+              2185.229,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          2358,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              2073.0,
+              2358.0
+            ],
+            [
+              2296.0,
+              2358.0
+            ],
+            [
+              2184.5,
+              2469.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10620012277470842,
+          "highlight_hue": null,
+          "boothId": "triangle_50",
+          "finalPredictionIndex": 50
+        },
+        "after_iou": 0.9227244485865176
+      },
+      {
+        "truth_id": "204",
+        "source_review": "cross",
+        "reference_polygon": [
+          [
+            [
+              2072.969,
+              2360.0
+            ],
+            [
+              2072.969,
+              2581.538
+            ],
+            [
+              2185.229,
+              2470.769
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.0,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 4,
+        "frame_bounds": [
+          2073,
+          2358,
+          223,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              2073.0,
+              2580.0
+            ],
+            [
+              2073.0,
+              2358.0
+            ],
+            [
+              2184.5,
+              2469.0
+            ]
+          ],
+          "components": 5,
+          "dark_fraction": 0.0920522524722256,
+          "highlight_hue": null,
+          "boothId": "triangle_53",
+          "finalPredictionIndex": 53
+        },
+        "after_iou": 0.970122047868125
+      },
+      {
+        "truth_id": "501",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              445.965,
+              1916.923
+            ],
+            [
+              667.41,
+              1916.923
+            ],
+            [
+              556.688,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.34851067283499715,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          447,
+          1693,
+          219,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              666.0,
+              1915.0
+            ],
+            [
+              447.0,
+              1915.0
+            ],
+            [
+              556.5,
+              1804.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11023226616446956,
+          "highlight_hue": 23,
+          "boothId": "triangle_26",
+          "finalPredictionIndex": 26
+        },
+        "after_iou": 0.9419646396574962
+      },
+      {
+        "truth_id": "502",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              667.41,
+              1916.923
+            ],
+            [
+              667.41,
+              1695.385
+            ],
+            [
+              556.688,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "inset_only",
+        "prior_predictions": [
+          2
+        ],
+        "best_prior_iou": 0.362981162981163,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.366994266994267,
+          "_without_text_rows": 0.366994266994267,
+          "_boundary_regions": 0.366994266994267,
+          "_framed_regions": 0.366994266994267
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          447,
+          1693,
+          219,
+          222
+        ],
+        "detected_face": {
+          "side": 1,
+          "polygon": [
+            [
+              666.0,
+              1693.0
+            ],
+            [
+              666.0,
+              1915.0
+            ],
+            [
+              556.5,
+              1804.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11296966670827611,
+          "highlight_hue": 23,
+          "boothId": "triangle_25",
+          "finalPredictionIndex": 25
+        },
+        "after_iou": 0.9475241980641549
+      },
+      {
+        "truth_id": "503",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              667.41,
+              1695.385
+            ],
+            [
+              445.965,
+              1695.385
+            ],
+            [
+              556.688,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.3577631685739794,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          447,
+          1693,
+          219,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              447.0,
+              1693.0
+            ],
+            [
+              666.0,
+              1693.0
+            ],
+            [
+              556.5,
+              1804.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10558694287507847,
+          "highlight_hue": 23,
+          "boothId": "triangle_24",
+          "finalPredictionIndex": 24
+        },
+        "after_iou": 0.9200438974680567
+      },
+      {
+        "truth_id": "101",
+        "source_review": "cross_over_highlight",
+        "reference_polygon": [
+          [
+            [
+              2506.632,
+              1916.923
+            ],
+            [
+              2725.001,
+              1916.923
+            ],
+            [
+              2615.816,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.18029402048232573,
+          "_without_text_rows": 0.040634291377601585,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          2506,
+          1693,
+          220,
+          222
+        ],
+        "detected_face": {
+          "side": 2,
+          "polygon": [
+            [
+              2726.0,
+              1915.0
+            ],
+            [
+              2506.0,
+              1915.0
+            ],
+            [
+              2616.0,
+              1804.0
+            ]
+          ],
+          "components": 6,
+          "dark_fraction": 0.08114856429463171,
+          "highlight_hue": 23,
+          "boothId": "triangle_28",
+          "finalPredictionIndex": 28
+        },
+        "after_iou": 0.9232837709585574
+      },
+      {
+        "truth_id": "102",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2506.632,
+              1695.385
+            ],
+            [
+              2506.632,
+              1916.923
+            ],
+            [
+              2615.816,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "inset_only",
+        "prior_predictions": [
+          1
+        ],
+        "best_prior_iou": 0.3759567387687188,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.37504159733777037,
+          "_without_text_rows": 0.37504159733777037,
+          "_boundary_regions": 0.37504159733777037,
+          "_framed_regions": 0.37504159733777037
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          2506,
+          1693,
+          220,
+          222
+        ],
+        "detected_face": {
+          "side": 3,
+          "polygon": [
+            [
+              2506.0,
+              1915.0
+            ],
+            [
+              2506.0,
+              1693.0
+            ],
+            [
+              2616.0,
+              1804.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.10984895768318562,
+          "highlight_hue": 23,
+          "boothId": "triangle_29",
+          "finalPredictionIndex": 29
+        },
+        "after_iou": 0.9441546979058012
+      },
+      {
+        "truth_id": "103",
+        "source_review": "highlight",
+        "reference_polygon": [
+          [
+            [
+              2725.001,
+              1695.385
+            ],
+            [
+              2506.632,
+              1695.385
+            ],
+            [
+              2615.816,
+              1806.154
+            ]
+          ]
+        ],
+        "cause": "no_predicted_overlap",
+        "prior_predictions": [],
+        "best_prior_iou": 0.0,
+        "stage_best_mask_iou": {
+          "find_outlined_booths": 0.0,
+          "_regions": 0.37002957607624054,
+          "_without_text_rows": 0.0,
+          "_boundary_regions": 0.0,
+          "_framed_regions": 0.0
+        },
+        "numbered_faces": 3,
+        "frame_bounds": [
+          2506,
+          1693,
+          220,
+          222
+        ],
+        "detected_face": {
+          "side": 0,
+          "polygon": [
+            [
+              2506.0,
+              1693.0
+            ],
+            [
+              2726.0,
+              1693.0
+            ],
+            [
+              2616.0,
+              1804.0
+            ]
+          ],
+          "components": 3,
+          "dark_fraction": 0.11036204744069912,
+          "highlight_hue": 23,
+          "boothId": "triangle_27",
+          "finalPredictionIndex": 27
+        },
+        "after_iou": 0.9335448057097542
+      }
+    ],
+    "false_positives": [
+      {
+        "prediction_index": 0,
+        "source_review": "number_background",
+        "related_truth": "214",
+        "prior_iou": 0.3148673858382675,
+        "rejection": {
+          "candidateIndex": 0,
+          "boothId": "booth_0",
+          "reason": "inset_highlight",
+          "side": 1,
+          "bounds": [
+            2073,
+            1028,
+            223,
+            222
+          ],
+          "hue": 23
+        },
+        "bounds_pixels": [
+          2226,
+          1075,
+          60,
+          119
+        ]
+      },
+      {
+        "prediction_index": 1,
+        "source_review": "number_background",
+        "related_truth": "102",
+        "prior_iou": 0.3759567387687188,
+        "rejection": {
+          "candidateIndex": 1,
+          "boothId": "booth_1",
+          "reason": "inset_highlight",
+          "side": 3,
+          "bounds": [
+            2506,
+            1693,
+            220,
+            222
+          ],
+          "hue": 23
+        },
+        "bounds_pixels": [
+          2514,
+          1743,
+          65,
+          119
+        ]
+      },
+      {
+        "prediction_index": 2,
+        "source_review": "number_background",
+        "related_truth": "502",
+        "prior_iou": 0.362981162981163,
+        "rejection": {
+          "candidateIndex": 2,
+          "boothId": "booth_2",
+          "reason": "inset_highlight",
+          "side": 1,
+          "bounds": [
+            447,
+            1693,
+            219,
+            222
+          ],
+          "hue": 23
+        },
+        "bounds_pixels": [
+          595,
+          1746,
+          65,
+          119
+        ]
+      },
+      {
+        "prediction_index": 3,
+        "source_review": "number_background",
+        "related_truth": "202",
+        "prior_iou": 0.315131845841785,
+        "rejection": {
+          "candidateIndex": 3,
+          "boothId": "booth_3",
+          "reason": "inset_highlight",
+          "side": 1,
+          "bounds": [
+            2073,
+            2358,
+            223,
+            222
+          ],
+          "hue": 23
+        },
+        "bounds_pixels": [
+          2226,
+          2409,
+          60,
+          119
+        ]
+      },
+      {
+        "prediction_index": 4,
+        "source_review": "upgrade_legend",
+        "related_truth": null,
+        "prior_iou": 0.0,
+        "rejection": {
+          "candidateIndex": 4,
+          "boothId": "booth_4",
+          "reason": "highlight_key",
+          "hue": 23,
+          "text_components": 14
+        },
+        "bounds_pixels": [
+          434,
+          3571,
+          142,
+          124
+        ]
+      }
+    ]
+  },
+  "method": "Full images with automatic partition and scale, 3m. Capture before the new final stage, verify reapplication and agreement with both full runs on the original. Compare intermediate masks before export. Source reviewed by implementer. Variants excluded from the aggregate.",
+  "variants": [
+    {
+      "name": "area_0.8",
+      "source": {
+        "path": "outputs/leadingage-work-2026-12-16/replay/area_0.8.png",
+        "sha256": "73441a2eb6a5aba98ed8ce5c623a108a3165daafbc0369995be32e4baf2d3b30"
+      },
+      "image_size": [
+        2473,
+        3200
+      ],
+      "coordinate_scale": 0.8,
+      "before": {
+        "prediction": {
+          "path": "outputs/leadingage-work-2026-12-16/replay/area_0.8-before.json",
+          "sha256": "332a7f34dd72457129808b301f92ca090a1c50d793e2a85bf41965addbdec103"
+        },
+        "metrics": {
+          "predicted": 3,
+          "expected": 54,
+          "count_error": -51,
+          "out_of_bounds_predictions": 0,
+          "thresholds": {
+            "0.5": {
+              "tp": 0,
+              "fp": 3,
+              "fn": 54,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "matched_mean_iou": null
+            },
+            "0.85": {
+              "tp": 0,
+              "fp": 3,
+              "fn": 54,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "matched_mean_iou": null
+            }
+          },
+          "overlap_pixels": 0,
+          "exact_map_pass_at_85": false
+        }
+      },
+      "after": {
+        "prediction": {
+          "path": "outputs/leadingage-work-2026-12-16/replay/area_0.8-after.json",
+          "sha256": "67ab49775dc3316492c0d2f44b22aae9573e30e3dadd6d3979b0ecf23a92e99e"
+        },
+        "metrics": {
+          "predicted": 54,
+          "expected": 54,
+          "count_error": 0,
+          "out_of_bounds_predictions": 0,
+          "thresholds": {
+            "0.5": {
+              "tp": 54,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "matched_mean_iou": 0.950622606477764
+            },
+            "0.85": {
+              "tp": 54,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "matched_mean_iou": 0.950622606477764
+            }
+          },
+          "overlap_pixels": 0,
+          "exact_map_pass_at_85": true
+        }
+      }
+    },
+    {
+      "name": "jpeg90",
+      "source": {
+        "path": "outputs/leadingage-work-2026-12-16/replay/jpeg90.jpg",
+        "sha256": "bec47c23ee451525db4d5efd1ef4b5446a08e3539ce3e373c0689d817422e3fa"
+      },
+      "image_size": [
+        3091,
+        4000
+      ],
+      "coordinate_scale": 1.0,
+      "before": {
+        "prediction": {
+          "path": "outputs/leadingage-work-2026-12-16/replay/jpeg90-before.json",
+          "sha256": "c278e6ef1872e9dd680bf4d3e43e11c5cf9fb1afa069fc3c602dbf90925973f3"
+        },
+        "metrics": {
+          "predicted": 2,
+          "expected": 54,
+          "count_error": -52,
+          "out_of_bounds_predictions": 0,
+          "thresholds": {
+            "0.5": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 54,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "matched_mean_iou": null
+            },
+            "0.85": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 54,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "matched_mean_iou": null
+            }
+          },
+          "overlap_pixels": 0,
+          "exact_map_pass_at_85": false
+        }
+      },
+      "after": {
+        "prediction": {
+          "path": "outputs/leadingage-work-2026-12-16/replay/jpeg90-after.json",
+          "sha256": "ee69201e570dc15a44ac8acac403c6e2a0ce71abda4d120f8de74300d44a5ff9"
+        },
+        "metrics": {
+          "predicted": 54,
+          "expected": 54,
+          "count_error": 0,
+          "out_of_bounds_predictions": 0,
+          "thresholds": {
+            "0.5": {
+              "tp": 54,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "matched_mean_iou": 0.9504838214952348
+            },
+            "0.85": {
+              "tp": 54,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "matched_mean_iou": 0.9504838214952348
+            }
+          },
+          "overlap_pixels": 0,
+          "exact_map_pass_at_85": true
+        }
+      }
+    }
+  ]
+}

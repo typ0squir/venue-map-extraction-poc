@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "implementation author; direct inspection of all five generated source/before/after or remaining-error contact sheets",
+  "comparison": "data/evaluations/development-ceatec-final-comparison-2026-12-08.json",
+  "comparison_sha256": "b21e364108013bab18e1f0aee594ce49dfb90e1240e451a09960f849b472f421",
+  "trace": "data/evaluations/development-ceatec-final-trace-2026-12-08.json",
+  "trace_sha256": "a2189f84ff3d838671250de67c96b754d285d077bf7ba9faf502051411126d39",
+  "cases": [
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 441,
+      "truth_id": "region-289",
+      "truth_index": 279,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        493,
+        1343,
+        39,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 442,
+      "truth_id": "region-005",
+      "truth_index": 4,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        663,
+        1343,
+        20,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 443,
+      "truth_id": "region-291",
+      "truth_index": 281,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        550,
+        1343,
+        20,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 444,
+      "truth_id": "region-304",
+      "truth_index": 294,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        721,
+        1343,
+        20,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 445,
+      "truth_id": "region-313",
+      "truth_index": 303,
+      "max_iou": 0.95,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        759,
+        1343,
+        21,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 446,
+      "truth_id": "region-300",
+      "truth_index": 290,
+      "max_iou": 0.95,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        721,
+        1267,
+        20,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 447,
+      "truth_id": "region-311",
+      "truth_index": 301,
+      "max_iou": 0.9047619047619048,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        759,
+        1267,
+        21,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 448,
+      "truth_id": "region-322",
+      "truth_index": 312,
+      "max_iou": 0.9487179487179487,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        836,
+        1343,
+        38,
+        20
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-1.jpg",
+      "contact_sheet_sha256": "0844f1cff5f017384857acb8df012b46aff294f31d0c836016a7752c108973d5",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 449,
+      "truth_id": "region-425",
+      "truth_index": 410,
+      "max_iou": 0.8956884561891516,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1105,
+        1222,
+        29,
+        24
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 450,
+      "truth_id": "region-225",
+      "truth_index": 215,
+      "max_iou": 0.9655172413793104,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        3289,
+        972,
+        29,
+        29
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 451,
+      "truth_id": "region-318",
+      "truth_index": 308,
+      "max_iou": 0.8571428571428571,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        815,
+        1341,
+        20,
+        22
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 452,
+      "truth_id": "region-206",
+      "truth_index": 196,
+      "max_iou": 0.9655172413793104,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        2728,
+        857,
+        29,
+        29
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 453,
+      "truth_id": "region-178",
+      "truth_index": 168,
+      "max_iou": 0.8688915375446961,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        3075,
+        1305,
+        28,
+        29
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 454,
+      "truth_id": "region-161",
+      "truth_index": 151,
+      "max_iou": 1.0,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        2728,
+        1305,
+        29,
+        29
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 455,
+      "truth_id": "region-387",
+      "truth_index": 377,
+      "max_iou": 0.9464376806665533,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1221,
+        1315,
+        119,
+        57
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 456,
+      "truth_id": "region-386",
+      "truth_index": 376,
+      "max_iou": 0.9568899805200305,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1156,
+        1401,
+        162,
+        85
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-2.jpg",
+      "contact_sheet_sha256": "c11a69fee69db0cc689bbdfadc154eafaee8a8dbafaac52b7fc8e9120b92a9ac",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "prediction_index": 457,
+      "truth_id": "region-388",
+      "truth_index": 378,
+      "max_iou": 0.9493169823036324,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        1271,
+        1210,
+        188,
+        76
+      ],
+      "input": "data/external/rendered/ceatec-2025-p01.png",
+      "input_sha256": "e9127ffcd16e37b3023f960f70f5b62f1e11f7b9f97e1a457bc231d7c3cd3431",
+      "prior_prediction_sha256": "f34346012225c102c52112e8a3a6a9d8b0d46565622dc2f679fddf158f092fb2",
+      "prediction_sha256": "e2ce154c26da92278874dbfbd1f9f565da4339889d84c4fc71ad5b39f0088e9a",
+      "annotation_sha256": "8e513bd590783e33ed6bedb107565e871439ff6f14741395d98678321d6b3991",
+      "contact_sheet": "outputs/ceatec-final-review-2026-12-08/ceatec-2025-3.jpg",
+      "contact_sheet_sha256": "2e38a1cc2a4fd5e95fd144cf8cd3b3b127508e10acca4a497511ad3250f044d3",
+      "source_visually_reviewed": true,
+      "decision": "numbered_booth_source_boundary"
+    }
+  ],
+  "remaining_cases": [
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-008",
+      "truth_index": 5,
+      "bounds_pixels": [
+        3360,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-011",
+      "truth_index": 7,
+      "bounds_pixels": [
+        2651,
+        943,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-012",
+      "truth_index": 8,
+      "bounds_pixels": [
+        2170,
+        1315,
+        20,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-044",
+      "truth_index": 37,
+      "bounds_pixels": [
+        2170,
+        1181,
+        30,
+        68
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-231",
+      "truth_index": 221,
+      "bounds_pixels": [
+        944,
+        1293,
+        245,
+        163
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.04144823066841415,
+      "union_prediction_coverage": 0.04144823066841415,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 18,
+          "iou": 0.04144823066841415,
+          "truth_fraction": 0.04144823066841415,
+          "prediction_fraction": 1.0,
+          "substantial_truth_count": 0
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-317",
+      "truth_index": 307,
+      "bounds_pixels": [
+        816,
+        1324,
+        20,
+        20
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.05405405405405406,
+      "union_prediction_coverage": 0.10526315789473684,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 451,
+          "iou": 0.05405405405405406,
+          "truth_fraction": 0.10526315789473684,
+          "prediction_fraction": 0.1,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "actual_booth_source_corner_hidden_by_company_print"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-376",
+      "truth_index": 366,
+      "bounds_pixels": [
+        2651,
+        858,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-377",
+      "truth_index": 367,
+      "bounds_pixels": [
+        2651,
+        1248,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-1.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "723e68579a6b2e43323b225d2f9aa81669d2f55102f9ee1b27144644734496d9",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-378",
+      "truth_index": 368,
+      "bounds_pixels": [
+        2651,
+        1334,
+        20,
+        58
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "0a4bcccafb8d4679f55a87c56b3e95c5d8d6fad657335ed1a4bfc7a523e3ca0d",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-379",
+      "truth_index": 369,
+      "bounds_pixels": [
+        2104,
+        1191,
+        10,
+        172
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "0a4bcccafb8d4679f55a87c56b3e95c5d8d6fad657335ed1a4bfc7a523e3ca0d",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    },
+    {
+      "map_id": "ceatec-2025",
+      "truth_id": "region-416",
+      "truth_index": 401,
+      "bounds_pixels": [
+        3165,
+        734,
+        30,
+        29
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/ceatec-final-errors-2026-12-08/ceatec-2025-fn-2.jpg",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "0a4bcccafb8d4679f55a87c56b3e95c5d8d6fad657335ed1a4bfc7a523e3ca0d",
+      "decision": "reviewed_nonexhibition_reference_retained_in_v3"
+    }
+  ]
+}

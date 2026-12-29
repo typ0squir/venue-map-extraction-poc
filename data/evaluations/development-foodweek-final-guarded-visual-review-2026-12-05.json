@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-05",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "reviewer": "Codex implementation author; not an independent second reviewer",
+  "review_basis": "Viewed final source/before/after contact sheet for all eight new/changed candidates and all three residuals. Also viewed original high-resolution HOUSE OF SAUCE and three source-unit panels; source-unit evidence is separate. Decisions are visual, not automatic IoU approvals.",
+  "comparison": "data/evaluations/development-foodweek-final-guarded-comparison-2026-12-05.json",
+  "comparison_sha256": "621b347bec4e919cbce084804a5937ff4cd0db119b1dfcb8a29731790bc472e2",
+  "errors": "data/evaluations/development-foodweek-final-guarded-errors-2026-12-05.json",
+  "errors_sha256": "317dd7b9a04658a042ccad492620b1d77b168d937bc65f6294aac35a837be89b",
+  "trace": "data/evaluations/development-foodweek-final-guarded-trace-2026-12-05.json",
+  "trace_sha256": "7e16221ae7b86f86e9dfc9acc5d3acaf22e799b020afc3ebb437038313f86ec1",
+  "source_unit_review": "data/evaluations/foodweek-unit-review-2026-12-05.json",
+  "source_unit_review_sha256": "bfe7bb12fe570f422dbe9382e3b6d4ae222b7f7859b6452b13c99c60f2c95bf6",
+  "summary": {
+    "new_booths_reviewed": 1,
+    "changed_boundaries_reviewed": 7,
+    "remaining_foodweek_reviewed": 3,
+    "confirmed_reference_errors": 2,
+    "unresolved_reference_units": 1
+  },
+  "cases": [
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 51,
+      "truth_id": "region-286",
+      "truth_index": 282,
+      "max_iou": 0.9565217391304348,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1215,
+        1087,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A9121",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Visible orange closed frame on pale blue field; smaller source-aligned rectangle preserves its distinct numbered unit."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 58,
+      "truth_id": "region-288",
+      "truth_index": 284,
+      "max_iou": 1.0,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1215,
+        1133,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A9119",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Visible closed orange frame; prior fill extended beyond its interior. Final boundary matches the existing v3 reference."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 62,
+      "truth_id": "region-120",
+      "truth_index": 116,
+      "max_iou": 0.9149338374291115,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1169,
+        1136,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A8608",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Visible complete orange cell boundary; final frame remains a separate numbered booth. IoU slightly falls from 0.918403 to 0.914934; still matched."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 79,
+      "truth_id": "region-287",
+      "truth_index": 283,
+      "max_iou": 0.4782608695652174,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1215,
+        1179,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A9117",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Separate orange closed numbered unit below A9118. Keep separate prediction; combined v3 region-287 remains unmatched. Supplemental v5 splits source units."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 92,
+      "truth_id": "region-453",
+      "truth_index": 448,
+      "max_iou": 0.9565217391304348,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1215,
+        1217,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A9115",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Orange closed numbered cell on pale blue field; final rectangle stays inside its physical frame."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 137,
+      "truth_id": "region-450",
+      "truth_index": 445,
+      "max_iou": 0.9565217391304348,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1215,
+        1309,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A9111",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Orange numbered cell in a vertical row; final rectangle follows its closed source frame without merging neighbors."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 177,
+      "truth_id": "region-291",
+      "truth_index": 287,
+      "max_iou": 0.9149338374291115,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1169,
+        1423,
+        23,
+        23
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "A4208",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "Numbered orange cell touching a neighboring row; final enclosed boundary preserves the unit. IoU slightly falls from 0.918403 to 0.914934; still matched."
+    },
+    {
+      "map_id": "foodweek-2025",
+      "prediction_index": 689,
+      "truth_id": "B4001-House-of-Sauce",
+      "truth_index": 651,
+      "max_iou": 0.9118993135011442,
+      "review_type": "new_prediction",
+      "bounds_pixels": [
+        960,
+        682,
+        112,
+        43
+      ],
+      "input": "data/external/rendered/foodweek-2025-p02.png",
+      "input_sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d",
+      "prior_prediction_sha256": "2da004fbbd15c2aa45f79869977374b1dc16f63b0e2ebfb52544e52324f1518b",
+      "prediction_sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6",
+      "annotation_sha256": "1c3d4d2307401362232188c5a79b54f273f4bc507ffb67cbb9b0c05de6a6951c",
+      "contact_sheet": "outputs/foodweek-final-guarded-review-2026-12-05/foodweek-2025-1.jpg",
+      "contact_sheet_sha256": "3730ac005f7988f55eeca6a9dda473dc327c1c44f0075a598de7c1ed11cb7bd3",
+      "source_label": "B4101",
+      "source_visually_reviewed": true,
+      "decision": "retain_source_frame",
+      "note": "HOUSE OF SAUCE, exhibitor logos and B4101 inside the rounded orange frame. Rounded corners are retained; no duplication of an existing stand."
+    }
+  ],
+  "remaining_foodweek": [
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-287",
+      "truth_index": 283,
+      "bounds_pixels": [
+        1214,
+        1155,
+        24,
+        47
+      ],
+      "spatial_class": "split_candidates",
+      "max_iou": 0.4782608695652174,
+      "union_prediction_coverage": 0.9565217391304348,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 63,
+          "iou": 0.4583333333333333,
+          "truth_fraction": 0.4782608695652174,
+          "prediction_fraction": 0.9166666666666666,
+          "substantial_truth_count": 0
+        },
+        {
+          "prediction_index": 79,
+          "iou": 0.4782608695652174,
+          "truth_fraction": 0.4782608695652174,
+          "prediction_fraction": 1.0,
+          "substantial_truth_count": 0
+        }
+      ],
+      "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "decision": "confirmed_reference_unit_error",
+      "note": "Original PDF divider and two distinct labels confirm A9118/A9117. Existing v3 combined truth retained; supplemental v5 separates.",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "a0dbefea8fbc19381dc3815cf1efe7c8d5fe75a212dbf0abddbfab69ed5a0892"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-382",
+      "truth_index": 378,
+      "bounds_pixels": [
+        761,
+        309,
+        19,
+        24
+      ],
+      "spatial_class": "partial_coverage",
+      "max_iou": 0.02109181141439206,
+      "union_prediction_coverage": 0.043478260869565216,
+      "overlapping_predictions": [
+        {
+          "prediction_index": 6,
+          "iou": 0.02109181141439206,
+          "truth_fraction": 0.043478260869565216,
+          "prediction_fraction": 0.03935185185185185,
+          "substantial_truth_count": 1
+        }
+      ],
+      "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "decision": "confirmed_reference_facility",
+      "note": "Low-resolution render is ambiguous, but high-resolution original reads Ticket box. Keep v3 FN; exclude the service facility only in v5.",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "a0dbefea8fbc19381dc3815cf1efe7c8d5fe75a212dbf0abddbfab69ed5a0892"
+    },
+    {
+      "map_id": "foodweek-2025",
+      "truth_id": "region-481",
+      "truth_index": 476,
+      "bounds_pixels": [
+        1854,
+        1393,
+        24,
+        24
+      ],
+      "spatial_class": "no_predicted_overlap",
+      "max_iou": 0.0,
+      "union_prediction_coverage": 0.0,
+      "overlapping_predictions": [],
+      "contact_sheet": "outputs/foodweek-final-guarded-errors-2026-12-05/foodweek-2025-fn-1.jpg",
+      "decision": "unresolved_reference_unit",
+      "note": "Blank enclosed cell between C5110/C5112, no visible number or facility label. Preserve uncertainty and existing truth; no speculative recovery.",
+      "source_visually_reviewed": true,
+      "contact_sheet_sha256": "a0dbefea8fbc19381dc3815cf1efe7c8d5fe75a212dbf0abddbfab69ed5a0892"
+    }
+  ]
+}

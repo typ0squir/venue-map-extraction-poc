@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "split": "development",
+  "holdout_executed": false,
+  "reviewer": "implementing Codex agent; not independent",
+  "independent_review_completed": false,
+  "comparison": "data/evaluations/development-world-dental-cleanup-comparison-2026-12-08.json",
+  "comparison_sha256": "663d2880a33d2beafc658e6ec01babb18f616d4eadc083dab4daed2f8bb71290",
+  "diagnosis": "data/evaluations/development-world-dental-cleanup-diagnosis-2026-12-08.json",
+  "diagnosis_sha256": "ff0134928227d4c4ebe215cf8fc5f6fbeb25ca05f87f64c292bb95115f0edd24",
+  "cases": [
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 284,
+      "truth_id": "13A",
+      "truth_index": 254,
+      "max_iou": 0.9695290858725761,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        1616,
+        1806,
+        152,
+        228
+      ],
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "ad6630fb9333f288ad7173b70714e0a0dc6705faf6d6ced9737bacb7d1914553",
+      "prediction_sha256": "8e47886ea0791baf234cf8292e5f94a4fb64808c1d1a27e96af947b41986f2e9",
+      "annotation_sha256": "6533d9f1390b68ca95842232cac86e4c1760befe79ce5de6755445116927f6ca",
+      "contact_sheet": "outputs/world-dental-cleanup-review-2026-12-08/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "a600cc3bcce09ad6b531adaf0027549303ef443ee1ff647f8419b4359e206823",
+      "source_visually_reviewed": true,
+      "decision": "source_confirmed_tinted_frame_excludes_overhanging_company_panel"
+    },
+    {
+      "map_id": "world-dental-2025",
+      "prediction_index": 293,
+      "truth_id": "2A",
+      "truth_index": 263,
+      "max_iou": 0.9343672236046925,
+      "review_type": "corrected_existing_boundary",
+      "bounds_pixels": [
+        96,
+        1960,
+        150,
+        226
+      ],
+      "input": "data/external/rendered/world-dental-2025-p01.png",
+      "input_sha256": "9fe3415f02b801b74d4bd4918a98ca70a489fb68e97b611b673c3c17ca0d6d79",
+      "prior_prediction_sha256": "ad6630fb9333f288ad7173b70714e0a0dc6705faf6d6ced9737bacb7d1914553",
+      "prediction_sha256": "8e47886ea0791baf234cf8292e5f94a4fb64808c1d1a27e96af947b41986f2e9",
+      "annotation_sha256": "6533d9f1390b68ca95842232cac86e4c1760befe79ce5de6755445116927f6ca",
+      "contact_sheet": "outputs/world-dental-cleanup-review-2026-12-08/world-dental-2025-1.jpg",
+      "contact_sheet_sha256": "a600cc3bcce09ad6b531adaf0027549303ef443ee1ff647f8419b4359e206823",
+      "source_visually_reviewed": true,
+      "decision": "source_confirmed_two_closed_parts_preserve_upper_right_void"
+    }
+  ]
+}

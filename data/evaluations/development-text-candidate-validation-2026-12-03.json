@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-03",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "488e11d821670851339234075e9fecfcff6332a005020cd944bd7661c91ff511",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f385a1d58c598bbea59386cd6858fc45b6cd07002d96d440e021216665abb048",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "annotation_revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "annotation_revision_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_validation_sha256": "30caa1a6a748472b90d0475e8b7c5786c955ed901afef1fe6f357ffe2c5c273e",
+  "prior_artifacts_unchanged": true,
+  "only_existing_production_file_changed": "src/venue_map_extraction/extractor.py",
+  "new_production_file": "src/venue_map_extraction/candidate_support.py",
+  "artifacts": {
+    "data/evaluations/development-text-candidate-protection-2026-12-03.json": "c45fcc192252bf14ecb36e377b776323284bddaa3d48cbbfd50c9d3773f3d966",
+    "data/evaluations/development-text-candidate-comparison-2026-12-03.json": "5de0764b821cbe6be5b87c485b41028c51f4b5b0224c992bfc7791b820c2ccd2",
+    "data/evaluations/development-text-candidate-visual-review-2026-12-03.json": "a5b75090292992255ca289723060a7284cc0c6ee06c933b4809be9e738f165ba",
+    "data/evaluations/development-text-candidate-rejected-2026-12-03.json": "bd3c0962ad8f60fd132da2b8af1b6fba16685e4b8407cece87cb61bc62fdb6e0",
+    "data/evaluations/development-text-candidate-errors-2026-12-03.json": "a5721f6d1c091d7824607ed4e10b9605c926729c22fcc68d8493160ffd5aac9b",
+    "scripts/experiments/text_candidate_ablation.py": "c5f5c11583db45c74171c0095733e9d65de2ce7b5e7aa05cc7d95c01756c2f3c",
+    "tests/test_candidate_support.py": "eab7f8eadc93e0965fa6446fb4dc505efda5069a391b5e97094c0667eee3994b",
+    "outputs/text-candidate-tests-2026-12-03.txt": "f8f315960e47d3ae9781adb077562569d0c7eca6875cb90d39a49b772df31398",
+    "outputs/text-candidate-node-tests-2026-12-03.txt": "1d3ee3c7227192ba5e7925fcd62d06f9899d4972f01a77606bd16d8dfadd9603"
+  },
+  "python_tests_passed": 79,
+  "node_tests_passed": 6,
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 32.752,
+  "ablation": {
+    "protected_candidates": 11,
+    "restored_candidates": 9,
+    "ablation_maps": 1,
+    "geometry_verified_maps": 24,
+    "unchanged_all_metrics_maps": 29,
+    "f1_improved_maps": 1,
+    "f1_lower_maps": 0,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    },
+    "gained_truth_ids": {
+      "0.5": 10,
+      "0.85": 9
+    }
+  },
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3282,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2689,
+          "fp": 593,
+          "fn": 2489,
+          "macro_f1": 0.46136152719702916,
+          "micro_f1": 0.6356973995271867,
+          "precision": 0.8193174893357709,
+          "recall": 0.5193124758594052
+        },
+        "0.85": {
+          "tp": 2614,
+          "fp": 668,
+          "fn": 2564,
+          "macro_f1": 0.4400676845938751,
+          "micro_f1": 0.6179669030732861,
+          "precision": 0.7964655697745278,
+          "recall": 0.5048281189648512
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3252,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2659,
+          "fp": 593,
+          "fn": 2489,
+          "macro_f1": 0.4427877867555474,
+          "micro_f1": 0.633095238095238,
+          "precision": 0.817650676506765,
+          "recall": 0.5165112665112666
+        },
+        "0.85": {
+          "tp": 2584,
+          "fp": 668,
+          "fn": 2564,
+          "macro_f1": 0.4207596737178018,
+          "micro_f1": 0.6152380952380953,
+          "precision": 0.7945879458794588,
+          "recall": 0.5019425019425019
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 24
+      },
+      "predicted": 3293,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 2699,
+          "fp": 594,
+          "fn": 2479,
+          "macro_f1": 0.4622113534011861,
+          "micro_f1": 0.6372329122889859,
+          "precision": 0.8196173701791679,
+          "recall": 0.5212437234453456
+        },
+        "0.85": {
+          "tp": 2623,
+          "fp": 670,
+          "fn": 2555,
+          "macro_f1": 0.44077374498497485,
+          "micro_f1": 0.6192893401015228,
+          "precision": 0.7965381111448527,
+          "recall": 0.5065662417921978
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "extraction_failed": 6,
+        "succeeded": 23
+      },
+      "predicted": 3263,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 0,
+      "thresholds": {
+        "0.5": {
+          "tp": 2669,
+          "fp": 594,
+          "fn": 2479,
+          "macro_f1": 0.44366691731157176,
+          "micro_f1": 0.6346451075971942,
+          "precision": 0.8179589334967821,
+          "recall": 0.5184537684537684
+        },
+        "0.85": {
+          "tp": 2593,
+          "fp": 670,
+          "fn": 2555,
+          "macro_f1": 0.4214900810189395,
+          "micro_f1": 0.6165735346569968,
+          "precision": 0.7946674839105118,
+          "recall": 0.5036907536907537
+        }
+      }
+    }
+  },
+  "unchanged_prior_false_positives": 668,
+  "new_false_positives": [
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 87,
+      "group": "geometry"
+    },
+    {
+      "map_id": "kpet-setec-2025",
+      "prediction_index": 146,
+      "group": "geometry"
+    }
+  ],
+  "remaining_fp_groups": {
+    "non_booth": 429,
+    "geometry": 240,
+    "unresolved": 1
+  },
+  "unresolved_foodweek": {
+    "prediction_index": 60,
+    "geometry_unchanged": true,
+    "scored_as_false_positive": true
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 446,
+    "boundary_mismatch": 76,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 143
+  },
+  "fn_spatial_counts": {
+    "extraction_failed": 969,
+    "boundary_mismatch": 63,
+    "no_predicted_overlap": 1438,
+    "split_candidates": 41,
+    "partial_coverage": 44
+  },
+  "rejected_experiment": {
+    "report": "data/evaluations/development-text-candidate-rejected-2026-12-03.json",
+    "sha256": "bd3c0962ad8f60fd132da2b8af1b6fba16685e4b8407cece87cb61bc62fdb6e0",
+    "v3_summary": {
+      "all_development": {
+        "maps": 30,
+        "execution_status": {
+          "extraction_failed": 6,
+          "succeeded": 24
+        },
+        "predicted": 3298,
+        "expected": 5178,
+        "overlap_pixels": 23281,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 1,
+        "thresholds": {
+          "0.5": {
+            "tp": 2700,
+            "fp": 598,
+            "fn": 2478,
+            "macro_f1": 0.4619392053095386,
+            "micro_f1": 0.6370929683813119,
+            "precision": 0.8186779866585809,
+            "recall": 0.5214368482039398
+          },
+          "0.85": {
+            "tp": 2621,
+            "fp": 677,
+            "fn": 2557,
+            "macro_f1": 0.44010160991355074,
+            "micro_f1": 0.6184521000471921,
+            "precision": 0.7947240751970891,
+            "recall": 0.5061799922750096
+          }
+        }
+      },
+      "external_development": {
+        "maps": 29,
+        "execution_status": {
+          "extraction_failed": 6,
+          "succeeded": 23
+        },
+        "predicted": 3268,
+        "expected": 5148,
+        "overlap_pixels": 23281,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 0,
+        "thresholds": {
+          "0.5": {
+            "tp": 2670,
+            "fp": 598,
+            "fn": 2478,
+            "macro_f1": 0.44338538480297096,
+            "micro_f1": 0.6345057034220533,
+            "precision": 0.8170134638922889,
+            "recall": 0.5186480186480187
+          },
+          "0.85": {
+            "tp": 2591,
+            "fp": 677,
+            "fn": 2557,
+            "macro_f1": 0.42079476887608697,
+            "micro_f1": 0.6157319391634981,
+            "precision": 0.7928396572827417,
+            "recall": 0.5033022533022533
+          }
+        }
+      }
+    },
+    "new_overlap_pixels_by_map": {
+      "asset-performance-2025": 0,
+      "education-korea-2025": 0,
+      "interbattery-europe-2025": 138,
+      "klibf-2025": 0,
+      "kpet-setec-2025": 0,
+      "megazoo-2025": 0
+    },
+    "reason": "Source fill alone admitted blue banner patches and a partial MEGAZOO booth. Final code requires local ink contrast and bright separation outside all four sides, and checks occupancy before restoration."
+  },
+  "notes": [
+    "All 668 prior FPs retain identical native masks and remain unmatched; inherited semantic counts plus the 2 visually verified geometry FPs. No independent semantic re-review of the full corpus.",
+    "No GT, manifest, scorer, historical report, holdout input or web demo output was changed.",
+    "K-PET B-13 and D-08 survive but cannot yet be filled without occupying another raw candidate. Existing 23143 overlap pixels and 6 extraction failures remain."
+  ]
+}

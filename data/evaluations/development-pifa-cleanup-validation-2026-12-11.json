@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-11",
+  "baseline_commit": "b8b4ae9",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+    "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+    "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+    "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+    "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+    "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+    "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+    "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+    "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+    "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+    "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+    "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+    "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+    "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+    "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+    "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+    "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+    "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+    "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+  },
+  "changed_sources": [
+    "src/venue_map_extraction/extractor.py",
+    "src/venue_map_extraction/page_banners.py",
+    "src/venue_map_extraction/shadow_frames.py"
+  ],
+  "artifacts": {
+    "data/evaluations/development-pifa-cleanup-2026-12-11.json": "975a38a1a44847ddfd9cbdc0baee4cea20af32e9d7781a5bf4014bb0b344647b",
+    "data/evaluations/development-pifa-cleanup-comparison-2026-12-11.json": "ee44fe15369578bf300b2ad120817b2074022ae8b136f3ee2b04105a205ab012",
+    "data/evaluations/development-pifa-cleanup-errors-2026-12-11.json": "bfa013d1e374da632051393eddb804a3cc1314ec96fca76b6879f325bca1122b",
+    "data/evaluations/development-pifa-cleanup-diagnosis-2026-12-11.json": "326254732cd720e90df5914372f2d41533968d630f7ebfa1eecd228112057dc6",
+    "data/evaluations/pifa-cleanup-experiment-2026-12-11.json": "e7e56083b8e5017d4737c1988222fa7d006a74d4e1563fc1ca43c76b1307a847",
+    "data/evaluations/development-pifa-cleanup-parallel-attempt-2026-12-11.json": "9b3c951cb9b6374dc7275766f3bb7064315497fffbbc96726d1207d16dd75c7e",
+    "data/evaluations/pifa-cleanup-runtime-2026-12-11.json": "04ce4c6a5f7560c683ba5b135e7417f84bd2c4c3e3e1674af0ac13f85d1bfc60",
+    "data/evaluations/pifa-cleanup-runtime-thread1-2026-12-11.json": "4804320a22adc8f8aaba96c6e2b637c7bf06a67fb050865a3ef7beb9255b7c92",
+    "outputs/pifa-cleanup-work-2026-12-11/python-tests.log": "0cc3b4977bbcf0fe3651efc8a150559bfad0971a449f10af3dc89cb90d0ec594",
+    "outputs/pifa-cleanup-work-2026-12-11/node-tests.log": "6a2a549f65d63f73425c1cc33d15aa2d430890dee92441919e9720ebcaafe16a",
+    "scripts/experiments/audit_pifa_cleanup.py": "568ef1ecfaf44b0cb8a3e9c3f79a568d890f6af084d844c35fdccfdd0da4292c",
+    "scripts/evaluate_development.py": "fa88aac2b59387a33c7f6d35f0e98f8d5dc2a462e64506cb22872f71d52da48c",
+    "tests/test_shadow_frames.py": "24c50df5651c535080c26d031240119a792c1aa4aaf885a939ec5ed506f64d83",
+    "tests/test_page_banners.py": "a9bcc8ca2083c3175855dfecd9c107da95fa47abe8e2c614ecd1c1ada1b0a71f",
+    "scripts/experiments/pifa_cleanup_experiment.py": "838217783f3cc4957890d78986f0ffe2f08f43628ace4ae14bc91a3077378394",
+    "scripts/experiments/pifa_cleanup_runtime.py": "7246a145cdb74bfa50ef81f3d329272e4725de1c78349091bf27211efbc7a3e0",
+    "scripts/experiments/analyze_pifa_cleanup.py": "f1de7e52f97efa539af9d8f7f8ba363f4007ef166afd5bd8cf09b881977fb685",
+    "scripts/experiments/compare_pifa_cleanup.py": "900de9eadd65236c9165f0043f4561bcf602509a796eba9e38e8b1dbc6b500e1"
+  },
+  "python_tests": 367,
+  "node_tests": 6,
+  "comparison_summary": {
+    "verified_maps": 30,
+    "unchanged_all_metrics_maps": 29,
+    "unchanged_complete_json_maps": 28,
+    "unchanged_booths_json_maps": 28,
+    "preserved_booth_json": 4996,
+    "gained_truth_at_85": 0,
+    "lost_truth_at_50_and_85": 0,
+    "new_false_positives": 0,
+    "removed_false_positives": 17,
+    "removed_overlap_pixels": 133,
+    "added_overlap_pixels": 0
+  },
+  "execution_workers": 2,
+  "opencv_threads": 22,
+  "extended_timeout_seconds": 180,
+  "parallel_attempt": {
+    "report": "data/evaluations/development-pifa-cleanup-parallel-attempt-2026-12-11.json",
+    "sha256": "9b3c951cb9b6374dc7275766f3bb7064315497fffbbc96726d1207d16dd75c7e",
+    "workers": 2,
+    "summary_v3": {
+      "all_development": {
+        "maps": 30,
+        "execution_status": {
+          "succeeded": 27,
+          "extraction_failed": 1,
+          "timeout": 2
+        },
+        "predicted": 4030,
+        "expected": 5178,
+        "overlap_pixels": 10568,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 4,
+        "thresholds": {
+          "0.5": {
+            "tp": 3767,
+            "fp": 263,
+            "fn": 1411,
+            "macro_f1": 0.6623398766094774,
+            "micro_f1": 0.8182015638575152,
+            "precision": 0.9347394540942928,
+            "recall": 0.727500965623793
+          },
+          "0.85": {
+            "tp": 3733,
+            "fp": 297,
+            "fn": 1445,
+            "macro_f1": 0.6447516514598042,
+            "micro_f1": 0.8108166811468288,
+            "precision": 0.926302729528536,
+            "recall": 0.7209347238315952
+          }
+        }
+      },
+      "external_development": {
+        "maps": 29,
+        "execution_status": {
+          "succeeded": 26,
+          "extraction_failed": 1,
+          "timeout": 2
+        },
+        "predicted": 4000,
+        "expected": 5148,
+        "overlap_pixels": 10568,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 3,
+        "thresholds": {
+          "0.5": {
+            "tp": 3737,
+            "fp": 263,
+            "fn": 1411,
+            "macro_f1": 0.6506964240787696,
+            "micro_f1": 0.8170091823349366,
+            "precision": 0.93425,
+            "recall": 0.7259129759129759
+          },
+          "0.85": {
+            "tp": 3703,
+            "fp": 297,
+            "fn": 1445,
+            "macro_f1": 0.632501708406694,
+            "micro_f1": 0.809575863576738,
+            "precision": 0.92575,
+            "recall": 0.7193084693084693
+          }
+        }
+      }
+    },
+    "statuses": {
+      "succeeded": 27,
+      "extraction_failed": 1,
+      "timeout": 2
+    },
+    "note": "Preserved initial 90-second run including both timeouts. Functional accuracy rerun retains two workers/default OpenCV threads, frozen extraction code, inputs and v3, but extends the deadline to 180 seconds. No map excluded; not evidence of 90-second compliance."
+  },
+  "serial_foodweek_runtime": {
+    "date": "2026-12-11",
+    "baseline_commit": "b8b4ae9",
+    "map_id": "foodweek-2025",
+    "source": {
+      "path": "data/external/rendered/foodweek-2025-p02.png",
+      "sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d"
+    },
+    "reference_prediction": {
+      "path": "outputs/development-pifa-recovery-2026-12-10/foodweek-2025/booths.json",
+      "sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6"
+    },
+    "source_hashes": {
+      "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+      "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+      "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+      "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+      "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+      "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+      "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+      "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+      "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+      "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+      "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+      "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+      "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+      "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+      "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+      "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+      "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+      "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+      "src/venue_map_extraction/extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+      "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+      "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+      "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+      "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+      "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+      "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+      "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+      "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+      "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+      "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+      "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+      "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+      "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+    },
+    "protocol": "Separate serial full extractions, pinned prior implementation followed by current implementation, with no other task evaluation running. Runtime observation only; not a general benchmark.",
+    "prior_elapsed_seconds": 84.53,
+    "current_elapsed_seconds": 80.689,
+    "complete_json_identical": true,
+    "within_90_seconds": {
+      "prior": true,
+      "current": true
+    }
+  },
+  "single_thread_foodweek_runtime": {
+    "date": "2026-12-11",
+    "baseline_commit": "b8b4ae9",
+    "map_id": "foodweek-2025",
+    "opencv_threads": 1,
+    "source": {
+      "path": "data/external/rendered/foodweek-2025-p02.png",
+      "sha256": "1fca8111c69904c6f4a8fdead601adebfdd3e24b7ca46d7b92f9c1a79ca1854d"
+    },
+    "reference_prediction": {
+      "path": "outputs/development-pifa-recovery-2026-12-10/foodweek-2025/booths.json",
+      "sha256": "af343737ca0adfb2b86fd7dc18fe255549eeb92dac3e7278221ab45f298b77c6"
+    },
+    "source_hashes": {
+      "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+      "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+      "src/venue_map_extraction/cad_caption_frames.py": "91b57078c83fe4df500c8d2845fe55a00e6e889438da55362f9edb1e49dbb3b0",
+      "src/venue_map_extraction/cad_detail_frames.py": "285a978dd35a422796845f9e2874cbceb17a80df40f4ad17a3a140d2e42c971a",
+      "src/venue_map_extraction/cad_diagram_filter.py": "c93c7b7a5bf41740d5e705233a6430958f4295393e0443f3653c40250a27075f",
+      "src/venue_map_extraction/cad_frames.py": "00ed38bb8f83c0fb4a384d288520242da08dd1005ed56a78b529446f65361e4d",
+      "src/venue_map_extraction/cad_neighbor_frames.py": "7aa5d72cb8dc60911d50835a51035d3c1a410310bb1452a43e1e8fe1d90d28a9",
+      "src/venue_map_extraction/cad_occluded_frames.py": "60304bd194b57efa7f65872636688c304ebe767678892763e04cc66d112899a3",
+      "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+      "src/venue_map_extraction/colored_drawing_filter.py": "1dcc985ea1bfb2e024ed3cdb6381b8b4fca32dd1338ac6abd803fb28811d8b73",
+      "src/venue_map_extraction/colored_frame_reconciliation.py": "4a83c0b13052a282122350f3b5365e3872dd090057d6e98bbfe8e81f9055cb4a",
+      "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+      "src/venue_map_extraction/drawing_clutter.py": "f99721dd2d0b4f9172bfa34aa0bfc55b91ad3044cb699db15f8f66f9bd4704c5",
+      "src/venue_map_extraction/drawing_context.py": "c79b19312ee56b4e1742e11c37501dd0e98b440db396a3366affc75a89a2f8be",
+      "src/venue_map_extraction/drawing_edges.py": "5412abb338d7b226f59dc9bd620170c989b1259ad562ad16698a0fafbb61568c",
+      "src/venue_map_extraction/drawing_facilities.py": "155404db4f492cce6bd67774441d5d1f0cb11fe8bc11863c24119f1cd503457f",
+      "src/venue_map_extraction/drawing_symbols.py": "e7b1090cec37df5ed3122184391a3ba21cac14b25b8416fdd765897c98d2dd49",
+      "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+      "src/venue_map_extraction/extractor.py": "6688e8bd946e3f7fa22f1e8e92983d0b8998cc0f9c9ced44fc4f59f52c911879",
+      "src/venue_map_extraction/facility_labels.py": "4dd410a0482986e3c3a09805b58df5f6099fff0e1d71999fab09d0f2a660caf7",
+      "src/venue_map_extraction/frame_reconciliation.py": "34b7d1e69ef992e305d830b71fbabfafb4d4936c820514153ef2ac6108594ac4",
+      "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+      "src/venue_map_extraction/narrow_cad_frames.py": "f223f73c4fbda847f8ab147f1c1735b12a092f571f6167175996e7c0f994ce78",
+      "src/venue_map_extraction/open_cad_frames.py": "ab9a4999c7a97eb05de0b290a2cf9b0602121bbbf3ef0241cb882c8bc45eb687",
+      "src/venue_map_extraction/oriented_booths.py": "726631024977e20820fda897cf5fe5eaaeb285e260c2e28934d54b2f8a32e3d0",
+      "src/venue_map_extraction/outlined_booths.py": "1121967009dc2b6e91f3f3d0d1b513e8d638a4b9e7a72aa83a6d3c9f0675e281",
+      "src/venue_map_extraction/page_banners.py": "7eb1fad1457db5b5d8965ace7f533890969669f8d75542074aac40e989f83d7c",
+      "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+      "src/venue_map_extraction/precise_frames.py": "e4eebac865602eb5b86d9777ffc3aed7b00cc54ff9a55efa20bb71624df22169",
+      "src/venue_map_extraction/registration_counters.py": "a57b876424845ef50ffec28d06fa5799f699cd559c2941d83b76969f95d9d99e",
+      "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec",
+      "src/venue_map_extraction/shadow_frames.py": "0eb74aa316b8ebc071452d6dae67a1c51a8bceeca7f71237a2c119e31d569424"
+    },
+    "protocol": "Separate serial full extractions, pinned prior implementation followed by current implementation, with no other task evaluation running. Runtime observation only; not a general benchmark.",
+    "prior_elapsed_seconds": 91.088,
+    "current_elapsed_seconds": 86.375,
+    "complete_json_identical": true,
+    "within_90_seconds": {
+      "prior": false,
+      "current": true
+    }
+  },
+  "execution_status": {
+    "succeeded": 29,
+    "extraction_failed": 1
+  },
+  "max_elapsed_seconds": 123.332,
+  "checks": {
+    "all30_executed": true,
+    "same_v3": true,
+    "all17_source_fragments_removed": true,
+    "both_scaled_misses_recovered": true,
+    "other29_metrics_identical": true,
+    "other28_successful_complete_json_identical": true,
+    "no_lost_truth": true,
+    "no_new_false_positive": true,
+    "no_added_overlap": true,
+    "all4996_retained_booth_json_preserved": true,
+    "source_and_input_hashes_verified": true,
+    "old_reports_and_experiments_unchanged": true,
+    "no_annotation_changes": true,
+    "full_baselines_reproduced": true,
+    "stages_match_full_extraction": true,
+    "idempotent": true
+  }
+}

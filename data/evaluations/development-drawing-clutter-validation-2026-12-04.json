@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-04",
+  "split": "development",
+  "holdout_executed": false,
+  "independent_review_completed": false,
+  "work_start_commit": "0bb6dc94ac43677059c36719488d903c8f2e6a97",
+  "evaluated_source_hashes": {
+    "src/venue_map_extraction/__init__.py": "5189f9c034de19c16c29edf3344af30d2ecdb8b5e0bfc06a36aeab6209ad7dce",
+    "src/venue_map_extraction/boundary_refinement.py": "189696739dca48690ba8f33b35574abeffae038d231c8c8b6087a8a33478f0cd",
+    "src/venue_map_extraction/candidate_support.py": "d0cbb017d12a415f38360d0dda8c9658c9fd78913ca5d1724b8d63c2a2c081f6",
+    "src/venue_map_extraction/document_regions.py": "dec66ef3260c0a186297751ad02f7de5c35831fe66d56119b73ac4334c2a9542",
+    "src/venue_map_extraction/drawing_clutter.py": "f52276e5332aa31373c14241d20a6a3ed3673a9d23df20dad0e10bf23e034620",
+    "src/venue_map_extraction/evaluation.py": "d49de9858f531041b6c6bc52b29318be2717752412bf371546ca123460732054",
+    "src/venue_map_extraction/extractor.py": "f960f9bd2c3e7279356d990befdb49583c0c9dffd68e096cb4a9d3f02947b0c8",
+    "src/venue_map_extraction/frames.py": "baf1c261dfee6afd4e68f86994314e24a9199b9c5fec0f09fee0e593b7008ce2",
+    "src/venue_map_extraction/outlined_booths.py": "86ee66c6c4396a3a01b8da212c35bf46d0daaf32969fce324b35f5163b093698",
+    "src/venue_map_extraction/pale_fill_refinement.py": "e703cac446d912d2b83d5a75b2bacf5e0c9520e3b2725f5d7ee3e9822e97f102",
+    "src/venue_map_extraction/render.py": "f4cf26856e96bf8504c61d541d85bed5425734a22da7386c592a5ae588dcb7ec"
+  },
+  "manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "revision_index": "data/annotations/revisions/2026-12-03-pending-review/index.json",
+  "revision_index_sha256": "cb745a9fbc8d813ac2dfae57cda102b2bbc3c00fd516421e839623788a6318c1",
+  "prior_validation": "data/evaluations/development-outline-recovery-validation-2026-12-03.json",
+  "prior_validation_sha256": "81eda1603135a69aaaa579dfed69b36b234d5acafb23262b6bea123f721910e1",
+  "prior_artifacts_unchanged": true,
+  "prior_sources_verified_against_frozen_snapshot": true,
+  "changed_production_files": [
+    "src/venue_map_extraction/drawing_clutter.py",
+    "src/venue_map_extraction/extractor.py"
+  ],
+  "scorer_unchanged": true,
+  "artifacts": {
+    "data/evaluations/development-drawing-clutter-2026-12-04.json": "2d8f5f383d9a3016af7505e1385891722b6ffde5fab39bbbd192f49d18f54198",
+    "data/evaluations/development-drawing-clutter-comparison-2026-12-04.json": "9bd22d28a086e5001a238785008d88a19e05d8f6531e88c1d9d8acb778b2c0d9",
+    "data/evaluations/development-drawing-clutter-errors-2026-12-04.json": "883e2236a93b584365a6811dbea5cc86023015c92326c61afbecfbaf59b9682f",
+    "data/evaluations/development-drawing-clutter-visual-review-2026-12-04.json": "57a79b88509a3bd1ab42dc1f14540aff0eed66ee41a8839922306a869af87fdc",
+    "data/evaluations/development-drawing-clutter-rejected-2026-12-04.json": "c6c9d295a5147658b622aa423b1eb8e4c09c7206ec2ed09d00ef9a053a7c5264",
+    "data/evaluations/drawing_clutter_rejected_2026_12_04.py": "d115dea1c7ba246c30d84d4cc008160193f6b776069b02fa53a25a3085e64009",
+    "data/evaluations/development-drawing-clutter-rejected-probe-2026-12-04.json": "f1dd4d220ac40db025aac40c54e28ba806f96a2112b9786b1ee21f2eca8b105f",
+    "scripts/experiments/drawing_clutter_ablation.py": "fd4c76b35fc5ae3d95b644d36f710293c81dff15629fe1c476092bb6e255f540",
+    "scripts/render_drawing_clutter_review.py": "d8911700a68d960b1af4c1de7f47b4ae1f2b16eac6b7ff221456b1b33c706a51",
+    "scripts/analyze_remaining_errors.py": "e7e27bec16c2c0149cc0185987abb37008d77f9d220cb092c5262d618d8c68cb",
+    "tests/test_drawing_clutter.py": "342f858bcb2b80e98c6e70c323c2e9d70271cd49fe20da1ef2784f77745f8c4e",
+    "outputs/kedu-control-2026-12-04/python-tests-final.txt": "17454b6a9a30b63768df41710401874c980e650e53cd9a64a4b4ec34219991cb"
+  },
+  "python_tests_passed": 107,
+  "node_tests_passed": 6,
+  "test_commands": [
+    "python -X utf8 -m unittest discover -s tests -v",
+    "node --test tests/test_editor.cjs"
+  ],
+  "original_variants": {
+    "cases": [
+      "original",
+      "scale_0.5",
+      "scale_2",
+      "brightness_80",
+      "jpeg_90"
+    ],
+    "matched_at_85_each": 30,
+    "predicted_each": 30,
+    "overlap_pixels_each": 0
+  },
+  "full_development_rerun_maps": 30,
+  "full_development_max_elapsed_seconds": 36.343,
+  "before_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4355,
+      "expected": 5178,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3744,
+          "fp": 611,
+          "fn": 1434,
+          "macro_f1": 0.6095402317814513,
+          "micro_f1": 0.7854820098604847,
+          "precision": 0.8597014925373134,
+          "recall": 0.7230590961761297
+        },
+        "0.85": {
+          "tp": 3662,
+          "fp": 693,
+          "fn": 1516,
+          "macro_f1": 0.5878479657692208,
+          "micro_f1": 0.7682786111402496,
+          "precision": 0.8408725602755454,
+          "recall": 0.7072228659714175
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4325,
+      "expected": 5148,
+      "overlap_pixels": 23143,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 3714,
+          "fp": 611,
+          "fn": 1434,
+          "macro_f1": 0.5960761018428806,
+          "micro_f1": 0.7841232977937296,
+          "precision": 0.858728323699422,
+          "recall": 0.7214452214452215
+        },
+        "0.85": {
+          "tp": 3632,
+          "fp": 693,
+          "fn": 1516,
+          "macro_f1": 0.5736358266578147,
+          "micro_f1": 0.7668109363454028,
+          "precision": 0.8397687861271677,
+          "recall": 0.7055167055167055
+        }
+      }
+    }
+  },
+  "after_v3": {
+    "all_development": {
+      "maps": 30,
+      "execution_status": {
+        "succeeded": 29,
+        "extraction_failed": 1
+      },
+      "predicted": 4283,
+      "expected": 5178,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 2,
+      "thresholds": {
+        "0.5": {
+          "tp": 3744,
+          "fp": 539,
+          "fn": 1434,
+          "macro_f1": 0.6145298275712865,
+          "micro_f1": 0.7914596765669591,
+          "precision": 0.8741536306327341,
+          "recall": 0.7230590961761297
+        },
+        "0.85": {
+          "tp": 3662,
+          "fp": 621,
+          "fn": 1516,
+          "macro_f1": 0.5927881023794713,
+          "micro_f1": 0.7741253567276186,
+          "precision": 0.8550081718421667,
+          "recall": 0.7072228659714175
+        }
+      }
+    },
+    "external_development": {
+      "maps": 29,
+      "execution_status": {
+        "succeeded": 28,
+        "extraction_failed": 1
+      },
+      "predicted": 4253,
+      "expected": 5148,
+      "overlap_pixels": 16994,
+      "out_of_bounds_predictions": 0,
+      "exact_map_pass_at_85": 1,
+      "thresholds": {
+        "0.5": {
+          "tp": 3714,
+          "fp": 539,
+          "fn": 1434,
+          "macro_f1": 0.6012377526599515,
+          "micro_f1": 0.7901287097117328,
+          "precision": 0.8732659299318128,
+          "recall": 0.7214452214452215
+        },
+        "0.85": {
+          "tp": 3632,
+          "fp": 621,
+          "fn": 1516,
+          "macro_f1": 0.5787463128063497,
+          "micro_f1": 0.7726837570471227,
+          "precision": 0.85398542205502,
+          "recall": 0.7055167055167055
+        }
+      }
+    }
+  },
+  "ablation": {
+    "verified_maps": 30,
+    "replay_verified_successful_maps": 29,
+    "unchanged_all_metrics_maps": 23,
+    "f1_improved_maps": 5,
+    "f1_lower_maps": 0,
+    "removal_reasons": {
+      "chromatic_text_line": 20,
+      "page_edge_artwork": 49,
+      "leader_callout": 3
+    },
+    "removed_predictions": 72,
+    "preserved_predictions": 4283,
+    "added_overlap_pixels": 0,
+    "lost_truth_ids": {
+      "0.5": 0,
+      "0.85": 0
+    }
+  },
+  "visual_review_summary": {
+    "removed_predictions_reviewed": 72,
+    "semantic_counts": {
+      "non_booth": 72
+    },
+    "per_map": {
+      "crca-2024": 2,
+      "foodweek-2025": 1,
+      "interbattery-europe-2025": 34,
+      "k-edu-wave-2025": 18,
+      "megazoo-2025": 2,
+      "pifa-2025": 10,
+      "world-dental-2025": 5
+    }
+  },
+  "prior_non_booth_lineage": {
+    "identical_fragment_stage_masks": 54,
+    "same_outline_stage_predictions": 18
+  },
+  "remaining_fp_groups": {
+    "non_booth": 375,
+    "geometry": 245,
+    "unresolved": 1
+  },
+  "unresolved_foodweek": {
+    "prior_prediction_index": 60,
+    "current_prediction_index": 59,
+    "booth_id": "booth_60",
+    "identical_booth_json": true,
+    "still_false_positive": true,
+    "decision": "unresolved; not a confirmed negative"
+  },
+  "kpet_preserved_matches": {
+    "B-13": {
+      "truth_id": "region-088",
+      "iou": 0.9534883720930233
+    },
+    "D-08": {
+      "truth_id": "region-151",
+      "iou": 0.9297052154195011
+    }
+  },
+  "fp_spatial_counts": {
+    "outside_reference": 392,
+    "boundary_mismatch": 82,
+    "partial_booth_overlap": 5,
+    "contained_fragment": 142
+  },
+  "fn_spatial_counts": {
+    "no_predicted_overlap": 1316,
+    "boundary_mismatch": 69,
+    "split_candidates": 41,
+    "partial_coverage": 78,
+    "extraction_failed": 12
+  },
+  "rejected_full_trial": {
+    "report": "data/evaluations/development-drawing-clutter-rejected-2026-12-04.json",
+    "source_snapshot": "data/evaluations/drawing_clutter_rejected_2026_12_04.py",
+    "snapshot_hash_matches_report": true,
+    "v3": {
+      "all_development": {
+        "maps": 30,
+        "execution_status": {
+          "succeeded": 29,
+          "extraction_failed": 1
+        },
+        "predicted": 4259,
+        "expected": 5178,
+        "overlap_pixels": 12806,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 2,
+        "thresholds": {
+          "0.5": {
+            "tp": 3742,
+            "fp": 517,
+            "fn": 1436,
+            "macro_f1": 0.6153057925775822,
+            "micro_f1": 0.7930486383384551,
+            "precision": 0.878610002347969,
+            "recall": 0.7226728466589417
+          },
+          "0.85": {
+            "tp": 3662,
+            "fp": 597,
+            "fn": 1516,
+            "macro_f1": 0.5946887615514476,
+            "micro_f1": 0.7760940977005404,
+            "precision": 0.8598262502934961,
+            "recall": 0.7072228659714175
+          }
+        }
+      },
+      "external_development": {
+        "maps": 29,
+        "execution_status": {
+          "succeeded": 28,
+          "extraction_failed": 1
+        },
+        "predicted": 4229,
+        "expected": 5148,
+        "overlap_pixels": 12806,
+        "out_of_bounds_predictions": 0,
+        "exact_map_pass_at_85": 1,
+        "thresholds": {
+          "0.5": {
+            "tp": 3712,
+            "fp": 517,
+            "fn": 1436,
+            "macro_f1": 0.6020404750802575,
+            "micro_f1": 0.7917244321211475,
+            "precision": 0.8777488768030267,
+            "recall": 0.721056721056721
+          },
+          "0.85": {
+            "tp": 3632,
+            "fp": 597,
+            "fn": 1516,
+            "macro_f1": 0.5807125119497734,
+            "micro_f1": 0.7746614055668124,
+            "precision": 0.858831875147789,
+            "recall": 0.7055167055167055
+          }
+        }
+      }
+    },
+    "reason": "IoU 0.5 TP dropped by 2 and visual inspection found real booth fragments removed. Final source adds whitespace, multiple-component and internal-label protection; fresh all30 evaluation and both-threshold correspondence checks pass."
+  },
+  "notes": [
+    "Final extraction preserves all surviving JSON booth objects and hall metadata; IDs may have gaps after selection.",
+    "Raw report metrics use v1. Same-v3 metrics are in comparison/validation/error artifacts.",
+    "Final selected rule was tuned on development data; no independent or holdout generalization claim.",
+    "Local outputs and previews are not committed. Frozen report/source hashes identify the evaluated worktree code."
+  ]
+}

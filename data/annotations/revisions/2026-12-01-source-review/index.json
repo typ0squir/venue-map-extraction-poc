@@ -1,0 +1,14 @@
+{
+  "version": "2026-12-01-source-review-v2",
+  "date": "2026-12-01",
+  "split": "development",
+  "base_manifest_sha256": "43a1e881662f9a5797e4782d01db57a9da42a845af3135a364583d3f850b7174",
+  "overrides": {
+    "ai-summit-seoul-2025": {
+      "path": "data/annotations/revisions/2026-12-01-source-review/ai-summit-seoul-2025.json",
+      "sha256": "c048d62988cd003b7589d656b0f1ef15351555e6e0201b05aa7521eacdd55f0c",
+      "parent_sha256": "a70824602b55b94b537d80f50b3f296fb61440c7fd469dd95f47b97a16c53ce6"
+    }
+  },
+  "independent_review_completed": false
+}
